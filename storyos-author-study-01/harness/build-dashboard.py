@@ -611,6 +611,9 @@ def findings_data(instances):
             "strength": brief.get("evidence_strength"), "caveats": short("caveats", item.get("limits")),
             "design": short("design", item.get("design_intent")), "decision": short("decision", item.get("author_decision")),
             "severity_note": item.get("severity_note"),
+            "known": (lambda k: (k.get("label", "") + "。" + k.get("note", "")
+                                  + ("　相关记录：" + "；".join("#%s（%s）" % (x.get("number"), x.get("state")) for x in k.get("refs", [])) if k.get("refs") else ""))
+                      if isinstance(k, dict) and k.get("label") else None)(item.get("known")),
             "full_record": evidence_item(full_record, None) if full_record and os.path.exists(path_of(*full_record.split("/"))) else None,
             "id": item.get("id"), "title": item.get("title"), "category": item.get("category"),
             "severity": item.get("severity"), "confidence": item.get("confidence"),
@@ -1635,6 +1638,7 @@ function findingCard(f){
     field('绕行办法', f.workaround),
     field('是否有意设计', f.design),
     field('定级备注', f.severity_note, true),
+    field('产品仓库里是否已知', f.known, true),
     field('等作者决定', f.decision, true),
     field('可能原因', f.cause && f.cause.text ? f.cause.text + (f.cause.verified === true ? '（已核实）' : f.cause.verified === false ? '（推测，未核实）' : '') : null, true),
     field('复现记录', f.repro_attempts.length ? h('ul', null, f.repro_attempts.map(a => h('li', null, (a.by ? a.by + '：' : '') + (a.result || '') + (a.session ? '（记录 ' + a.session + '）' : ''), a.note ? h('div', {class:'muted'}, a.note) : null, evList(a.evidence, null)))) : h('span', {class:'muted'}, repro + '，还没有复现记录。'), true),

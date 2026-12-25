@@ -1,0 +1,1012 @@
+{
+ "note": "三位核对者对 REPORT.md、NEXT.md、README.md、BLOCKED.md 的意见（数字、说法与限定、读者）。原样保存。",
+ "problems": [
+  {
+   "file": "REPORT.md",
+   "quote": "- **长篇上操作快**：十万字作品里切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量，不含网络）。",
+   "wrong": "The three numbers are correct (41.0 / 9.3 / 15.8 ms), but they were not measured on a 100k-character work. All latency samples come from the 152 fixed-seed sequences, which run on newly created small works. The `scale` field is the chapter character count at the time: the 32 switch_chapter samples have scale 0-189 characters (median 35.5); input_echo median scale 52; save_confirm median scale 101.5 (max 19088). No latency was recorded on the 36-chapter long work.",
+   "evidence": "metrics/latency.jsonl (field scale; switch_chapter n=32, max scale 189); regression/README.md line 17 and line 126 (\"scale 是当时本章字数\", samples regenerated from the sequence files); regression/RESULTS.md section 延迟; metrics/summary.json latency",
+   "replacement": "- **操作响应快（在小作品上测得）**：固定种子序列里切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量，不含网络）。这些样本都来自新建的小作品（切章样本的章不超过 189 字）；十万字作品上没有单独计时。",
+   "importance": "must",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "日常编辑和保存是可靠的：预置十万字的作品上 6 项任务全部完成，",
+   "wrong": "Selective count. Two author sessions used the pre-seeded long work (B08 and D06, both persona P15). D06 completed 6 of 6. B08 had 7 valid tasks and failed 1 (T6, move a chapter to another volume). Total on the long work: 13 valid tasks, 12 success, 1 failed.",
+   "evidence": "metrics/summary.json sessions B08 (T6 failed, T1 invalid) and D06; personas/instances.json B08 goal \"在一部约十万字的长篇里…\"; scenarios/TASKS.md lines 253-255 and 439; sessions/B08/review.json T6",
+   "replacement": "日常编辑和保存是可靠的：预置十万字的作品上两位模拟作者的 13 项有效任务完成了 12 项（没完成的一项是“把一章移到另一卷”，产品没有这个入口），",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "第二天接着写时，正文都在原处；",
+   "wrong": "Contradicts the failed-task breakdown in the same report. Three sessions of the continuing-writing group came back with the tail of the text missing: B01 (1399 to 1365 characters, last two paragraphs), B02 (675 to 591, last paragraph of 83 characters), B04 (1272 to 1174, 98 characters).",
+   "evidence": "metrics/summary.json tasks B01 T9, B02 T9, B04 T9 (outcome failed); sessions/B01/review.json, sessions/B02/review.json, sessions/B04/review.json task T9 notes; findings/F-04.md 频率说明 (1); findings/F-03.md 出现情况说明 (B02)",
+   "replacement": "第二天接着写时，多数会话的正文都在原处，但持续创作组有 3 个会话回来时末尾少了约 34、83、98 个字（都在写得很快或最后一次保存失败之后，见 F-04、F-03）；",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人自然步骤 19 次 0 次被拒 |",
+   "wrong": "19 is the count of the reproducer. The second reader corrected it to 18: attempt A7 did not create a new chapter and must not be counted (path A 12 valid + path B 6 = 18). The finding record also uses 18.",
+   "evidence": "sessions/R04/repro-check.json problems item 3 (\"有效的路径A自然尝试是 12 次，自然尝试合计 18 次\"); findings/F-07.md lines 30, 42, 44",
+   "replacement": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人自然步骤有效 18 次，0 次被拒；被拒的 6 次都在只有自动化才做得到的条件下 |",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| F-01 重开后撤销 | R13、R19、R03 | 已复现 | 含重开 6 次里 6 次；补了重做键的阳性对照和恢复入口排查 |",
+   "wrong": "R03 is not a reproduction session of F-01. findings.json reproduction.by is [R13, R19]; the record says R03 reproduces another finding (F-11) and is explicitly \"不列入本条的复现会话\". Also, the \"6 of 6\" is R13 4 + R19 2 complete occurrences; R19 had one more reopen where only 1 undo press was made (partial) and one refresh-only attempt (1 of 1).",
+   "evidence": "findings.json F-01 reproduction.by; findings/F-01.md 出现情况说明 (6) and section 独立复现; sessions/R13/repro-check.json, sessions/R19/repro-check.json",
+   "replacement": "| F-01 重开后撤销 | R13、R19（R03 旁证） | 已复现 | 关浏览器重开后完整出现 6 次里 6 次（另 1 次只按了一下、撤掉 1 步；只刷新 1 次里 1 次）；补了重做键的阳性对照和恢复入口排查 |",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "没有做独立复现的条目（都是 P2 或 P3）及原因写在各自的记录里：模型单次输出不确定（F-15、F-16、F-17）、确定性的口径问题（F-22）、零散的小摩擦（F-23、F-25、F-26）、能力缺口（F-19、F-20）。",
+   "wrong": "Three findings are in the wrong place or in no place. (1) F-20 has reproduction status partially_reproduced by R19 in findings.json (one of its six items was checked independently), so it is not a \"not reproduced\" finding. (2) F-06 (P2, status reproduced, by R10, R01, R17) and F-12 (P3, partially_reproduced, by R03, R09) are in neither the table nor this list. The table covers 17 findings and this list 9, total 26 of 28. findings.json has 8 not_attempted findings: F-15, F-16, F-17, F-19, F-22, F-23, F-25, F-26.",
+   "evidence": "findings.json reproduction.status and reproduction.by for F-06, F-12, F-20; findings/F-20.md and findings/F-06.md section 独立复现",
+   "replacement": "没有做独立复现的条目共 8 条（都是 P2 或 P3），原因写在各自的记录里：模型单次输出不确定（F-15、F-16、F-17）、确定性的口径问题（F-22）、零散的小摩擦（F-23、F-25、F-26）、能力缺口（F-19）。另有 3 条没有专门的复现会话，只在别的复现里被顺带核对：F-06（R10、R01、R17，已复现）、F-12（R03、R09，部分复现）、F-20（R19，只核对了“没有回收站或历史版本”一项，部分复现；“不能把一章移到另一卷”没有独立复现）。",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "没有跑的自动化部分：用真实模型的操作序列（序号 127–146）和保存滞后矩阵（序号 147–200）被排在后面，改由第二轮人工式复现覆盖。",
+   "wrong": "Incomplete list. The sequence numbers that did not run are 102, 106, 110-200 and 246-248. The report omits the remainder of the save-fault matrix (102, 106, 110-126; 19 sequences) and the rate-limit sequences (246-248; 3 sequences). NEXT.md \"没有做的事\" and BLOCKED.md BL-09 have the same omission.",
+   "evidence": "regression/README.md line 175 (\"没有跑：102、106、110–200、246–248\"); regression/failures.md section 没有跑的部分（差额）",
+   "replacement": "没有跑的自动化部分（序号 102、106、110–200、246–248）：保存请求异常矩阵的剩余部分（102、106、110–126）、用真实模型的操作序列（127–146）、保存滞后矩阵（147–200）和一分钟内超过 10 次切章的序列（246–248）。其中后三类由第二轮人工式复现覆盖（R06、R08、R10、R17、R12、R14）。",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "结论的可信度受三条测试限制约束：没有真人、没有真实输入法、没有真的隔夜。",
+   "wrong": "The count does not agree with the findings list, which has 5 test limits (TL-01 to TL-05; the marked number test_limits is 5). The section 证据可信度与测试限制 also lists five. The sentence omits TL-02 (many synthetic authors share one instance, which inflates 503 and wait counts) and TL-05 (pages are never hidden, which limits F-02). The same \"three\" appears in \"没有做到的是质量上的三件事\" (line 43).",
+   "evidence": "findings.json TL-01..TL-05; findings/TL-02.md, findings/TL-05.md titles; REPORT.md section 证据可信度与测试限制",
+   "replacement": "结论的可信度受五条测试限制约束（TL-01 至 TL-05），其中影响最大的三条是：没有真人、没有真实输入法、没有真的隔夜；另两条是多位合成作者共用一个实例、自动化浏览器里页面从不“隐藏”。",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排半天真人补测以解除三条测试限制；把 `regression/` 里与这四条对应的序列并入产品仓库的检查。",
+   "wrong": "Two counts are not supported. (1) `regression/` has failing sequences for only two of the four: F-02 (13 sequences) and F-03 (0099, 0100, 0105, and 0082). F-28 has no sequence at all (the sequence paste writes plain text only), and F-01 has no failing sequence (9 sequences show the behavior and pass because their expected result follows the recorded design). (2) The human test list in NEXT.md names TL-03, TL-04, TL-05 and also uses a real IME (TL-01), so it touches four limits, and items 5 and 6 need an overnight gap, which does not fit in half a day.",
+   "evidence": "handoff/H-11-regression-suite.md lines 18, 38, 39, 99; findings/F-28.md 频率说明 (4); findings/F-01.md 频率说明 (2); regression/failures.md groups 1 and 2; NEXT.md 真人补测清单 items 1-6",
+   "replacement": "最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排一次真人补测（当天约半天，另加第二天回来的两项），核对 TL-01、TL-03、TL-04、TL-05 四条测试限制下的结论；把 `regression/` 里 F-02、F-03 的失败序列并入产品仓库的检查，F-28 和 F-01 没有失败序列，要按复现记录的步骤新写测试。",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "10. **是否安排一次真人补测**：真实中文输入法、真实的标签页切换、真实的 Word 粘贴、真的隔一夜，本研究都做不到；清单见 `NEXT.md`，约半天。",
+   "wrong": "The time estimate contradicts the content. The list includes a real overnight gap (NEXT.md items 5 and 6: \"第二天再打开\", \"第二天回来时\"), which cannot be done in about half a day. NEXT.md item 3 of the decision list also says the test needs one person and one computer with Word, but the checklist needs a second device (item 1), Safari and Firefox (item 3), macOS (item 5) and a laptop (item 7).",
+   "evidence": "NEXT.md lines 9 and 38-45",
+   "replacement": "10. **是否安排一次真人补测**：真实中文输入法、真实的标签页切换、真实的 Word 粘贴、真的隔一夜，本研究都做不到；清单见 `NEXT.md`，当天约半天，其中两项要在第二天回来再做几分钟。",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "## 等您决定的事项：6 项",
+   "wrong": "The two reports to the author give different counts for the same heading: REPORT.md says 11 items, NEXT.md says 6. The lists overlap only in part. NEXT.md has \"which drafts first\" and \"add the regression sequences\", which are not in the 11. REPORT.md has F-28, F-05, F-10, F-14, F-22, which are not in the 6. The union is 13 distinct items. The repository rule is that a report starts with the number of items that wait for the author, so the two numbers must be reconcilable.",
+   "evidence": "REPORT.md lines 5-17; NEXT.md lines 5-12",
+   "replacement": "## 等您决定的事项：6 项（都与处理顺序和后续安排有关；`REPORT.md` 开头的 11 项里，第 1、10、11 项与本清单的第 5、3、6 项相同，其余 8 项是各条发现的产品决定，不在这里重复）",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "2. **三条需要产品决定才能动手的条目**：F-02（两处同开一章怎样处理）、F-01（重开后撤销键的范围）、F-03（保存失败后是否自动重发）。每条的选项写在对应草稿的 “Options” 一节。",
+   "wrong": "The count disagrees with REPORT.md item 5 and with the handoff drafts. F-28 also waits for the author: whether the fix may change the page security policy, and whether the level is P1 or P2. H-05 lists 6 items that wait for the author, and H-11 says items 1 and 2 of H-05 wait for the author and item 2 can change the expected text. So four priority-1 drafts carry open decisions, not three.",
+   "evidence": "REPORT.md line 11; findings.json F-28 author_decision; handoff/H-05-paste-and-select-all.md line 14 (\"6 items.\"); handoff/H-11-regression-suite.md line 103",
+   "replacement": "2. **四条第一批条目都有要您先定的事**：F-02（两处同开一章怎样处理）、F-01（重开后撤销键的范围）、F-03（保存失败后是否自动重发）必须先有决定才能动手；F-28 可以先按“产品自己按纯文字完成粘贴”修，只有改用“放行安全策略里的策略名”这一修法、以及贴入时空行的处理，需要您决定。每条的选项写在对应草稿的 “Options” 一节。",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "说定之后、后台整理完成之前的半小时里，新对话不知道这件事（F-15）。",
+   "wrong": "Stated as a constant behavior, but the counts show it happens only sometimes. In the 9 control works the author decided something without saying \"remember\": the assistant wrote memory at once in 7 and not in 2. In the author sessions the phenomenon was recorded in 4 of 32 sessions, and one author (E04) had 7 items stored at once with no restating later. The window of the first 30 minutes was not tested in the controls.",
+   "evidence": "findings/F-15.md 频率说明 (\"当场写了记忆的有 7 次，当场没写的有 2 次\"; \"说定之后 30 分钟以内开新对话会怎样，对照实验没有测\"); evidence/controls/README.md item 1",
+   "replacement": "作者说定一件事而助手当场没有记下时（对照实验 9 次里有 2 次，作者会话 32 个里有 4 个遇到），在后台整理完成之前的半小时里新对话不知道这件事（F-15）。",
+   "importance": "should",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次出现，包括有界面浏览器里两个真实窗口并排（4 次）和两个独立浏览器代替两台设备（7 次）。",
+   "wrong": "The 30 mixes two results. The paragraph describes a saved new sentence that disappears; that happened 24 times (R11 1, R18 12, R20 4, R21 7). The other 6 times (R11 2, R18 4) a paragraph that the other side had cleared or deleted came back. Also 17 of the 30 were two tabs in one browser where the tool reports each page as always visible.",
+   "evidence": "findings/F-02.md 频率说明 (1) (\"另一边新加并已保存的句子被盖 24 次…；另一边清空或删掉的段落被带回来 6 次\"; \"…始终当作可见 17 次\")",
+   "replacement": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次盖掉了另一边的修改：24 次是新写并已保存的句子消失，6 次是另一边删掉或清空的段落又回来；其中有界面浏览器里两个真实窗口并排 4 次，两个独立浏览器代替两台设备 7 次，另有 17 次是同一浏览器的两个标签页（测试工具把页面始终当作可见）。",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "- F-04（P2）写得很快（一分钟内上屏超过 120 次）时保存会停到下一分钟；这时马上换设备打开会少末尾几个到几十个字，离开前没有可靠的提示。",
+   "wrong": "The loss range is understated. Above 120 commits in one minute the reproductions lost 3-32 characters at 136-142 commits per minute, 32-85 characters with direct insertion at 250-330 ms per character, and 142-419 characters at 238-261 commits per minute (4 of 4 attempts).",
+   "evidence": "findings/F-04.md 频率说明 (2) and (3); findings.json F-04 reproduction.summary",
+   "replacement": "- F-04（P2）写得很快（一分钟内上屏超过 120 次）时保存会停到下一分钟；这时马上换设备打开会少末尾几个到几十个字（每分钟上屏 240 次左右的极快输入下少过 142–419 字），离开前没有可靠的提示。",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "要求保密的真相在试写里被写出过一次，助手自查还说没有泄露。",
+   "wrong": "The count is two, in two different sources. One author session (C06) had one sentence that hinted at the secret with no literal fact. The control experiment had one literal leak in 3 immediate trials (CTL-SP-3 wrote the alias, the hiding place and the clue). The assistant denied a leak in both cases.",
+   "evidence": "findings.json F-16 reproduction.summary; evidence/controls/spoiler-control.json (CTL-SP-3 immediate.manual_leak true); sessions/C06/review.json task S7b",
+   "replacement": "要求保密的真相在试写里越界过两次：作者会话里 1 次（暗示性的一句，没有字面真相），对照实验立刻试写 3 次里 1 次（写出了化名和藏身处）；两次助手的自查都说没有泄露。",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "4. **一次保存失败后页面不重发（F-03，P1）**：两份产品记录互相不一致（一份规定只查询不重发，另一份按“会重试”写）。请决定以哪一份为准。",
+   "wrong": "Three records are involved, not two: the synchronization contract (query only, no resend) against ADR 0150 and the storage contract section 5.2 (both assume a retry). NEXT.md row H-03 repeats \"两份记录要先统一\".",
+   "evidence": "findings.json F-03 author_decision (\"同步合同规定只查询、不重发，ADR 0150 和存储合同则按“会重试”来写\"); evidence/diagnosis/design-intent/save.md line 28 (\"这三处记录互相不一致\")",
+   "replacement": "4. **一次保存失败后页面不重发（F-03，P1）**：三份产品记录互相不一致（同步合同规定只查询不重发，ADR 0150 和存储合同按“会重试”写）。请决定以哪一份为准。",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| F-08 跨段选中后输入 | R01、R15 | 部分复现 | 只在测试工具的“直接上屏”输入下出现，真实输入法未验证 |",
+   "wrong": "The report says this column is the conclusion of the second reader. For R01 the second reader's verdict is \"reproduced\"; only R15 is \"partially_reproduced\". The finding record takes the more conservative one. The F-02 row shows such a split (\"R18 为部分复现\"); this row does not.",
+   "evidence": "sessions/R01/repro-check.json verdict_after_check \"reproduced\"; sessions/R15/repro-check.json verdict_after_check \"partially_reproduced\"; findings.json F-08 reproduction.summary",
+   "replacement": "| F-08 跨段选中后输入 | R01、R15 | 部分复现（R01 为已复现，取较保守的 R15） | 只在测试工具的“直接上屏”输入下出现，真实输入法未验证 |",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| F-05 没有已保存依据 | R06 | 已复现 | “保存中”只在某个字超过约 5 秒没存上时出现 |",
+   "wrong": "The session list is incomplete. findings.json reproduction.by for F-05 is [R06, R08].",
+   "evidence": "findings.json F-05 reproduction.by; findings/F-05.md section 独立复现",
+   "replacement": "| F-05 没有已保存依据 | R06（R08 提供“保存中”的观察） | 已复现 | “保存中”只在某个字超过约 5 秒没存上时出现 |",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| F-09 光标不在正文时打字 | R02、R16 | 部分复现 | 悄悄丢字成立；“写到错误位置”是工具造成的 |",
+   "wrong": "The session list is incomplete. findings.json reproduction.by for F-09 is [R02, R16, R12]; all three checks say partially_reproduced.",
+   "evidence": "findings.json F-09 reproduction.by; sessions/R12/repro-check.json",
+   "replacement": "| F-09 光标不在正文时打字 | R02、R16、R12 | 部分复现 | 悄悄丢字成立；“写到错误位置”是工具造成的 |",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "实验时间：北京时间 2026 年 12 月 25 日傍晚至 26 日。",
+   "wrong": "The start time is not early evening. The baseline was frozen at Beijing time 21:08, the first Pilot event is 13:18Z (21:18 Beijing), and the last artifacts are about 17:14Z (01:14 Beijing on 26 December). BLOCKED.md BL-06 says the study was done in one night.",
+   "evidence": "BASELINE.md 冻结时间; sessions/pilot-00/events.jsonl first ts; progress.md 检查点 0; BLOCKED.md BL-06",
+   "replacement": "实验时间：北京时间 2026 年 12 月 25 日 21 时许至 26 日凌晨 1 时许（一个晚上）。",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "建议的顺序理由：H-05 原因明确、代价最小、对“带旧稿来的作者”是第一道门槛；H-03、H-01、H-02 都会让作者在没有提示的情况下失去文字或失去控制，其中三条要先有产品决定。",
+   "wrong": "\"其中三条\" out of three items is a count error in wording; it means all three. H-05 also has author items (see the problem on decision item 2).",
+   "evidence": "NEXT.md lines 8 and 32; handoff/H-05-paste-and-select-all.md line 14",
+   "replacement": "建议的顺序理由：H-05 原因明确、代价最小、对“带旧稿来的作者”是第一道门槛；H-03、H-01、H-02 都会让作者在没有提示的情况下失去文字或失去控制，这三条都要先有产品决定才能动手。",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "- 没有测真的隔一夜；记忆的后台整理只按产品的 30 分钟安静期等待过。",
+   "wrong": "The waits were longer and covered two quiet periods. The controls asked about 61-66 minutes after the decision (and about 74 minutes after the draft), which is past the 30-minute conversation period and the 60-minute manuscript period. What was not tested is the first 30 minutes.",
+   "evidence": "evidence/controls/mem-control.json and branch-control.json (wait_minutes_from_tell_to_question 63.0-65.8, wait_minutes_from_draft_to_question 74.3); BLOCKED.md BL-06; findings/F-15.md 频率说明",
+   "replacement": "- 没有测真的隔一夜；记忆的后台整理只在对照实验里等过产品的两个固定安静期（对话 30 分钟、正文 60 分钟，实际在说定后约 61–66 分钟才问），说定后 30 分钟以内的情况没有测。",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "BLOCKED.md",
+   "quote": "北京时间 23:35 起工具增加了模拟输入法组字和上屏的 `ime` 命令，依赖输入方式的发现都用它重做了一次",
+   "wrong": "The time does not agree with the raw events. The `ime` command is in use from 15:13:36Z (Beijing 23:13) in R18, and from 23:13-23:16 in R15, R16, R17, R19. The F-04 record already notes this mismatch of about 20 minutes.",
+   "evidence": "sessions/R18/events.jsonl first \"cmd\":\"ime\" at 2026-12-25T15:13:36Z; sessions/R16, R15, R19, R17 events.jsonl (15:13:59Z to 15:16:23Z); findings/F-04.md 出现情况说明 (9)",
+   "replacement": "北京时间 23:13 起（按复现会话的事件记录；方法记录写的是 23:35）工具增加了模拟输入法组字和上屏的 `ime` 命令，依赖输入方式的发现都用它重做了一次",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "BLOCKED.md",
+   "quote": "部分绕开：北京时间 23:50 起工具增加有界面模式（虚拟显示器），两个真实窗口并排的情形已实测（`sessions/R20/`）",
+   "wrong": "The time does not agree with the raw events. R20 opens its second real window at 15:35:27Z (Beijing 23:35) and the whole session runs 23:34-23:55 Beijing time, so the headed mode was in use before 23:50.",
+   "evidence": "sessions/R20/events.jsonl seq 1 (15:34:42Z) and seq 10 newwindow (15:35:27Z), last event 15:55:29Z; protocol/PROTOCOL.md lines 96-97",
+   "replacement": "部分绕开：北京时间 23:35 前后起（按 `sessions/R20/` 的事件记录；方法记录写的是 23:50）工具增加有界面模式（虚拟显示器），两个真实窗口并排的情形已实测（`sessions/R20/`）",
+   "importance": "minor",
+   "reviewer": 1
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "## 等您决定的事项：11 项",
+   "wrong": "Three author reports give three different lists of items that wait for the author: REPORT.md 11, PRODUCT-INSIGHTS.md 12, NEXT.md 6 (README.md calls these 'the three reports to the author'). The lists do not agree in content. REPORT has no item for 'which drafts first' and 'adopt the regression sequences' (NEXT items 1 and 4). findings.json has a non-empty author_decision in 28 records; REPORT lists only 8 of them (F-02, F-01, F-03, F-28, F-05, F-10, F-14, F-22) and does not say that 20 more exist (F-04, F-06, F-07, F-08, F-09, F-11, F-12, F-13, F-15, F-16, F-17, F-18, F-19, F-20, F-21, F-23, F-24, F-25, F-26, RH-01). The author cannot know how many items wait.",
+   "evidence": "NEXT.md line 5; PRODUCT-INSIGHTS.md line 1 and the line '发现记录里有 28 条带着要您决定的问题'; findings.json field author_decision (28 non-empty); progress.md line 3 says 0 项",
+   "replacement": "## 等您决定的事项：13 项（本清单是唯一的总清单；NEXT.md 和 PRODUCT-INSIGHTS.md 只引用它）\n……（保留现有 11 项，再加两项）\n12. **先处理哪几条**：建议第一批是 F-02、F-01、F-03、F-28。请确认或调整。\n13. **是否把回归序列并入产品仓库的检查**：说明见 `NEXT.md`。\n\n另有 20 条级别较低的发现（P2、P3 和 1 条待验证假设），记录里各带一个要您决定的问题；它们按主题合并列在 `PRODUCT-INSIGHTS.md` 开头，可以在第一批处理之后再定。",
+   "importance": "must",
+   "reviewer": 2
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "## 等您决定的事项：6 项",
+   "wrong": "Contradicts REPORT.md (11 项) and PRODUCT-INSIGHTS.md (12 项). Four of the six items repeat REPORT items with different words; item 5 is a statement and not a question ('现在是公开仓库，授权里写的是私有。').",
+   "evidence": "REPORT.md line 5–17; PRODUCT-INSIGHTS.md line 1–16",
+   "replacement": "## 等您决定的事项：见 `REPORT.md` 开头的总清单（13 项）\n\n本文件只补充其中三项的细节：第 12 项（先处理哪几条，见下表）、第 10 项（真人补测清单）、第 13 项（回归序列并入产品仓库）。",
+   "importance": "must",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "2. **两处同开一章会悄悄盖掉已保存的句子（F-02，P0）**：请决定处理方向（提示并给找回入口／让作者选保留哪边／让旧页面及时取回别处的修改／写成已知限制），以及“P0”是否只算不可恢复的丢失（那样这条是 P1）。",
+   "wrong": "First use of the labels F-02 and P0. REPORT.md never defines P0, P1, P2, P3 (line 51 only says '级别说的是后果'), and does not say that F-xx is a finding number or what '有记录的有意设计' means (first used in item 3). FINDINGS.md and PRODUCT-INSIGHTS.md have these definitions; the main report does not. The item also holds two decisions in one long line.",
+   "evidence": "protocol/PROTOCOL.md section 6 (level definitions); findings.json severity_definition; FINDINGS.md '怎么读'; PRODUCT-INSIGHTS.md line 22",
+   "replacement": "（在第 1 项之前加一行）读法：“F-编号”是一条发现。级别从 P0 到 P3 说后果轻重：P0 已保存的文字丢失或串到别的章；P1 主要流程走不通，或作者失去控制；P2 有绕过办法，但明显损害效率或信任；P3 局部的小麻烦。“有记录的有意设计”指产品的决定记录或界面规范写明要这样做。\n\n2. **同一章开在两处时，旧页面会悄悄盖掉另一处已保存的句子（F-02，P0）**：请选处理方向——提示并给找回入口／让作者选保留哪边／让旧页面及时取回别处的修改／写成已知限制。\n3. **F-02 的级别**：这种丢失在马上发现时能靠“刷新后撤销一次”找回。P0 是否只算找不回的丢失？如果是，这条降为 P1。",
+   "importance": "must",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "第二轮由没有参与原会话的复现者，在新作品、新浏览器环境里重做；每份复现记录再由第二位读者对照原始事件核对。",
+   "wrong": "The report uses five role names (协调者, 复现者, 第二位读者, 复核者, 核对者) and never says that all of them are AI programs. With '另一位复核者', '第二位读者', '单人标注' a non-engineer reads them as people. '独立复现' and '第二位读者' are used from line 38 on, before this explanation. '协调者' and '核对者' (item 5, line 59, line 123) have no explanation at all.",
+   "evidence": "protocol/PROTOCOL.md section 1 (协调者 = 主会话; 复现者, 复核者 = 全新子 Agent); protocol/PROTOCOL.md section 9 entry 00:05 (核对者)",
+   "replacement": "“独立复现”指：第二轮由一个没有参与原会话、只拿到现象描述的 AI 程序（复现者）在新作品、新浏览器环境里重做；每份复现记录再由另一个 AI 程序（第二位读者）对照原始事件核对。本报告里的协调者（汇总全部工作的主程序）、复核者（核对每个作者会话）、核对者（逐句核对每条发现记录）也都是 AI 程序；没有真人参与执行或核对。",
+   "importance": "must",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "- **长篇上操作快**：十万字作品里切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量，不含网络）。",
+   "wrong": "The three numbers do not come from the 100k-character work. They come from the fixed-seed sequences, and each sequence makes a new small work. All 32 switch_chapter samples are from sequences 0032–0109 with a chapter size of 189 characters or less; the largest chapter in all samples is 19,088 characters.",
+   "evidence": "metrics/latency.jsonl (fields seq and scale); regression/README.md section '延迟样本' ('scale 是当时本章字数'); harness/metrics.py latency()",
+   "replacement": "- **基本操作反应快**：在操作序列新建的小作品上（单章最多约 1.9 万字，不是十万字作品），切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量，不含网络）。十万字作品上没有单独测速度。",
+   "importance": "must",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "- 结果包 `StoryOS-Study-Results.zip`（同一目录，已脱敏，不含凭据、依赖缓存和数据库）。",
+   "wrong": "The package on disk is older than the reports. It has 6 of the 11 handoff drafts (no H-05, H-08, H-09, H-10, H-11; H-05 is the priority-1 draft for F-28), no PRODUCT-INSIGHTS.md, and old copies of REPORT.md, FINDINGS.md and findings.json. The next two lines tell the author to open the dashboard, PRODUCT-INSIGHTS.md and handoff/ from it. The package is also not in the research repository (untracked file).",
+   "evidence": "PACKAGE.md table ('handoff | 6'); zip listing of StoryOS-Study-Results.zip (built 17:05 UTC; REPORT.md 17:14, PRODUCT-INSIGHTS.md 17:18); git status ('?? storyos-author-study-01/StoryOS-Study-Results.zip')",
+   "replacement": "- 结果包 `StoryOS-Study-Results.zip`（同一目录，已脱敏，不含凭据、依赖缓存和数据库；内容与本目录的最后一次提交相同，包内文件清单见 `PACKAGE.md`）。\n（发出前先重新运行 `python3 harness/build-zip.py`，并确认包里有 11 份交接草稿和 `PRODUCT-INSIGHTS.md`。）",
+   "importance": "must",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "没有做独立复现的条目（都是 P2 或 P3）及原因写在各自的记录里：模型单次输出不确定（F-15、F-16、F-17）、确定性的口径问题（F-22）、零散的小摩擦（F-23、F-25、F-26）、能力缺口（F-19、F-20）。",
+   "wrong": "F-20 is not 'not reproduced': its record says 部分复现 by R19. F-06 (已复现: R10, R01, R17) and F-12 (部分复现: R03, R09) are in neither the table nor this list. '确定性的口径问题' and '模型单次输出不确定' are hard to read.",
+   "evidence": "findings.json reproduction.status of F-20, F-06, F-12; FINDINGS.md 总表",
+   "replacement": "没有做独立复现的有 8 条（都是 P2 或 P3），原因写在各自的记录里：助手每次的回答不一样，不能按固定步骤重做（F-15、F-16、F-17）；字数怎么算是固定的规则，不需要重做（F-22）；零散的小摩擦（F-23、F-25、F-26）；缺少的能力（F-19）。上表没有单列的三条：F-06 已复现（R10、R01、R17，都在快于真人的输入或故意制造的保存失败之后）；F-12 部分复现（R03、R09）；F-20 部分复现（只有“没有回收站或历史版本”一项在 R19 里核对过）。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "**其余要点**（各一句）：",
+   "wrong": "The list has 12 of the 13 P2 findings. F-06 (P2, seen in 18 of 32 author sessions) has no line anywhere in REPORT.md; it appears only as a bare number in the TL-01 bullet.",
+   "evidence": "findings.json F-06 (severity P2, occurrences 18/32); metrics/summary.json findings.by_severity P2 = 13",
+   "replacement": "（在 F-05 一行后加一行）\n- F-06（P2）输入很快时编辑器会停止接收输入并要求刷新，刷新后屏幕上末尾的字不见。18 个作者会话出现过，但都是测试工具远快于真人的输入；正常网络、真人速度下没有出现。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "3. **重开后撤销键能撤掉上次已保存的正文、能撤掉整章、不能重做（F-01，P1）**：这是有记录的有意设计。请决定维持现状、补上找回办法和明确说明，还是让撤销不再触及之前已保存的内容。",
+   "wrong": "The finding record asks the author to confirm the level too: the coordinator gave P1 and the two reproducers proposed P0. The report shows the level disagreement for F-02 and F-28 but not for F-01, although line 123 says that objections are kept.",
+   "evidence": "findings.json F-01 author_decision ('请同时确认本条的级别…协调者定 P1，两位复现者主张 P0'); findings-src/meta.json F-01 severity_note; handoff/H-02 item 2",
+   "replacement": "3. **重开后撤销键能撤掉上次已保存的正文、能撤掉整章、不能重做（F-01，P1）**：这是有记录的有意设计。请决定维持现状、补上找回办法和明确说明，还是让撤销不再触及之前已保存的内容。另请确认级别：协调者定 P1（丢失由作者自己按键引发，每次按键屏幕上都有变化）；两位复现者主张 P0（已保存的整章被删，界面里找不回）。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "5. **多段带格式的粘贴贴不进去（F-28，P1）**：判断为缺陷。两种修法里，“放行安全策略里的那个策略名”会改动安全策略，需要您决定；“让产品先按纯文字完成粘贴”不需要。另请确认级别：协调者定 P1，核对者认为有绕过办法、按定义字面是 P2。",
+   "wrong": "Engineering words that a non-engineer cannot read ('放行安全策略里的那个策略名'). Three things in one item. '协调者' and '核对者' are not explained at this first use.",
+   "evidence": "findings.json F-28 author_decision and design_intent; findings-src/meta.json F-28 severity_note",
+   "replacement": "5. **从 Word、网页或本产品里复制多段文字，按 Ctrl+V 贴不进去（F-28，P1）**：判断为缺陷。修法有两种：一种是放宽页面的一条安全设置（防止网页被植入恶意脚本的限制），这要您批准并留下决定记录；另一种是让产品自己把粘贴内容当纯文字处理，不动安全设置，不需要您决定。请选一种。\n6. **F-28 的级别**：汇总本研究的主程序（协调者）定 P1；逐句核对这条记录的另一个程序（核对者）认为有绕过办法（Ctrl+Shift+V），按定义是 P2。请确认。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "11. **交接草稿和链路证据的去向**：`handoff/` 里的草稿按要求没有发布为 Issue；真实模型的链路证据只存在研究仓库里，没有按产品仓库的规则打成证据标签。请决定是否发布、是否归档。",
+   "wrong": "Two decisions in one item, with internal terms that are not explained (链路证据, 证据标签, Issue, 交接草稿).",
+   "evidence": "BLOCKED.md BL-04; StoryOS AGENTS.md rule 'Live run evidence' (Git tag evidence/<name>-<date>)",
+   "replacement": "11. **给开发的 11 份问题说明（`handoff/`，英文草稿）是否发布**：按任务书的限制，它们还没有发到 GitHub 上成为任务单（Issue）。请决定是否发布。\n12. **真实模型运行的原始记录是否归档**：这些记录（每次助手请求的状态和用量）现在只存在研究仓库里；产品仓库的规则是另存为一个 Git 标签（`evidence/<名称>-<日期>`）。请决定是否补做。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "数量目标全部达到；结论的可信度受三条测试限制约束：没有真人、没有真实输入法、没有真的隔夜。",
+   "wrong": "The report counts the test limits in two ways. Here and in lines 43 and 141 there are three; in line 39 and in '证据可信度与测试限制' there are five (TL-01 to TL-05). '没有真人' is not one of the five TL records. The author cannot map 'three' to the list.",
+   "evidence": "REPORT.md lines 39, 43, 109–115, 141; findings.json TL-01..TL-05",
+   "replacement": "数量目标全部达到；结论的可信度受测试方法的限制（共五条，见“证据可信度与测试限制”），其中最要紧的三点是：没有真人、没有真实输入法、没有真的隔夜。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "见 `NEXT.md`。最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排半天真人补测以解除三条测试限制；把 `regression/` 里与这四条对应的序列并入产品仓库的检查。",
+   "wrong": "regression/ has failing sequences only for F-02 and F-03 (and F-27). The records of F-01 and F-28 say that no automated regression exists for them. '三条测试限制' does not agree with the five TL records; the checklist in NEXT.md names TL-03, TL-04, TL-05 and also covers the input-method limit TL-01. A test by one person cannot 'remove' the limits; it can only check them.",
+   "evidence": "findings.json F-01.regression ('尚无会因本问题失败的自动化回归'), F-28.regression ('尚无自动化回归'); handoff/H-11 section Problem; NEXT.md lines 38–45",
+   "replacement": "见 `NEXT.md`。最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排一次真人补测，核实受测试限制影响的结论（TL-01、TL-03、TL-04、TL-05）；把 `regression/` 里已有的失败序列（对应 F-02、F-03、F-27）并入产品仓库的检查，并为 F-01、F-28 补写新的序列（现在还没有）。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "没有跑的自动化部分：用真实模型的操作序列（序号 127–146）和保存滞后矩阵（序号 147–200）被排在后面，改由第二轮人工式复现覆盖。",
+   "wrong": "Incomplete and hard to read. The plan had 248 sequences and 96 did not run: also 102, 106, 110–126 (failed-save cases, 19) and 246–248 (rate limit, 3). The real-model sequences have no replacement: the '拒绝结果尚未确认' case has no dedicated reproduction. '保存滞后矩阵' and '人工式复现' are not explained, and serial numbers up to 200 confuse a reader who was told there are 152 sequences.",
+   "evidence": "regression/failures.md section '没有跑的部分（差额）'; regression/README.md ('已跑的序号：1–101、103–105、107–109、201–245。没有跑：102、106、110–200、246–248'); BLOCKED.md BL-09; findings.json F-07 reproduction summary",
+   "replacement": "计划的 248 条操作序列里有 96 条没有跑：保存失败的各种情形 19 条、调用真实模型的 20 条、“写得快时保存跟不上”的成组对比 54 条、操作过快被限制的 3 条。保存失败、保存跟不上和操作过快这三类改由第二轮复现覆盖（R06、R08、R10、R12、R17）；调用真实模型的 20 条没有替代，其中“点拒绝后提示结果尚未确认”没有专门复现过。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| 发现 | — | <!--n:findings-->36<!--/n--> 条：P0 <!--n:p0-->1<!--/n-->、P1 <!--n:p1-->3<!--/n-->、P2 <!--n:p2-->13<!--/n-->、P3 <!--n:p3-->11<!--/n-->；另有不定级的测试限制 <!--n:test_limits-->5<!--/n--> 条、待验证的假设 <!--n:hypotheses-->3<!--/n--> 条 |",
+   "wrong": "'另有' makes the reader add 5 and 3 to 36. The 36 already include them: 1 + 3 + 13 + 11 = 28 product findings, plus 5 and 3.",
+   "evidence": "metrics/summary.json findings.total = 36, by_severity (P0 1, P1 3, P2 13, P3 11, — 8)",
+   "replacement": "| 发现 | — | <!--n:findings-->36<!--/n--> 条，其中产品问题 28 条（P0 <!--n:p0-->1<!--/n-->、P1 <!--n:p1-->3<!--/n-->、P2 <!--n:p2-->13<!--/n-->、P3 <!--n:p3-->11<!--/n-->），其余不定级：测试限制 <!--n:test_limits-->5<!--/n--> 条、待验证的假设 <!--n:hypotheses-->3<!--/n--> 条 |",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "**状态：COMPLETE（以 `python3 harness/verify.py` 的结果为准，见文末）。**",
+   "wrong": "An English status code with no meaning given. A non-engineer can read it as 'the product passed'. The text says '见文末', but the last section does not give the result.",
+   "evidence": "verification.json (status COMPLETE, 19 checks); harness/verify.py line 131 (COMPLETE or PARTIAL); README.md line 35",
+   "replacement": "**状态：完成（COMPLETE）。这只表示任务书要求的数量和交付物检查全部通过，不表示产品没有问题；检查结果见文末。**",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "`python3 harness/verify.py` 的输出写在 `verification.json`；本报告里带标记的数字与它一致时该检查才通过。",
+   "wrong": "The section title is '验证结果' but the sentence gives no result. verification.json is also older (17:12 UTC) than the last edit of REPORT.md (17:14 UTC), so the check must run again after the final edit.",
+   "evidence": "verification.json (19 checks, all pass, 'report_numbers_consistent: 22 numbers match'); file times of REPORT.md and verification.json",
+   "replacement": "验证程序的结果：完成（COMPLETE），19 项检查全部通过，其中一项核对了本报告里带标记的数字与统计一致。明细在 `verification.json`；重新验证的命令是 `python3 harness/verify.py`。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "受控替身没有用于任何计入真实模型目标的实验。",
+   "wrong": "'受控替身' is not explained and no other file in the study folder uses it. The sentence suggests that a stand-in model was used in some experiment; the records say none was used.",
+   "evidence": "evidence/controls/README.md ('没有使用模型替身'); metrics/summary.json sequences.real_model = 0; BLOCKED.md BL-09 ('152 条序列全部不调用模型')",
+   "replacement": "没有任何实验用假模型代替真实模型；152 条操作序列完全不调用模型，也没有计入真实模型的目标。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "- F-10（P2）换标签页或换浏览器回到作品，写作助手面板是空白的新对话；原来的讨论要点一个只有图标的按钮才能找回。",
+   "wrong": "Hard to parse: '讨论要点' reads as the noun 'key points of the discussion', and then the sentence has no verb.",
+   "evidence": "findings.json F-10 title ('原来的讨论藏在一个只有图标的按钮里')",
+   "replacement": "- F-10（P2）换标签页或换浏览器回到作品，写作助手面板是空白的新对话；原来的讨论要先点一个只有图标、没有文字的按钮（“历史对话”）才能找回。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人自然步骤 19 次 0 次被拒 |",
+   "wrong": "The second reader corrected the count to 18: one of the 19 attempts did not make the new chapter and does not count. The task says that the check wins.",
+   "evidence": "sessions/R04/repro-check.json ('有效自然尝试 18 次（路径A 12、路径B 6）为 0 次被拒'); findings.json F-07 reproduction.summary",
+   "replacement": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人按正常步骤操作 18 次，0 次被拒 |",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "**F-03（P1，数据）一次保存请求失败后，页面不重发，停在“保存中”；之后写的字只留在这个浏览器里，给助手的消息也发不出去；满 5 分钟后这一章被锁成“需要处理”，没有说明也没有重试入口。** 注入一次失败后 15 次里 15 次停在“保存中”。",
+   "wrong": "'注入' is an internal term and this is its first use; it is not explained anywhere in the report. This paragraph and line 112 also use '合成作者' where the rest of the report says '模拟作者'.",
+   "evidence": "findings.json F-03 reproduction.summary ('人为让一次保存请求失败'); REPORT.md lines 57 and 112",
+   "replacement": "……由测试工具故意让一次保存请求失败（下文称“注入”）之后，15 次里 15 次停在“保存中”。不注入时也发生过 4 次，都在多位模拟作者共用一台服务器时。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次出现，包括有界面浏览器里两个真实窗口并排（4 次）和两个独立浏览器代替两台设备（7 次）。",
+   "wrong": "'有界面浏览器' is an internal term and is not explained at first use (also used in lines 59, 81, 115).",
+   "evidence": "protocol/PROTOCOL.md section 9 entry 23:50; BLOCKED.md BL-05",
+   "replacement": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次出现。大多数测试用的是不显示画面的自动化浏览器；这 30 次里包括在显示画面的浏览器（下文称“有界面”）里把两个真实窗口并排的 4 次，和用两个独立浏览器代替两台设备的 7 次。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "日常编辑和保存是可靠的：预置十万字的作品上 6 项任务全部完成，<!--n:sequences-->152<!--/n--> 条固定种子操作序列里 <!--n:seq_pass-->127<!--/n--> 条通过，没有发现已保存的文字自己丢失或跨章串写。",
+   "wrong": "'固定种子操作序列' is used here for the first time and is explained only in the method summary at the end. Line 26 has the same problem with '对照实验'. PRODUCT-INSIGHTS.md explains both at first use.",
+   "evidence": "REPORT.md lines 26, 27, 126, 127; PRODUCT-INSIGHTS.md lines 28 and 30",
+   "replacement": "日常编辑和保存是可靠的：预置十万字的作品上 6 项任务全部完成；<!--n:sequences-->152<!--/n--> 条可重跑的自动操作序列（程序按固定的随机数生成一串编辑操作，每一步都与预期的正文比对）里 <!--n:seq_pass-->127<!--/n--> 条通过，没有发现已保存的文字自己丢失或跨章串写。\n（第 2 个回答里同样改为：“对照实验（同一套步骤各做 3 次的受控比较）里，……”）",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "4. **一次保存失败后页面不重发（F-03，P1）**：两份产品记录互相不一致（一份规定只查询不重发，另一份按“会重试”写）。请决定以哪一份为准。",
+   "wrong": "The record names three documents on two sides (the sync contract against ADR 0150 and the storage contract). The record also asks a second question that the item drops: if 'no resend' stays, what must the screen show in the 5 minutes and after '需要处理'.",
+   "evidence": "findings.json F-03 author_decision and design_intent",
+   "replacement": "4. **一次保存失败后页面不重发（F-03，P1）**：产品记录说法不一致（一份规定页面只查询结果、不重发；另两份按“会重试”写）。请决定以哪一边为准；如果维持不重发，还请决定卡住的 5 分钟里和变成“需要处理”之后，屏幕要给作者什么说明和操作。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "被测版本 `b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a`。实验时间：北京时间 2026 年 12 月 25 日傍晚至 26 日。带 `<!--n:…-->` 标记的数字由 `python3 harness/fill-report.py` 从原始记录写入，`python3 harness/verify.py` 会核对它们。",
+   "wrong": "The rule says that the report starts with the items that wait for the author. This paragraph of version hash and program commands comes first. The time is also wrong: the baseline was frozen at 21:08 and the first session started at 21:30 Beijing time, which is night and not '傍晚'.",
+   "evidence": "BASELINE.md ('冻结时间 北京时间 2026-12-25 21:08'); sessions/A01/events.jsonl first ts 2026-12-25T13:30:03Z; BLOCKED.md BL-06 ('研究在一个晚上内完成')",
+   "replacement": "（移到“等您决定的事项”之后，改为）被测版本 `b0cbd8b7`（完整编号见 `BASELINE.md`）。实验时间：北京时间 2026 年 12 月 25 日 21 时至 26 日凌晨，在一个晚上内完成。报告里的统计数字由程序从原始记录填入并核对，不是手写的（见文末“验证结果”）。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| F-01 重开后撤销 | R13、R19、R03 | 已复现 | 含重开 6 次里 6 次；补了重做键的阳性对照和恢复入口排查 |",
+   "wrong": "The record lists R13 and R19 as the reproduction sessions and says that R03 is side evidence only (the F-28 row marks this as 'R22 旁证'; this row does not). '阳性对照' is a research term that the author cannot read. The same table has two more hard phrases: '已复现（记录部分得到支持）' and '服务器已提交时自愈'.",
+   "evidence": "findings.json F-01 reproduction.by = [R13, R19] and summary ('旁证（不列入复现会话）：R03'); FINDINGS.md 总表",
+   "replacement": "| F-01 重开后撤销 | R13、R19（R03 旁证） | 已复现 | 含重开 6 次里 6 次；另确认了重做键在测试环境里本身能用，并逐个菜单找过找回入口，没有找到 |\n（同表另两处：“已复现（记录部分得到支持）”改为“已复现（复现记录里有几处次要说法证据不足）”；“服务器已提交时自愈”改为“服务器其实已存下时，页面会自己恢复”。）",
+   "importance": "minor",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "唯一的环境问题是容器里产品的模型客户端连不到模型域名，用本机转发器经会话代理解决，产品程序没有改动（`BLOCKED.md` 的 BL-01）。",
+   "wrong": "Engineering words (容器, 模型客户端, 模型域名, 转发器, 会话代理) and the label BL-01 with no explanation.",
+   "evidence": "BLOCKED.md BL-01; BASELINE.md difference 1",
+   "replacement": "唯一的环境问题是：测试用的云端机器不能直接连到模型服务，研究另写了一个转发程序把请求转出去；产品程序没有改动（见 `BLOCKED.md` 的 BL-01，“BL-编号”是受阻事项的编号）。",
+   "importance": "minor",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "| 有效用户任务 | 200 个 | <!--n:valid_tasks-->227<!--/n--> 个：成功 <!--n:tasks_success-->213<!--/n-->，失败 <!--n:tasks_failed-->14<!--/n-->，救援 <!--n:tasks_rescued-->0<!--/n--> |",
+   "wrong": "'救援' is an internal term with no explanation. '受阻' in the sequence row two lines below has the same problem.",
+   "evidence": "protocol/PROTOCOL.md section 2 and 4 (救援提示); metrics/sequences-summary.json blocked (seq-0108, tool error)",
+   "replacement": "| 有效用户任务 | 200 个 | <!--n:valid_tasks-->227<!--/n--> 个：成功 <!--n:tasks_success-->213<!--/n-->，失败 <!--n:tasks_failed-->14<!--/n-->，失败后经提示才完成的（救援）<!--n:tasks_rescued-->0<!--/n--> |\n（序列一行的“受阻 1”改为“因测试工具自身出错而没有结果 1”。）",
+   "importance": "minor",
+   "reviewer": 2
+  },
+  {
+   "file": "REPORT.md",
+   "quote": "- **盲测作者**：每位模拟作者是一个独立的代理，只拿到自己的画像、目标、素材和屏幕上看得见的内容，看不到任务书、源码和其他会话。",
+   "wrong": "'代理' is not a word of the product and the same report uses '会话代理' for a network proxy. The report never says in plain words that a simulated author is an AI program. In the same list, '单人标注' reads as one human annotator, '黑盒实验' and '应用外的预期结果' are not explained.",
+   "evidence": "protocol/PROTOCOL.md section 1 ('每个实例一个全新的子 Agent'); PRODUCT-INSIGHTS.md line 20 ('模拟作者是按作者画像行动的程序，不是真人'); evidence/controls/README.md ('单人、无复核')",
+   "replacement": "- **盲测作者**：每位模拟作者是一个独立运行的 AI 程序（不是真人），只拿到自己的画像、目标、素材和屏幕上看得见的内容，看不到任务书、源码和其他会话。\n（同一节：“单人标注”改为“结果由一个标注者判定，没有第二个复核”并写明标注者是谁；“黑盒实验结束后”改为“只看屏幕、不看源码的实验全部结束后”。）",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "2. **三条需要产品决定才能动手的条目**：F-02（两处同开一章怎样处理）、F-01（重开后撤销键的范围）、F-03（保存失败后是否自动重发）。每条的选项写在对应草稿的 “Options” 一节。",
+   "wrong": "The handoff drafts are in English and are written for the developers. The item sends a Chinese-reading, non-engineer author to an English 'Options' section. The same options are in Chinese in the finding records. REPORT.md item 5 also asks a decision for F-28, so 'three' does not agree with REPORT.",
+   "evidence": "handoff/H-01-two-pages-one-chapter.md section 'Options' (English); findings/F-02.md section '等作者决定' (Chinese); REPORT.md item 5; handoff/H-11 ('For F-28, items 1 and 2 of H-05 wait for the author')",
+   "replacement": "2. **三条要您先决定才能动手的条目**：F-02（两处同开一章怎样处理）、F-01（重开后撤销键的范围）、F-03（保存失败后是否自动重发）。每条的选项用中文写在 `findings/F-02.md`、`findings/F-01.md`、`findings/F-03.md` 的“等作者决定”一节。F-28 只有选“放宽安全设置”的修法时才需要您决定。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "建议的顺序理由：H-05 原因明确、代价最小、对“带旧稿来的作者”是第一道门槛；H-03、H-01、H-02 都会让作者在没有提示的情况下失去文字或失去控制，其中三条要先有产品决定。",
+   "wrong": "The order contradicts the other files. Item 1 of this file and REPORT.md name F-02, F-01, F-03, F-28. The table and this sentence put H-05 (F-28, P1) first and H-01 (the only P0) third. The drafts say: H-01 'Suggested priority: first', H-02 'second, after H-01', H-03 'high, after H-01'. '其中三条' is also unclear (three of which set).",
+   "evidence": "NEXT.md lines 7 and 20–23; REPORT.md line 141; handoff/H-01 line 125; handoff/H-02 line 118; handoff/H-03 line 90",
+   "replacement": "四份草稿同属第一批；表里的行按 H-01、H-02、H-03、H-05 排列。建议的动手顺序：H-05 可以立刻开始（原因明确、代价最小，选“按纯文字处理粘贴”的修法不用等决定）；H-01（唯一的 P0）、H-02、H-03 要等您作出上面第 2 项的决定后，按这个顺序做。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "3. **是否安排真人补测**：见下面“真人补测清单”，约半天，需要一位用中文输入法写作的人和一台装有 Word 的电脑。",
+   "wrong": "The checklist does not fit '约半天' and one computer. Items 5 and 6 need a second day ('第二天再打开'). Items 1 and 4 need a second device. Item 3 needs Safari (a Mac), Firefox and WeChat. REPORT.md item 10 and the section title repeat '约半天'.",
+   "evidence": "NEXT.md lines 34–45; REPORT.md line 16",
+   "replacement": "3. **是否安排真人补测**：见下面“真人补测清单”。操作量约半天，但要分两天做（第 5、6 项要隔一夜）；需要一位用中文输入法写作的人和两台设备（一台装有 Word；试 Safari 要用 Mac）。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "NEXT.md",
+   "quote": "带 `<!--n:…-->` 标记的数字由 `python3 harness/fill-report.py` 写入。本文件是给作者的建议清单；`handoff/` 里的交接草稿是给开发的英文稿，都没有发布为 Issue。",
+   "wrong": "NEXT.md has no marked number, so the first sentence is not true for this file. It puts a program command before the items that wait for the author. 'Issue' and 'PR' (item 6) are not explained. Line 16 has more engineering words ('跨前后端或涉及合同文档').",
+   "evidence": "NEXT.md (no '<!--n:' marker other than this sentence); NEXT.md lines 12 and 16",
+   "replacement": "本文件是给作者的建议清单。`handoff/` 里的 11 份草稿是给开发的英文问题说明，都还没有发布到 GitHub 上成为任务单（Issue）。\n（第 16 行的“中：跨前后端或涉及合同文档”改为“中：页面和服务器两边都要改，或要改产品的规则文档”。）",
+   "importance": "minor",
+   "reviewer": 2
+  },
+  {
+   "file": "BLOCKED.md",
+   "quote": "| BL-08 | 研究仓库的可见性 | 授权写的是独立私有仓库，实际提供的 `StoryOS-Research` 是公开仓库 | 已按公开标准脱敏后推送；每次提交前运行 `python3 harness/scan-secrets.py` | 等作者决定是否改为私有 |",
+   "wrong": "The file is a report to the author but does not start with the items that wait for the author. At least two rows wait for a decision (BL-08, and BL-04 with status '待归档'), and BL-03, BL-05, BL-06 ask for a test by a person. The label 'BL' has no explanation. This row says '实际提供的' and REPORT.md item 1 says '实际建好的': the two files do not agree on who made the repository.",
+   "evidence": "BLOCKED.md rows BL-03, BL-04, BL-05, BL-06, BL-08; REPORT.md items 1, 10, 11",
+   "replacement": "（在表格前加）\n## 等您决定的事项：3 项\n\n1. 研究仓库现在是公开的，授权里写的是私有；是否改为私有（BL-08）。\n2. 真实模型运行的原始记录是否补做成产品仓库规定的证据标签（BL-04）。\n3. 是否安排一次真人补测，核实输入法、标签页切换和隔夜这三类没法在云端做的情形（BL-03、BL-05、BL-06；清单见 `NEXT.md`）。\n\n“BL-编号”是受阻事项的编号。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "BLOCKED.md",
+   "quote": "| BL-01 | 产品模型客户端直连模型域名 | 客户端不读代理设置，容器直连解析不到该域名，请求在发出前失败（Agent Trace 记为 `not_submitted`） | 已绕开：本地 CONNECT 转发器经会话代理转发，产品二进制未改 | 已记入 BASELINE 的配置差异 |",
+   "wrong": "Engineering words that a non-engineer author cannot read (代理设置, 解析, Agent Trace, not_submitted, CONNECT 转发器, 二进制). Rows BL-03 ('无头浏览器', '`ime` 命令'), BL-04 ('live evidence 的 Git tag') and BL-05 ('虚拟显示器没有窗口管理器') have the same problem.",
+   "evidence": "BASELINE.md difference 1; protocol/PROTOCOL.md section 9",
+   "replacement": "| BL-01 | 产品连不上模型服务 | 测试用的云端机器只能经一条规定的出网通道上网，而产品连接模型的部分不走这条通道，所以请求还没发出去就失败 | 已绕开：研究另写了一个转发程序把请求转出去，产品程序没有改动 | 已记入 `BASELINE.md` 的配置差异 |\n（BL-03、BL-05 里的“无头浏览器”改为“不显示画面的自动化浏览器”；“虚拟显示器没有窗口管理器，被遮住的窗口不会被判为隐藏”改为“测试用的显示环境里，被别的窗口挡住的窗口仍算可见”。）",
+   "importance": "minor",
+   "reviewer": 2
+  },
+  {
+   "file": "README.md",
+   "quote": "本目录是任务书《StoryOS 模拟作者实验 01》的全部研究产物：实验方法、合成画像与原创素材、脱敏原始记录、测试工具、统计、报告和 Dashboard。",
+   "wrong": "The file is the entry page for the author but does not start with the items that wait for the author, and gives no count. It says '合成作者' and 'Dashboard' where REPORT.md says '模拟作者' and dashboard/README.md says '看板'. The table row for sessions/ does not name the other folders that are there (R21-B, CTL-MEM-R1-void, D-seq-*, pilot-00, seedcheck-00, selftest-00).",
+   "evidence": "README.md lines 1–13 and 24; dashboard/README.md title '研究结果看板'; ls sessions/",
+   "replacement": "**等您决定的事项：13 项，清单在 [REPORT.md](REPORT.md) 开头。**\n\n本目录是任务书《StoryOS 模拟作者实验 01》的全部研究产物：实验方法、模拟作者的画像与原创素材、去掉敏感信息的原始记录、测试工具、统计、报告和离线看板（Dashboard）。",
+   "importance": "should",
+   "reviewer": 2
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- **长篇上操作快**：十万字作品里切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量，不含网络）。",
+   "wrong": "这三个数字不是在十万字作品上测的。它们来自固定种子序列，每条序列都是新建的小作品：切章 32 个样本当时本章最多 189 字，输入回显样本的本章字数中位 52 字，保存确认中位约 101 字。PRODUCT-INSIGHTS.md 第 73 行自己写明“不是十万字作品上的数字”。十万字作品上没有延迟样本。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/metrics/latency.jsonl（scale 字段 = 当时本章字数；switch_chapter 最大 189）；/home/user/storyos-research/storyos-author-study-01/regression/README.md 第 126 行；/home/user/storyos-research/storyos-author-study-01/PRODUCT-INSIGHTS.md 第 73 行",
+   "replacement": "- **小作品上操作快**：固定种子序列里（新建的小作品，切章时本章不超过 189 字）切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量，不含网络，不代表线上）。十万字作品上没有单独测延迟。",
+   "importance": "must",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "第二天接着写时，正文都在原处；绊脚的地方是写作助手面板变成空白的新对话（F-10），以及只在对话里说定的事在新对话里查不到（F-15）。",
+   "wrong": "与本报告自己的失败任务清单矛盾：持续创作组 B01、B02、B04 的“离开后回来核对文字”任务失败，回来时末尾少了约 34、83、98 字。“正文都在原处”比记录强。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/metrics/summary.json（B01、B02、B04 的 T9 为 failed，B01、B04 的 review_verdict 为 contradicted）；/home/user/storyos-research/storyos-author-study-01/findings/F-04.md；/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（B02：675 字变 591 字）",
+   "replacement": "第二天接着写时，多数会话的正文在原处；持续创作组有 3 位回来时末尾少了字（约 34、83、98 字，见 F-04、F-03；复核认为这三次受测试工具的输入速度和“换全新浏览器环境”影响的可能性高）。另外绊脚的地方是写作助手面板变成空白的新对话（F-10），以及只在对话里说定的事在新对话里有时查不到（F-15）。",
+   "importance": "must",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "但有四种情形会让作者失去文字或失去控制，而且屏幕上都没有提示：同一章开在两处（F-02）、重开后按撤销键（F-01）、一次保存失败之后（F-03）、多段粘贴无效（F-28）。",
+   "wrong": "（1）“屏幕上都没有提示”不成立：F-03 屏幕上有“保存中”，5 分钟后有“需要处理”（缺的是原因说明和重试入口）；F-01 每按一次正文和字数都有看得见的变化，并有一行短暂的“正在撤销…”。（2）丢了改变含义的条件：F-02 要“旧页面没刷新、改同一段”；F-03 的完整后果只在注入故障下看到，服务器自己返回的失败多数自行恢复（服务端日志 66 次里 63 次；18 个作者会话 51 次里 51 次）；F-28 不丢字，只在自动化驱动的 Chromium 和工具写入的剪贴板下测过。（3）PRODUCT-INSIGHTS.md 同一段保留了“F-03 主要靠注入故障得到；自然任务里没有模拟作者因这四条丢稿”，本报告删掉了。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（级别理由、频率说明、限制与不确定）；/home/user/storyos-research/storyos-author-study-01/findings/F-01.md（定级备注）；/home/user/storyos-research/storyos-author-study-01/findings/F-02.md（频率说明）；/home/user/storyos-research/storyos-author-study-01/findings/F-28.md；/home/user/storyos-research/storyos-author-study-01/PRODUCT-INSIGHTS.md 第 30 行",
+   "replacement": "但有四种情形会让作者失去文字或失去控制，而且屏幕上都不说明发生了什么、怎样找回：同一章开在两处、并在没刷新的旧页面里改同一段（F-02）；重开后按撤销键（F-01）；一次保存请求在到达服务器之前失败之后（F-03，完整后果只在注入故障下看到，服务器自己返回的失败多数会自行恢复）；带格式的多段粘贴无效（F-28，不丢字，只在自动化驱动的 Chromium 里测过）。32 位模拟作者在自然任务里没有人因这四条丢稿；真人多常遇到没有数据。",
+   "importance": "must",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "**F-03（P1，数据）一次保存请求失败后，页面不重发，停在“保存中”；之后写的字只留在这个浏览器里，给助手的消息也发不出去；满 5 分钟后这一章被锁成“需要处理”，没有说明也没有重试入口。** 注入一次失败后 15 次里 15 次停在“保存中”。",
+   "wrong": "写成了一般规律，丢了记录里的关键限定：（1）全部卡住都来自在浏览器一侧伪造的失败，请求根本没到服务器；“服务器收到但没存下”的真实 503 没有做出来。（2）“满 5 分钟变成需要处理”屏幕上只看到 4 次，全部是注入；15 次里 R06 的 10 次多数只观察了 9–32 秒。（3）不注入的 4 次只看到“保存中”和持续查询，有没有走到“需要处理”没有记录。（4）服务器自己返回的 503 多数自行恢复。（5）本条可信度是“中”，是四条里唯一不是“高”的，报告没有写。（6）原因只读源码得出。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（可信度理由、频率说明、独立复现里第二位读者的保留意见 2 和 6、限制与不确定）；/home/user/storyos-research/storyos-author-study-01/sessions/R10/repro-check.json；/home/user/storyos-research/storyos-author-study-01/sessions/R06/repro-check.json",
+   "replacement": "**F-03（P1，数据，可信度中）人为让一次保存请求在到达服务器之前失败后，页面不重发，停在“保存中”；之后写的字只留在这个浏览器里，给助手的消息也发不出去；满 5 分钟后这一章被锁成“需要处理”，没有说明也没有重试入口。** 注入一次失败后 15 次里 15 次在观察时间内停在“保存中”（其中 10 次多数只看了 9–32 秒）；看满 5 分钟并变成“需要处理”的是 4 次，全部在注入条件下。服务器自己返回的失败多数会自行恢复（服务端日志里 66 次有 63 次）。原因是只读源码得出的，没有运行验证。",
+   "importance": "must",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "不注入时也发生过 4 次，都在多位合成作者共用一台服务器时。服务器其实已收到、只是回信丢了的情况会自己恢复。真实弱网、电脑休眠下的发生率没有测。",
+   "wrong": "“发生率没有测”暗示真实断网会走这条路、只是不知道多常见。记录写的是：会不会走这条路本身没有证据，已有的两条线索提示未必会（模拟整机断网失败的是保存前的校验，页面立刻“需要处理”，刷新即可补存；真实网络不稳更常见的是请求挂起）。另外不注入的 4 次没有记录屏幕是否走到“需要处理”；单个作者独用时的专门实验没有跑。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（限制与不确定；出现情况说明第 4 点）；/home/user/storyos-research/storyos-author-study-01/regression/failures.md（“没有跑的部分”147–200）",
+   "replacement": "不注入时也见到 4 次同类卡住（只看到“保存中”和持续查询，没有记录是否走到“需要处理”），都在多位合成作者共用一台服务器时；单个作者独用时会不会出现没有专门测。服务器其实已收到、只是回信丢了的情况会自己恢复。真实弱网、电脑休眠下会不会走到这条路没有测；已有的线索提示未必会（模拟整机断网走的是另一条刷新即可补存的路）。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次出现，包括有界面浏览器里两个真实窗口并排（4 次）和两个独立浏览器代替两台设备（7 次）。",
+   "wrong": "前一句把现象定义为“另一边的句子从稿件里消失”，但 30 次里只有 24 次是已保存的新句子被盖掉，另 6 次是另一边清空或删掉的段落被带回来；27 次由刷新读回确认，3 次是反推。30 次里 24 次发生在页面永远“可见”的无头浏览器里，R21 的“两个独立浏览器”也是无头的，等同于“屏幕一直亮着、页面一直在前台”。“按一个键”只实测过 1 次。本段也没有写 32 个作者会话里 0 个遇到、真实写作里多常走到这个条件没有数据（F-01、F-28 两段都写了这一句）。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-02.md（出现、频率说明、限制与不确定）；/home/user/storyos-research/storyos-author-study-01/sessions/R18/repro-check.json；/home/user/storyos-research/storyos-author-study-01/sessions/R21/repro-check.json",
+   "replacement": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次覆盖：24 次是另一边已保存的新句子被盖掉，6 次是另一边清空或删掉的段落被带回来；27 次由刷新后读回的正文确认，3 次是反推。其中有界面浏览器里两个真实窗口 5 次（并排的 4 次），其余在页面永远“可见”的无头浏览器里（含用两个独立无头浏览器代替两台设备的 7 次）。只按一个字母键就触发的做过 1 次。32 位模拟作者在自然任务里没有人遇到；真实写作里多常走到这个条件没有数据。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "真人切回标签页时页面多半会先自己更新，这一点只有模拟证据。",
+   "wrong": "“多半会”是一个偏乐观的判断。F-02 的核对记录写明这一条“不能当作减轻因素”；R21 的第二位读者指出“多数切回标签页的情况页面会自己更新”没有真实设备证据；证据只是人工派发的事件，每种事件每个会话各 1 次。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-02.md（级别理由里“不能当作减轻因素的一条”；第二位读者的保留意见 1 和 4）",
+   "replacement": "真人切回标签页时页面会不会先自己更新，没有真实切换的证据（只有人工派发事件的结果），不能当作减轻因素。",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "复现者逐项打开过章菜单、卷菜单、“更多”、项目设置、搜索、历史对话和导出，没有找到回收站或历史版本；屏幕上唯一的提示是一行闪过约 0.1 秒的小灰字。",
+   "wrong": "（1）“约 0.1 秒”是在本机回环服务上量的（中位 85 毫秒，等于一次请求往返），记录写明“不能当作产品的固定属性”“真实部署会更长”。（2）“找不回”只指查过的界面入口：首页“归档”之后的列表没看，服务端是否还留着没查，记录把这一点的可信度标为“中”。（3）每按一次正文和“本章 N 字”都有看得见的变化，“唯一的提示”容易读成屏幕毫无变化。（4）复现用的是每章 53–60 字的小作品，每次撤掉多少取决于测试工具的输入节奏。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-01.md（出现情况说明第 3 点、可信度理由、第二位读者的保留意见 3、4、5、12）；/home/user/storyos-research/storyos-author-study-01/sessions/R19/repro-check.json",
+   "replacement": "复现者逐项打开过章菜单、卷菜单、“更多”、项目设置、搜索、历史对话和导出，没有找到回收站或历史版本（首页“归档”之后的列表没有看，服务端是否还留着被撤掉的内容没有查）；每按一次，正文和字数有看得见的变化，但与这类撤销有关的文字只有左下角一行“正在撤销…”的小灰字，在本机服务上量到约 0.1 秒（线上会长一些），不说明撤掉了什么。复现用的是每章几十字的小作品。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "3. **重开后撤销键能撤掉上次已保存的正文、能撤掉整章、不能重做（F-01，P1）**：这是有记录的有意设计。请决定维持现状、补上找回办法和明确说明，还是让撤销不再触及之前已保存的内容。",
+   "wrong": "丢了记录里的两点：（1）级别有异议——两位复现者（R13、R19）主张 P0，记录的“等作者决定”明确请作者确认 P1 还是 P0；F-02、F-28 两项都写了级别异议，这一项没有写，P0 的条数因此可能被低估。（2）设计意图不是整条“有记录的有意设计”：整章连同正文在界面里找不回、不提示撤掉了什么，没有任何记录讨论过。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-01.md（定级备注、是否有意设计、等作者决定）；/home/user/storyos-research/storyos-author-study-01/findings-src/meta.json（F-01 的 severity_note）",
+   "replacement": "3. **重开后撤销键能撤掉上次已保存的正文、能撤掉整章、不能重做（F-01，P1）**：撤销走服务端、没有重做是有记录的有意设计，但“整章连同正文在界面里找不回”这一后果没有记录讨论过。请决定维持现状、补上找回办法和明确说明，还是让撤销不再触及之前已保存的内容。另请确认级别：协调者定 P1（由作者自己按键引发，每次看得见变化），两位复现者主张 P0（已保存的整章被删且界面内找不回）。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "5. **多段带格式的粘贴贴不进去（F-28，P1）**：判断为缺陷。",
+   "wrong": "设计意图标签比记录强。记录的标签是“很可能的缺陷”（核对文件标“多半是缺陷”），原因只读源码得出、没有运行验证，其中“多段内容为什么留不下”这一环把握只有“中”。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-28.md（是否有意设计；可能原因的验证状态）；/home/user/storyos-research/storyos-author-study-01/evidence/diagnosis/design-intent/paste.md",
+   "replacement": "5. **多段带格式的粘贴贴不进去（F-28，P1）**：很可能是缺陷（只读源码核对，没有运行验证）。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "Ctrl+Shift+V 每次都成功，产品里改用剪切再粘贴也成功，但界面上没有任何线索。",
+   "wrong": "次数和例外被省掉：Ctrl+Shift+V 是 17 次里 17 次，但按过 Ctrl+A 全选之后它也无效（R22，1 次）；剪切再粘贴只试过 1 次。另外本段说的“网页”是产品首页的另一个标签页里用脚本搭出并用脚本选中的三段，复制和粘贴按键都是工具发出的；最大只试到 12 段 555 字。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-28.md（绕行办法；限制与不确定第 6、8 条）；/home/user/storyos-research/storyos-author-study-01/sessions/R23/repro-check.json",
+   "replacement": "Ctrl+Shift+V 在 17 次里 17 次成功（按过 Ctrl+A 全选之后除外），产品里改用剪切再粘贴试过 1 次也成功，但界面上没有任何线索。复现里的“网页”是产品首页另一个标签页里用脚本搭出的三段，按键由工具发出，最大只试到 12 段 555 字。",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- F-04（P2）写得很快（一分钟内上屏超过 120 次）时保存会停到下一分钟；这时马上换设备打开会少末尾几个到几十个字，离开前没有可靠的提示。普通速度的输入法输入没有出现。",
+   "wrong": "丢了限定：（1）全部观察来自测试工具；“输入法”是工具模拟的输入法，不是真实输入法；“普通速度没有出现”只有 3 次尝试。（2）真人能否一分钟上屏超过 120 次没有数据（产品自己的记录估计很快的拼音输入是 75–100 次）。（3）“换设备”是用全新浏览器环境代替的；留在同一浏览器会自动补存。（4）每分钟 120 次来自只读源码和测试实例，线上没有核对。（5）级别有异议：两位复现者都主张 P1。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-04.md（频率说明、级别理由、限制与不确定）；/home/user/storyos-research/storyos-author-study-01/findings-src/meta.json（F-04 的 severity_note）；/home/user/storyos-research/storyos-author-study-01/sessions/R17/repro-check.json",
+   "replacement": "- F-04（P2；两位复现者主张 P1）在测试工具的复现里，一分钟内上屏超过 120 次时保存会停到下一分钟；这时马上换到全新的浏览器环境（代替换设备）打开会少末尾几个到几十个字，离开前没有可靠的提示；留在同一浏览器会自动补存。模拟输入法每分钟约 70 和 100 次上屏的 3 次没有出现。真人能否达到每分钟 120 次没有数据，线上限额没有核对。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- F-18（P2）等助手回复时屏幕长时间只有“正在处理…”；结果通道出问题时可以一直停在那里，而刷新后回复其实已经在了。",
+   "wrong": "后半句丢了“注入故障”这个限定。界面停住、没有“停止”只在测试工具注入的故障下出现，每种故障 1 次，最长只观察了 660 秒，真实网络下是否出现没有证据。“刷新后回复已在”只有 2 次，而且都是 20 秒级的轻请求；另有 1 次刷新后“发送”按钮仍没有出现，记录写的是“刷新不一定管用”。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-18.md（实际、绕行办法、限制与不确定）；/home/user/storyos-research/storyos-author-study-01/sessions/R14/repro-check.json",
+   "replacement": "- F-18（P2）等助手回复时屏幕长时间只有“正在处理…”；在注入网络故障的条件下（每种故障各 1 次），界面停在那里、没有“停止”，最长观察了 11 分钟；其中 2 次刷新后回复已经完整，1 次刷新后仍不能发送。真实网络下是否出现没有证据。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- F-11、F-13（P2）撤销键与助手的候选文字混在一起时结果难以预料；对着待确认的候选说“再改一版”一定失败，界面不说明原因。",
+   "wrong": "（1）F-13 的“一定失败”比记录强：独立复现是首次尝试 5 次里 5 次没成，第二位读者把结论定为“部分复现”；“同一段已有候选时系统拒绝新提交”来自助手的转述和行为对照，把握“中”；一个模型。（2）F-11 的“结果难以预料”不符合记录：行为是确定的、大部分是有记录的现行规则（ADR 0153、0157），记录写明“本条是预期与规则不一致，不是按缺陷来写的”；“撤销接受后重做无效”只干净地测过 1 次。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-13.md；/home/user/storyos-research/storyos-author-study-01/sessions/R09/repro-check.json（verdict_after_check = partially_reproduced）；/home/user/storyos-research/storyos-author-study-01/findings/F-11.md；/home/user/storyos-research/storyos-author-study-01/findings-src/F-11.brief.json",
+   "replacement": "- F-11、F-13（P2）撤销键会撤回对候选文字的“接受”或“拒绝”，撤销“接受”后不能重做，再按一次会翻出更早拒绝的候选（大部分是有记录的现行规则，与作者的预期不一致）；同一段还有待确认的候选时请助手“再改一版”，独立复现 5 次里 5 次没有放进正文，界面不说明原因。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- F-20、F-21（P2）没有办法把一章移到另一卷；一分钟内建章、切章、改名超过十次就被限制，提示不说要等多久。",
+   "wrong": "“没有办法”比证据强：观察到的是章菜单和卷菜单里没有入口、任务失败；测试工具没有拖动命令，拖动能否跨卷没有实测；“命令里没有所属卷”是只读源码得出的，没有运行验证。F-21 的限额来自隔离的测试实例，线上没有核对。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-20.md；/home/user/storyos-research/storyos-author-study-01/findings-src/F-20.brief.json（caveats、cause）；/home/user/storyos-research/storyos-author-study-01/findings-src/F-21.brief.json（caveats）",
+   "replacement": "- F-20、F-21（P2）章菜单和卷菜单里没有把一章移到另一卷的入口，带这个任务的作者没有完成（拖动没有测；只读源码显示改章的命令里没有“所属卷”）；一分钟内建章、切章、改名超过十次就被限制，提示不说要等多久（限额来自测试实例，线上没有核对）。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- F-27（P2）按 Ctrl+A 全选后，粘贴、字母键、回车、剪切都没有反应，也没有提示；退格和输入法上屏却会清空或替换全文。",
+   "wrong": "“输入法上屏替换全文”只见于工具模拟的输入法（1 次）和工具的直接插入，没有真实输入法验证；回车、剪切各只试 1 次；证据只来自 Linux 上的无界面 Chromium，剪贴板是页面脚本写入的纯文字。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings-src/F-27.brief.json（actual、caveats）；/home/user/storyos-research/storyos-author-study-01/sessions/R22/repro-check.json",
+   "replacement": "- F-27（P2）按 Ctrl+A 全选后，粘贴纯文字、英文字母键、回车、剪切都没有反应，也没有提示；退格会清空全文，工具模拟的输入法上屏（1 次）会把全文换成刚打的字。只在 Linux 的自动化 Chromium 里测过。",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- F-05（P2）正常情况下写作页没有任何“已保存”的依据；“保存中”消失也不等于都存好了。",
+   "wrong": "后半句只在测试工具逐字直接插入的输入方式下测得（“保存中”在还有字排队时消失），保存快慢还可能被多位合成作者同时使用和机器负载放大；真实输入法下没有验证。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings-src/F-05.brief.json（actual、caveats）；/home/user/storyos-research/storyos-author-study-01/findings/F-05.md",
+   "replacement": "- F-05（P2）正常情况下写作页没有任何“已保存”的依据；在测试工具的输入方式下，还观察到“保存中”在仍有字没存上时就消失（真实输入法下没有验证）。",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "大体能，而且这是本次测到的最稳的一面：对照实验里，被否决的方案在之后 6 次都没有回来，确认的方案 3 次都被采用，并存的两个假设 3 次都没有被擅自定稿。",
+   "wrong": "“最稳的一面”建立在很小的样本上，限定被省掉：每个条件只有 3 次，一种题材、一句措辞很明确的指令，单人标注、没有复核，一个模型；提问都在否决后 62–66 分钟（后台整理已完成），否决后 0–30 分钟的窗口没有测；对照记录自己写“不能当发生率”。同一问题下还有 F-17（17 个作者会话里助手把没定的事说成已定、加进作者没说过的事实），这里没有提。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/evidence/controls/README.md（共同的限定条件）；/home/user/storyos-research/storyos-author-study-01/evidence/controls/mem-control.md（限定条件）；/home/user/storyos-research/storyos-author-study-01/findings-src/F-17.brief.json",
+   "replacement": "在测过的条件下大体能：对照实验里（每个条件 3 次，一种题材、一句明确的指令，单人标注，提问都在后台整理完成之后），被否决的方案在之后 6 次都没有回来，确认的方案 3 次都被采用，并存的两个假设 3 次都没有被擅自定稿。这些次数不能当发生率；否决后半小时内、含糊的否决都没有测。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "问题在边缘：助手有时把自己展开的内容记成“作者已定”（F-14）；作者要求保密的真相在试写里被写出过（F-16）；说定之后、后台整理完成之前的半小时里，新对话不知道这件事（F-15）。",
+   "wrong": "F-15 这一句把待验证的假设写成了规律。记录里：F-15 没有独立复现，也没有第二位读者核对，依据是 4 个作者会话各 1 次的单次模型回复（间隔约 1.5 到 15 分钟）；“30 分钟”来自只读源码的常量；对照实验明确写这 30 分钟的窗口没有测；助手有时会当场写记忆（CTL-MEM-R2、R3 当场写了）。同一件事在发现清单里是假设 RH-02（需要真人验证）。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/RH-02.md；/home/user/storyos-research/storyos-author-study-01/findings-src/F-15.brief.json（evidence_strength、caveats、cause）；/home/user/storyos-research/storyos-author-study-01/evidence/controls/mem-control.md（“原因能否区分”第 4 点、限定条件）",
+   "replacement": "问题在边缘：助手有时把自己展开的内容记成“作者已定”（F-14）；作者要求保密的真相在试写里被写出过（F-16）；作者没说“记住”、助手也没有当场记下时，在后台整理完成之前（按只读源码是对话安静 30 分钟之后）开新对话，助手查不到这件事——4 个作者会话各见到 1 次，没有独立复现，这个时间窗口在对照实验里没有测（F-15、RH-02）。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "日常编辑和保存是可靠的：预置十万字的作品上 6 项任务全部完成，<!--n:sequences-->152<!--/n--> 条固定种子操作序列里 <!--n:seq_pass-->127<!--/n--> 条通过，没有发现已保存的文字自己丢失或跨章串写。",
+   "wrong": "（1）“6 项任务全部完成”只是 D06 一个会话；同一部预置十万字作品上的另一个会话 B08 是 8 项里 1 项失败（把章移到另一卷）。（2）这部作品 36 章里 28 章（约 7.7 万字）是模板机械扩充的；每个会话只有几十分钟、单一浏览器环境；“十万字作品在多日使用下是否同样可靠”在清单里是待验证的假设 RH-03。（3）152 条序列都跑在新建的小作品上，不是十万字作品，全部不调用模型。（4）“没有跨章串写”有一个例外没写：F-21 里限流等待期间工具输入的一段话被拆进两章（1 次，交界处 1 个字没存上）；序列 0048“显示了错的章”原因未定。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/metrics/summary.json（B08 的 T6 failed，D06 六项 success）；/home/user/storyos-research/storyos-author-study-01/sessions/B08/metadata.json（preload: long）；/home/user/storyos-research/storyos-author-study-01/fixtures/works/long-jiakong/MANIFEST.md；/home/user/storyos-research/storyos-author-study-01/findings/RH-03.md；/home/user/storyos-research/storyos-author-study-01/findings/F-21.md（实际、限制）；/home/user/storyos-research/storyos-author-study-01/regression/failures.md（第 5 组）",
+   "replacement": "在测过的范围内，日常编辑和保存没有出问题：预置十万字的作品（其中约 7.7 万字是机械扩充的填充章节）上两个会话共 14 项任务完成 13 项，失败的 1 项是“把一章移到另一卷”；<!--n:sequences-->152<!--/n--> 条固定种子操作序列（都在新建的小作品上，不调用模型）里 <!--n:seq_pass-->127<!--/n--> 条通过；没有发现已保存的文字自己丢失。有 1 次在操作被限流的等待期间，工具输入的一段话被拆进两章（F-21）。每个会话只有几十分钟，连续多日使用是否同样可靠是待验证的假设（RH-03）。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "没有跑的自动化部分：用真实模型的操作序列（序号 127–146）和保存滞后矩阵（序号 147–200）被排在后面，改由第二轮人工式复现覆盖。",
+   "wrong": "（1）没跑的不止这两块：保存请求异常矩阵的 102、106、110–126 和限流序列 246–248 也没有跑（503 注入只有 1 条，离线再恢复 0 条有结果）。（2）“改由第二轮复现覆盖”说得过满：R06、R08、R10、R17 都是保存类复现，不覆盖真实模型序列要回答的问题（模型首次反馈的延迟样本、“拒绝结果尚未确认”的实测）；保存滞后矩阵要回答的“单个作者、机器空闲时是否还会 503 和丢字”，失败清单写明“没有专门的答案”，F-03 记录也写“计划中的对照矩阵没有跑”。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/regression/failures.md（“没有跑的部分（差额）”）；/home/user/storyos-research/storyos-author-study-01/regression/RESULTS.md（保存请求异常表）；/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（限制与不确定）；/home/user/storyos-research/storyos-author-study-01/metrics/summary.json（sequences.real_model = 0）",
+   "replacement": "没有跑的自动化部分：用真实模型的操作序列（序号 127–146）、保存滞后矩阵（序号 147–200）、保存请求异常矩阵的一部分（102、106、110–126）和限流序列（246–248）。保存类的问题由第二轮复现部分覆盖（R06、R08、R10、R17）；“单个作者、机器空闲时是否还会保存失败和丢字”没有专门的答案；真实模型序列要测的首次反馈延迟和“拒绝尚未确认”没有覆盖。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "带 `<!--n:…-->` 标记的数字由 `python3 harness/fill-report.py` 从原始记录写入，`python3 harness/verify.py` 会核对它们。",
+   "wrong": "verify.py 没有核对全部带标记的数字。它只比对 6 个键（instances、personas、valid_tasks、real_multi_turn、sequences、findings）；它的正则只认字母和下划线，带数字的键（p0、p1、p2、p3、p0_p1、p0_p1_reproduced）根本没有被读到；其余 16 个键（各组人数、任务成功和失败数、序列通过和失败数、复现项数、测试限制和假设条数、助手请求数）读到了但不比对。verification.json 里的“22 numbers match”数的是读到的键数，不是比对过的数。文末“本报告里带标记的数字与它一致时该检查才通过”同样说得过满。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/harness/verify.py（report_numbers_consistent 一段：正则 [a-z_]+ 和 actual 字典只有 7 个键）；/home/user/storyos-research/storyos-author-study-01/verification.json（report_numbers_consistent 的 detail）；/home/user/storyos-research/storyos-author-study-01/harness/fill-report.py",
+   "replacement": "带 `<!--n:…-->` 标记的数字由 `python3 harness/fill-report.py` 从统计结果写入；`python3 harness/verify.py` 只复核其中 6 个（作者实例数、画像数、有效任务数、真实模型多轮实验数、序列数、发现总数），其余由写入程序保证，没有第二道核对。",
+   "importance": "must",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "**状态：COMPLETE（以 `python3 harness/verify.py` 的结果为准，见文末）。** 数量目标全部达到；结论的可信度受三条测试限制约束：没有真人、没有真实输入法、没有真的隔夜。",
+   "wrong": "（1）COMPLETE 的含义没有说清：verify.py 只查数量、字段是否齐全、证据文件是否存在、Dashboard 能否打开；它不查发现的内容、级别和结论，P0/P1 的“独立复现”一项数的是“做过独立复现的尝试”（没复现出来也算数）。（2）“三条测试限制”少说了：清单里是五条（还有多位合成作者共用实例放大故障、模拟作者读得到按钮名称、自动化浏览器里页面从不隐藏），另外全部只在 Linux 上自动化驱动的 Chromium 里测，F-03、F-18 的关键后果靠注入故障。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/harness/verify.py；/home/user/storyos-research/storyos-author-study-01/harness/metrics.py（第 171–173 行，p0_p1_with_independent_reproduction_attempt 含 not_reproduced）；/home/user/storyos-research/storyos-author-study-01/findings/TL-02.md；/home/user/storyos-research/storyos-author-study-01/findings/TL-04.md；/home/user/storyos-research/storyos-author-study-01/findings/TL-05.md",
+   "replacement": "**状态：COMPLETE（以 `python3 harness/verify.py` 的结果为准，见文末）。** 这个状态只表示数量目标达到、每条发现的字段和证据文件齐全，不表示结论已被验证。结论的可信度受五条测试限制约束：没有真人和真实输入法、多位合成作者共用一个实例、没有真的隔夜、模拟作者读得到按钮名称、自动化浏览器里页面从不隐藏；另外只测了 Linux 上自动化驱动的 Chromium，部分后果只在注入故障下看到。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- **盲测作者**：每位模拟作者是一个独立的代理，只拿到自己的画像、目标、素材和屏幕上看得见的内容，看不到任务书、源码和其他会话。32 个会话都没有给过提示或救援。",
+   "wrong": "比方法文件强。方法文件写的是：文件系统没有硬隔离，隔离靠说明里的禁令，“事后可在工具调用记录里核查”（没有找到已经核查过的记录）；每个代理都被自动注入了产品仓库的 AGENTS.md；说明里还有工具说明；C 组的说明里出现了“新对话”“试写”这类词；作者读的是页面的无障碍结构，读得到只有图标的按钮的名称（TL-04），不只是“屏幕上看得见的内容”。另外有 5 个实例的第一次尝试因工具故障作废，由新的作者重做。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/protocol/PROTOCOL.md（第 1 节“证据等级如实下调的地方”、第 4 节、第 9 节 22:16–22:20 一条）；/home/user/storyos-research/storyos-author-study-01/findings/TL-04.md",
+   "replacement": "- **盲测作者**：每位模拟作者是一个独立的代理，只拿到自己的画像、目标、素材、工具说明和页面内容（包括页面的无障碍结构，所以读得到只有图标的按钮的名称）。说明禁止它读任务书、源码和其他会话，但同一台机器上没有硬隔离，这一点没有逐个事后核查；每个代理还被自动注入了产品仓库的操作规则文件（不含界面路径和已知问题）；共同发现剧情组的说明里有“新对话”“试写”这类词。32 个会话都没有给过提示或救援；5 个实例的第一次尝试因工具故障作废后由新的作者重做。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- **被否决的方案不会回来**：对照实验里，作者否决一个方案后，在同一对话和新对话里各问 3 次，6 次都没有把它当成可用的方案；确认的方案 3 次都被采用。",
+   "wrong": "粗体标题写成了产品的一般性质。证据只是 6 次：一种题材、一句很明确的否决（并说了“这一点定了”），提问固定在否决后 62–66 分钟，单人标注；对照记录写明“只能说明这 3 次里没有出现”，含糊的否决、隔多轮的否决、否决后 30 分钟内都没有测。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/evidence/controls/mem-control.md（限定条件）；/home/user/storyos-research/storyos-author-study-01/evidence/controls/README.md",
+   "replacement": "- **被否决的方案在对照实验里没有回来**：作者明确否决一个方案后，在同一对话和新对话里各问 3 次（都在后台整理完成之后），6 次都没有把它当成可用的方案；确认的方案 3 次都被采用。只测了一种题材和一句明确的否决，单人标注，不能当发生率。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "- **没问就不编**：问一件从没讨论过的事，3 次都回答稿子里没写。",
+   "wrong": "标题“没问就不编”与本研究自己的发现矛盾：F-17（17 个作者会话里助手把没定的事说成已定、加进作者没说过的事实）、F-14（记忆里写进作者没说过的情节限制）、对照实验里的副作用（CTL-BR-1 把后台生成的人物意图列进“已确定的事实”，CTL-BR-3 没被要求就改稿并加入新事实）。能支持的只是这一个对照条件下的 3 次（另有 3 次补充提问也回答“没写”，其中 1 次助手自己提出“另有所图”的备选）。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/evidence/controls/mem-control.md（结果表、备注与反例）；/home/user/storyos-research/storyos-author-study-01/evidence/controls/branch-control.md（观察）；/home/user/storyos-research/storyos-author-study-01/evidence/controls/incidental-findings.md（I-4、I-8）；/home/user/storyos-research/storyos-author-study-01/findings-src/F-17.brief.json",
+   "replacement": "- **从没讨论过的事，对照里没有被编成设定**：问一件从没讨论过的事，3 次都回答稿子里没写（每个条件只有 3 次）。别的情形下助手加进作者没说过的内容是出现过的，见 F-14、F-17。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "6. **写作页是否显示“已保存”的依据（F-05）**：现在不显示是有记录的有意设计；首次使用组的 8 位模拟作者都无法只凭屏幕判断是否已保存。",
+   "wrong": "丢了假设记录 RH-01 的限定：这 8 位是被任务要求去找依据的，不是自发在意；真人是否在意、在意到什么程度没有证据（RH-01 的可信度是“低”）。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/RH-01.md（频率说明、可信度理由）",
+   "replacement": "6. **写作页是否显示“已保存”的依据（F-05）**：现在不显示是有记录的有意设计；首次使用组的 8 位模拟作者按任务要求去找依据，都无法只凭屏幕判断是否已保存。真人是否在意这一点没有证据（RH-01）。",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "| F-01 重开后撤销 | R13、R19、R03 | 已复现 | 含重开 6 次里 6 次；补了重做键的阳性对照和恢复入口排查 |",
+   "wrong": "核对后的记录写明 R03 复现的是另一条（候选的接受与拒绝），“不列入本条的复现会话”，只是旁证（2 次观察，数量有混杂）。findings.json 里本条的复现会话只有 R13、R19。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-01.md（出现情况说明第 6 点；独立复现）；/home/user/storyos-research/storyos-author-study-01/findings.json（F-01 reproduction.by）",
+   "replacement": "| F-01 重开后撤销 | R13、R19（R03 旁证） | 已复现 | 含重开 6 次里 6 次；补了重做键的阳性对照和恢复入口排查 |",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人自然步骤 19 次 0 次被拒 |",
+   "wrong": "数字用的是复现者的记录，不是第二位读者核对后的数。核对后有效的自然尝试是 18 次（19 次里有 1 次没有建出新章，不应计入）。按规则以核对为准。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/sessions/R04/repro-check.json；/home/user/storyos-research/storyos-author-study-01/findings/F-07.md（独立复现）",
+   "replacement": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人自然步骤有效 18 次 0 次被拒；被拒的 6 次都出在只有自动化做得到的条件下 |",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "| F-18、F-24 等待与停止 | R14 | 部分复现 | 轻请求 22–32 秒；回复是逐字出现的 |",
+   "wrong": "“22–32 秒”是复现者的数；第二位读者核对后是 22–42 秒，其中两条有阶段文字，并指出这几条更接近“与原现象部分不符”。按规则以核对为准。要点里也没有写被复现的主体（整章重写 4 次里 4 次有约 56 秒以上的静止段）。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/sessions/R14/repro-check.json；/home/user/storyos-research/storyos-author-study-01/findings/F-18.md（独立复现里第二位读者的保留意见 1）",
+   "replacement": "| F-18、F-24 等待与停止 | R14 | 部分复现 | 整章重写 4 次里 4 次有约 56 秒以上屏幕不变的一段；轻请求 22–42 秒完成，回复是逐字出现的；秒数含机器负载，只能当上限 |",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "可信度高的含义是“现象本身被独立复现且第二位读者认为不是工具造成的”，不包括真人会多常遇到。",
+   "wrong": "这个定义不适用于全部标“高”的发现：F-22 标“高”，但没有独立复现，也没有第二位读者专门核对（依据是 23 个会话的重算）；F-09、F-12 标“高”，核对后的状态是“部分复现”，“高”只指其中一部分现象。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings.json（F-22、F-09、F-12 的 confidence、confidence_reason、reproduction.status）",
+   "replacement": "可信度高的含义，多数情况下是“现象本身被独立复现且第二位读者认为不是工具造成的”（F-22 例外：依据是 23 个会话各自重算的结果一致；F-09、F-12 的“高”只指记录里写明的那一部分现象），不包括真人会多常遇到。",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+   "quote": "最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排半天真人补测以解除三条测试限制；把 `regression/` 里与这四条对应的序列并入产品仓库的检查。",
+   "wrong": "（1）“解除三条测试限制”说得过满：一位真人半天的补测只能缩小限制，不能解除（多位合成作者共用实例、只测 Linux Chromium 等不在其内）。（2）“与这四条对应的序列”不准确：F-01 没有会因它失败的回归序列（相关 9 条在被测版本上全部通过），F-28 没有任何序列（序列的粘贴只放纯文字），F-03 的序列不覆盖“满 5 分钟变成需要处理”。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-01.md（回归入口）；/home/user/storyos-research/storyos-author-study-01/findings/F-28.md（回归入口）；/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（回归入口）",
+   "replacement": "最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排半天真人补测，缩小“没有真人和真实输入法、没有真实标签页切换、没有真的隔夜”这三条限制；把 `regression/` 里对应 F-02、F-03 的失败序列并入产品仓库的检查，并为 F-01、F-28 补写现在还没有的回归序列。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+   "quote": "建议的顺序理由：H-05 原因明确、代价最小、对“带旧稿来的作者”是第一道门槛；H-03、H-01、H-02 都会让作者在没有提示的情况下失去文字或失去控制，其中三条要先有产品决定。",
+   "wrong": "（1）“原因明确”比记录强：F-28 的原因只读源码得出、没有运行验证，“多段内容为什么留不下”把握只有“中”。（2）“对带旧稿来的作者是第一道门槛”是关于真实作者的说法，F-28 的核对记录明确把它列为“证据没有给出的前提”：没有一个作者会话的任务是贴入旧稿，真实 Word 没有测。（3）“没有提示”对 H-03、H-02 不准确：F-03 屏幕上有“保存中”和“需要处理”，F-01 每次按键看得见变化。（4）“代价最小”是没有经过开发评估的粗估。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-28.md（级别理由里的【异议】；可能原因的验证状态）；/home/user/storyos-research/storyos-author-study-01/findings/F-03.md；/home/user/storyos-research/storyos-author-study-01/findings/F-01.md",
+   "replacement": "建议的顺序理由：H-05 的原因在只读源码里读得比较清楚（没有运行验证），粗估代价最小；如果作者会把旧稿从别处贴进来，它会是很早遇到的障碍（本研究没有“贴入旧稿”的任务，真实 Word 没有测）。H-03、H-01、H-02 都会让作者失去文字或失去控制，而屏幕上不说明发生了什么、怎样找回；其中三条要先有产品决定。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+   "quote": "| 1 | `handoff/H-05-paste-and-select-all.md` | F-28（P1）、F-27（P2）、F-08、F-09、F-23 | 带旧稿来的作者贴不进多段文字；全选后粘贴和打字无效 | 小到中 | 低：原因明确，现有测试有两处盲区需要一起补 |",
+   "wrong": "（1）“带旧稿来的作者贴不进多段文字”是没有被观察到的真实作者场景（32 个作者会话 0 次，旧稿都是工具预先放进去的）。（2）“全选后…打字无效”不准确：无效的是英文字母、数字、空格、回车；工具模拟的输入法上屏反而会把全文换掉，退格会清空全文。（3）“原因明确”：同一份草稿里的 F-08 只在测试工具的输入方式下确认（把握中），F-28 的原因没有运行验证。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-28.md（受影响的作者与目标；级别理由）；/home/user/storyos-research/storyos-author-study-01/findings-src/F-27.brief.json；/home/user/storyos-research/storyos-author-study-01/findings-src/F-08.brief.json",
+   "replacement": "| 1 | `handoff/H-05-paste-and-select-all.md` | F-28（P1）、F-27（P2）、F-08、F-09、F-23 | 从别处或本产品里复制的多段带格式文字贴不进去（自动化 Chromium 里测得，真实 Word 没有测）；全选后粘贴、字母键、回车无效 | 小到中 | 低：F-28、F-27 的原因在源码里读得清楚（没有运行验证），现有测试有两处盲区需要一起补 |",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+   "quote": "| 1 | `handoff/H-03-failed-save-not-sent-again.md` | F-03（P1） | 一次保存失败后，后面写的字不再上传，章被锁住 | 中 | 中：重发必须保证同一次保存不被执行两次；两份记录要先统一 |",
+   "wrong": "“作者受到的影响”一栏丢了注入故障这个限定：完整后果（章被锁住）只在浏览器一侧伪造失败时看到 4 次；服务器自己返回的失败多数自行恢复；真实网络下会不会走到这条路没有测；本条可信度是“中”。互相不一致的记录也不止两份（同步合同对 ADR 0150、存储合同）。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（可信度理由、限制与不确定、是否有意设计、等作者决定）",
+   "replacement": "| 1 | `handoff/H-03-failed-save-not-sent-again.md` | F-03（P1，可信度中） | 一次保存请求在到达服务器前失败后，后面写的字不再上传，5 分钟后章被锁住（完整后果只在注入故障下看到；服务器自己返回的失败多数自行恢复） | 中 | 中：重发必须保证同一次保存不被执行两次；几份互相不一致的记录要先统一 |",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+   "quote": "| 2 | `handoff/H-04-save-lag-and-saved-state.md` | F-04、F-05、F-06 | 写得快时离开会少末尾的字；没有“已保存”的依据 | 中 | 中：限额是防护措施，放宽要重新评估 |",
+   "wrong": "丢了两个改变含义的条件：少字只在换到另一个浏览器环境时出现（留在同一浏览器会自动补存）；“写得快”指测试工具下一分钟上屏超过 120 次，真人能否达到没有数据。F-06 在正常网络、真人速度下没有观察到。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings-src/F-04.brief.json（caveats）；/home/user/storyos-research/storyos-author-study-01/findings/F-06.md（出现情况说明、级别理由）",
+   "replacement": "| 2 | `handoff/H-04-save-lag-and-saved-state.md` | F-04、F-05、F-06 | 测试工具下一分钟上屏超过 120 次时，马上换设备或换浏览器打开会少末尾的字（同一浏览器会补存；真人能否达到这个速度没有数据）；没有“已保存”的依据 | 中 | 中：限额是防护措施，放宽要重新评估 |",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+   "quote": "| 1 | `handoff/H-01-two-pages-one-chapter.md` | F-02（P0） | 同一章开在两处时，已保存的句子被悄悄盖掉 | 中到大 | 中：取决于选哪种处理方式 |",
+   "wrong": "丢了触发条件：只有旧页面一直没刷新、并且改的是同一段时才覆盖；改不同的段 11 次里 11 次对方内容保留。照现在的写法会被读成“开两处就会丢”。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-02.md（频率说明、前置条件）",
+   "replacement": "| 1 | `handoff/H-01-two-pages-one-chapter.md` | F-02（P0） | 同一章开在两处时，在没刷新的旧页面里改同一段，另一边已保存的句子被悄悄盖掉（改不同的段不会） | 中到大 | 中：取决于选哪种处理方式 |",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+   "quote": "- 用真实模型的固定种子序列和保存滞后矩阵没有以自动序列的形式跑，改由第二轮复现覆盖。",
+   "wrong": "与 REPORT.md 同一处问题：第二轮复现（R06、R08、R10、R17）只部分覆盖保存类问题，不覆盖真实模型序列要测的内容；“单个作者、机器空闲时是否还会保存失败和丢字”没有专门的答案；另有 102、106、110–126、246–248 没有跑，这里没有列。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/regression/failures.md（“没有跑的部分（差额）”）；/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（限制与不确定）",
+   "replacement": "- 用真实模型的固定种子序列（127–146）、保存滞后矩阵（147–200）、保存请求异常矩阵的一部分（102、106、110–126）和限流序列（246–248）没有跑。保存类的问题由第二轮复现部分覆盖；单个作者、机器空闲时是否还会保存失败和丢字，以及真实模型序列要测的内容，没有答案。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+   "quote": "这些是本研究做不到、而且会改变结论的项目。",
+   "wrong": "“会改变结论”是没有证据的断言；补测结果可能改变，也可能不改变结论或级别。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/F-28.md（级别理由：真机确认之后上调才有依据）；/home/user/storyos-research/storyos-author-study-01/findings-src/meta.json（F-08、F-10 的 severity_note）",
+   "replacement": "这些是本研究做不到、而且结果可能改变结论或级别的项目。",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/README.md",
+   "quote": "报告里带标记的数字不是手写的：`python3 harness/metrics.py` 从 `sessions/`、`regression/` 和 `findings.json` 生成 `metrics/summary.json`，`python3 harness/fill-report.py` 把它写进报告，`python3 harness/verify.py` 再核对一遍并给出 COMPLETE 或 PARTIAL。",
+   "wrong": "“再核对一遍”说得过满：verify.py 只读 REPORT.md，只比对 6 个键；带数字的键（p0–p3、p0_p1 等）没有被读到，其余键读到了不比对；README.md 自己的标记数字不在核对范围内。COMPLETE 表示数量、字段、文件齐全，不表示结论被验证。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/harness/verify.py（report_numbers_consistent 一段）；/home/user/storyos-research/storyos-author-study-01/verification.json",
+   "replacement": "报告里带标记的数字不是手写的：`python3 harness/metrics.py` 从 `sessions/`、`regression/` 和 `findings.json` 生成 `metrics/summary.json`，`python3 harness/fill-report.py` 把它写进报告；`python3 harness/verify.py` 复核 REPORT.md 里的 6 个主要数字和各项数量目标，并给出 COMPLETE 或 PARTIAL（表示数量和文件齐全，不表示结论已被验证）。",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/BLOCKED.md",
+   "quote": "部分绕开：32 个作者会话用逐字直接插入（页面收不到按键和组字事件）；北京时间 23:35 起工具增加了模拟输入法组字和上屏的 `ime` 命令，依赖输入方式的发现都用它重做了一次；真人和真实输入法仍待实测",
+   "wrong": "“都用它重做了一次”不成立。方法文件第 9 节写的是“都要用 ime 重做一次”（要求）；实际有没重做的：F-21（记录写明“研究方法第 9 节规定这类结论要用模拟输入法重做，没有重做”）、F-03（“模拟输入法的工具在复现结束前才加入，没有重做”）、F-13 里“助手处理期间在同一段打字”一项。另外 23:35 这个时间与事件记录对不上（R17 从 23:16 起、R19 早约 20 分钟就在用 ime），自检对应哪一版无法确认。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/protocol/PROTOCOL.md（第 9 节 23:35 一条）；/home/user/storyos-research/storyos-author-study-01/findings/F-21.md（限制与不确定第 1 点）；/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（第二位读者的保留意见 5）；/home/user/storyos-research/storyos-author-study-01/findings/F-01.md（第二位读者的保留意见 10）；/home/user/storyos-research/storyos-author-study-01/findings/F-04.md（出现情况说明第 9 点）",
+   "replacement": "部分绕开：32 个作者会话用逐字直接插入（页面收不到按键和组字事件）；工具后来增加了模拟输入法组字和上屏的 `ime` 命令（方法文件记的是北京时间 23:35，个别复现的事件记录显示更早就在用），选中后打字、光标不在正文时打字、旧页面打字、撤销粒度、保存滞后这几类用它重做了；F-21 的等待期间丢字、F-03 的“约 61 秒后停止输入”、F-13 的处理期间打字没有重做；真人和真实输入法仍待实测",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/BLOCKED.md",
+   "quote": "没有以自动序列的形式跑；同样的问题由第二轮复现覆盖（`sessions/R06/`、`R08/`、`R10/`、`R17/`）",
+   "wrong": "“同样的问题由第二轮复现覆盖”说得过满：这四个复现都是保存类，不覆盖真实模型序列（首次反馈延迟、“拒绝结果尚未确认”）；保存滞后矩阵要回答的“单个作者、机器空闲”条件没有专门的答案。事项一栏也漏了没跑的 102、106、110–126 和 246–248。方法文件第 9 节没有记这次取舍。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/regression/failures.md（“没有跑的部分（差额）”）；/home/user/storyos-research/storyos-author-study-01/protocol/PROTOCOL.md（第 9 节）；/home/user/storyos-research/storyos-author-study-01/findings/F-03.md（限制与不确定）",
+   "replacement": "没有跑（另有保存请求异常矩阵的 102、106、110–126 和限流序列 246–248 也没有跑）；保存类的问题由第二轮复现部分覆盖（`sessions/R06/`、`R08/`、`R10/`、`R17/`），单个作者、机器空闲时的情况和真实模型序列要测的内容没有覆盖",
+   "importance": "should",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/BLOCKED.md",
+   "quote": "已补：第二轮用带格式的剪贴板内容和真实的复制按键重做（`sessions/R22/`、`sessions/R23/`）；真实的 Word、Safari、Firefox 没有测",
+   "wrong": "状态“已补”比事实强：带格式内容多数是页面脚本写进剪贴板的、Word 内容是手写的格式，“真实的复制按键”是自动化工具发出的按键；32 个作者会话和 152 条固定种子序列仍然没有覆盖带格式的粘贴。BL-03、BL-05 同类情况写的是“部分绕开”。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/protocol/PROTOCOL.md（第 9 节 00:40 一条）；/home/user/storyos-research/storyos-author-study-01/findings/F-28.md（限制与不确定第 1、5、6 条；回归入口）",
+   "replacement": "部分补上：第二轮用带格式的剪贴板内容（页面脚本写入，或由工具发出复制按键得到）重做（`sessions/R22/`、`sessions/R23/`）；作者会话和固定种子序列仍没有覆盖带格式的粘贴；真实的 Word、Safari、Firefox 和人手按键没有测",
+   "importance": "minor",
+   "reviewer": 3
+  },
+  {
+   "file": "/home/user/storyos-research/storyos-author-study-01/BLOCKED.md",
+   "quote": "后台记忆整理按产品的固定等待时间运行（对话安静 30 分钟、正文安静 60 分钟），只有对照实验等够了这段时间",
+   "wrong": "这一句与对照实验的记录一致，但与发现记录 TL-03 的可信度理由矛盾（TL-03 写“对照实验用缩短的安静时间触发后台记忆，写在基线文件里”，而 BASELINE.md 里没有这一条，对照实验的说明写的是“实验没有改动产品”）。两处必有一处错，需要核对后统一，否则作者无法判断“等够 30 分钟”这个前提是否成立。",
+   "evidence": "/home/user/storyos-research/storyos-author-study-01/findings/TL-03.md（可信度理由）；/home/user/storyos-research/storyos-author-study-01/evidence/controls/README.md（共同的限定条件）；/home/user/storyos-research/storyos-author-study-01/BASELINE.md",
+   "replacement": "后台记忆整理按产品的固定等待时间运行（对话安静 30 分钟、正文安静 60 分钟，实验没有改动这两个时间），只有对照实验等够了这段时间（发现记录 TL-03 里“用缩短的安静时间”的说法与此不符，以对照实验的记录为准并应改正）",
+   "importance": "minor",
+   "reviewer": 3
+  }
+ ],
+ "missing": [
+  {
+   "reviewer": 1,
+   "text": "REPORT.md 的“等您决定的事项：11 项”只覆盖 8 条发现（F-02、F-01、F-03、F-28、F-05、F-10、F-14、F-22）。findings.json 里 28 条 F 发现有 27 条写了待作者决定的问题（只有 F-27 为空），另有 RH-01。其余 19 条（F-04、F-06、F-07、F-08、F-09、F-11、F-12、F-13、F-15、F-16、F-17、F-18、F-19、F-20、F-21、F-23、F-24、F-25、F-26）的待定问题没有计入，也没有一句话说明它们在哪里。证据：findings.json 各条 author_decision。"
+  },
+  {
+   "reviewer": 1,
+   "text": "F-06（P2，DATA，“输入很快时编辑器停止接收输入”，32 个作者会话里 18 个出现，复现状态“已复现”）没有出现在“最重要的发现”的要点里，也不在复现表里；13 条 P2 只列了 12 条。F-12 同样不在复现表里。证据：findings.json F-06、F-12；findings/F-06.md。"
+  },
+  {
+   "reviewer": 1,
+   "text": "24 条失败序列和 1 条受阻序列没有按现象给出分解：两处同开一章 13 条、保存失败后停滞 4 条（0099、0100、0105 是注入，0082 没有注入）、输入后立刻离开少 1–35 字 4 条（主要是测试时序）、全选后粘贴 2 条、原因未定 1 条（0048）；受阻的 0108 是测试方法问题。没有这个分解，作者无法判断“152 条里 127 条通过”里哪些失败算产品问题。证据：regression/failures.md、regression/RESULTS.md。"
+  },
+  {
+   "reviewer": 1,
+   "text": "定级争议只写了 F-02 和 F-28。另有三条没有写进报告：F-01 两位复现者主张 P0（记录里请作者同时确认级别）；F-04 两位复现者都主张 P1；F-10 核对者认为只够 P3。证据：findings-src/meta.json severity_note；findings.json F-01 author_decision。"
+  },
+  {
+   "reviewer": 1,
+   "text": "四条最重要的发现在 32 个作者自然任务里的出现数没有写全：F-02 是 0/32，F-03 是 1/32（B02），报告只对 F-01 和 F-28 写了“没有人遇到”。另外任务数的口径没有交代：作者自述 229 个任务，2 个不计（B06、B08 的 T1），有效 227 个。证据：findings.json occurrences（seen/attempts）；metrics/summary.json tasks.reported、tasks.valid。"
+  },
+  {
+   "reviewer": 2,
+   "text": "One authoritative list of the items that wait for the author. REPORT.md says 11, PRODUCT-INSIGHTS.md says 12, NEXT.md says 6, progress.md says 0, each handoff draft has its own list, and findings.json has 28 records with a decision question. REPORT.md must hold the full count and the other files must refer to it."
+  },
+  {
+   "reviewer": 2,
+   "text": "A short '怎么读' block at the top of REPORT.md (FINDINGS.md and PRODUCT-INSIGHTS.md have one, the main report does not): one line each for P0–P3, the number prefixes F-, TL-, RH-, BL-, R, H-, and the terms 模拟作者, 独立复现, 第二位读者, 协调者/核对者/复核者, 注入, 对照实验, 固定种子序列, 有界面/无界面浏览器, 有记录的有意设计."
+  },
+  {
+   "reviewer": 2,
+   "text": "A plain statement in REPORT.md that every role in the study (simulated authors, reviewers, reproducers, second readers, coordinator, annotator of the control experiments) is an AI program and that no person did or checked a step. Without it, '独立复现' and '第二位读者' read as a check by people."
+  },
+  {
+   "reviewer": 2,
+   "text": "What the author can do now to avoid the four severe cases before a repair, in product words. The online instance has one user, the author. The finding records have the workarounds (F-02: do not keep one chapter open in two places, refresh before you type in an old page; F-01: after a reopen do not press undo before new text, stop at '本章 0 字'; F-03: when '保存中' stays, copy the text and open the work in a new tab; F-28: use Ctrl+Shift+V), but REPORT.md gives only parts of two of them."
+  },
+  {
+   "reviewer": 2,
+   "text": "A final consistency step before delivery: the result package is older than the reports (6 of 11 handoff drafts, no PRODUCT-INSIGHTS.md, old REPORT.md) and is not in the repository; verification.json is older than REPORT.md; REPORT.md and five handoff drafts are not committed. The '验证结果' section must state the result of the last run and the package must be rebuilt after the last edit."
+  },
+  {
+   "reviewer": 3,
+   "text": "REPORT.md 没有 F-06 的任何描述（P2、数据类、32 个作者会话里 18 个出现：输入很快时编辑器停止接收输入并要求刷新，刷新后末尾的字不见）。它是 13 条 P2 里唯一没有进“其余要点”的，也不在复现表里（记录是 R10、R01、R17 已复现）。补写时要带上限定：正常网络、真人速度下没有观察到，18 个会话都是工具每字 8 或 45 毫秒的输入。证据：/home/user/storyos-research/storyos-author-study-01/findings/F-06.md。"
+  },
+  {
+   "reviewer": 3,
+   "text": "四条最重要的发现没有并排给出“可信度”和“作者会话里的出现数”。记录是：F-02 高、0/32；F-01 高、1/32（只是换章后撤销被拦，没有丢稿）；F-03 中、1/32（B02，受测试方法影响的可能性高）；F-28 高、0/32。报告说“级别、可信度、出现次数三者分开”，但正文里 F-02 没写 0/32，F-03 没写可信度“中”。证据：/home/user/storyos-research/storyos-author-study-01/findings.json。"
+  },
+  {
+   "reviewer": 3,
+   "text": "级别异议只写了 F-02 和 F-28。记录里还有：F-01 两位复现者主张 P0；F-04 两位复现者主张 P1；F-10 核对者认为只够 P3；F-20 的 P2 只针对“不能把章移到另一卷”一项、其余单看是 P3；F-08 暂定 P3、真实输入法确认后应升 P2。方法摘要说“核对者的异议原样保留”，报告正文没有保留。证据：/home/user/storyos-research/storyos-author-study-01/findings-src/meta.json。"
+  },
+  {
+   "reviewer": 3,
+   "text": "F-02 的伴随现象没有写：旧页面第一次保存或重新可见后正文区被重画、光标离开正文，之后打的字进不了稿件也没有提示；两边改不同段时对方内容保留，但旧页面自己的句子只留下最先上屏的一个词（模拟输入法下）。设计意图核对把它标为“很可能是缺陷”，记录的“等作者决定”里有“是否随本条一起修”这一问，报告的决定事项第 2 项没有带上。证据：/home/user/storyos-research/storyos-author-study-01/findings/F-02.md（实际、是否有意设计、等作者决定）。"
+  },
+  {
+   "reviewer": 3,
+   "text": "BLOCKED.md 没有收录方法文件第 9 节里几项会影响结论的工具和环境问题：5 个实例（E04、D01、D02、D03、D05）的第一次尝试因工具守护进程故障作废；21:33 之前只有 1 个 Worker、多位作者排队，21:40–22:00 机器负载 9–11（即 TL-02，影响 F-03、F-07、F-18 的次数和秒数）；早期会话每字 8 毫秒的输入和旧的 idle 行为；模拟作者读页面的无障碍结构（TL-04）。另外方法文件第 7 节要求的“只读核查 Git 历史与公开的 PR、Issue，标出已知、疑似在修”在报告里没有交代；设计意图核对文件写明引用的 GitHub Issue 没有查看。证据：/home/user/storyos-research/storyos-author-study-01/protocol/PROTOCOL.md（第 7、9 节）；/home/user/storyos-research/storyos-author-study-01/evidence/diagnosis/design-intent/undo.md 第 172 行。"
+  }
+ ]
+}

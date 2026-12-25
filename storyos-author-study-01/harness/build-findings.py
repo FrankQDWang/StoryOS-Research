@@ -26,6 +26,18 @@ RESEARCH_QUESTIONS = {
     "3": "作者是否敢把十万字的作品托付给这个编辑器",
 }
 
+KNOWN_TEXT = {"known_open": "产品仓库里已有未关闭的记录", "known_closed_as_designed": "产品仓库里已按有意设计决定过",
+              "repair_after_tested_commit": "被测版本之后有相关改动（本研究没有测）", "related_only": "只找到相关但不同的记录",
+              "not_found": "没有找到已有记录"}
+_known = None
+try:
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "evidence", "notes", "known-issues.json"), encoding="utf-8") as _handle:
+        _known = json.load(_handle)
+except (OSError, ValueError):
+    _known = None
+KNOWN = {item["finding"]: item for item in (_known or {}).get("items", [])}
+
+
 
 def load(path, default=None):
     try:
@@ -68,6 +80,7 @@ def main():
             continue
         source = source.get("record", source)
         note = notes.get(fid, {})
+        known = (KNOWN.get(fid) or {})
         brief = load(os.path.join(STUDY, "findings-src", fid + ".brief.ok.json")) or load(os.path.join(STUDY, "findings-src", fid + ".brief.json")) or {}
         brief = brief.get("brief", brief) if isinstance(brief, dict) else {}
         brief_checked = os.path.exists(os.path.join(STUDY, "findings-src", fid + ".brief.ok.json"))
@@ -135,6 +148,8 @@ def main():
             "author_decision": source.get("author_decision", ""),
             "handoff": note.get("handoff", ""),
             "brief": brief, "brief_checked": brief_checked,
+            "known": {"status": known.get("status", ""), "label": KNOWN_TEXT.get(known.get("status"), ""), "note": known.get("note_zh", ""),
+                      "refs": known.get("refs", []), "commits": known.get("commits", [])} if known else None,
             "full_record": f"findings/{fid}.md",
         }
         records.append(record)
@@ -193,6 +208,11 @@ def main():
                            f"- **是否有意设计**：{text(b.get('design'))}"]
             if r["severity_note"]:
                 card.append(f"- **定级备注**：{r['severity_note']}")
+            if r["known"]:
+                k = r["known"]
+                refs = "；".join(f"#{x['number']}（{x['kind']}，{x['state']}）{x['relation']}" for x in k["refs"])
+                card.append(f"- **产品仓库里是否已知**：{k['label']}。{k['note']}" + (f" 相关记录：{refs}" if refs else "")
+                            + (f" 相关提交：{'、'.join(k['commits'])}" if k["commits"] else ""))
             if b.get("decision"):
                 card.append(f"- **等作者决定**：{text(b.get('decision'))}")
             card += ["", "最短步骤："] + [f"{i}. {x}" for i, x in enumerate(b.get("steps") or [], start=1)]
@@ -223,6 +243,11 @@ def main():
                 f"- **级别理由**：{text(r['severity_rationale'])}"]
         if r["severity_note"]:
             full.append(f"- **定级备注（协调者）**：{r['severity_note']}")
+        if r["known"]:
+            k = r["known"]
+            refs = "；".join(f"#{x['number']}（{x['kind']}，{x['state']}）{x['relation']}" for x in k["refs"])
+            full.append(f"- **产品仓库里是否已知**：{k['label']}。{k['note']}" + (f" 相关记录：{refs}" if refs else "")
+                    + (f" 相关提交：{'、'.join(k['commits'])}" if k["commits"] else ""))
         full += [f"- **可信度理由**：{text(r['confidence_reason'])}", "",
                  "## 前置条件", "", text(r["preconditions"]), "", "## 最短步骤", ""]
         full += [f"{i}. {x}" for i, x in enumerate(r["steps"], start=1)]

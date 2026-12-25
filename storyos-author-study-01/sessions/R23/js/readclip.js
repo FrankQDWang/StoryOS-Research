@@ -1,0 +1,1 @@
+(async () => { const items = await navigator.clipboard.read(); const out = {}; for (const it of items) for (const ty of it.types) out[ty] = (await (await it.getType(ty)).text()).slice(0, 1500); return out; })()

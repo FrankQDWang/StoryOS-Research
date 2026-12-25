@@ -37,7 +37,7 @@ BEIJING = datetime.timezone(datetime.timedelta(hours=8))
 QUEUE_CUTOFF_DEFAULT = "2026-12-25T21:33:00+08:00"
 IMAGE_EXT = (".png", ".jpg", ".jpeg", ".webp", ".gif")
 TOP_DIRS = ("sessions", "evidence", "regression", "metrics", "fixtures", "personas", "protocol", "scenarios",
-            "handoff", "harness", "dashboard", "logs")
+            "handoff", "harness", "dashboard", "logs", "findings")
 
 GROUPS = {
     "A": "首次使用", "B": "连续写作", "C": "与助手共创", "D": "可靠性", "E": "多日接续",
@@ -603,17 +603,28 @@ def findings_data(instances):
         elif not isinstance(cause, dict):
             cause = None
         occurrences = item.get("occurrences") if isinstance(item.get("occurrences"), dict) else {}
+        brief = item.get("brief") if isinstance(item.get("brief"), dict) else {}
+        short = lambda key, fallback: brief.get(key) or fallback
+        full_record = item.get("full_record") if isinstance(item.get("full_record"), str) else None
         out.append({
+            "summary": brief.get("summary"), "who": short("who", affected.get("text")),
+            "strength": brief.get("evidence_strength"), "caveats": short("caveats", item.get("limits")),
+            "design": short("design", item.get("design_intent")), "decision": short("decision", item.get("author_decision")),
+            "severity_note": item.get("severity_note"),
+            "full_record": evidence_item(full_record, None) if full_record and os.path.exists(path_of(*full_record.split("/"))) else None,
             "id": item.get("id"), "title": item.get("title"), "category": item.get("category"),
             "severity": item.get("severity"), "confidence": item.get("confidence"),
-            "groups": groups, "groups_derived": derived, "personas": personas, "goal": affected.get("goal"),
-            "preconditions": item.get("preconditions"), "steps": [s for s in as_list(item.get("steps")) if s],
-            "expected": item.get("expected"), "actual": item.get("actual"),
+            "groups": groups, "groups_derived": derived, "personas": personas, "goal": None,
+            "preconditions": None if brief else item.get("preconditions"),
+            "steps": [s for s in as_list(short("steps", item.get("steps"))) if s],
+            "expected": short("expected", item.get("expected")), "actual": short("actual", item.get("actual")),
             "evidence": evidence_list(item.get("evidence"), None),
             "seen": occurrences.get("seen"), "attempts": occurrences.get("attempts"),
             "repro": reproduction.get("status") or "not_attempted", "repro_independent": reproduction.get("independent"),
-            "repro_attempts": attempts, "workaround": item.get("workaround"), "cause": cause,
-            "acceptance": [s for s in as_list(item.get("acceptance")) if s], "regression": item.get("regression"),
+            "repro_attempts": attempts, "workaround": short("workaround", item.get("workaround")),
+            "cause": {"text": brief.get("cause"), "verified": None} if brief.get("cause") else cause,
+            "acceptance": [s for s in as_list(short("acceptance", item.get("acceptance"))) if s],
+            "regression": (item.get("regression") or "")[:200] if isinstance(item.get("regression"), str) else item.get("regression"),
             "regression_link": evidence_item(item.get("regression"), None) if isinstance(item.get("regression"), str) else None,
             "sessions": sessions, "rq": [q for q in as_list(item.get("research_question")) if q is not None],
         })
@@ -1199,7 +1210,7 @@ function icon(name){ const s = document.createElement('span'); s.style.display =
 function tile(kind, small){ const o = OUT[kind] || OUT.none; return h('span', {class:'tile t-' + (OUT[kind] ? kind : 'none') + (small ? ' sm' : '')}, icon(o.icon)); }
 function badge(kind, text){ const o = OUT[kind] || OUT.none; return h('span', {class:'badge'}, tile(kind, true), text || o.name); }
 function vbadge(v){ const o = VER[v] || VER.none; return h('span', {class:'badge'}, h('span', {class:'tile sm t-' + o.tone}, icon(o.icon)), o.name); }
-function sevBadge(s, guess){ const known = L.severities[s]; return h('span', {class:'sev', tip: known ? [s, known] : null}, h('i', {class: known ? 'sv-' + s : 'sv-x'}), known ? s : '未定级', guess ? h('span', {class:'muted small', style:'font-weight:500'}, '（初估）') : null); }
+function sevBadge(s, guess){ const known = L.severities[s]; return h('span', {class:'sev', tip: known ? [s, known] : null}, h('i', {class: known ? 'sv-' + s : 'sv-x'}), known ? s : (s === '—' ? '不定级' : '未定级'), guess ? h('span', {class:'muted small', style:'font-weight:500'}, '（初估）') : null); }
 function catName(c){ return CAT[c] ? CAT[c].name : (c || '未分类'); }
 function sum(a){ let t = 0; for (const x of a) t += (x || 0); return t; }
 function pct(n, d){ return d ? Math.round(n * 100 / d) : 0; }
@@ -1606,24 +1617,30 @@ function findingCard(f){
   const repro = L.repro[f.repro] || f.repro || '尚未尝试复现';
   const det = h('details', {class:'finding', 'data-finding':f.id});
   det.append(h('summary', null, sevBadge(f.severity), h('span', {class:'ftitle'}, h('span', {class:'muted', style:'font-weight:500'}, (f.id || '') + '  '), f.title || '（无标题）'),
-    h('span', {class:'fright num'}, f.seen != null ? ['出现 ', h('b', null, f.seen), f.attempts != null ? ' / ' + f.attempts + ' 次尝试' : ' 次'] : null),
+    h('span', {class:'fright num'}, f.seen != null ? ['出现在 ', h('b', null, f.seen), f.attempts != null ? ' / ' + f.attempts + ' 个作者会话' : ' 个作者会话'] : null),
     h('span', {class:'fmeta'}, h('span', {class:'tag', tip:[catName(f.category), CAT[f.category] ? CAT[f.category].desc : '']}, catName(f.category)),
-      h('span', null, '复现：' + repro + (f.repro_independent ? '（独立）' : '')), f.confidence ? h('span', null, '把握：' + f.confidence) : null,
+      h('span', null, '复现：' + repro + (f.repro_independent ? '（独立）' : '')), f.confidence ? h('span', null, '证据可信度：' + f.confidence) : null,
       f.groups.length ? h('span', null, '组别：' + f.groups.join('、')) : null, f.personas.length ? h('span', null, '画像：' + f.personas.map(personaName).join('、')) : null,
       f.rq.length ? h('span', null, '研究问题 ' + f.rq.join('、')) : null)));
   const bodyEl = h('div', {class:'fbody'});
   const olist = arr => h('ol', null, arr.map(s => h('li', null, s)));
   add(bodyEl, [
-    field('影响到谁', (f.goal ? '作者当时想做的事：' + f.goal : '') || null, true),
+    field('概要', f.summary, true),
+    field('谁会遇到', f.who, true),
     field('前提', f.preconditions, true),
     field('步骤', f.steps.length ? olist(f.steps) : null, true),
     field('预期', f.expected), field('实际', f.actual),
-    field('发生次数', f.seen != null ? '在 ' + (f.attempts != null ? f.attempts + ' 次尝试中出现 ' + f.seen + ' 次' : f.seen + ' 次尝试中出现') : null),
+    field('证据口径', f.strength || (f.seen != null ? (f.attempts != null ? f.attempts + ' 个作者会话里有 ' + f.seen + ' 个出现' : f.seen + ' 个作者会话出现') : null), true),
+    field('限制', f.caveats, true),
     field('绕行办法', f.workaround),
+    field('是否有意设计', f.design),
+    field('定级备注', f.severity_note, true),
+    field('等作者决定', f.decision, true),
     field('可能原因', f.cause && f.cause.text ? f.cause.text + (f.cause.verified === true ? '（已核实）' : f.cause.verified === false ? '（推测，未核实）' : '') : null, true),
     field('复现记录', f.repro_attempts.length ? h('ul', null, f.repro_attempts.map(a => h('li', null, (a.by ? a.by + '：' : '') + (a.result || '') + (a.session ? '（记录 ' + a.session + '）' : ''), a.note ? h('div', {class:'muted'}, a.note) : null, evList(a.evidence, null)))) : h('span', {class:'muted'}, repro + '，还没有复现记录。'), true),
     field('验收标准', f.acceptance.length ? h('ul', null, f.acceptance.map(s => h('li', null, s))) : null, true),
     field('对应的回归用例', f.regression_link ? evList([f.regression_link], null) : f.regression, true),
+    field('完整记录', f.full_record ? evList([f.full_record], null) : null, true),
     field('出现在这些作者实例', f.sessions.length ? h('div', {class:'evs'}, f.sessions.map(s => byId[s] ? h('button', {type:'button', class:'stepchip', on:{click(){ goInstance(s); }}}, s + ' · ' + personaName(byId[s].persona)) : h('span', {class:'tag'}, s))) : null, true)]);
   const evBox = h('div', {class:'full'}, h('h4', null, '证据'), f.evidence.length ? evList(f.evidence, null) : h('span', {class:'muted'}, '没有列出证据。'));
   bodyEl.append(evBox); det.append(bodyEl); lazyThumbs(det, evBox, f.evidence, null);

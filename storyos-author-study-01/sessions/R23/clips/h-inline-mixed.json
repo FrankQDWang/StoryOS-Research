@@ -1,0 +1,4 @@
+{
+ "plain": "他说：不行，绝对不行。详见这里。",
+ "html": "<meta charset='utf-8'><p>他说：<strong>不行</strong>，<em>绝对</em>不行。详见<a href=\"https://example.com/\">这里</a>。</p>"
+}

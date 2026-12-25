@@ -68,6 +68,9 @@ def main():
             continue
         source = source.get("record", source)
         note = notes.get(fid, {})
+        brief = load(os.path.join(STUDY, "findings-src", fid + ".brief.ok.json")) or load(os.path.join(STUDY, "findings-src", fid + ".brief.json")) or {}
+        brief = brief.get("brief", brief) if isinstance(brief, dict) else {}
+        brief_checked = os.path.exists(os.path.join(STUDY, "findings-src", fid + ".brief.ok.json"))
         evidence = []
         for path in source.get("evidence", []):
             if isinstance(path, str) and exists(path):
@@ -131,6 +134,8 @@ def main():
             "regression": source.get("regression"),
             "author_decision": source.get("author_decision", ""),
             "handoff": note.get("handoff", ""),
+            "brief": brief, "brief_checked": brief_checked,
+            "full_record": f"findings/{fid}.md",
         }
         records.append(record)
     records.sort(key=lambda r: (SEVERITY_ORDER.get(r["severity"], 9), ids.index(r["id"])))
@@ -148,66 +153,104 @@ def main():
     with open(os.path.join(STUDY, "findings.json"), "w", encoding="utf-8") as handle:
         json.dump(out, handle, ensure_ascii=False, indent=1)
 
-    # FINDINGS.md
+    # FINDINGS.md (short cards) and findings/<id>.md (the full checked record of each finding)
+    os.makedirs(os.path.join(STUDY, "findings"), exist_ok=True)
+    counts = collections.Counter(r["severity"] for r in records)
     lines = ["# 发现清单", "",
-             "本文件由 `harness/build-findings.py` 从 `findings-src/` 的记录生成，不要手改。每条记录先由一位写作者对照原始证据起草，"
-             "再由一位立场相反的核对者逐句核对并改正。", "",
+             "本文件由 `harness/build-findings.py` 生成，不要手改。每条发现先由一位写作者对照原始证据起草，再由一位立场相反的核对者逐句核对并改正；"
+             "这里列的是每条的短卡片，完整记录（含逐项口径、限制和全部证据路径）在 `findings/<编号>.md`。", "",
              "**怎么读**", "",
-             "- 级别：P0 已确认保存的劳动成果丢失或严重串写；P1 核心流程阻塞或控制权严重受损；P2 可绕过但明显损害效率或信任；P3 局部摩擦。",
+             "- 级别：P0 已确认保存的劳动成果丢失或严重串写；P1 核心流程阻塞或控制权严重受损；P2 可绕过但明显损害效率或信任；P3 局部摩擦；“—” 不是产品问题（测试限制或待验证的假设），不定级。",
              "- 类别：BUG 程序缺陷；DATA 文字丢失或写错；UX 使用体验；DISCOVERABILITY 功能难以发现；MENTAL-MODEL 作者的预期与产品的规则不一致；"
              "PERFORMANCE 速度与等待；AI-QUALITY 助手回答质量；MEMORY 记忆；CAPABILITY-GAP 缺少的能力；RESEARCH-HYPOTHESIS 待验证的研究假设；TEST-LIMITATION 测试本身的限制。",
-             "- 出现：在 " + str(author_sessions) + " 个模拟作者会话里，有几个会话的独立复核记录了这一现象。这是合成作者的次数，不代表真实作者的发生率。",
-             "- 复现：第二轮由没有参与原会话的复现者在新作品、新浏览器环境里重做的结果；再由第二位读者核对复现记录。",
-             "- 频率、级别、证据可信度分开写；模拟作者不能代表真实作者的留存或付费意愿。", "",
-             "## 总表", "", "| 编号 | 级别 | 类别 | 标题 | 出现 | 复现 | 可信度 |", "|---|---|---|---|---|---|---|"]
+             "- 出现：" + str(author_sessions) + " 个模拟作者会话里，有几个会话的独立复核记录了这一现象。这是合成作者的次数，不代表真实作者的发生率。",
+             "- 复现：第二轮由没有参与原会话的复现者在新作品、新浏览器环境里重做的结果，再由第二位读者核对复现记录。",
+             "- 可信度说的是证据，级别说的是后果，出现次数说的是频率，三者分开看。模拟作者不能代表真实作者的留存或付费意愿。", "",
+             "## 总表", "", "| 编号 | 级别 | 类别 | 发现 | 出现 | 独立复现 | 可信度 |", "|---|---|---|---|---|---|---|"]
     for r in records:
         rep = r["reproduction"]
         lines.append(f"| [{r['id']}](#{r['id'].lower()}) | {r['severity']} | {r['category']} | {r['title']} | "
                      f"{r['occurrences']['seen']}/{author_sessions} | {REPRO_TEXT.get(rep.get('status'), rep.get('status'))}"
                      f"{'（' + '、'.join(rep.get('by', [])) + '）' if rep.get('by') else ''} | {r['confidence']} |")
-    counts = collections.Counter(r["severity"] for r in records)
     lines += ["", "合计 " + str(len(records)) + " 条：" + "，".join(f"{k} {counts[k]} 条" for k in sorted(counts, key=lambda k: SEVERITY_ORDER.get(k, 9))) + "。", ""]
     for r in records:
-        rep = r["reproduction"]
-        lines += [f"<a id=\"{r['id'].lower()}\"></a>", f"## {r['id']} · {r['title']}", "",
-                  f"- **级别**：{r['severity']}　**类别**：{r['category']}　**证据可信度**：{r['confidence']}",
-                  f"- **对应研究问题**：{'、'.join('问题 ' + str(q) for q in r['research_question']) or '—'}",
-                  f"- **受影响的作者与目标**：{text(r['affected']['text'])}",
-                  f"- **出现**：{r['occurrences']['seen']}/{author_sessions} 个作者会话"
-                  + (f"（{'、'.join(r['sessions'])}）" if r["sessions"] else "")
-                  + (f"；另有相关会话 {'、'.join(r['occurrences']['related_sessions'])}" if r["occurrences"]["related_sessions"] else ""),
-                  f"- **频率说明**：{text(r['frequency'])}",
-                  f"- **级别理由**：{text(r['severity_rationale'])}"]
+        rep, b = r["reproduction"], r["brief"]
+        head = [f"<a id=\"{r['id'].lower()}\"></a>", f"## {r['id']} · {r['title']}", "",
+                f"**级别** {r['severity']}　**类别** {r['category']}　**可信度** {r['confidence']}　"
+                f"**出现** {r['occurrences']['seen']}/{author_sessions} 个作者会话　"
+                f"**独立复现** {REPRO_TEXT.get(rep.get('status'), rep.get('status'))}"
+                f"{'（' + '、'.join(rep.get('by', [])) + '）' if rep.get('by') else ''}　"
+                f"**研究问题** {'、'.join(str(q) for q in r['research_question']) or '—'}", ""]
+        if b:
+            card = head + [text(b.get("summary")), "",
+                           f"- **谁会遇到**：{text(b.get('who'))}",
+                           f"- **预期**：{text(b.get('expected'))}",
+                           f"- **实际**：{text(b.get('actual'))}",
+                           f"- **证据口径**：{text(b.get('evidence_strength'))}",
+                           f"- **限制**：{text(b.get('caveats'))}",
+                           f"- **绕行办法**：{text(b.get('workaround'))}",
+                           f"- **可能原因**：{text(b.get('cause'))}",
+                           f"- **是否有意设计**：{text(b.get('design'))}"]
+            if r["severity_note"]:
+                card.append(f"- **定级备注**：{r['severity_note']}")
+            if b.get("decision"):
+                card.append(f"- **等作者决定**：{text(b.get('decision'))}")
+            card += ["", "最短步骤："] + [f"{i}. {x}" for i, x in enumerate(b.get("steps") or [], start=1)]
+            card += ["", "验收标准："] + [f"- {x}" for x in b.get("acceptance") or []]
+        else:
+            card = head + [f"- **谁会遇到**：{text(r['affected']['text'])}", f"- **预期**：{text(r['expected'])}",
+                           f"- **实际**：{text(r['actual'])}", f"- **绕行办法**：{text(r['workaround'])}",
+                           f"- **可能原因**：{text(r['possible_cause']['text'])}（{text(r['possible_cause']['verified'])}）",
+                           f"- **限制**：{text(r['limits'])}"]
+            if r["author_decision"]:
+                card.append(f"- **等作者决定**：{text(r['author_decision'])}")
+            card += ["", "步骤："] + [f"{i}. {x}" for i, x in enumerate(r["steps"], start=1)]
+            card += ["", "验收标准："] + [f"- {x}" for x in r["acceptance"]]
+        card += ["", f"回归入口：{text(r['regression'])[:160]}{'…' if len(text(r['regression'])) > 160 else ''}", "",
+                 f"完整记录：[`findings/{r['id']}.md`](findings/{r['id']}.md)"
+                 + (f"　交接草稿：[`{r['handoff']}`]({r['handoff']})" if r["handoff"] else ""), ""]
+        lines += card
+
+        full = [f"# {r['id']} · {r['title']}", "", "由 `harness/build-findings.py` 从 `findings-src/" + r["id"] + ".json` 生成，不要手改。", "",
+                f"- **级别**：{r['severity']}　**类别**：{r['category']}　**证据可信度**：{r['confidence']}",
+                f"- **对应研究问题**：{'、'.join('问题 ' + str(q) for q in r['research_question']) or '—'}",
+                f"- **受影响的作者与目标**：{text(r['affected']['text'])}",
+                f"- **出现**：{r['occurrences']['seen']}/{author_sessions} 个作者会话"
+                + (f"（{'、'.join(r['sessions'])}）" if r["sessions"] else "")
+                + (f"；另有相关会话 {'、'.join(r['occurrences']['related_sessions'])}" if r["occurrences"]["related_sessions"] else ""),
+                f"- **出现情况说明**：{text(r['occurrences']['notes'])}",
+                f"- **频率说明**：{text(r['frequency'])}",
+                f"- **级别理由**：{text(r['severity_rationale'])}"]
         if r["severity_note"]:
-            lines.append(f"- **定级备注（协调者）**：{r['severity_note']}")
-        lines += [f"- **可信度理由**：{text(r['confidence_reason'])}", "",
-                  f"**前置条件**：{text(r['preconditions'])}", "", "**最短步骤**", ""]
-        lines += [f"{i}. {s}" for i, s in enumerate(r["steps"], start=1)]
-        lines += ["", f"**预期**：{text(r['expected'])}", "", f"**实际**：{text(r['actual'])}", "",
-                  f"**独立复现**：{REPRO_TEXT.get(rep.get('status'), rep.get('status'))}"
-                  f"{'（独立）' if rep.get('independent') else ''}。{text(rep.get('summary'))}"]
+            full.append(f"- **定级备注（协调者）**：{r['severity_note']}")
+        full += [f"- **可信度理由**：{text(r['confidence_reason'])}", "",
+                 "## 前置条件", "", text(r["preconditions"]), "", "## 最短步骤", ""]
+        full += [f"{i}. {x}" for i, x in enumerate(r["steps"], start=1)]
+        full += ["", "## 预期", "", text(r["expected"]), "", "## 实际", "", text(r["actual"]), "", "## 独立复现", "",
+                 f"{REPRO_TEXT.get(rep.get('status'), rep.get('status'))}{'（独立）' if rep.get('independent') else ''}。{text(rep.get('summary'))}", ""]
         if rep.get("second_reader"):
-            lines.append(f"第二位读者的保留意见：{text(rep['second_reader'])}")
-        for a in rep.get("attempts", []):
-            lines.append(f"- `{a['session']}`：{a['note']}（{'、'.join('`' + e + '`' for e in a['evidence'])}）")
-        lines += ["", f"**绕行办法**：{text(r['workaround'])}", "",
-                  f"**可能原因**：{text(r['possible_cause']['text'])}", "",
-                  f"**原因的验证状态**：{text(r['possible_cause']['verified'])}", "",
-                  f"**是否有意设计**：{text(r['design_intent'])}", "",
-                  f"**限制与不确定**：{text(r['limits'])}", "", "**验收标准**", ""]
-        lines += [f"- {s}" for s in r["acceptance"]]
-        lines += ["", f"**回归入口**：{text(r['regression'])}", ""]
+            full += [f"第二位读者的保留意见：{text(rep['second_reader'])}", ""]
+        full += [f"- `{a['session']}`：{a['note']}（{'、'.join('`' + e + '`' for e in a['evidence'])}）" for a in rep.get("attempts", [])]
+        full += ["", "## 绕行办法", "", text(r["workaround"]), "", "## 可能原因", "", text(r["possible_cause"]["text"]), "",
+                 f"验证状态：{text(r['possible_cause']['verified'])}", "", "## 是否有意设计", "", text(r["design_intent"]), "",
+                 "## 限制与不确定", "", text(r["limits"]), "", "## 验收标准", ""]
+        full += [f"- {x}" for x in r["acceptance"]]
+        full += ["", "## 回归入口", "", text(r["regression"]), ""]
         if r["author_decision"]:
-            lines += [f"**等作者决定**：{text(r['author_decision'])}", ""]
-        if r["handoff"]:
-            lines += [f"**交接草稿**：`{r['handoff']}`", ""]
-        lines += ["**证据**", ""] + [f"- `{e}`" for e in r["evidence"]] + [""]
+            full += ["## 等作者决定", "", text(r["author_decision"]), ""]
+        full += ["## 证据", ""] + [f"- [`{e}`](../{e})" for e in r["evidence"]] + [""]
+        with open(os.path.join(STUDY, "findings", r["id"] + ".md"), "w", encoding="utf-8") as handle:
+            handle.write("\n".join(full))
     with open(os.path.join(STUDY, "FINDINGS.md"), "w", encoding="utf-8") as handle:
         handle.write("\n".join(lines))
 
     print(f"findings: {len(records)} {dict(counts)}; absent sources: {absent}; evidence paths removed: {len(dropped)}")
     for item in dropped[:20]:
         print("  removed", item)
+    unbriefed = [r["id"] for r in records if not r["brief"]]
+    unchecked = [r["id"] for r in records if r["brief"] and not r["brief_checked"]]
+    if unbriefed or unchecked:
+        print("  no short card:", unbriefed, "; short card not checked:", unchecked)
     thin = [r["id"] for r in records if len(r["evidence"]) < 3]
     if thin:
         print("  fewer than 3 evidence paths:", thin)

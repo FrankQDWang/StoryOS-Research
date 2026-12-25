@@ -63,27 +63,33 @@
   "agent_runs_with_reported_usage": 161
  },
  "sequences": {
-  "files": 153,
-  "with_result": 153,
-  "distinct_signatures": 153,
+  "files": 152,
+  "with_result": 152,
+  "distinct_signatures": 152,
   "by_result": {
    "pass": 127,
    "fail": 24,
-   "blocked": 2
+   "blocked": 1
   },
   "real_model": 0
  },
  "findings": {
-  "total": 0,
-  "by_severity": {},
-  "p0_p1": 0,
-  "p0_p1_with_independent_reproduction_attempt": 0
+  "total": 34,
+  "by_severity": {
+   "P0": 1,
+   "P1": 2,
+   "P2": 12,
+   "P3": 11,
+   "—": 8
+  },
+  "p0_p1": 3,
+  "p0_p1_with_independent_reproduction_attempt": 3
  },
  "latency": {
   "input_echo": {
-   "n": 466,
-   "median_ms": 9.4,
-   "p90_ms": 15.1
+   "n": 465,
+   "median_ms": 9.3,
+   "p90_ms": 15.2
   },
   "page_open": {
    "n": 296,
@@ -96,8 +102,8 @@
    "p90_ms": 19.7
   },
   "project_create_and_open": {
-   "n": 153,
-   "median_ms": 312,
+   "n": 152,
+   "median_ms": 312.5,
    "p90_ms": 451
   },
   "save_confirm": {

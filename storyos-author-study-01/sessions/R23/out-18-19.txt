@@ -1,0 +1,57 @@
+=== 18aH | clip=a-web | start=empty | load=0.26 ===
+{"ok":true,"ms":3,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473","value":"installed"}
+--- before
+{"ok":true,"ms":3,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473","value":{"paras":["P:"],"innerHTML":"<p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 0 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[]}}
+--- clip
+{"ok":true,"ms":8,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473","value":{"text/plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。","text/html":"<p>雨是在傍晚落下来的，先是几点，后来连成了线。</p><p>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</p><p>“你回来�
+--- Ctrl+V
+{"ok":true,"ms":380,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473"}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+（页面内容没有变化）
+--- after Ctrl+V
+{"ok":true,"ms":3,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473","value":{"paras":["P:"],"innerHTML":"<p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 0 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":2979,"k":"paste","phase":"capture","types":["text/plain","text/html"],"html":"<html><head></head><body><p>雨是在傍晚落下来的，先是几点，后来连成了线。</p><p>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</p><p>“你回来了。”屋里有人说，声音很轻，像怕惊动什么。</p></body></html>","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"},{"t":2981,"k":"error","msg":"Uncaught TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy \"ProseMirrorClipboard\" disallowed.","src":"index-k1Wnmneo.js","line":68,"col":3255,"stack":"TypeError: Policy \"ProseMirrorClipboard\" disallowed.\n    at W5 (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:3255)\n    at Q5 (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:3585)\n    at yR (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:405)\n    at Xd (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:17107)\n    at pi.paste (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:17666)\n    at e.dom.addEventListener.e.input.eventHandlers.<computed> (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:5327)"},{"t":2982,"k":"paste","phase":"bubble","defaultPrevented":false},{"t":2983,"k":"beforeinput","phase":"capture","inputType":"insertFromPaste"},{"t":2983,"k":"beforeinput","phase":"bubble","defaultPrevented":false},{"t":2986,"k":"input","phase":"capture","inputType":"insertFromPaste"},{"t":2990,"k":"input","phase":"bubble","defaultPrevented":false},{"t":2991,"k":"securitypolicyviolation","violatedDirective":"trusted-types","effectiveDirective":"trusted-types","blockedURI":"trusted-types-policy","sample":"ProseMirrorClipboard","disposition":"enforce","src":"index-k1Wnmneo.js","line":68}]}}
+{"ok":true,"ms":23,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473","screenshot":"sessions/R23/shots/0455-18aH-after-ctrlv.png"}
+--- Ctrl+Shift+V
+{"ok":true,"ms":371,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473","lines":49}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+- - paragraph [ref=f1e217]
+- - generic [ref=f1e218]: 本章 0 字
++ - generic [aria-hidden] [ref=f1e244] [cursor=pointer]
++ - paragraph [ref=f1e242]: 雨是在傍晚落下来的，先是几点，后来连成了线。
++ - paragraph [ref=f1e248]
++ - paragraph [ref=f1e249]: 沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。
++ - paragraph [ref=f1e250]
++ - paragraph [ref=f1e251]: “你回来了。”屋里有人说，声音很轻，像怕惊动什么。
++ - generic [ref=f1e218]: 本章 75 字
++ - generic [ref=f1e223]:
+--- after Ctrl+Shift+V
+{"ok":true,"ms":3,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473","value":{"paras":["P:雨是在傍晚落下来的，先是几点，后来连成了线。","P:","P:沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。","P:","P:“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"],"innerHTML":"<p>雨是在傍晚落下来的，先是几点，后来连成了线。</p><p><br class=\"ProseMirror-trailingBreak\"></p><p>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</p><p><br class=\"ProseMirror-trailingBreak\"></p><p>“你回来了。”屋里有人说，声音很轻，像怕惊动什么。</p>","count":"本章 75 字","sel":{"anchor":"#text\"“你回来了。”屋里有人说，声音很\"","aOff":25,"focus":"#text\"“你回来了。”屋里有人说，声音很\"","fOff":25,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":4372,"k":"paste","phase":"capture","types":["text/plain"],"html":"","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"},{"t":4382,"k":"paste","phase":"bubble","defaultPrevented":true}]}}
+{"ok":true,"ms":35,"url":"/projects/01a2ae19-4cd1-7631-a4b8-44256eb84473","screenshot":"sessions/R23/shots/0459-18aH-after-ctrlshiftv.png"}
+=== 19bH | clip=b-word | start=empty | load=0.38 ===
+{"ok":true,"ms":3,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd","value":"installed"}
+--- before
+{"ok":true,"ms":2,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd","value":{"paras":["P:"],"innerHTML":"<p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 0 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[]}}
+--- clip
+{"ok":true,"ms":9,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd","value":{"text/plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\r\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\r\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。\r\n","text/html":"<p class=\"MsoNormal\" style=\"margin: 0cm; text-align: justify; font-size: 10.5pt; font-family: 等线; color: rgb(0, 0, 0); font-style: normal; font-variant-ligat
+--- Ctrl+V
+{"ok":true,"ms":368,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd"}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+（页面内容没有变化）
+--- after Ctrl+V
+{"ok":true,"ms":4,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd","value":{"paras":["P:"],"innerHTML":"<p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 0 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":2954,"k":"paste","phase":"capture","types":["text/plain","text/html"],"html":"<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\"><head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n<meta charset=\"utf-8\">\n<meta name=\"ProgId\" content=\"Word.Document\">\n<meta name=\"Generator\" content=\"Microsoft Word 15\">\n<style>\n<!--\np.MsoNormal {margin:0cm;text-align:justify;font-size:10.5pt;font-family:等线;}\n-->\n</style>\n</head>\n<body lang=\"ZH-CN\" style=\"tab-interval:21.0pt\">\n<!--StartFragment-->\n<p class=\"MsoNormal\" style=\"text-indent:21.0pt;mso-char-indent-count:2.0\"><span style=\"font-family:宋体;mso-ascii-font-family:Calibri;mso-hansi-font-family:Calibri\">雨是在傍晚落下来的，先是几点，后来连成了线。</span><span lang=\"EN-US\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\" style=\"text-indent:21.0pt;mso-char-indent-count:2.0\"><span style=\"font-family:宋体;mso-ascii-font-family:Calibri;mso-hansi-font-family:Calibri\">沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</span><span lang=\"EN-US\"><o:p></o:p></span></p>\n\n<p class=\"MsoNormal\" style=\"text-indent:21.0pt;mso-char-indent-count:2.0\"><span style=\"font-family:宋体;mso-ascii-font-family:Calibri;mso-hansi-font-family:Calibri\">“你回来了。”屋里有人说，声音很轻，像怕惊动什么。</span><span lang=\"EN","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\r\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\r\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。\r\n"},{"t":2955,"k":"error","msg":"Uncaught TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy \"ProseMirrorClipboard\" disallowed.","src":"index-k1Wnmneo.js","line":68,"col":3255,"stack":"TypeError: Policy \"ProseMirrorClipboard\" disallowed.\n    at W5 (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:3255)\n    at Q5 (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:3585)\n    at yR (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:405)\n    at Xd (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:17107)\n    at pi.paste (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:17666)\n    at e.dom.addEventListener.e.input.eventHandlers.<computed> (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:5327)"},{"t":2956,"k":"paste","phase":"bubble","defaultPrevented":false},{"t":2956,"k":"beforeinput","phase":"capture","inputType":"insertFromPaste"},{"t":2956,"k":"beforeinput","phase":"bubble","defaultPrevented":false},{"t":2961,"k":"input","phase":"capture","inputType":"insertFromPaste"},{"t":2962,"k":"input","phase":"bubble","defaultPrevented":false},{"t":2963,"k":"securitypolicyviolation","violatedDirective":"trusted-types","effectiveDirective":"trusted-types","blockedURI":"trusted-types-policy","sample":"ProseMirrorClipboard","disposition":"enforce","src":"index-k1Wnmneo.js","line":68},{"t":2963,"k":"securitypolicyviolation","violatedDirective":"style-src-attr","effectiveDirective":"style-src-attr","blockedURI":"inline","sample":"","disposition":"enforce","src":"","line":0},{"t":2963,"k":"securitypolicyviolation","violatedDirective":"style-src-attr","effectiveDirective":"style-src-attr","blockedURI":"inline","sample":"","disposition":"enforce","src":"","line":0},{"t":2963,"k":"securitypolicyviolation","violatedDirective":"style-src-attr","effectiveDirective":"style-src-attr","blockedURI":"inline","sample":"","disposition":"enforce","src":"","line":0},{"t":2963,"k":"securitypolicyviolation","violatedDirective":"style-src-attr","effectiveDirective":"style-src-attr","blockedURI":"inline","sample":"","disposition":"enforce","src":"","line":0},{"t":2963,"k":"securitypolicyviolation","violatedDirective":"style-src-attr","effectiveDirective":"style-src-attr","blockedURI":"inline","sample":"","disposition":"enforce","src":"","line":0},{"t":2963,"k":"securitypolicyviolation","violatedDirective":"style-src-attr","effectiveDirective":"style-src-attr","blockedURI":"inline","sample":"","disposition":"enforce","src":"","line":0}]}}
+{"ok":true,"ms":20,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd","screenshot":"sessions/R23/shots/0472-19bH-after-ctrlv.png"}
+--- Ctrl+Shift+V
+{"ok":true,"ms":368,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd","lines":48}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+- - paragraph [ref=f2e225]
+- - generic [ref=f2e226]: 本章 0 字
++ - generic [aria-hidden] [ref=f2e252] [cursor=pointer]
++ - paragraph [ref=f2e250]: 雨是在傍晚落下来的，先是几点，后来连成了线。
++ - paragraph [ref=f2e256]: 沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。
++ - paragraph [ref=f2e257]: “你回来了。”屋里有人说，声音很轻，像怕惊动什么。
++ - paragraph [ref=f2e258]
++ - generic [ref=f2e226]: 本章 74 字
++ - generic [ref=f2e231]:
+--- after Ctrl+Shift+V
+{"ok":true,"ms":2,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd","value":{"paras":["P:雨是在傍晚落下来的，先是几点，后来连成了线。","P:沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。","P:“你回来了。”屋里有人说，声音很轻，像怕惊动什么。","P:"],"innerHTML":"<p>雨是在傍晚落下来的，先是几点，后来连成了线。</p><p>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</p><p>“你回来了。”屋里有人说，声音很轻，像怕惊动什么。</p><p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 74 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":4346,"k":"paste","phase":"capture","types":["text/plain"],"html":"","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\r\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\r\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。\r\n"},{"t":4352,"k":"paste","phase":"bubble","defaultPrevented":true}]}}
+{"ok":true,"ms":30,"url":"/projects/01a2ae19-6367-79a0-b199-c4f3104670cd","screenshot":"sessions/R23/shots/0476-19bH-after-ctrlshiftv.png"}

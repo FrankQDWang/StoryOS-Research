@@ -1,0 +1,88 @@
+=== 04c | clip=c-chat-div | start=empty | load=0.04 ===
+{"ok":true,"ms":2,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f","value":"installed"}
+--- before
+{"ok":true,"ms":4,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f","value":{"paras":["P:"],"innerHTML":"<p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 0 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[]}}
+--- clip
+{"ok":true,"ms":6,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f","value":{"text/plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。","text/html":"<div>雨是在傍晚落下来的，先是几点，后来连成了线。</div><div>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</div><div>“你�
+--- Ctrl+V
+{"ok":true,"ms":365,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f"}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+（页面内容没有变化）
+--- after Ctrl+V
+{"ok":true,"ms":3,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f","value":{"paras":["P:"],"innerHTML":"<p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 0 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":2961,"k":"paste","phase":"capture","types":["text/plain","text/html"],"html":"<html><head><meta charset=\"utf-8\"></head><body><div>雨是在傍晚落下来的，先是几点，后来连成了线。</div><div>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</div><div>“你回来了。”屋里有人说，声音很轻，像怕惊动什么。</div></body></html>","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"},{"t":2962,"k":"error","msg":"Uncaught TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy \"ProseMirrorClipboard\" disallowed.","src":"index-k1Wnmneo.js","line":68,"col":3255,"stack":"TypeError: Policy \"ProseMirrorClipboard\" disallowed.\n    at W5 (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:3255)\n    at Q5 (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:3585)\n    at yR (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:405)\n    at Xd (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:17107)\n    at pi.paste (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:17666)\n    at e.dom.addEventListener.e.input.eventHandlers.<computed> (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:5327)"},{"t":2962,"k":"paste","phase":"bubble","defaultPrevented":false},{"t":2963,"k":"beforeinput","phase":"capture","inputType":"insertFromPaste"},{"t":2963,"k":"beforeinput","phase":"bubble","defaultPrevented":false},{"t":2965,"k":"input","phase":"capture","inputType":"insertFromPaste"},{"t":2966,"k":"input","phase":"bubble","defaultPrevented":false},{"t":2973,"k":"securitypolicyviolation","violatedDirective":"trusted-types","effectiveDirective":"trusted-types","blockedURI":"trusted-types-policy","sample":"ProseMirrorClipboard","disposition":"enforce","src":"index-k1Wnmneo.js","line":68}]}}
+{"ok":true,"ms":27,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f","screenshot":"sessions/R23/shots/0071-04c-after-ctrlv.png"}
+--- Ctrl+Shift+V
+{"ok":true,"ms":366,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f","lines":47}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+- - paragraph [ref=f4e105]
+- - generic [ref=f4e106]: 本章 0 字
++ - generic [aria-hidden] [ref=f4e132] [cursor=pointer]
++ - paragraph [ref=f4e130]: 雨是在傍晚落下来的，先是几点，后来连成了线。
++ - paragraph [ref=f4e136]: 沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。
++ - paragraph [ref=f4e137]: “你回来了。”屋里有人说，声音很轻，像怕惊动什么。
++ - generic [ref=f4e106]: 本章 73 字
++ - generic [ref=f4e111]:
+--- after Ctrl+Shift+V
+{"ok":true,"ms":2,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f","value":{"paras":["P:雨是在傍晚落下来的，先是几点，后来连成了线。","P:沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。","P:“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"],"innerHTML":"<p>雨是在傍晚落下来的，先是几点，后来连成了线。</p><p>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</p><p>“你回来了。”屋里有人说，声音很轻，像怕惊动什么。</p>","count":"本章 73 字","sel":{"anchor":"#text\"“你回来了。”屋里有人说，声音很\"","aOff":25,"focus":"#text\"“你回来了。”屋里有人说，声音很\"","fOff":25,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":4357,"k":"paste","phase":"capture","types":["text/plain"],"html":"","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"},{"t":4362,"k":"paste","phase":"bubble","defaultPrevented":true}]}}
+{"ok":true,"ms":31,"url":"/projects/01a2ae14-f18e-7912-9540-ad3fe8f25b9f","screenshot":"sessions/R23/shots/0075-04c-after-ctrlshiftv.png"}
+=== 05d | clip=d-span | start=empty | load=0.04 ===
+{"ok":true,"ms":2,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","value":"installed"}
+--- before
+{"ok":true,"ms":2,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","value":{"paras":["P:"],"innerHTML":"<p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 0 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[]}}
+--- clip
+{"ok":true,"ms":6,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","value":{"text/plain":"雨是在傍晚落下来的，先是几点，后来连成了线。","text/html":"<span style=\"color: rgb(51, 51, 51); font-family: sans-serif; font-size: 16px;\">雨是在傍晚落下来的，先是几点，后来连成了线。</span>"}}
+--- Ctrl+V
+{"ok":true,"ms":367,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","lines":44}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+- - paragraph [ref=f5e113]
+- - generic [ref=f5e114]: 本章 0 字
++ - generic [aria-hidden] [ref=f5e139] [cursor=pointer]
++ - paragraph [ref=f5e112]: 雨是在傍晚落下来的，先是几点，后来连成了线。
++ - generic [ref=f5e114]: 本章 22 字
+--- after Ctrl+V
+{"ok":true,"ms":3,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","value":{"paras":["P:雨是在傍晚落下来的，先是几点，后来连成了线。"],"innerHTML":"<p>雨是在傍晚落下来的，先是几点，后来连成了线。</p>","count":"本章 22 字","sel":{"anchor":"#text\"雨是在傍晚落下来的，先是几点，后\"","aOff":22,"focus":"#text\"雨是在傍晚落下来的，先是几点，后\"","fOff":22,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":2949,"k":"paste","phase":"capture","types":["text/plain","text/html"],"html":"<html><head><meta charset=\"utf-8\"></head><body><span style=\"color: rgb(51, 51, 51); font-family: sans-serif; font-size: 16px;\">雨是在傍晚落下来的，先是几点，后来连成了线。</span></body></html>","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。"},{"t":2950,"k":"error","msg":"Uncaught TypeError: Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy \"ProseMirrorClipboard\" disallowed.","src":"index-k1Wnmneo.js","line":68,"col":3255,"stack":"TypeError: Policy \"ProseMirrorClipboard\" disallowed.\n    at W5 (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:3255)\n    at Q5 (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:3585)\n    at yR (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:405)\n    at Xd (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:17107)\n    at pi.paste (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:17666)\n    at e.dom.addEventListener.e.input.eventHandlers.<computed> (http://127.0.0.1:38100/assets/index-k1Wnmneo.js:68:5327)"},{"t":2950,"k":"paste","phase":"bubble","defaultPrevented":false},{"t":2950,"k":"beforeinput","phase":"capture","inputType":"insertFromPaste"},{"t":2950,"k":"beforeinput","phase":"bubble","defaultPrevented":false},{"t":2953,"k":"input","phase":"capture","inputType":"insertFromPaste"},{"t":2957,"k":"input","phase":"bubble","defaultPrevented":false},{"t":2962,"k":"securitypolicyviolation","violatedDirective":"trusted-types","effectiveDirective":"trusted-types","blockedURI":"trusted-types-policy","sample":"ProseMirrorClipboard","disposition":"enforce","src":"index-k1Wnmneo.js","line":68},{"t":2962,"k":"securitypolicyviolation","violatedDirective":"style-src-attr","effectiveDirective":"style-src-attr","blockedURI":"inline","sample":"","disposition":"enforce","src":"","line":0}]}}
+{"ok":true,"ms":29,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","screenshot":"sessions/R23/shots/0088-05d-after-ctrlv.png"}
+--- Ctrl+Shift+V
+{"ok":true,"ms":366,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","lines":44}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+- - paragraph [ref=f5e112]: 雨是在傍晚落下来的，先是几点，后来连成了线。
+- - generic [ref=f5e114]: 本章 22 字
++ - paragraph [ref=f5e112]: 雨是在傍晚落下来的，先是几点，后来连成了线。雨是在傍晚落下来的，先是几点，后来连成了线。
++ - generic [ref=f5e114]: 本章 44 字
+--- after Ctrl+Shift+V
+{"ok":true,"ms":2,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","value":{"paras":["P:雨是在傍晚落下来的，先是几点，后来连成了线。雨是在傍晚落下来的，先是几点，后来连成了线。"],"innerHTML":"<p>雨是在傍晚落下来的，先是几点，后来连成了线。雨是在傍晚落下来的，先是几点，后来连成了线。</p>","count":"本章 44 字","sel":{"anchor":"#text\"雨是在傍晚落下来的，先是几点，后\"","aOff":44,"focus":"#text\"雨是在傍晚落下来的，先是几点，后\"","fOff":44,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":4345,"k":"paste","phase":"capture","types":["text/plain"],"html":"","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。"},{"t":4350,"k":"paste","phase":"bubble","defaultPrevented":true}]}}
+{"ok":true,"ms":31,"url":"/projects/01a2ae15-0802-7c31-803c-2f3a896ba53f","screenshot":"sessions/R23/shots/0092-05d-after-ctrlshiftv.png"}
+=== 06e | clip=e-plain | start=empty | load=0.03 ===
+{"ok":true,"ms":3,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","value":"installed"}
+--- before
+{"ok":true,"ms":2,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","value":{"paras":["P:"],"innerHTML":"<p><br class=\"ProseMirror-trailingBreak\"></p>","count":"本章 0 字","sel":{"anchor":"P","aOff":0,"focus":"P","fOff":0,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[]}}
+--- clip
+{"ok":true,"ms":4,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","value":{"text/plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"}}
+--- Ctrl+V
+{"ok":true,"ms":370,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","lines":49}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+- - paragraph [ref=f6e121]
+- - generic [ref=f6e122]: 本章 0 字
++ - generic [aria-hidden] [ref=f6e147] [cursor=pointer]
++ - paragraph [ref=f6e120]: 雨是在傍晚落下来的，先是几点，后来连成了线。
++ - paragraph [ref=f6e151]
++ - paragraph [ref=f6e152]: 沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。
++ - paragraph [ref=f6e153]
++ - paragraph [ref=f6e154]: “你回来了。”屋里有人说，声音很轻，像怕惊动什么。
++ - generic [ref=f6e122]: 本章 75 字
++ - generic [ref=f6e127]:
+--- after Ctrl+V
+{"ok":true,"ms":2,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","value":{"paras":["P:雨是在傍晚落下来的，先是几点，后来连成了线。","P:","P:沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。","P:","P:“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"],"innerHTML":"<p>雨是在傍晚落下来的，先是几点，后来连成了线。</p><p><br class=\"ProseMirror-trailingBreak\"></p><p>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</p><p><br class=\"ProseMirror-trailingBreak\"></p><p>“你回来了。”屋里有人说，声音很轻，像怕惊动什么。</p>","count":"本章 75 字","sel":{"anchor":"#text\"“你回来了。”屋里有人说，声音很\"","aOff":25,"focus":"#text\"“你回来了。”屋里有人说，声音很\"","fOff":25,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":2952,"k":"paste","phase":"capture","types":["text/plain"],"html":"","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"},{"t":2958,"k":"paste","phase":"bubble","defaultPrevented":true}]}}
+{"ok":true,"ms":33,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","screenshot":"sessions/R23/shots/0105-06e-after-ctrlv.png"}
+--- Ctrl+Shift+V
+{"ok":true,"ms":366,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","lines":53}
+页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：
+- - generic [ref=f6e122]: 本章 75 字
++ - paragraph [ref=f6e154]: “你回来了。”屋里有人说，声音很轻，像怕惊动什么。雨是在傍晚落下来的，先是几点，后来连成了线。
++ - paragraph [ref=f6e157]
++ - paragraph [ref=f6e158]: 沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。
++ - paragraph [ref=f6e159]
++ - generic [ref=f6e122]: 本章 150 字
+--- after Ctrl+Shift+V
+{"ok":true,"ms":2,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","value":{"paras":["P:雨是在傍晚落下来的，先是几点，后来连成了线。","P:","P:沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。","P:","P:“你回来了。”屋里有人说，声音很轻，像怕惊动什么。雨是在傍晚落下来的，先是几点，后来连成了线。","P:","P:沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。","P:","P:“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"],"innerHTML":"<p>雨是在傍晚落下来的，先是几点，后来连成了线。</p><p><br class=\"ProseMirror-trailingBreak\"></p><p>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</p><p><br class=\"ProseMirror-trailingBreak\"></p><p>“你回来了。”屋里有人说，声音很轻，像怕惊动什么。雨是在傍晚落下来的，先是几点，后来连成了线。</p><p><br class=\"ProseMirror-trailingBreak\"></p><p>沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。</p><p><br class=\"ProseMirror-trailingBreak\"></p><p>“你回来了。”屋里有人说，声音很轻，像怕惊动什么。</p>","count":"本章 150 字","sel":{"anchor":"#text\"“你回来了。”屋里有人说，声音很\"","aOff":25,"focus":"#text\"“你回来了。”屋里有人说，声音很\"","fOff":25,"collapsed":true,"text":""},"active":"DIV.tiptap ProseMirror manuscript-editor Pro","announce":[],"log":[{"t":4359,"k":"paste","phase":"capture","types":["text/plain"],"html":"","plain":"雨是在傍晚落下来的，先是几点，后来连成了线。\n\n沈知微收了伞，站在廊下，看见院子里那盏灯还亮着。\n\n“你回来了。”屋里有人说，声音很轻，像怕惊动什么。"},{"t":4364,"k":"paste","phase":"bubble","defaultPrevented":true}]}}
+{"ok":true,"ms":31,"url":"/projects/01a2ae15-1e78-7350-8406-6604382ad78a","screenshot":"sessions/R23/shots/0109-06e-after-ctrlshiftv.png"}

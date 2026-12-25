@@ -1,43 +1,47 @@
-- main [ref=f1e2]:
-  - generic [ref=f1e146]:
-    - separator "调整目录宽度" [ref=f1e147]
-    - separator "调整写作助手宽度" [ref=f1e148]
-    - complementary [ref=f1e149]:
-      - generic [ref=f1e151]:
-        - heading [level=1] [ref=f1e153]:
-          - button "复现R08-17-p300x2000-w2-reopen" [ref=f1e154] [cursor=pointer]
-        - button "搜索稿件" [ref=f1e158] [cursor=pointer]
-        - button "新建" [ref=f1e163] [cursor=pointer]
-      - navigation "稿件目录" [ref=f1e166]:
-        - list [ref=f1e167]:
-          - listitem [ref=f1e168]:
-            - generic [ref=f1e169]:
-              - button "折叠卷" [expanded] [ref=f1e170] [cursor=pointer]
-              - generic [ref=f1e173]:
-                - generic "第一卷" [ref=f1e174]
-                - button "卷菜单" [ref=f1e175] [cursor=pointer]
-            - list [ref=f1e180]:
-              - listitem [ref=f1e181]:
-                - button "第一章" [ref=f1e182] [cursor=pointer]
-                - button "章菜单" [ref=f1e183] [cursor=pointer]
-      - generic [ref=f1e188]:
-        - link "项目设置" [ref=f1e189] [cursor=pointer]:
+- main [ref=e2]:
+  - generic [ref=e154]:
+    - separator "调整目录宽度" [ref=e155]
+    - separator "调整写作助手宽度" [ref=e156]
+    - complementary [ref=e157]:
+      - generic [ref=e159]:
+        - heading [level=1] [ref=e161]:
+          - button "复现R08-17-p300x2000-w2-reopen" [ref=e162] [cursor=pointer]
+        - button "搜索稿件" [ref=e166] [cursor=pointer]
+        - button "新建" [ref=e171] [cursor=pointer]
+      - navigation "稿件目录" [ref=e174]:
+        - list [ref=e175]:
+          - listitem [ref=e176]:
+            - generic [ref=e177]:
+              - button "折叠卷" [expanded] [ref=e178] [cursor=pointer]
+              - generic [ref=e181]:
+                - generic "第一卷" [ref=e182]
+                - button "卷菜单" [ref=e183] [cursor=pointer]
+            - list [ref=e188]:
+              - listitem [ref=e189]:
+                - button "第一章" [ref=e190] [cursor=pointer]
+                - button "章菜单" [ref=e191] [cursor=pointer]
+      - generic [ref=e196]:
+        - link "项目设置" [ref=e197] [cursor=pointer]:
           - /url: /projects/01a2adde-f855-7b33-aa73-bb5c3e54841c/settings
-        - button "导出稿件" [ref=f1e195] [cursor=pointer]
-    - generic [ref=f1e198]:
-      - button "更多" [ref=f1e199] [cursor=pointer]
-      - heading "第一章" [level=2] [ref=f1e205]
-      - paragraph [ref=f1e208]
-      - paragraph [ref=f1e209]
-      - generic [ref=f1e210]: 本章 0 字
-    - complementary "写作助手对话" [ref=f1e214]:
-      - generic [ref=f1e215]:
-        - generic [ref=f1e216]:
-          - strong [ref=f1e217]: 写作助手
-          - button "新对话" [disabled] [ref=f1e218]
-          - button "历史对话" [ref=f1e221] [cursor=pointer]
-        - generic [ref=f1e227]:
-          - textbox "给写作助手的消息" [ref=f1e228]:
+        - button "导出稿件" [ref=e203] [cursor=pointer]
+    - generic [ref=e206]:
+      - button "更多" [ref=e207] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e213]
+      - generic [aria-hidden] [ref=e215] [cursor=pointer]
+      - generic [ref=e220]:
+        - paragraph [ref=e221]: 修钟表的铺子开在巷子最深处，门脸窄得只容一个人侧身进去。柜台后面坐着的少年叫小满，今年十六岁，左眼上常年扣着一只放大镜。
+        - paragraph [ref=e222]: 他师父走的那天，留给他一屋子停摆的钟，和一句没头没尾的话：别急着让它们都走起来。
+        - paragraph [ref=e223]: 小满起初不懂。他把最大的那座落地钟拆开，洗净每一枚齿轮，上了油，装回去，钟摆晃了三下又停了。夜里他躺在阁楼上，听见满屋子的寂静里有一种
+      - paragraph [ref=e224]
+      - generic [ref=e225]: 本章 169 字
+    - complementary "写作助手对话" [ref=e229]:
+      - generic [ref=e230]:
+        - generic [ref=e231]:
+          - strong [ref=e232]: 写作助手
+          - button "新对话" [disabled] [ref=e233]
+          - button "历史对话" [ref=e236] [cursor=pointer]
+        - generic [ref=e242]:
+          - textbox "给写作助手的消息" [ref=e243]:
             - /placeholder: 给写作助手发消息…
-          - button "豆包 Seed 2.1 Pro 中" [ref=f1e230] [cursor=pointer]
-    - button "收起写作助手" [expanded] [ref=f1e231] [cursor=pointer]
+          - button "豆包 Seed 2.1 Pro 中" [ref=e245] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e246] [cursor=pointer]

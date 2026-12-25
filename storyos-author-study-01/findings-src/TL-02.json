@@ -1,0 +1,44 @@
+{
+ "title": "多位合成作者同时共用一个实例，放大了保存冲突和助手排队",
+ "category": "TEST-LIMITATION",
+ "severity": "—",
+ "severity_rationale": "不是产品问题，不定级。",
+ "frequency": "影响第一轮全部作者会话；第二轮复现多数在较低负载下做，但同一实例上仍有其他会话。",
+ "affected": "所有作者会话里出现的保存请求 503、发消息被拒、助手等待时间。",
+ "confidence": "高",
+ "confidence_reason": "机器负载和并发会话数有记录；早期只有 1 个助手处理进程，后来加到 6 个，这一变化写在基线文件里。",
+ "preconditions": "一台 4 核机器上同时运行应用、数据库、6 个助手处理进程和最多十几个浏览器。",
+ "steps": [
+  "第一轮最多同时有十几位合成作者在同一实例上写作和使用助手。",
+  "北京时间 21:33 之前只有 1 个助手处理进程，多位作者的请求排队。",
+  "线上的个人实例只有一位作者。"
+ ],
+ "expected": "实验环境的并发与真实使用一致。",
+ "actual": "并发远高于一位作者的真实使用。因此：保存请求 503 的次数、发消息被拒的次数、助手等待的秒数都不能当作真实使用的发生率；它们说明的是“发生时界面如何表现”。",
+ "evidence": [
+  "BASELINE.md",
+  "metrics/host-load.jsonl",
+  "evidence/diagnosis/save-pipeline.md",
+  "sessions/R04/repro-check.json",
+  "sessions/R14/repro-check.json",
+  "sessions/R10/repro.json"
+ ],
+ "reproduction": {
+  "status": "not_attempted",
+  "independent": false,
+  "by": [],
+  "summary": "这是测试方法的限制，不是产品现象，不适用独立复现。"
+ },
+ "workaround": "单人、低负载下的数字以第二轮复现为准（发消息 19 次自然尝试 0 次被拒；轻请求 22–32 秒完成）。",
+ "possible_cause": "研究需要在限定时间内完成 32 个作者实例，只能并行。",
+ "possible_cause_status": "已核实（负载记录）。",
+ "design_intent": "不适用。",
+ "limits": "没有做过“只有一位作者、连续数小时”的长时间单人运行。",
+ "acceptance": [
+  "在只有一位作者的实例上连续写作数小时，统计保存失败和发消息被拒的次数。"
+ ],
+ "regression": "不适用。",
+ "id": "TL-02",
+ "occurrence_notes": "",
+ "author_decision": ""
+}

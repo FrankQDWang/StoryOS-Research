@@ -1,0 +1,42 @@
+{
+ "title": "假设：看不到“已保存”的依据会让作者在离开前不放心，并因此多做一步自保动作",
+ "category": "RESEARCH-HYPOTHESIS",
+ "severity": "—",
+ "severity_rationale": "待真人验证的假设，不定级。",
+ "frequency": "首次使用组 8 位模拟作者里 8 位都无法只凭屏幕判断是否已保存；这是模拟作者按任务要求去找依据的结果，不是真人自发的行为。",
+ "affected": "首次使用的作者；习惯了文档软件里“已保存”字样或保存快捷键的作者。",
+ "confidence": "低",
+ "confidence_reason": "模拟作者是被任务要求去判断“是否已保存”的；真人是否会在意、在意到什么程度，本研究没有证据。",
+ "preconditions": "写完一段，准备关掉页面。",
+ "steps": [
+  "让 5 位以上真人作者写 300 字后自行离开，不给任何提示。",
+  "离开前后问：你确定刚才写的已经保存了吗？依据是什么？",
+  "记录是否有人去按保存快捷键、复制全文、或停留等待。"
+ ],
+ "expected": "如果假设成立：多数人说不出依据，一部分人会做自保动作（复制、等待、按保存快捷键）。",
+ "actual": "未验证。模拟结果只说明屏幕上确实没有可用的依据。",
+ "evidence": [
+  "sessions/R06/repro.json",
+  "sessions/A01/review.json",
+  "sessions/A05/review.json",
+  "evidence/diagnosis/design-intent/save.md"
+ ],
+ "reproduction": {
+  "status": "not_attempted",
+  "independent": false,
+  "by": [],
+  "summary": "这是需要真人作者验证的假设，模拟实验无法复现或证伪。"
+ },
+ "workaround": "不适用。",
+ "possible_cause": "产品有意不显示“已保存”。",
+ "possible_cause_status": "设计意图已核对（界面规范）；对真人的影响未验证。",
+ "design_intent": "有记录的有意设计。",
+ "limits": "模拟作者不能代表真人的信任感、留存或付费意愿。",
+ "acceptance": [
+  "有一份 5 位以上真人作者的观察记录，能回答“没有已保存字样是否让人不放心”。"
+ ],
+ "regression": "不适用。",
+ "author_decision": "是否安排一次真人首次使用观察来验证这一条，再决定要不要显示保存状态？",
+ "id": "RH-01",
+ "occurrence_notes": ""
+}

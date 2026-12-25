@@ -1,0 +1,41 @@
+{
+ "title": "假设：十万字的作品在真实的连续多日使用下，编辑和保存的可靠性与本次短时测试一致",
+ "category": "RESEARCH-HYPOTHESIS",
+ "severity": "—",
+ "severity_rationale": "待真人验证的假设，不定级。",
+ "frequency": "长篇组 6 个模拟作者会话、152 条固定种子操作序列（127 通过）。",
+ "affected": "写长篇并打算长期使用的作者。",
+ "confidence": "中",
+ "confidence_reason": "在预置的十万字作品上，6 项任务全部完成，没有发现已保存文字丢失或跨章串写；但每个会话只有几十分钟，且是单一浏览器环境。",
+ "preconditions": "一部约十万字、三十章以上的作品。",
+ "steps": [
+  "真人作者在十万字作品上连续使用一周：日常续写、跨章修改、整章调整顺序、导出。",
+  "每天对比导出的全文与前一天，核对有无意外变化。"
+ ],
+ "expected": "如果假设成立：没有非作者操作造成的文字变化。",
+ "actual": "短时测试里没有发现保存后的文字自行丢失或跨章串写；已发现的丢失都与特定操作有关（撤销、两个页面同开一章、保存失败、连续打字后立即离开）。",
+ "evidence": [
+  "sessions/D06/review.json",
+  "regression/RESULTS.md",
+  "regression/failures.md",
+  "metrics/sequences-summary.json"
+ ],
+ "reproduction": {
+  "status": "not_attempted",
+  "independent": false,
+  "by": [],
+  "summary": "这是需要真人作者验证的假设，模拟实验无法复现或证伪。"
+ },
+ "workaround": "定期“导出稿件”留底。",
+ "possible_cause": "不适用。",
+ "possible_cause_status": "不适用。",
+ "design_intent": "不适用。",
+ "limits": "没有连续多日的运行；没有真实输入法；没有多设备；预置作品是脚本生成的合成文字。",
+ "acceptance": [
+  "一位真人作者在十万字作品上连续使用一周的逐日导出对比记录。"
+ ],
+ "regression": "固定种子序列全量复跑：node harness/seq/runner.mjs --all（见 regression/README.md）。",
+ "id": "RH-03",
+ "occurrence_notes": "",
+ "author_decision": ""
+}

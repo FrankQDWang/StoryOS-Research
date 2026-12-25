@@ -1,0 +1,43 @@
+{
+ "title": "无头浏览器里每个页面始终“可见且有焦点”，后台标签页的情形做不出来",
+ "category": "TEST-LIMITATION",
+ "severity": "—",
+ "severity_rationale": "不是产品问题，不定级。",
+ "frequency": "影响与多个标签页、切换回来有关的结论。",
+ "affected": "同一章开在两个页面的发现；切回标签页后光标丢失；助手长时间无结果的一次观察。",
+ "confidence": "高",
+ "confidence_reason": "协调者自检：无头模式下所有页面都报告可见且有焦点；有界面模式关闭焦点模拟后，每个页面是独立窗口，只有前台窗口有焦点，但“同一窗口里的后台标签页”仍做不出来。",
+ "preconditions": "自动化的无头浏览器；第二轮末尾增加了有界面模式（虚拟显示器）。",
+ "steps": [
+  "产品只在页面从隐藏变为可见时自己检查服务器上有没有更新的版本。",
+  "无头浏览器里页面从不“隐藏”，所以这个检查从不触发。",
+  "第二轮用模拟的可见性事件（R18）和两个真实窗口（R20）各做了一次核对。"
+ ],
+ "expected": "能做出真人的“切到别的标签页再切回来”。",
+ "actual": "只能做出“两个窗口同时可见”（真实）和“模拟的切回事件”（近似）。真人在同一窗口里切换标签页时，页面多半会自己更新；这一点以模拟结果为依据，没有真实标签页切换的观察。",
+ "evidence": [
+  "protocol/PROTOCOL.md",
+  "BLOCKED.md",
+  "sessions/R18/repro.json",
+  "sessions/R11/repro-check.json",
+  "harness/authord.mjs"
+ ],
+ "reproduction": {
+  "status": "not_attempted",
+  "independent": false,
+  "by": [],
+  "summary": "这是测试方法的限制，不是产品现象，不适用独立复现。"
+ },
+ "workaround": "由真人在普通浏览器里做一次：两个标签页同开一章，在一个里写一句，切到另一个接着写，看两句是否都在。",
+ "possible_cause": "自动化浏览器的页面生命周期与真人浏览器不同。",
+ "possible_cause_status": "已核实（自检）。",
+ "design_intent": "不适用。",
+ "limits": "见实际。",
+ "acceptance": [
+  "真人在普通浏览器里的两个标签页、两个窗口、两台设备各一份记录。"
+ ],
+ "regression": "不适用。",
+ "id": "TL-05",
+ "occurrence_notes": "",
+ "author_decision": ""
+}

@@ -1,0 +1,43 @@
+{
+ "title": "“第二天回来”是用全新浏览器环境和压缩的时间模拟的",
+ "category": "TEST-LIMITATION",
+ "severity": "—",
+ "severity_rationale": "不是产品问题，不定级。",
+ "frequency": "影响所有“重开后继续”的任务和与记忆有关的结论。",
+ "affected": "研究问题 1 里“第二天接着写”的结论；助手面板空白、撤销跨会话、记忆在后台整理这几条发现。",
+ "confidence": "高",
+ "confidence_reason": "会话的“重开”方式写在方法里；对照实验用缩短的安静时间触发后台记忆，写在基线文件里。",
+ "preconditions": "一个持续约 20 小时的云端会话，无法真的隔夜；浏览器是每次全新的私有环境。",
+ "steps": [
+  "作者会话里的“关掉重开”是关闭浏览器环境后新开一个，本机存储是空的，登录状态由工具重新放入。",
+  "真人的浏览器通常保留本机存储，还会“恢复上次的标签页”。",
+  "后台记忆在对话安静 30 分钟、章节安静 60 分钟后整理；对照实验把这两个时间缩短到几分钟来触发。"
+ ],
+ "expected": "重开与隔夜的条件与真人一致。",
+ "actual": "全新环境比真人的重开更“干净”：停在章首而不是上次位置、助手面板空白这两条在真人浏览器里可能更轻；相反，真正隔夜后的记忆整理、登录过期、长时间未操作后的保存行为没有被测到。",
+ "evidence": [
+  "protocol/PROTOCOL.md",
+  "BASELINE.md",
+  "BLOCKED.md",
+  "sessions/R05/repro-check.json",
+  "evidence/controls/README.md"
+ ],
+ "reproduction": {
+  "status": "not_attempted",
+  "independent": false,
+  "by": [],
+  "summary": "这是测试方法的限制，不是产品现象，不适用独立复现。"
+ },
+ "workaround": "由真人在自己的浏览器里隔一夜回来，记录：助手面板显示什么、光标停在哪里、撤销键的行为、助手是否记得昨天说定的事。",
+ "possible_cause": "云端执行的时间和环境限制。",
+ "possible_cause_status": "已核实。",
+ "design_intent": "不适用。",
+ "limits": "见实际。",
+ "acceptance": [
+  "至少一位真人作者隔一夜回来的完整记录。"
+ ],
+ "regression": "不适用。",
+ "id": "TL-03",
+ "occurrence_notes": "",
+ "author_decision": ""
+}

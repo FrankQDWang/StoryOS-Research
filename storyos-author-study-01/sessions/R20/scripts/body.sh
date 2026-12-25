@@ -1,0 +1,4 @@
+#!/bin/bash
+# read body paragraphs + focus state of current page
+/tmp/claude-0/s/251886641984/scratchpad/a.sh eval --script "(() => ({paras:[...document.querySelectorAll('.manuscript-editor p')].map(p=>p.innerText), vis:document.visibilityState, focus:document.hasFocus(), editorFocused:!!document.querySelector('.ProseMirror-focused'), notices:[...document.querySelectorAll('[role=status],[role=alert],[role=dialog],[role=alertdialog]')].map(e=>e.innerText).filter(Boolean), center:(()=>{const h=[...document.querySelectorAll('h2')].find(x=>true);const c=h&&h.parentElement;return c?[...c.children].filter(e=>!e.classList.contains('manuscript-editor')&&!e.querySelector('.manuscript-editor')).map(e=>e.innerText).filter(Boolean):null})(), load:null, t:new Date().toISOString()}))()" -m "$1"
+echo "load=$(cut -d' ' -f1 /proc/loadavg)"

@@ -1,0 +1,79 @@
+{
+  "id": "A16",
+  "title": "复现R17-A16-英文打完就关",
+  "mode": "ime+ascii-keys",
+  "english_chars": 100,
+  "key_delay": 150,
+  "delay": 500,
+  "letter": 100,
+  "deletes": 78,
+  "wait_ms": 2000,
+  "close": "reopen",
+  "first_chars": 48,
+  "expected_final": "老城的钟楼已经停了十一年。停的那天是个星期四，下午三点零七分，据说当时有一只鸽子正好落在分针上。\nThe keeper wrote one line in the log: no ships today, wind from the southeast, and the fish are fat.",
+  "load_before": 0.48,
+  "project_path": "/projects/01a2adf4-ca1e-75b1-a605-1e67fbc9ebd1",
+  "t_input_start": "2026-12-25T16:08:02.041Z",
+  "t_first_done": "2026-12-25T16:08:21.639Z",
+  "first_commits": 22,
+  "after_first": {
+    "state": "saving",
+    "unsettled": "1",
+    "small": "",
+    "notice": "",
+    "text": "老城的钟楼已经停了十一年。停的那天是个星期四，下午三点零七分，据说当时有一只鸽子正好落在分针上。"
+  },
+  "t_english_done": "2026-12-25T16:08:37.181Z",
+  "after_english": {
+    "state": "saving",
+    "unsettled": "100",
+    "small": "保存中",
+    "notice": "",
+    "text": "老城的钟楼已经停了十一年。停的那天是个星期四，下午三点零七分，据说当时有一只鸽子正好落在分针上。\nThe keeper wrote one line in the log: no ships today, wind from the southeast, and the fish are fat."
+  },
+  "shot_english": "sessions/R17/shots/0859-A16-after-english.png",
+  "t_input_end": "2026-12-25T16:08:37.181Z",
+  "second_commits": 0,
+  "screen_at_end": {
+    "state": "saving",
+    "unsettled": "100",
+    "small": "保存中",
+    "notice": "",
+    "text": "老城的钟楼已经停了十一年。停的那天是个星期四，下午三点零七分，据说当时有一只鸽子正好落在分针上。\nThe keeper wrote one line in the log: no ships today, wind from the southeast, and the fish are fat."
+  },
+  "screen_equals_expected": true,
+  "shot_end": "sessions/R17/shots/0861-A16-input-end.png",
+  "pre_close": {
+    "state": "saved",
+    "unsettled": "0",
+    "small": "",
+    "notice": "",
+    "text": "老城的钟楼已经停了十一年。停的那天是个星期四，下午三点零七分，据说当时有一只鸽子正好落在分针上。\nThe keeper wrote one line in the log: no ships today, wind from the southeast, and the fish are fat."
+  },
+  "t_close": "2026-12-25T16:08:39.157Z",
+  "after": {
+    "state": "saved",
+    "unsettled": "0",
+    "small": "",
+    "notice": "",
+    "text": "老城的钟楼已经停了十一年。停的那天是个星期四，下午三点零七分，据说当时有一只鸽子正好落在分针上。\nThe keeper wrote one line in the log: no ships today, wind from the southeast, and the fish are fat."
+  },
+  "shot_after": "sessions/R17/shots/0866-A16-after-reopen.png",
+  "after_10s": {
+    "state": "saved",
+    "unsettled": "0",
+    "small": "",
+    "notice": "",
+    "text": "老城的钟楼已经停了十一年。停的那天是个星期四，下午三点零七分，据说当时有一只鸽子正好落在分针上。\nThe keeper wrote one line in the log: no ships today, wind from the southeast, and the fish are fat."
+  },
+  "after_equals_expected": true,
+  "net": {
+    "save_requests": 25,
+    "ok_saves": 25,
+    "challenges": 26,
+    "non_200": [],
+    "last_ok_save": "2026-12-25T16:08:37.749Z",
+    "last_ok_save_before_input_end_ms": -568
+  },
+  "load_at_end": 0.41
+}

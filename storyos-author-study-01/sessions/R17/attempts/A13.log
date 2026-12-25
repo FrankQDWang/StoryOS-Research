@@ -1,0 +1,184 @@
+{
+  "id": "A13",
+  "title": "复现R17-A13-较快-每秒三字",
+  "mode": "ime",
+  "delay": 300,
+  "letter": 80,
+  "wait_ms": 2000,
+  "close": "reopen",
+  "text_file": "texts/C.txt",
+  "original_chars": 549,
+  "original_paragraphs": 8,
+  "load_before": 0.52,
+  "seq_first": 704,
+  "project_path": "/projects/01a2adec-e334-7541-9bc2-51cc8f278b41",
+  "focus": {
+    "clicked": false,
+    "focused": true,
+    "paragraphs": 1
+  },
+  "align": "3",
+  "t_input_start": "2026-12-25T15:59:03.020Z",
+  "input_result": {
+    "ok": true,
+    "ms": 165031,
+    "url": "/projects/01a2adec-e334-7541-9bc2-51cc8f278b41",
+    "commits": 276
+  },
+  "t_input_end": "2026-12-25T16:01:47.905Z",
+  "input_seconds": 164.9,
+  "chars_per_second": 3.33,
+  "commits_per_minute": 100,
+  "screen_at_end": {
+    "chars": 549,
+    "equals_original": true,
+    "paragraphs": 8,
+    "probe": {
+      "status": "本章 556 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adef-dc65-7360-962a-182c6b173979",
+        "data-author-undo-frontier": "282",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "555",
+      "statLag": "0",
+      "len": 549
+    }
+  },
+  "load_at_end": 0.45,
+  "pre_close_probe": {
+    "status": "本章 556 字",
+    "small": "",
+    "save": {
+      "data-save-state": "saved",
+      "data-editor-failure": "",
+      "data-unsettled-intent-count": "0",
+      "data-authoritative-revision-id": "01a2adef-dea0-7c61-883c-8388f32dc660",
+      "data-author-undo-frontier": "283",
+      "data-chapter-switch-waiting": "",
+      "data-arrival-no-open-suggestion": ""
+    },
+    "smallVisible": {
+      "w": 1,
+      "h": 15,
+      "opacity": "1",
+      "visibility": "visible"
+    },
+    "notice": "",
+    "noticeRect": null,
+    "alerts": [],
+    "statChars": "556",
+    "statLag": "0",
+    "len": 549
+  },
+  "t_close": "2026-12-25T16:01:49.850Z",
+  "close_after_last_commit_ms": 1945,
+  "close_result": {
+    "ok": true,
+    "ms": 140,
+    "url": "/",
+    "context": 14,
+    "opened": "/"
+  },
+  "after": {
+    "chars_first_read": 549,
+    "chars": 549,
+    "paragraphs": 8,
+    "equals_original": true,
+    "is_prefix_of_original": true,
+    "common_prefix": 549,
+    "missing_chars": 0,
+    "missing_tail": "",
+    "last_30_after": "值班簿，最后一页只写了一行字：今日无船，风向东南，带鱼很肥。",
+    "probe": {
+      "status": "本章 556 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-dea0-7c61-883c-8388f32dc660",
+        "data-author-undo-frontier": "283",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "556",
+      "statLag": "0",
+      "len": 549
+    }
+  },
+  "seq_last": 771,
+  "net": {
+    "save_requests": 283,
+    "by_status": {
+      "200": 283
+    },
+    "methods": [
+      "POST"
+    ],
+    "any_429_or_503": false,
+    "non_2xx_in_window": [],
+    "failures_in_window": [],
+    "console_errors": [],
+    "first_ok_save": "2026-12-25T15:59:03.410Z",
+    "last_ok_save": "2026-12-25T16:01:48.214Z",
+    "last_ok_save_before_input_end_ms": -309,
+    "last_ok_save_before_close_ms": 1636,
+    "max_gap_between_ok_saves_ms": 1123,
+    "median_save_ms": 17,
+    "max_save_ms": 41
+  },
+  "probe_summary": {
+    "count": 32,
+    "distinct_states": {
+      "saving|左下角:|顶部提示:|提示在可见区:-": 19,
+      "saved|左下角:|顶部提示:|提示在可见区:-": 13
+    },
+    "max_load": 0.8,
+    "max_unsettled": 1
+  },
+  "shots": [
+    "sessions/R17/shots/0711-A13-start.png",
+    "sessions/R17/shots/0715-A13-typing-010s.png",
+    "sessions/R17/shots/0718-A13-typing-020s.png",
+    "sessions/R17/shots/0721-A13-typing-030s.png",
+    "sessions/R17/shots/0724-A13-typing-040s.png",
+    "sessions/R17/shots/0727-A13-typing-050s.png",
+    "sessions/R17/shots/0730-A13-typing-060s.png",
+    "sessions/R17/shots/0733-A13-typing-070s.png",
+    "sessions/R17/shots/0736-A13-typing-080s.png",
+    "sessions/R17/shots/0739-A13-typing-090s.png",
+    "sessions/R17/shots/0742-A13-typing-100s.png",
+    "sessions/R17/shots/0745-A13-typing-110s.png",
+    "sessions/R17/shots/0748-A13-typing-120s.png",
+    "sessions/R17/shots/0751-A13-typing-130s.png",
+    "sessions/R17/shots/0754-A13-typing-140s.png",
+    "sessions/R17/shots/0757-A13-typing-150s.png",
+    "sessions/R17/shots/0760-A13-typing-160s.png",
+    "sessions/R17/shots/0763-A13-input-end.png",
+    "sessions/R17/shots/0770-A13-after-reopen.png"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "A12",
+  "title": "复现R17-A12-普通速度加长按退格",
+  "mode": "ime+held-backspace",
+  "delay": 500,
+  "letter": 100,
+  "deletes": 78,
+  "wait_ms": 2000,
+  "close": "reopen",
+  "first_chars": 95,
+  "expected_final": "台风过境后的第三天，岛上的电还没有电还没有来，林穗只好点起一盏旧马灯。",
+  "load_before": 0.32,
+  "project_path": "/projects/01a2adeb-28c6-7500-a95c-6ea1b83eaabb",
+  "t_input_start": "2026-12-25T15:57:02.012Z",
+  "t_first_done": "2026-12-25T15:57:42.346Z",
+  "first_commits": 48,
+  "after_first": {
+    "state": "saving",
+    "unsettled": "1",
+    "small": "",
+    "notice": "",
+    "text": "台风过境后的第三天，岛上的电还没有来。林穗把冰箱里化了一半的带鱼全部拿出来，摊在院子里的竹匾上，撒了粗盐，又压上两块洗干净的石头。隔壁的阿婆隔着矮墙看了一眼，说你这样晒不行，得先用淘米水泡。"
+  },
+  "t_backspace_done": "2026-12-25T15:57:45.278Z",
+  "after_backspace": {
+    "state": "saving",
+    "unsettled": "78",
+    "small": "",
+    "notice": "",
+    "text": "台风过境后的第三天，岛上的电还没有"
+  },
+  "shot_backspace": "sessions/R17/shots/0694-A12-after-backspace.png",
+  "t_input_end": "2026-12-25T15:57:52.496Z",
+  "second_commits": 9,
+  "screen_at_end": {
+    "state": "saving",
+    "unsettled": "1",
+    "small": "",
+    "notice": "",
+    "text": "台风过境后的第三天，岛上的电还没有电还没有来，林穗只好点起一盏旧马灯。"
+  },
+  "screen_equals_expected": true,
+  "shot_end": "sessions/R17/shots/0697-A12-input-end.png",
+  "pre_close": {
+    "state": "saved",
+    "unsettled": "0",
+    "small": "",
+    "notice": "",
+    "text": "台风过境后的第三天，岛上的电还没有电还没有来，林穗只好点起一盏旧马灯。"
+  },
+  "t_close": "2026-12-25T15:57:54.471Z",
+  "after": {
+    "state": "saved",
+    "unsettled": "0",
+    "small": "",
+    "notice": "",
+    "text": "台风过境后的第三天，岛上的电还没有电还没有来，林穗只好点起一盏旧马灯。"
+  },
+  "shot_after": "sessions/R17/shots/0702-A12-after-reopen.png",
+  "after_10s": {
+    "state": "saved",
+    "unsettled": "0",
+    "small": "",
+    "notice": "",
+    "text": "台风过境后的第三天，岛上的电还没有电还没有来，林穗只好点起一盏旧马灯。"
+  },
+  "after_equals_expected": true,
+  "net": {
+    "save_requests": 59,
+    "ok_saves": 59,
+    "challenges": 60,
+    "non_200": [],
+    "last_ok_save": "2026-12-25T15:57:52.794Z",
+    "last_ok_save_before_input_end_ms": -298
+  },
+  "load_at_end": 0.59
+}

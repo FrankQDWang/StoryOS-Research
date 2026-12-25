@@ -1,0 +1,186 @@
+{
+  "id": "A07",
+  "title": "复现R17-A07-快手-二",
+  "mode": "ime",
+  "delay": 200,
+  "letter": 60,
+  "wait_ms": 2000,
+  "close": "reopen",
+  "text_file": "texts/C.txt",
+  "original_chars": 549,
+  "original_paragraphs": 8,
+  "load_before": 1.89,
+  "seq_first": 415,
+  "project_path": "/projects/01a2addd-6f72-7bd1-8e74-9f139eb95ec6",
+  "focus": {
+    "clicked": false,
+    "focused": true,
+    "paragraphs": 1
+  },
+  "t_input_start": "2026-12-25T15:41:42.993Z",
+  "input_result": {
+    "ok": true,
+    "ms": 120565,
+    "url": "/projects/01a2addd-6f72-7bd1-8e74-9f139eb95ec6",
+    "commits": 276
+  },
+  "t_input_end": "2026-12-25T15:43:43.461Z",
+  "input_seconds": 120.5,
+  "chars_per_second": 4.56,
+  "commits_per_minute": 137,
+  "screen_at_end": {
+    "chars": 549,
+    "equals_original": true,
+    "paragraphs": 8,
+    "probe": {
+      "status": "本章 556 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "5",
+        "data-authoritative-revision-id": "01a2addf-4b48-71a2-855c-14801292cff4",
+        "data-author-undo-frontier": "278",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "549",
+      "statLag": "0",
+      "len": 549
+    }
+  },
+  "load_at_end": 2.14,
+  "pre_close_probe": {
+    "status": "本章 556 字",
+    "small": "",
+    "save": {
+      "data-save-state": "saving",
+      "data-editor-failure": "",
+      "data-unsettled-intent-count": "5",
+      "data-authoritative-revision-id": "01a2addf-4b48-71a2-855c-14801292cff4",
+      "data-author-undo-frontier": "278",
+      "data-chapter-switch-waiting": "",
+      "data-arrival-no-open-suggestion": ""
+    },
+    "smallVisible": {
+      "w": 1,
+      "h": 15,
+      "opacity": "1",
+      "visibility": "visible"
+    },
+    "notice": "",
+    "noticeRect": null,
+    "alerts": [],
+    "statChars": "549",
+    "statLag": "0",
+    "len": 549
+  },
+  "t_close": "2026-12-25T15:43:45.407Z",
+  "close_after_last_commit_ms": 1946,
+  "close_result": {
+    "ok": true,
+    "ms": 111,
+    "url": "/",
+    "context": 8,
+    "opened": "/"
+  },
+  "after": {
+    "chars_first_read": 542,
+    "chars": 542,
+    "paragraphs": 8,
+    "equals_original": false,
+    "is_prefix_of_original": true,
+    "common_prefix": 542,
+    "missing_chars": 7,
+    "missing_tail": "南，带鱼很肥。",
+    "last_30_after": "压着一本硬皮的值班簿，最后一页只写了一行字：今日无船，风向东",
+    "probe": {
+      "status": "本章 549 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2addf-4b48-71a2-855c-14801292cff4",
+        "data-author-undo-frontier": "278",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "549",
+      "statLag": "0",
+      "len": 542
+    }
+  },
+  "seq_last": 470,
+  "net": {
+    "save_requests": 278,
+    "by_status": {
+      "200": 278
+    },
+    "methods": [
+      "POST"
+    ],
+    "any_429_or_503": true,
+    "non_2xx_in_window": [
+      "429 POST /api/v1/projects/:id/anti-forgery-challenges",
+      "429 POST /api/v1/projects/:id/anti-forgery-challenges"
+    ],
+    "failures_in_window": [],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    ],
+    "first_ok_save": "2026-12-25T15:41:43.328Z",
+    "last_ok_save": "2026-12-25T15:43:41.916Z",
+    "last_ok_save_before_input_end_ms": 1545,
+    "last_ok_save_before_close_ms": 3491,
+    "max_gap_between_ok_saves_ms": 10913,
+    "median_save_ms": 21,
+    "max_save_ms": 40
+  },
+  "probe_summary": {
+    "count": 24,
+    "distinct_states": {
+      "saving|左下角:|顶部提示:|提示在可见区:-": 19,
+      "saved|左下角:|顶部提示:|提示在可见区:-": 4,
+      "saving|左下角:保存中|顶部提示:|提示在可见区:-": 1
+    },
+    "max_load": 3.05,
+    "max_unsettled": 20
+  },
+  "shots": [
+    "sessions/R17/shots/0422-A07-start.png",
+    "sessions/R17/shots/0426-A07-typing-010s.png",
+    "sessions/R17/shots/0429-A07-typing-020s.png",
+    "sessions/R17/shots/0432-A07-typing-030s.png",
+    "sessions/R17/shots/0435-A07-typing-040s.png",
+    "sessions/R17/shots/0438-A07-typing-050s.png",
+    "sessions/R17/shots/0441-A07-typing-060s.png",
+    "sessions/R17/shots/0444-A07-typing-070s.png",
+    "sessions/R17/shots/0447-A07-typing-080s.png",
+    "sessions/R17/shots/0450-A07-typing-090s.png",
+    "sessions/R17/shots/0453-A07-typing-100s.png",
+    "sessions/R17/shots/0456-A07-typing-110s.png",
+    "sessions/R17/shots/0459-A07-typing-120s.png",
+    "sessions/R17/shots/0462-A07-input-end.png",
+    "sessions/R17/shots/0469-A07-after-reopen.png"
+  ]
+}

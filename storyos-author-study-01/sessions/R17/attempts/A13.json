@@ -1,0 +1,1082 @@
+{
+  "id": "A13",
+  "title": "复现R17-A13-较快-每秒三字",
+  "mode": "ime",
+  "delay": 300,
+  "letter": 80,
+  "wait_ms": 2000,
+  "close": "reopen",
+  "text_file": "texts/C.txt",
+  "original_chars": 549,
+  "original_paragraphs": 8,
+  "load_before": 0.52,
+  "seq_first": 704,
+  "project_path": "/projects/01a2adec-e334-7541-9bc2-51cc8f278b41",
+  "focus": {
+    "clicked": false,
+    "focused": true,
+    "paragraphs": 1
+  },
+  "align": "3",
+  "t_input_start": "2026-12-25T15:59:03.020Z",
+  "input_result": {
+    "ok": true,
+    "ms": 165031,
+    "url": "/projects/01a2adec-e334-7541-9bc2-51cc8f278b41",
+    "commits": 276
+  },
+  "t_input_end": "2026-12-25T16:01:47.905Z",
+  "input_seconds": 164.9,
+  "chars_per_second": 3.33,
+  "commits_per_minute": 100,
+  "screen_at_end": {
+    "chars": 549,
+    "equals_original": true,
+    "paragraphs": 8,
+    "probe": {
+      "status": "本章 556 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adef-dc65-7360-962a-182c6b173979",
+        "data-author-undo-frontier": "282",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "555",
+      "statLag": "0",
+      "len": 549
+    }
+  },
+  "load_at_end": 0.45,
+  "pre_close_probe": {
+    "status": "本章 556 字",
+    "small": "",
+    "save": {
+      "data-save-state": "saved",
+      "data-editor-failure": "",
+      "data-unsettled-intent-count": "0",
+      "data-authoritative-revision-id": "01a2adef-dea0-7c61-883c-8388f32dc660",
+      "data-author-undo-frontier": "283",
+      "data-chapter-switch-waiting": "",
+      "data-arrival-no-open-suggestion": ""
+    },
+    "smallVisible": {
+      "w": 1,
+      "h": 15,
+      "opacity": "1",
+      "visibility": "visible"
+    },
+    "notice": "",
+    "noticeRect": null,
+    "alerts": [],
+    "statChars": "556",
+    "statLag": "0",
+    "len": 549
+  },
+  "t_close": "2026-12-25T16:01:49.850Z",
+  "close_after_last_commit_ms": 1945,
+  "close_result": {
+    "ok": true,
+    "ms": 140,
+    "url": "/",
+    "context": 14,
+    "opened": "/"
+  },
+  "after": {
+    "chars_first_read": 549,
+    "chars": 549,
+    "paragraphs": 8,
+    "equals_original": true,
+    "is_prefix_of_original": true,
+    "common_prefix": 549,
+    "missing_chars": 0,
+    "missing_tail": "",
+    "last_30_after": "值班簿，最后一页只写了一行字：今日无船，风向东南，带鱼很肥。",
+    "probe": {
+      "status": "本章 556 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-dea0-7c61-883c-8388f32dc660",
+        "data-author-undo-frontier": "283",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "556",
+      "statLag": "0",
+      "len": 549
+    }
+  },
+  "seq_last": 771,
+  "net": {
+    "save_requests": 283,
+    "by_status": {
+      "200": 283
+    },
+    "methods": [
+      "POST"
+    ],
+    "any_429_or_503": false,
+    "non_2xx_in_window": [],
+    "failures_in_window": [],
+    "console_errors": [],
+    "first_ok_save": "2026-12-25T15:59:03.410Z",
+    "last_ok_save": "2026-12-25T16:01:48.214Z",
+    "last_ok_save_before_input_end_ms": -309,
+    "last_ok_save_before_close_ms": 1636,
+    "max_gap_between_ok_saves_ms": 1123,
+    "median_save_ms": 17,
+    "max_save_ms": 41
+  },
+  "probe_summary": {
+    "count": 32,
+    "distinct_states": {
+      "saving|左下角:|顶部提示:|提示在可见区:-": 19,
+      "saved|左下角:|顶部提示:|提示在可见区:-": 13
+    },
+    "max_load": 0.8,
+    "max_unsettled": 1
+  },
+  "shots": [
+    "sessions/R17/shots/0711-A13-start.png",
+    "sessions/R17/shots/0715-A13-typing-010s.png",
+    "sessions/R17/shots/0718-A13-typing-020s.png",
+    "sessions/R17/shots/0721-A13-typing-030s.png",
+    "sessions/R17/shots/0724-A13-typing-040s.png",
+    "sessions/R17/shots/0727-A13-typing-050s.png",
+    "sessions/R17/shots/0730-A13-typing-060s.png",
+    "sessions/R17/shots/0733-A13-typing-070s.png",
+    "sessions/R17/shots/0736-A13-typing-080s.png",
+    "sessions/R17/shots/0739-A13-typing-090s.png",
+    "sessions/R17/shots/0742-A13-typing-100s.png",
+    "sessions/R17/shots/0745-A13-typing-110s.png",
+    "sessions/R17/shots/0748-A13-typing-120s.png",
+    "sessions/R17/shots/0751-A13-typing-130s.png",
+    "sessions/R17/shots/0754-A13-typing-140s.png",
+    "sessions/R17/shots/0757-A13-typing-150s.png",
+    "sessions/R17/shots/0760-A13-typing-160s.png",
+    "sessions/R17/shots/0763-A13-input-end.png",
+    "sessions/R17/shots/0770-A13-after-reopen.png"
+  ],
+  "probes": [
+    {
+      "t": "2026-12-25T15:59:08.025Z",
+      "at_s": 5,
+      "load": 0.34,
+      "status": "本章 18 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2aded-6b72-7f62-84f0-9ad7cc601e7b",
+        "data-author-undo-frontier": "8",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "16",
+      "statLag": "0",
+      "len": 18
+    },
+    {
+      "t": "2026-12-25T15:59:13.030Z",
+      "at_s": 10,
+      "load": 0.39,
+      "status": "本章 34 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2aded-7fc4-7630-96e1-21dc82f24e51",
+        "data-author-undo-frontier": "16",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "34",
+      "statLag": "0",
+      "len": 34
+    },
+    {
+      "t": "2026-12-25T15:59:18.070Z",
+      "at_s": 15,
+      "load": 0.36,
+      "status": "本章 51 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2aded-938e-7550-b523-59d5f66f5e50",
+        "data-author-undo-frontier": "25",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "51",
+      "statLag": "0",
+      "len": 51
+    },
+    {
+      "t": "2026-12-25T15:59:23.075Z",
+      "at_s": 20,
+      "load": 0.33,
+      "status": "本章 68 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2aded-a748-7da3-ac82-c0e546670c8f",
+        "data-author-undo-frontier": "34",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "68",
+      "statLag": "0",
+      "len": 68
+    },
+    {
+      "t": "2026-12-25T15:59:28.103Z",
+      "at_s": 25,
+      "load": 0.3,
+      "status": "本章 85 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2aded-baea-7e61-b3a9-267682057348",
+        "data-author-undo-frontier": "42",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "85",
+      "statLag": "0",
+      "len": 85
+    },
+    {
+      "t": "2026-12-25T15:59:33.107Z",
+      "at_s": 30,
+      "load": 0.28,
+      "status": "本章 105 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2aded-cbe0-7292-97fa-3f691b163ede",
+        "data-author-undo-frontier": "51",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "99",
+      "statLag": "0",
+      "len": 104
+    },
+    {
+      "t": "2026-12-25T15:59:38.137Z",
+      "at_s": 35,
+      "load": 0.34,
+      "status": "本章 120 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2aded-e0b4-7b62-a081-726a3dcf4e5a",
+        "data-author-undo-frontier": "61",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "117",
+      "statLag": "0",
+      "len": 118
+    },
+    {
+      "t": "2026-12-25T15:59:43.140Z",
+      "at_s": 40,
+      "load": 0.31,
+      "status": "本章 136 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2aded-f504-7122-b22e-67adbcf3997d",
+        "data-author-undo-frontier": "70",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "135",
+      "statLag": "0",
+      "len": 134
+    },
+    {
+      "t": "2026-12-25T15:59:48.171Z",
+      "at_s": 45,
+      "load": 0.29,
+      "status": "本章 153 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-0806-7872-ac67-ed76f252cf5b",
+        "data-author-undo-frontier": "78",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "151",
+      "statLag": "0",
+      "len": 151
+    },
+    {
+      "t": "2026-12-25T15:59:53.175Z",
+      "at_s": 50,
+      "load": 0.26,
+      "status": "本章 169 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-1cec-78f1-b425-67172a90fcc4",
+        "data-author-undo-frontier": "87",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "169",
+      "statLag": "0",
+      "len": 166
+    },
+    {
+      "t": "2026-12-25T15:59:58.204Z",
+      "at_s": 55,
+      "load": 0.56,
+      "status": "本章 189 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-2ec2-7471-b082-1cddfe4cc37c",
+        "data-author-undo-frontier": "94",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "185",
+      "statLag": "0",
+      "len": 186
+    },
+    {
+      "t": "2026-12-25T16:00:03.207Z",
+      "at_s": 60,
+      "load": 0.6,
+      "status": "本章 205 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-4312-72d1-89d6-efcc716d66ce",
+        "data-author-undo-frontier": "102",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "203",
+      "statLag": "0",
+      "len": 202
+    },
+    {
+      "t": "2026-12-25T16:00:08.237Z",
+      "at_s": 65,
+      "load": 0.55,
+      "status": "本章 222 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-56bb-7803-8be9-60b58be182d4",
+        "data-author-undo-frontier": "110",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "220",
+      "statLag": "0",
+      "len": 219
+    },
+    {
+      "t": "2026-12-25T16:00:13.241Z",
+      "at_s": 70,
+      "load": 0.58,
+      "status": "本章 238 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-6b45-7300-a165-6d9cace0db37",
+        "data-author-undo-frontier": "119",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "238",
+      "statLag": "0",
+      "len": 235
+    },
+    {
+      "t": "2026-12-25T16:00:18.272Z",
+      "at_s": 75,
+      "load": 0.54,
+      "status": "本章 254 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-7f3e-7cb2-be73-887b0629e253",
+        "data-author-undo-frontier": "129",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "254",
+      "statLag": "0",
+      "len": 251
+    },
+    {
+      "t": "2026-12-25T16:00:23.276Z",
+      "at_s": 80,
+      "load": 0.49,
+      "status": "本章 272 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-90ef-7c40-813e-fe01c7c4bbdf",
+        "data-author-undo-frontier": "138",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "269",
+      "statLag": "0",
+      "len": 268
+    },
+    {
+      "t": "2026-12-25T16:00:28.319Z",
+      "at_s": 85,
+      "load": 0.45,
+      "status": "本章 288 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-a541-7182-9d1a-901d20ba374d",
+        "data-author-undo-frontier": "146",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "287",
+      "statLag": "0",
+      "len": 284
+    },
+    {
+      "t": "2026-12-25T16:00:33.324Z",
+      "at_s": 90,
+      "load": 0.58,
+      "status": "本章 305 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-b92d-7672-b629-488d49986ff4",
+        "data-author-undo-frontier": "155",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "304",
+      "statLag": "0",
+      "len": 301
+    },
+    {
+      "t": "2026-12-25T16:00:38.353Z",
+      "at_s": 95,
+      "load": 0.69,
+      "status": "本章 322 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-cca3-71c1-b6e4-eaafd8a63604",
+        "data-author-undo-frontier": "162",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "321",
+      "statLag": "0",
+      "len": 318
+    },
+    {
+      "t": "2026-12-25T16:00:43.358Z",
+      "at_s": 100,
+      "load": 0.8,
+      "status": "本章 338 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-e05f-75b0-a8b7-b6b3ad27250b",
+        "data-author-undo-frontier": "170",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "338",
+      "statLag": "0",
+      "len": 334
+    },
+    {
+      "t": "2026-12-25T16:00:48.402Z",
+      "at_s": 105,
+      "load": 0.73,
+      "status": "本章 357 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adee-f440-76d0-9c0b-97a693c91b1b",
+        "data-author-undo-frontier": "179",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "356",
+      "statLag": "0",
+      "len": 352
+    },
+    {
+      "t": "2026-12-25T16:00:53.407Z",
+      "at_s": 110,
+      "load": 0.67,
+      "status": "本章 374 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-070c-78f2-9ed7-0fcb033aa51a",
+        "data-author-undo-frontier": "187",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "372",
+      "statLag": "0",
+      "len": 369
+    },
+    {
+      "t": "2026-12-25T16:00:58.437Z",
+      "at_s": 115,
+      "load": 0.7,
+      "status": "本章 391 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-1acb-7733-a113-204836ec6db1",
+        "data-author-undo-frontier": "195",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "389",
+      "statLag": "0",
+      "len": 386
+    },
+    {
+      "t": "2026-12-25T16:01:03.441Z",
+      "at_s": 120,
+      "load": 0.64,
+      "status": "本章 407 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-2f25-7262-82d1-2cdbded70bb8",
+        "data-author-undo-frontier": "204",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "407",
+      "statLag": "0",
+      "len": 402
+    },
+    {
+      "t": "2026-12-25T16:01:08.485Z",
+      "at_s": 125,
+      "load": 0.59,
+      "status": "本章 425 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adef-3f8a-79c0-ada2-222daebcb0e6",
+        "data-author-undo-frontier": "211",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "421",
+      "statLag": "0",
+      "len": 420
+    },
+    {
+      "t": "2026-12-25T16:01:13.489Z",
+      "at_s": 130,
+      "load": 0.55,
+      "status": "本章 442 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-55be-7c63-b440-5ef75e26b9d6",
+        "data-author-undo-frontier": "221",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "441",
+      "statLag": "0",
+      "len": 436
+    },
+    {
+      "t": "2026-12-25T16:01:18.520Z",
+      "at_s": 136,
+      "load": 0.5,
+      "status": "本章 459 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-6a30-7fb3-8b18-0039483f9530",
+        "data-author-undo-frontier": "229",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "459",
+      "statLag": "0",
+      "len": 453
+    },
+    {
+      "t": "2026-12-25T16:01:23.524Z",
+      "at_s": 141,
+      "load": 0.46,
+      "status": "本章 475 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-7d52-7611-a354-68f46fff5d2a",
+        "data-author-undo-frontier": "237",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "475",
+      "statLag": "0",
+      "len": 469
+    },
+    {
+      "t": "2026-12-25T16:01:28.569Z",
+      "at_s": 146,
+      "load": 0.42,
+      "status": "本章 492 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-911f-7d41-a63e-18b877c5002e",
+        "data-author-undo-frontier": "245",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "492",
+      "statLag": "0",
+      "len": 486
+    },
+    {
+      "t": "2026-12-25T16:01:33.574Z",
+      "at_s": 151,
+      "load": 0.39,
+      "status": "本章 508 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adef-a423-7233-81c6-181416d73421",
+        "data-author-undo-frontier": "255",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "507",
+      "statLag": "0",
+      "len": 501
+    },
+    {
+      "t": "2026-12-25T16:01:38.625Z",
+      "at_s": 156,
+      "load": 0.44,
+      "status": "本章 525 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adef-b893-7ff3-9fc1-4263b36027d1",
+        "data-author-undo-frontier": "265",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "525",
+      "statLag": "0",
+      "len": 518
+    },
+    {
+      "t": "2026-12-25T16:01:43.629Z",
+      "at_s": 161,
+      "load": 0.48,
+      "status": "本章 545 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adef-c9e3-7da2-8466-fd065a170b51",
+        "data-author-undo-frontier": "272",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "540",
+      "statLag": "0",
+      "len": 538
+    }
+  ]
+}

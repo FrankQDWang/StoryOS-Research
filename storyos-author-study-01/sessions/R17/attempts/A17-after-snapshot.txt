@@ -1,0 +1,47 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - separator "调整目录宽度" [ref=e4]
+    - separator "调整写作助手宽度" [ref=e5]
+    - complementary [ref=e6]:
+      - generic [ref=e8]:
+        - heading [level=1] [ref=e10]:
+          - button "复现R17-A17-单字上屏-每秒两字多" [ref=e11] [cursor=pointer]
+        - button "搜索稿件" [ref=e15] [cursor=pointer]
+        - button "新建" [ref=e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=e23]:
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e26]:
+              - button "折叠卷" [expanded] [ref=e27] [cursor=pointer]
+              - generic [ref=e30]:
+                - generic "第一卷" [ref=e31]
+                - button "卷菜单" [ref=e32] [cursor=pointer]
+            - list [ref=e37]:
+              - listitem [ref=e38]:
+                - button "第一章" [ref=e39] [cursor=pointer]
+                - button "章菜单" [ref=e40] [cursor=pointer]
+      - generic [ref=e45]:
+        - link "项目设置" [ref=e46] [cursor=pointer]:
+          - /url: /projects/01a2adf6-b08d-71f1-9093-fa7e3172fc68/settings
+        - button "导出稿件" [ref=e52] [cursor=pointer]
+    - generic [ref=e55]:
+      - button "更多" [ref=e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e62]
+      - generic [aria-hidden] [ref=e64] [cursor=pointer]
+      - generic [ref=e69]:
+        - paragraph [ref=e70]: 腊月二十三那天，渡口的雪下得很慢，像是有人在天上一勺一勺地往下撒盐。阿榆把最后一筐柿饼搬上船，回头看见祖母还站在石阶上，手里提着那盏用了三十年的马灯。灯罩裂了一道缝，风一吹，火苗就歪向一边，像一个总是侧着耳朵听人说话的老人。
+        - paragraph [ref=e71]: “到了镇上先去找你三叔，别在码头上乱逛。”祖母说。她的声音不大，却能越过半条河。阿榆嘴里答应着，心里想的却是镇东头那家新开的书铺。听说铺子里有一整面墙的旧杂志，五分钱可以看一下午。
+        - paragraph [ref=e72]: 船离岸的时候，撑篙的老周咳了两声，说今年的河冻得晚，怕是开春要闹水。没有
+      - paragraph [ref=e73]
+      - generic [ref=e74]: 本章 240 字
+    - complementary "写作助手对话" [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - strong [ref=e81]: 写作助手
+          - button "新对话" [disabled] [ref=e82]
+          - button "历史对话" [ref=e85] [cursor=pointer]
+        - generic [ref=e91]:
+          - textbox "给写作助手的消息" [ref=e92]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e94] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e95] [cursor=pointer]

@@ -1,0 +1,184 @@
+{
+  "id": "A10",
+  "title": "复现R17-A10-快手-刷新",
+  "mode": "ime",
+  "delay": 200,
+  "letter": 60,
+  "wait_ms": 2000,
+  "close": "reload",
+  "text_file": "texts/B.txt",
+  "original_chars": 504,
+  "original_paragraphs": 7,
+  "load_before": 0.49,
+  "seq_first": 573,
+  "project_path": "/projects/01a2ade5-76d4-7c12-9835-a934d2d13e54",
+  "focus": {
+    "clicked": false,
+    "focused": true,
+    "paragraphs": 1
+  },
+  "align": "3",
+  "t_input_start": "2026-12-25T15:51:03.004Z",
+  "input_result": {
+    "ok": true,
+    "ms": 108311,
+    "url": "/projects/01a2ade5-76d4-7c12-9835-a934d2d13e54",
+    "commits": 255
+  },
+  "t_input_end": "2026-12-25T15:52:51.218Z",
+  "input_seconds": 108.2,
+  "chars_per_second": 4.66,
+  "commits_per_minute": 141,
+  "screen_at_end": {
+    "chars": 504,
+    "equals_original": true,
+    "paragraphs": 7,
+    "probe": {
+      "status": "本章 510 字\n保存中",
+      "small": "保存中",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "18",
+        "data-authoritative-revision-id": "01a2ade7-924d-7091-81f2-a5fa6a472917",
+        "data-author-undo-frontier": "240",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 36,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "476",
+      "statLag": "0",
+      "len": 504
+    }
+  },
+  "load_at_end": 1.24,
+  "pre_close_probe": {
+    "status": "本章 510 字\n保存中",
+    "small": "保存中",
+    "save": {
+      "data-save-state": "saving",
+      "data-editor-failure": "",
+      "data-unsettled-intent-count": "18",
+      "data-authoritative-revision-id": "01a2ade7-924d-7091-81f2-a5fa6a472917",
+      "data-author-undo-frontier": "240",
+      "data-chapter-switch-waiting": "",
+      "data-arrival-no-open-suggestion": ""
+    },
+    "smallVisible": {
+      "w": 36,
+      "h": 17,
+      "opacity": "1",
+      "visibility": "visible"
+    },
+    "notice": "",
+    "noticeRect": null,
+    "alerts": [],
+    "statChars": "476",
+    "statLag": "0",
+    "len": 504
+  },
+  "t_close": "2026-12-25T15:52:53.163Z",
+  "close_after_last_commit_ms": 1945,
+  "close_result": {
+    "ok": true,
+    "ms": 24,
+    "url": "/projects/01a2ade5-76d4-7c12-9835-a934d2d13e54"
+  },
+  "after": {
+    "chars_first_read": 504,
+    "chars": 504,
+    "paragraphs": 7,
+    "equals_original": true,
+    "is_prefix_of_original": true,
+    "common_prefix": 504,
+    "missing_chars": 0,
+    "missing_tail": "",
+    "last_30_after": "点点头，说我知道，我只是想问问它，当年为什么停在三点零七分。",
+    "probe": {
+      "status": "本章 510 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "18",
+        "data-authoritative-revision-id": "01a2ade7-924d-7091-81f2-a5fa6a472917",
+        "data-author-undo-frontier": "240",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": null,
+      "statLag": null,
+      "len": 504
+    }
+  },
+  "seq_last": 622,
+  "net": {
+    "save_requests": 240,
+    "by_status": {
+      "200": 240
+    },
+    "methods": [
+      "POST"
+    ],
+    "any_429_or_503": true,
+    "non_2xx_in_window": [
+      "429 POST /api/v1/projects/:id/anti-forgery-challenges",
+      "429 POST /api/v1/projects/:id/anti-forgery-challenges",
+      "429 POST /api/v1/projects/:id/anti-forgery-challenges"
+    ],
+    "failures_in_window": [],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    ],
+    "first_ok_save": "2026-12-25T15:51:03.332Z",
+    "last_ok_save": "2026-12-25T15:52:44.382Z",
+    "last_ok_save_before_input_end_ms": 6836,
+    "last_ok_save_before_close_ms": 8781,
+    "max_gap_between_ok_saves_ms": 5106,
+    "median_save_ms": 16,
+    "max_save_ms": 34
+  },
+  "probe_summary": {
+    "count": 21,
+    "distinct_states": {
+      "saving|左下角:|顶部提示:|提示在可见区:-": 20,
+      "saved|左下角:|顶部提示:|提示在可见区:-": 1
+    },
+    "max_load": 1.63,
+    "max_unsettled": 11
+  },
+  "shots": [
+    "sessions/R17/shots/0580-A10-start.png",
+    "sessions/R17/shots/0584-A10-typing-010s.png",
+    "sessions/R17/shots/0587-A10-typing-020s.png",
+    "sessions/R17/shots/0590-A10-typing-030s.png",
+    "sessions/R17/shots/0593-A10-typing-040s.png",
+    "sessions/R17/shots/0596-A10-typing-050s.png",
+    "sessions/R17/shots/0599-A10-typing-060s.png",
+    "sessions/R17/shots/0602-A10-typing-070s.png",
+    "sessions/R17/shots/0605-A10-typing-080s.png",
+    "sessions/R17/shots/0608-A10-typing-090s.png",
+    "sessions/R17/shots/0611-A10-typing-100s.png",
+    "sessions/R17/shots/0615-A10-input-end.png",
+    "sessions/R17/shots/0621-A10-after-reload.png"
+  ]
+}

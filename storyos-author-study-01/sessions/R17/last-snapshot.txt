@@ -1,43 +1,48 @@
-- main [ref=f1e2]:
-  - generic [ref=f1e74]:
-    - separator "调整目录宽度" [ref=f1e75]
-    - separator "调整写作助手宽度" [ref=f1e76]
-    - complementary [ref=f1e77]:
-      - generic [ref=f1e79]:
-        - heading [level=1] [ref=f1e81]:
-          - button "复现R17-A07-快手-二" [ref=f1e82] [cursor=pointer]
-        - button "搜索稿件" [ref=f1e86] [cursor=pointer]
-        - button "新建" [ref=f1e91] [cursor=pointer]
-      - navigation "稿件目录" [ref=f1e94]:
-        - list [ref=f1e95]:
-          - listitem [ref=f1e96]:
-            - generic [ref=f1e97]:
-              - button "折叠卷" [expanded] [ref=f1e98] [cursor=pointer]
-              - generic [ref=f1e101]:
-                - generic "第一卷" [ref=f1e102]
-                - button "卷菜单" [ref=f1e103] [cursor=pointer]
-            - list [ref=f1e108]:
-              - listitem [ref=f1e109]:
-                - button "第一章" [ref=f1e110] [cursor=pointer]
-                - button "章菜单" [ref=f1e111] [cursor=pointer]
-      - generic [ref=f1e116]:
-        - link "项目设置" [ref=f1e117] [cursor=pointer]:
-          - /url: /projects/01a2addd-6f72-7bd1-8e74-9f139eb95ec6/settings
-        - button "导出稿件" [ref=f1e123] [cursor=pointer]
-    - generic [ref=f1e126]:
-      - button "更多" [ref=f1e127] [cursor=pointer]
-      - heading "第一章" [level=2] [ref=f1e133]
-      - paragraph [ref=f1e136]
-      - paragraph [ref=f1e137]
-      - generic [ref=f1e138]: 本章 0 字
-    - complementary "写作助手对话" [ref=f1e142]:
-      - generic [ref=f1e143]:
-        - generic [ref=f1e144]:
-          - strong [ref=f1e145]: 写作助手
-          - button "新对话" [disabled] [ref=f1e146]
-          - button "历史对话" [ref=f1e149] [cursor=pointer]
-        - generic [ref=f1e155]:
-          - textbox "给写作助手的消息" [ref=f1e156]:
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - separator "调整目录宽度" [ref=e4]
+    - separator "调整写作助手宽度" [ref=e5]
+    - complementary [ref=e6]:
+      - generic [ref=e8]:
+        - heading [level=1] [ref=e10]:
+          - button "复现R17-A18-很快-五十秒" [ref=e11] [cursor=pointer]
+        - button "搜索稿件" [ref=e15] [cursor=pointer]
+        - button "新建" [ref=e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=e23]:
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e26]:
+              - button "折叠卷" [expanded] [ref=e27] [cursor=pointer]
+              - generic [ref=e30]:
+                - generic "第一卷" [ref=e31]
+                - button "卷菜单" [ref=e32] [cursor=pointer]
+            - list [ref=e37]:
+              - listitem [ref=e38]:
+                - button "第一章" [ref=e39] [cursor=pointer]
+                - button "章菜单" [ref=e40] [cursor=pointer]
+      - generic [ref=e45]:
+        - link "项目设置" [ref=e46] [cursor=pointer]:
+          - /url: /projects/01a2adf9-bfb8-7323-bade-370c83deea1c/settings
+        - button "导出稿件" [ref=e52] [cursor=pointer]
+    - generic [ref=e55]:
+      - button "更多" [ref=e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e62]
+      - generic [aria-hidden] [ref=e64] [cursor=pointer]
+      - generic [ref=e70]:
+        - paragraph [ref=e71]: 台风过境后的第三天，岛上的电还没有来。林穗把冰箱里化了一半的带鱼全部拿出来，摊在院子里的竹匾上，撒了粗盐，又压上两块洗干净的石头。隔壁的阿婆隔着矮墙看了一眼，说你这样晒不行，得先用淘米水泡。
+        - paragraph [ref=e72]: 林穗说家里没有米了。
+        - paragraph [ref=e73]: 阿婆没再说话，过了一会儿，墙头上递过来一只搪瓷盆，盆里是半盆发白的水，水面上漂着两粒没淘干净的糠。
+        - paragraph [ref=e74]: 她是去年秋天搬到岛上来的。来的时候只带了一只箱子和一台坏掉的收音机，租的是码头后面最便宜的一间石头屋。
+      - paragraph [ref=e75]
+      - generic [ref=e76]: 本章 208 字
+    - complementary "写作助手对话" [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - strong [ref=e83]: 写作助手
+          - button "新对话" [disabled] [ref=e84]
+          - button "历史对话" [ref=e87] [cursor=pointer]
+        - generic [ref=e93]:
+          - textbox "给写作助手的消息" [ref=e94]:
             - /placeholder: 给写作助手发消息…
-          - button "豆包 Seed 2.1 Pro 中" [ref=f1e158] [cursor=pointer]
-    - button "收起写作助手" [expanded] [ref=f1e159] [cursor=pointer]
+          - button "豆包 Seed 2.1 Pro 中" [ref=e96] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e97] [cursor=pointer]

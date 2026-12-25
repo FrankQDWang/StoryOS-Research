@@ -1,0 +1,43 @@
+{
+ "title": "假设：对话里说定的事要过半小时才进入记忆，真人作者在这段时间里开新对话会觉得“助手忘了”",
+ "category": "RESEARCH-HYPOTHESIS",
+ "severity": "—",
+ "severity_rationale": "待真人验证的假设，不定级。",
+ "frequency": "4 个模拟作者会话在新对话里遇到“要重说”；对照实验在等够整理时间后 0/6 次回流、3/3 次生效。",
+ "affected": "长篇连载作者、与助手讨论设定后立刻换话题或开新对话的作者。",
+ "confidence": "中",
+ "confidence_reason": "机制由设计记录和对照实验两方面支持；真人的工作节奏是否会落在这半小时的窗口里没有证据。",
+ "preconditions": "在一段对话里与助手说定了一件事，没有明确让它“记住”。",
+ "steps": [
+  "真人作者与助手讨论并说定一项设定。",
+  "5 分钟内开新对话，问一个依赖该设定的问题；第二天再问一次。",
+  "比较两次回答。"
+ ],
+ "expected": "如果假设成立：5 分钟内的新对话不知道这项设定，第二天知道。",
+ "actual": "模拟结果与此一致，但“5 分钟内就开新对话”是否是真人的常见做法未知。",
+ "evidence": [
+  "evidence/controls/README.md",
+  "evidence/controls/mem/README.md",
+  "evidence/diagnosis/design-intent/memory.md",
+  "sessions/C04/review.json",
+  "sessions/E01/review.json"
+ ],
+ "reproduction": {
+  "status": "not_attempted",
+  "independent": false,
+  "by": [],
+  "summary": "这是需要真人作者验证的假设，模拟实验无法复现或证伪。"
+ },
+ "workaround": "说定之后明确加一句“请记住这一条”，助手会当场写入记忆。",
+ "possible_cause": "对话里的决定在对话安静 30 分钟后才由后台整理进记忆。",
+ "possible_cause_status": "只读设计记录和源码得出；对照实验的结果与之相符。",
+ "design_intent": "有记录的有意设计。",
+ "limits": "对照实验每个条件 3 次，单人标注；后台整理是用缩短的等待时间触发的。",
+ "acceptance": [
+  "真人作者的使用记录里，统计“说定后多久开新对话”的分布。"
+ ],
+ "regression": "尚无自动化回归；对照脚本见 evidence/controls/tools/。",
+ "id": "RH-02",
+ "occurrence_notes": "",
+ "author_decision": ""
+}

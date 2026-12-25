@@ -1,0 +1,51 @@
+- main [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - separator "调整目录宽度" [ref=f2e4]
+    - separator "调整写作助手宽度" [ref=f2e5]
+    - complementary [ref=f2e6]:
+      - generic [ref=f2e8]:
+        - heading [level=1] [ref=f2e10]:
+          - button "复现R17-A14-快手-同一浏览器" [ref=f2e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f2e15] [cursor=pointer]
+        - button "新建" [ref=f2e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f2e23]:
+        - list [ref=f2e24]:
+          - listitem [ref=f2e25]:
+            - generic [ref=f2e26]:
+              - button "折叠卷" [expanded] [ref=f2e27] [cursor=pointer]
+              - generic [ref=f2e30]:
+                - generic "第一卷" [ref=f2e31]
+                - button "卷菜单" [ref=f2e32] [cursor=pointer]
+            - list [ref=f2e37]:
+              - listitem [ref=f2e38]:
+                - button "第一章" [ref=f2e39] [cursor=pointer]
+                - button "章菜单" [ref=f2e40] [cursor=pointer]
+      - generic [ref=f2e45]:
+        - link "项目设置" [ref=f2e46] [cursor=pointer]:
+          - /url: /projects/01a2adf0-175e-7290-aefe-7b22745164df/settings
+        - button "导出稿件" [ref=f2e52] [cursor=pointer]
+    - generic [ref=f2e55]:
+      - button "更多" [ref=f2e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=f2e62]
+      - generic [aria-hidden] [ref=f2e64] [cursor=pointer]
+      - generic [ref=f2e73]:
+        - paragraph [ref=f2e74]: 老城的钟楼已经停了十一年。停的那天是个星期四，下午三点零七分，据说当时有一只鸽子正好落在分针上。此后镇上的人看时间，要么看自己的手表，要么看面馆老板娘什么时候开始剁葱。
+        - paragraph [ref=f2e75]: 宋迟是在一个雾很大的早晨来到这里的。他背着一只帆布工具包，包的侧袋里插着三把不同大小的镊子。车站外面没有人接他，他就沿着唯一的一条大路往前走，一直走到钟楼底下，抬头看了足足一刻钟。
+        - paragraph [ref=f2e76]: “修不好的。”一个卖豆腐的女人从他身边经过，头也不回地说，“前前后后来过六个师傅，最长的一个待了四十天，走的时候连工钱都没要。”
+        - paragraph [ref=f2e77]: 宋迟没有回答。他从包里拿出一个小小的听诊器，贴在钟楼冰凉的砖墙上，闭上了眼睛。
+        - paragraph [ref=f2e78]: 墙里面很安静。但是在安静的最深处，有一点极其轻微的声音，像是一粒沙子落在另一粒沙子上。他听了很久，然后睁开眼睛，对着那面墙轻轻地说了一句：原来你还醒着。
+        - paragraph [ref=f2e79]: 那天晚上他租下了钟楼对面裁缝铺的阁楼。阁楼的窗户很窄，但是正好能看见钟面。他把工具一样一样摆在窗台上，按照大小排好，又点了一支蜡烛。裁缝铺的老板上来送被子…〔共144字符〕
+        - paragraph [ref=f2e80]: 宋迟点点头，说我知道，我只是想问问它，当年为什么停在三点零七分。
+      - paragraph [ref=f2e81]
+      - generic [ref=f2e82]: 本章 510 字
+    - complementary "写作助手对话" [ref=f2e86]:
+      - generic [ref=f2e87]:
+        - generic [ref=f2e88]:
+          - strong [ref=f2e89]: 写作助手
+          - button "新对话" [disabled] [ref=f2e90]
+          - button "历史对话" [ref=f2e93] [cursor=pointer]
+        - generic [ref=f2e99]:
+          - textbox "给写作助手的消息" [ref=f2e100]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f2e102] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f2e103] [cursor=pointer]

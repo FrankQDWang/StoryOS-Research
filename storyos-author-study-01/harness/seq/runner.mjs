@@ -142,7 +142,7 @@ async function minimize(seq, { verbose }) {
   const at = seq.failures[0]?.at_op ?? seq.ops.length - 1;
   let ops = seq.ops.slice(0, Math.min(seq.ops.length, at + 1));
   const trials = [];
-  const budgetEnd = Date.now() + 150000;
+  const budgetEnd = Date.now() + 100000;
   const idNumber = Number(seq.id.slice(4));
   const attempt = async (candidate, note) => {
     const out = await execute({ id: idNumber, seed: seq.seed, profile: seq.profile, ops: candidate, fault: seq.injected_fault, link: seq.link, typeDelay: seq.type_delay_ms, noPace: !!seq.no_pace, verbose, tag: `-缩减${trials.length + 1}`, noLatency: true });
@@ -157,6 +157,8 @@ async function minimize(seq, { verbose }) {
   if (ops.length < seq.ops.length && !await attempt(ops, 'truncate_after_failure')) ops = [...seq.ops];
   // A stuck save needs a long wait in each trial, so its reduction stops at the cut after the failing operation.
   if (seq.failures[0]?.invariant === 'save_stuck') return { minimized_ops: ops, minimize_trials: trials, minimized_verified: true, flaky: false };
+  // Often the last operation alone gives the failure. One trial of it saves most of the others.
+  if (ops.length > 1 && await attempt([ops[ops.length - 1]], 'failing_operation_alone')) return { minimized_ops: [ops[ops.length - 1]], minimize_trials: trials, minimized_verified: true, flaky: false };
   for (let i = 0; i < ops.length - 1 && trials.length < 7 && Date.now() < budgetEnd;) {
     if (ops[i].op === 'fault_on' || ops[i].op === 'fault_off') { i += 1; continue; }
     const candidate = [...ops.slice(0, i), ...ops.slice(i + 1)];
@@ -219,7 +221,7 @@ export function summarize() {
   const describe = (s) => {
     const f = s.failures[0];
     const op = s.executed[f.at_op];
-    return `${f.invariant}：第 ${f.at_op + 1} 步 ${op?.op ?? '收尾检查'}${op?.variant ? `(${op.variant})` : ''} 后，${f.chapter ?? ''} 预期「${(f.diff?.expected_only ?? '').slice(0, 40)}」实际「${(f.diff?.actual_only ?? '').slice(0, 40)}」${f.lost_chars !== undefined ? `，少 ${f.lost_chars} 字` : ''}${f.warning_before ? `，离开前${f.warning_before.shown ? '有' : '无'}提示` : ''}`;
+    return `${f.invariant}：第 ${f.at_op + 1} 步 ${op?.op ?? '收尾检查'}${op?.variant ? `(${op.variant})` : ''} 后，${f.chapter ?? ''} 预期「${(f.diff?.expected_only ?? '').slice(0, 40)}」实际「${(f.diff?.actual_only ?? '').slice(0, 40)}」${f.lost_chars !== undefined ? `，少 ${f.lost_chars} 字` : ''}${f.warning_before ? `，离开前页面${f.warning_before.shown ? '有' : '无'}提示，离开确认框${(f.dialogs ?? []).length ? '出现' : '未出现'}` : ''}`;
   };
   const observationKinds = {};
   for (const s of distinct) for (const o of s.observations) observationKinds[o.kind] = (observationKinds[o.kind] ?? 0) + 1;

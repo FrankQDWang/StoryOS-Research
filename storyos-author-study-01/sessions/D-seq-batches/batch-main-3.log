@@ -1,0 +1,23 @@
+seq-0083 已有结果，跳过（--force 重跑）
+seq-0084 已有结果，跳过（--force 重跑）
+seq-0085 已有结果，跳过（--force 重跑）
+seq-0086 已有结果，跳过（--force 重跑）
+seq-0087 已有结果，跳过（--force 重跑）
+seq-0088 已有结果，跳过（--force 重跑）
+seq-0089 已有结果，跳过（--force 重跑）
+seq-0090 已有结果，跳过（--force 重跑）
+seq-0091 已有结果，跳过（--force 重跑）
+seq-0092 已有结果，跳过（--force 重跑）
+seq-0093 已有结果，跳过（--force 重跑）
+seq-0094 twotab seed=94 → fail [two_tab_silent_loss @op3] 7s sig=98a84d27c6d44e17
+seq-0095 已有结果，跳过（--force 重跑）
+seq-0096 已有结果，跳过（--force 重跑）
+seq-0097 已有结果，跳过（--force 重跑）
+seq-0098 fault_delay seed=9700 → pass 26s sig=1468ecdda60ceb88
+seq-0099 已有结果，跳过（--force 重跑）
+seq-0100 已有结果，跳过（--force 重跑）
+seq-0101 已有结果，跳过（--force 重跑）
+seq-0102 已有结果，跳过（--force 重跑）
+seq-0103 已有结果，跳过（--force 重跑）
+seq-0104 fault_delay seed=9701 → pass 25s sig=b5f87c3e553135f0
+seq-0082 lifecycle seed=82 → fail [new_chapter @op10] 95s sig=8bb8cb94dc450501

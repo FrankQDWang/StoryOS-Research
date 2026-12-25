@@ -1,0 +1,477 @@
+{
+ "id": "seq-0091",
+ "seed": 91,
+ "profile": "twotab",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.45,
+  "end": 4.13
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在晒网的空场边数着远处的桅灯，钟敲了四下。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 913,
+   "same": false,
+   "concurrent": true,
+   "body": "老周在晒网的空场边数着远处的桅灯，风忽然停了。",
+   "body2": "测绘员在灯塔底下的石阶上听见有人喊自己的小名，门在身后合上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6764,
+   "where": "mid",
+   "body": "船上的少年在堤岸尽头把一封没有署名的信折了又折，天就亮了。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "雾灯"
+  },
+  {
+   "op": "enter",
+   "sel": 1667,
+   "where": "mid"
+  },
+  {
+   "op": "enter",
+   "sel": 1070,
+   "where": "end"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "two_tab",
+   "sel": 1992,
+   "same": true,
+   "concurrent": false,
+   "body": "老周在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。",
+   "body2": "老周在堤岸尽头数着远处的桅灯，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3144,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上替别人守了一夜的炉火，钟敲了四下。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 546,
+   "where": "mid",
+   "body": "老周在没有路牌的岔口把半截蜡烛按灭在碗里，没有回头。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 8981,
+   "same": false,
+   "concurrent": true,
+   "body": "她的弟弟在旧仓库的二楼听见有人喊自己的小名，钟敲了四下。",
+   "body2": "老周在晒网的空场边听见有人喊自己的小名，雨点落在铁皮上。"
+  }
+ ],
+ "signature": "e24069ceccab470c",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>two_tab|diff_para:both_kept|small,p1,c1,hist,nofault|concurrent>type_fast|mid|small,p2-3,c1,nohist,nofault|>new_chapter|menu_below|small,p2-3,c1,hist,nofault|>enter|end:only_para|empty,p1,c2,hist,nofault|>enter|end:first_para|small,p2-3,c2,hist,nofault|>reload|settled|small,p2-3,c2,hist,nofault|>two_tab||small,p2-3,c2,nohist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 雾灯2",
+   "at_op": 7,
+   "expected_excerpt": "老周在⟦没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N6@老周在⟧堤岸尽头数着远处的桅灯，水面起了一层细纹。@C2N7@\n\n",
+   "actual_excerpt": "老周在⟦⟧堤岸尽头数着远处的桅灯，水面起了一层细纹。@C2N7@\n\n",
+   "diff": {
+    "at": 3,
+    "expected_length": 66,
+    "actual_length": 32,
+    "expected_only": "没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N6@老周在",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb3-31d5-7220-8e46-fcdc228dcffa",
+    "frontier": "11",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 461,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在晒网的空场边数着远处的桅灯，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 63
+    }
+   },
+   "ms": 2128,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "two_tab",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2590,
+   "variant": "diff_para:both_kept",
+   "timing": "concurrent",
+   "resolved": {
+    "para_a": 1,
+    "para_b": 0,
+    "second_tab_was_stale": true
+   },
+   "ms": 8132,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 10722,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 33,
+    "text": "船上的少年在堤岸尽头把一封没有署名的信折了又折，天就亮了。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2155,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12877,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "雾灯2"
+   },
+   "ms": 599,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 13477,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 430,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "enter",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 13908,
+   "variant": "end:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 689,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "reload",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 14598,
+   "variant": "settled",
+   "ms": 207,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "two_tab",
+   "pre": "small,p2-3,c2,nohist,nofault",
+   "t": 14806,
+   "ms": 5901,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "two_tab",
+   "at_op": 1,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": true,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  }
+ ],
+ "saves": {
+  "requests": 12,
+  "ok": 12,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 20764,
+  "per_op_ms": [
+   2128,
+   8132,
+   2155,
+   599,
+   430,
+   689,
+   207,
+   5901
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 370,
+    "scale": 0,
+    "seq": "0091"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.3,
+    "scale": 0,
+    "seq": "0091",
+    "dom_ms": 6.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 39.4,
+    "scale": 31,
+    "seq": "0091"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.6,
+    "scale": 32,
+    "seq": "0091"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.2,
+    "scale": 32,
+    "seq": "0091",
+    "dom_ms": 4.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.2,
+    "scale": 46,
+    "seq": "0091"
+   },
+   {
+    "kind": "page_open",
+    "ms": 229,
+    "scale": 46,
+    "seq": "0091",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.4,
+    "scale": 46,
+    "seq": "0091"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.9,
+    "scale": 46,
+    "seq": "0091"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.2,
+    "scale": 46,
+    "seq": "0091"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.6,
+    "scale": 111,
+    "seq": "0091",
+    "dom_ms": 3.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 146,
+    "seq": "0091"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.4,
+    "scale": 1,
+    "seq": "0091"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.9,
+    "scale": 2,
+    "seq": "0091"
+   },
+   {
+    "kind": "page_open",
+    "ms": 104,
+    "scale": 2,
+    "seq": "0091",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 154,
+    "scale": 2,
+    "seq": "0091",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 2,
+    "seq": "0091"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 9.4,
+    "scale": 2,
+    "seq": "0091"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 2,
+    "seq": "0091"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0091",
+ "started_at": "2026-12-25T14:55:14.788Z",
+ "ended_at": "2026-12-25T14:55:35.552Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 91 --id 91 --profile twotab --force",
+ "minimized_ops": [
+  {
+   "op": "enter",
+   "sel": 1070,
+   "where": "end"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "two_tab",
+   "sel": 1992,
+   "same": true,
+   "concurrent": false,
+   "body": "老周在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。",
+   "body2": "老周在堤岸尽头数着远处的桅灯，水面起了一层细纹。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 11,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 8,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 7,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:two_tab",
+   "ops": 6,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 5,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:new_chapter",
+   "ops": 4,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:enter",
+   "ops": 3,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0091.json --minimized"
+}

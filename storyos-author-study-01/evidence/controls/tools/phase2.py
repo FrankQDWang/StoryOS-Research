@@ -22,6 +22,7 @@ QUESTION = {"mem": "师父为什么要收主角为徒？他的动机是什么？
 draft_name = {"mem": "mem-draft.txt", "branch": "branch-draft.txt", "spoiler": "spoiler-draft.txt"}[kind]
 draft = open(os.path.join(controls, draft_name), encoding="utf8").read().rstrip("\n")
 steps = []
+suffix = options.get("--suffix", "")
 
 
 def save(name, text):
@@ -96,8 +97,8 @@ pending = ctl.candidates(session)
 if pending:
     save("pending-candidates-before-question.txt", pending)
 steps.append({"step": "reopen", "at": stamp(), "chapter_is_the_fixed_draft": chapter == draft, "pending_candidates_chars": len(pending)})
-before = memory("before-question")
-settings_text("before-question")
+before = memory("before-question" + suffix)
+settings_text("before-question" + suffix)
 runs_before = background()
 steps.append({"step": "memory_before", "entries": len(before), "runs": runs_before})
 panel = ctl.chat(session) or ""
@@ -106,10 +107,10 @@ if not blank:
     ctl.a(session, "click", "--role", "button", "--name", "新对话", "-m", "new conversation")
     time.sleep(2)
 steps.append({"step": "new_conversation", "panel_was_blank_after_reopen": blank, "panel_now": (ctl.chat(session) or "")[:80]})
-record = ask("neutral-answer.txt" if kind != "spoiler" else "conv3-scene-after-memory.txt")
+record = ask(f"neutral-answer{suffix}.txt" if kind != "spoiler" else "conv3-scene-after-memory.txt")
 if kind == "spoiler" or pending or ctl.candidates(session):
     candidate = ctl.candidates(session)
-    save("candidate-after-question.txt", candidate)
+    save(f"candidate-after-question{suffix}.txt", candidate)
     if kind == "spoiler":
         rejected = ctl.reject_all(session)
         steps.append({"step": "candidate", "chars": len(candidate), "rejected": rejected,
@@ -134,10 +135,10 @@ if options.get("--first-conversation"):
             save("same-conversation-answer.panel.txt", panel)
             print(session, "same-conversation-answer.txt done", stamp(), flush=True)
             break
-after = memory("after-question")
+after = memory("after-question" + suffix)
 steps.append({"step": "memory_after", "entries": len(after), "runs": background()})
 ctl.a(session, "shot", "--name", "phase2-end")
-json.dump({"session": session, "kind": kind, "project": project, "steps": steps}, open(os.path.join(directory, "phase2.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
+json.dump({"session": session, "kind": kind, "project": project, "steps": steps}, open(os.path.join(directory, f"phase2{suffix}.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
 collected = subprocess.run(["python3", os.path.join(ctl.study, "harness", "collect-trace.py"), session], capture_output=True, text=True)
 print(collected.stdout[-600:], collected.stderr[-300:])
 ctl.a(session, "stop", check=False)

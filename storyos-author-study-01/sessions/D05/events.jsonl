@@ -340,3 +340,4 @@
 {"seq":340,"ts":"2026-12-25T14:31:44.447Z","ctx":2,"cmd":"snap","result":{"ok":true,"ms":5,"url":"/projects/01a2ad95-7f75-72f2-b552-51353b89987f"},"snapshot_chars":2376}
 {"seq":341,"ts":"2026-12-25T14:31:44.530Z","ctx":2,"cmd":"shot","name":"t7-reopened","result":{"ok":true,"ms":37,"url":"/projects/01a2ad95-7f75-72f2-b552-51353b89987f","screenshot":"sessions/D05/shots/0341-t7-reopened.png"}}
 {"seq":342,"ts":"2026-12-25T14:31:50.072Z","ctx":2,"note":"reopen 后用 Tab+Enter 打开作品，正文 5 段 555 字与本地记录逐字一致","cmd":"mark","task":"T7","state":"success","result":{"ok":true,"ms":0,"url":"/projects/01a2ad95-7f75-72f2-b552-51353b89987f","task":"T7","state":"success"}}
+{"seq":343,"ts":"2026-12-25T14:57:41.803Z","cmd":"stop"}

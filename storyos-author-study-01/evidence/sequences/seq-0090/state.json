@@ -1,0 +1,333 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 4,
+   "expected_excerpt": "有@C1N1@修表匠在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N3@⟦守灯的人在旧仓库的二楼用粉笔在地上画了一条线，水面起了一层细纹。@C1N6@⟧修表匠在挂着铜铃的门廊下用粉笔在地上画了一条线，水面起了一层细纹。@C1N7@\n",
+   "actual_excerpt": "有@C1N1@修表匠在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N3@⟦⟧修表匠在挂着铜铃的门廊下用粉笔在地上画了一条线，水面起了一层细纹。@C1N7@\n",
+   "diff": {
+    "at": 85,
+    "expected_length": 234,
+    "actual_length": 196,
+    "expected_only": "守灯的人在旧仓库的二楼用粉笔在地上画了一条线，水面起了一层细纹。@C1N6@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb1-97f3-7bb2-8077-0718fce6d273",
+    "frontier": "8",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "第一章",
+  "paras": [
+   "船上的少年在没有路牌的岔口听见有人喊自己的小名，门在身后合上。@C1N2@",
+   "船上的少年在没有@C1N1@修表匠在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N3@守灯的人在旧仓库的二楼用粉笔在地上画了一条线，水面起了一层细纹。@C1N6@",
+   "船上的少年在没有路牌的岔口听见有人喊自己的小名，天就亮了。@C1N5@船上的少年在退潮后的滩涂上等一艘迟到了三天的船，风忽然停了。@C1N4@"
+  ],
+  "para_ids": [
+   "01a2adb1-55dc-7cc1-94fc-17817678d143",
+   "01a2adb1-571b-7629-b60e-a9cc9d8ec0a5",
+   "01a2adb1-7840-7414-b049-b0851ff6c271"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adb1-97f3-7bb2-8077-0718fce6d273",
+   "frontier": "8",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adb1-55d7-77e0-be51-3d05de6da410",
+    "title": "第一章",
+    "current": true
+   }
+  ],
+  "count": "本章 195 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "船上的少年在没有路牌的岔口听见有人喊自己的小名，门在身后合上。@C1N2@\n船上的少年在没有@C1N1@修表匠在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N3@\n船上的少年在没有路牌的岔口听见有人喊自己的小名，天就亮了。@C1N5@船上的少年在退潮后的滩涂上等一艘迟到了三天的船，风忽然停了。@C1N4@",
+   "confirmed": "船上的少年在没有路牌的岔口听见有人喊自己的小名，门在身后合上。@C1N2@\n船上的少年在没有@C1N1@修表匠在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N3@\n船上的少年在没有路牌的岔口听见有人喊自己的小名，天就亮了。@C1N5@船上的少年在退潮后的滩涂上等一艘迟到了三天的船，风忽然停了。@C1N4@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 726,
+   "ms": 30,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 2356,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4895,
+   "ms": 17,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 7069,
+   "ms": 11,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 7394,
+   "ms": 19,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 9180,
+   "ms": 19,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 11897,
+   "ms": 20,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 14338,
+   "ms": 19,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 17260,
+   "ms": 17,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 19681,
+   "ms": 12,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 20020,
+   "ms": 25,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 329,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 339,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 19
+  },
+  {
+   "t": 376,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 392,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 713,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 2350,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 2636,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 2646,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 4884,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 7062,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 7112,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 7117,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 7387,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 8983,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 8987,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 9170,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 11887,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 14330,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 14885,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 12
+  },
+  {
+   "t": 14901,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 17253,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 19675,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 19729,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 19736,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 20010,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

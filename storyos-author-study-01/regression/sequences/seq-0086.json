@@ -1,0 +1,417 @@
+{
+ "id": "seq-0086",
+ "seed": 86,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 150,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.73,
+  "end": 4.81
+ },
+ "ops": [
+  {
+   "op": "type_then_reopen",
+   "sel": 6408,
+   "body": "渡口的哑巴在晒网的空场边把半截蜡烛按灭在碗里，天就亮了。",
+   "gap_ms": 900,
+   "profile": "fresh"
+  },
+  {
+   "op": "enter",
+   "sel": 7135,
+   "where": "end"
+  },
+  {
+   "op": "reopen",
+   "profile": "fresh"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 6778,
+   "body": "修表匠在旧仓库的二楼把半截蜡烛按灭在碗里，水面起了一层细纹。",
+   "gap_ms": 400,
+   "profile": "fresh"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7404,
+   "where": "mid",
+   "body": "修表匠在退潮后的滩涂上听见有人喊自己的小名，风忽然停了。"
+  },
+  {
+   "op": "reopen",
+   "profile": "fresh"
+  },
+  {
+   "op": "paste",
+   "sel": 555,
+   "size": 3000,
+   "multi": false,
+   "text_seed": 382219778
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 2672,
+   "body": "卖盐的女人在没有路牌的岔口听见有人喊自己的小名，钟敲了四下。",
+   "gap_ms": 600
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 7522,
+   "body": "老周在晒网的空场边等一艘迟到了三天的船，天就亮了。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_fast",
+   "sel": 1067,
+   "where": "end",
+   "body": "守灯的人在挂着铜铃的门廊下看着雾一寸一寸地退，谁也没有说话。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 3548
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "1f4533191e98b35c",
+ "signature_normalized": "none;none;type150ms;type_then_reopen|fresh:save_started|empty,p1,c1,nohist,nofault|gap900>enter|end:only_para|small,p1,c1,nohist,nofault|>reopen|fresh|small,p2-3,c1,hist,nofault|>type_then_reopen|fresh:save_started|small,p2-3,c1,nohist,nofault|gap400>type_fast|mid|small,p2-3,c1,nohist,nofault|>reopen|fresh|small,p2-3,c1,hist,nofault|>paste|3000|small,p2-3,c1,nohist,nofault|>type_then_reload|save_started|large,p2-3,c1,hist,nofault|gap600>type_then_reload|no_save_started|large,p2-3,c1,nohist,nofault|gap0>type_fast|end|large,p2-3,c1,nohist,nofault|>switch_chapter|same_chapter|large,p2-3,c1,hist,nofault|>reload|settled|large,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_then_reopen",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 442,
+   "variant": "fresh:save_started",
+   "timing": "gap900",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1
+   },
+   "ms": 6799,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 7242,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 433,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "reopen",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7676,
+   "variant": "fresh",
+   "ms": 681,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_then_reopen",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 8358,
+   "variant": "fresh:save_started",
+   "timing": "gap400",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1
+   },
+   "ms": 6479,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 14837,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 22,
+    "text": "修表匠在退潮后的滩涂上听见有人喊自己的小名，风忽然停了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 150,
+     "real_ms_per_char": 156,
+     "max_gap_ms": 162
+    }
+   },
+   "ms": 5565,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "reopen",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 20402,
+   "variant": "fresh",
+   "ms": 731,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "paste",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 21134,
+   "variant": "3000",
+   "resolved": {
+    "para": 1,
+    "chars": 2988
+   },
+   "ms": 452,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_then_reload",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 21587,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 6711,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_then_reload",
+   "pre": "large,p2-3,c1,nohist,nofault",
+   "t": 28299,
+   "variant": "no_save_started",
+   "timing": "gap0",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 0,
+    "save_state_before": "saving"
+   },
+   "ms": 5436,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "large,p2-3,c1,nohist,nofault",
+   "t": 33736,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "守灯的人在挂着铜铃的门廊下看着雾一寸一寸地退，谁也没有说话。@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 150,
+     "real_ms_per_char": 159,
+     "max_gap_ms": 168
+    }
+   },
+   "ms": 5990,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "switch_chapter",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 39727,
+   "variant": "same_chapter",
+   "ms": 705,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "reload",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 40433,
+   "variant": "settled",
+   "ms": 237,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 8,
+  "ok": 8,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 41063,
+  "per_op_ms": [
+   6799,
+   433,
+   681,
+   6479,
+   5565,
+   731,
+   452,
+   6711,
+   5436,
+   5990,
+   705,
+   237
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 286,
+    "scale": 0,
+    "seq": "0086"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.3,
+    "scale": 34,
+    "seq": "0086"
+   },
+   {
+    "kind": "page_open",
+    "ms": 217,
+    "scale": 34,
+    "seq": "0086",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18,
+    "scale": 35,
+    "seq": "0086"
+   },
+   {
+    "kind": "page_open",
+    "ms": 173,
+    "scale": 35,
+    "seq": "0086",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 71,
+    "seq": "0086"
+   },
+   {
+    "kind": "page_open",
+    "ms": 159,
+    "scale": 71,
+    "seq": "0086",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.8,
+    "scale": 71,
+    "seq": "0086",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 105,
+    "seq": "0086"
+   },
+   {
+    "kind": "page_open",
+    "ms": 216,
+    "scale": 105,
+    "seq": "0086",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 16.1,
+    "scale": 3093,
+    "seq": "0086",
+    "pasted": 2988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.5,
+    "scale": 3093,
+    "seq": "0086"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.4,
+    "scale": 3129,
+    "seq": "0086"
+   },
+   {
+    "kind": "page_open",
+    "ms": 209,
+    "scale": 3129,
+    "seq": "0086",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "page_open",
+    "ms": 215,
+    "scale": 3160,
+    "seq": "0086",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 48.7,
+    "scale": 3160,
+    "seq": "0086"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.3,
+    "scale": 3160,
+    "seq": "0086",
+    "dom_ms": 6.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.2,
+    "scale": 3196,
+    "seq": "0086"
+   },
+   {
+    "kind": "page_open",
+    "ms": 129,
+    "scale": 3196,
+    "seq": "0086",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 129,
+    "scale": 3196,
+    "seq": "0086",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:51:25.685Z",
+ "ended_at": "2026-12-25T14:52:06.748Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 86 --id 86 --profile lifecycle --force"
+}

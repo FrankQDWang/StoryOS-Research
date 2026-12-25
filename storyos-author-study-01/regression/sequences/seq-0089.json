@@ -1,0 +1,406 @@
+{
+ "id": "seq-0089",
+ "seed": 89,
+ "profile": "twotab",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 218122,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.75,
+  "end": 4.23
+ },
+ "ops": [
+  {
+   "op": "two_tab",
+   "sel": 3626,
+   "same": false,
+   "concurrent": false,
+   "body": "修表匠在堤岸尽头等一艘迟到了三天的船，风忽然停了。",
+   "body2": "她的弟弟在晒网的空场边把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "空舱"
+  },
+  {
+   "op": "two_tab",
+   "sel": 4926,
+   "same": false,
+   "concurrent": true,
+   "body": "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。",
+   "body2": "卖盐的女人在没有路牌的岔口等一艘迟到了三天的船，水面起了一层细纹。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 5302,
+   "same": true,
+   "concurrent": true,
+   "body": "测绘员在晒网的空场边用粉笔在地上画了一条线，没有回头。",
+   "body2": "守灯的人在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "旧票"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 4719
+  },
+  {
+   "op": "two_tab",
+   "sel": 1629,
+   "same": false,
+   "concurrent": true,
+   "body": "船上的少年在没有路牌的岔口翻出一张褪色的海图，雨点落在铁皮上。",
+   "body2": "她的弟弟在旧仓库的二楼用粉笔在地上画了一条线，风忽然停了。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 5850,
+   "same": false,
+   "concurrent": false,
+   "body": "老周在漏雨的候船室里把怀表贴在耳朵上，风忽然停了。",
+   "body2": "阿禾在漏雨的候船室里等一艘迟到了三天的船，钟敲了四下。"
+  },
+  {
+   "op": "enter",
+   "sel": 1846,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 546,
+   "where": "end",
+   "body": "修表匠在退潮后的滩涂上把怀表贴在耳朵上，没有回头。"
+  },
+  {
+   "op": "enter",
+   "sel": 9655,
+   "where": "mid"
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "ab0f46a5ff34b6e6",
+ "signature_normalized": "none;none;type45ms;two_tab|diff_para:both_kept|empty,p1,c1,nohist,nofault|sequential>new_chapter|top|small,p2-3,c1,nohist,nofault|>two_tab|diff_para:both_kept|empty,p1,c2,hist,nofault|concurrent>two_tab||small,p2-3,c2,nohist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 空舱2",
+   "at_op": 3,
+   "expected_excerpt": "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。@C2N5@⟦测绘员在晒网的空场边用粉笔在地上画了一条线，没有回头。@C2N7@⟧守灯的人在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N8@\n送信的",
+   "actual_excerpt": "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。@C2N5@⟦⟧守灯的人在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N8@\n送信的",
+   "diff": {
+    "at": 36,
+    "expected_length": 159,
+    "actual_length": 126,
+    "expected_only": "测绘员在晒网的空场边用粉笔在地上画了一条线，没有回头。@C2N7@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb2-35f9-71b2-923c-a8c858ed858a",
+    "frontier": "11",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": true,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "two_tab",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 411,
+   "variant": "diff_para:both_kept",
+   "timing": "sequential",
+   "resolved": {
+    "para_a": 0,
+    "para_b": 1,
+    "second_tab_was_stale": true
+   },
+   "ms": 8750,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 9162,
+   "variant": "top",
+   "resolved": {
+    "title": "空舱2"
+   },
+   "ms": 436,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "two_tab",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 9605,
+   "variant": "diff_para:both_kept",
+   "timing": "concurrent",
+   "resolved": {
+    "para_a": 0,
+    "para_b": 1,
+    "second_tab_was_stale": true
+   },
+   "ms": 8220,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "two_tab",
+   "pre": "small,p2-3,c2,nohist,nofault",
+   "t": 17828,
+   "ms": 51717,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "two_tab",
+   "at_op": 0,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": false,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  },
+  {
+   "kind": "two_tab",
+   "at_op": 2,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": true,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  }
+ ],
+ "saves": {
+  "requests": 13,
+  "ok": 13,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 69637,
+  "per_op_ms": [
+   8750,
+   436,
+   8220,
+   51717
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 310,
+    "scale": 0,
+    "seq": "0089"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.8,
+    "scale": 1,
+    "seq": "0089"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.4,
+    "scale": 1,
+    "seq": "0089",
+    "dom_ms": 5.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 15,
+    "seq": "0089"
+   },
+   {
+    "kind": "page_open",
+    "ms": 174,
+    "scale": 15,
+    "seq": "0089",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.5,
+    "scale": 15,
+    "seq": "0089"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 9,
+    "scale": 15,
+    "seq": "0089"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.8,
+    "scale": 15,
+    "seq": "0089"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 31.9,
+    "scale": 1,
+    "seq": "0089"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 1,
+    "seq": "0089",
+    "dom_ms": 2.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 15,
+    "seq": "0089"
+   },
+   {
+    "kind": "page_open",
+    "ms": 229,
+    "scale": 15,
+    "seq": "0089",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.7,
+    "scale": 15,
+    "seq": "0089"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.1,
+    "scale": 15,
+    "seq": "0089"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.1,
+    "scale": 15,
+    "seq": "0089"
+   },
+   {
+    "kind": "page_open",
+    "ms": 185,
+    "scale": 90,
+    "seq": "0089",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.8,
+    "scale": 90,
+    "seq": "0089"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 8.6,
+    "scale": 90,
+    "seq": "0089"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 90,
+    "seq": "0089"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0089",
+ "started_at": "2026-12-25T14:53:21.339Z",
+ "ended_at": "2026-12-25T14:54:30.976Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 89 --id 89 --profile twotab --force",
+ "minimized_ops": [
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "空舱"
+  },
+  {
+   "op": "two_tab",
+   "sel": 4926,
+   "same": false,
+   "concurrent": true,
+   "body": "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。",
+   "body2": "卖盐的女人在没有路牌的岔口等一艘迟到了三天的船，水面起了一层细纹。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 5302,
+   "same": true,
+   "concurrent": true,
+   "body": "测绘员在晒网的空场边用粉笔在地上画了一条线，没有回头。",
+   "body2": "守灯的人在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 12,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 4,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:two_tab",
+   "ops": 3,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0089.json --minimized"
+}

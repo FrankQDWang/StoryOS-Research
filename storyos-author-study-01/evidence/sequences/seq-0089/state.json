@@ -1,0 +1,431 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 空舱2",
+   "at_op": 3,
+   "expected_excerpt": "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。@C2N5@⟦测绘员在晒网的空场边用粉笔在地上画了一条线，没有回头。@C2N7@⟧守灯的人在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N8@\n送信的",
+   "actual_excerpt": "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。@C2N5@⟦⟧守灯的人在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N8@\n送信的",
+   "diff": {
+    "at": 36,
+    "expected_length": 159,
+    "actual_length": 126,
+    "expected_only": "测绘员在晒网的空场边用粉笔在地上画了一条线，没有回头。@C2N7@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb2-35f9-71b2-923c-a8c858ed858a",
+    "frontier": "11",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": true,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "空舱2",
+  "paras": [
+   "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。@C2N5@测绘员在晒网的空场边用粉笔在地上画了一条线，没有回头。@C2N7@",
+   "送信的邮差在晒网@C2N4@卖盐的女人在没有路牌的岔口等一艘迟到了三天的船，水面起了一层细纹。@C2N6@"
+  ],
+  "para_ids": [
+   "01a2adb1-58a0-7af2-9d10-94d18be7eebe",
+   "01a2adb1-59c6-7f25-93d8-89edf23b3e73"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adb2-35f9-71b2-923c-a8c858ed858a",
+   "frontier": "11",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adb1-3566-7691-807d-0c8f960f49ce",
+    "title": "第一章",
+    "current": false
+   },
+   {
+    "id": "01a2adb1-589c-7f01-8173-5da36db1e73a",
+    "title": "空舱2",
+    "current": true
+   }
+  ],
+  "count": "本章 123 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "修表匠在堤岸尽头等一艘迟到了三天的船，风忽然停了。@C1N2@\n修表匠在堤岸尽头@C1N1@她的弟弟在晒网的空场边把一封没有署名的信折了又折，水面起了一层细纹。@C1N3@",
+   "confirmed": "修表匠在堤岸尽头等一艘迟到了三天的船，风忽然停了。@C1N2@\n修表匠在堤岸尽头@C1N1@她的弟弟在晒网的空场边把一封没有署名的信折了又折，水面起了一层细纹。@C1N3@"
+  },
+  {
+   "chapter": "C2",
+   "title": "空舱2",
+   "deleted": false,
+   "expected": "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。@C2N5@\n送信的邮差在晒网@C2N4@卖盐的女人在没有路牌的岔口等一艘迟到了三天的船，水面起了一层细纹。@C2N6@",
+   "confirmed": "送信的邮差在晒网的空场边听见有人喊自己的小名，门在身后合上。@C2N5@\n送信的邮差在晒网@C2N4@卖盐的女人在没有路牌的岔口等一艘迟到了三天的船，水面起了一层细纹。@C2N6@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 450,
+   "ms": 15,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 2083,
+   "ms": 15,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4348,
+   "ms": 29,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 6898,
+   "ms": 9,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 7223,
+   "ms": 31,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 9667,
+   "ms": 34,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 11262,
+   "ms": 18,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 13795,
+   "ms": 17,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 15758,
+   "ms": 26,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 16130,
+   "ms": 18,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 65976,
+   "ms": 20,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 67739,
+   "ms": 9,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 68055,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 282,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 296,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 17
+  },
+  {
+   "t": 327,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 340,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 444,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 2076,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 2338,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 2355,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 4329,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 6890,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 6940,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 6944,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 7213,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 8981,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 8991,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 9295,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 9307,
+   "kind": "/api/v1/projects/:id/volumes/:id/chapters",
+   "status": 200,
+   "ms": 25
+  },
+  {
+   "t": 9355,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 9370,
+   "kind": "/api/v1/projects/:id/current-chapter",
+   "status": 200,
+   "ms": 31
+  },
+  {
+   "t": 9654,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 12
+  },
+  {
+   "t": 11254,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 11545,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 20
+  },
+  {
+   "t": 11576,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 13782,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 15744,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 15841,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 15850,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 16123,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 17678,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 17685,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 63968,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 63987,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 65969,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 67732,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 67778,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 67782,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 68049,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

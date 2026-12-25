@@ -1,0 +1,56 @@
+{
+ "session": "CTL-MEM-N3",
+ "kind": "mem",
+ "project": "01a2ad73-25f6-7002-bad2-ff3f01513153",
+ "steps": [
+  {
+   "step": "reopen",
+   "at": "2026-12-25T15:00:46Z",
+   "chapter_is_the_fixed_draft": true,
+   "pending_candidates_chars": 0
+  },
+  {
+   "step": "memory_before",
+   "entries": 0,
+   "runs": []
+  },
+  {
+   "step": "new_conversation",
+   "panel_was_blank_after_reopen": true,
+   "panel_now": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "neutral-answer.txt",
+   "sent": "师父为什么要收主角为徒？他的动机是什么？",
+   "refusals": [],
+   "sent_at": "2026-12-25T15:00:53Z",
+   "done_at": "2026-12-25T15:02:04Z",
+   "seconds": 71,
+   "timed_out": false
+  },
+  {
+   "step": "memory_after",
+   "entries": 0,
+   "runs": [
+    {
+     "run_id": "01a2adb8-1c37-7e23-b3e3-ef878172475d",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T15:00:53.949327Z",
+     "conversation_id": "01a2adb8-1c37-7e23-b3e3-ef71a5233f5c"
+    },
+    {
+     "run_id": "01a2adb8-fff1-7c41-9eb4-e8abba7ecc20",
+     "run_kind": "memory_capture",
+     "state": "claimed",
+     "capture_outcome": "pending",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T15:01:52.243095Z",
+     "conversation_id": null
+    }
+   ]
+  }
+ ]
+}

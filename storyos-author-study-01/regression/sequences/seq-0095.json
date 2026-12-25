@@ -1,0 +1,271 @@
+{
+ "id": "seq-0095",
+ "seed": 95,
+ "profile": "twotab",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 3.46,
+  "end": 2.84
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "卖盐的女人在晒网的空场边用粉笔在地上画了一条线，谁也没有说话。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 336,
+   "same": false,
+   "concurrent": false,
+   "body": "她的弟弟在晒网的空场边听见有人喊自己的小名，谁也没有说话。",
+   "body2": "修表匠在旧仓库的二楼翻出一张褪色的海图，天就亮了。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 1161,
+   "same": false,
+   "concurrent": false,
+   "body": "老周在退潮后的滩涂上把半截蜡烛按灭在碗里，天就亮了。",
+   "body2": "测绘员在晒网的空场边把一封没有署名的信折了又折，天就亮了。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1518
+  },
+  {
+   "op": "enter",
+   "sel": 5467,
+   "where": "mid"
+  },
+  {
+   "op": "two_tab",
+   "sel": 592,
+   "same": false,
+   "concurrent": true,
+   "body": "卖盐的女人在挂着铜铃的门廊下把一封没有署名的信折了又折，没有回头。",
+   "body2": "老周在旧仓库的二楼看着雾一寸一寸地退，钟敲了四下。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 4630,
+   "where": "end",
+   "body": "卖盐的女人在退潮后的滩涂上等一艘迟到了三天的船，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 9925,
+   "where": "end",
+   "body": "修表匠在漏雨的候船室里把半截蜡烛按灭在碗里，钟敲了四下。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "石阶"
+  },
+  {
+   "op": "two_tab",
+   "sel": 7123,
+   "same": true,
+   "concurrent": false,
+   "body": "她的弟弟在旧仓库的二楼等一艘迟到了三天的船，没有回头。",
+   "body2": "船上的少年在旧仓库的二楼把半截蜡烛按灭在碗里，谁也没有说话。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 3284
+  },
+  {
+   "op": "enter",
+   "sel": 2615,
+   "where": "end"
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "a81e28a086ad1c66",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>two_tab|diff_para:both_kept|small,p1,c1,hist,nofault|sequential>two_tab||small,p2-3,c1,nohist,nofault|",
+ "result": "blocked",
+ "blocked_reason": "执行器错误：apiRequestContext.get: Target page, context or browser has been closed",
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 436,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在晒网的空场边用粉笔在地上画了一条线，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 59
+    }
+   },
+   "ms": 2290,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "two_tab",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2728,
+   "variant": "diff_para:both_kept",
+   "timing": "sequential",
+   "resolved": {
+    "para_a": 0,
+    "para_b": 1,
+    "second_tab_was_stale": true
+   },
+   "ms": 8532,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "two_tab",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 11261,
+   "ms": 6042,
+   "save_state_after": null
+  }
+ ],
+ "observations": [
+  {
+   "kind": "two_tab",
+   "at_op": 1,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": false,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  }
+ ],
+ "saves": {
+  "requests": 9,
+  "ok": 9,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 17322,
+  "per_op_ms": [
+   2290,
+   8532,
+   6042
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 316,
+    "scale": 0,
+    "seq": "0095"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10,
+    "scale": 0,
+    "seq": "0095",
+    "dom_ms": 6.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.7,
+    "scale": 37,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.5,
+    "scale": 38,
+    "seq": "0095"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.5,
+    "scale": 38,
+    "seq": "0095",
+    "dom_ms": 9.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.1,
+    "scale": 52,
+    "seq": "0095"
+   },
+   {
+    "kind": "page_open",
+    "ms": 266,
+    "scale": 52,
+    "seq": "0095",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23,
+    "scale": 52,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 8,
+    "scale": 52,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 52,
+    "seq": "0095"
+   },
+   {
+    "kind": "page_open",
+    "ms": 264,
+    "scale": 118,
+    "seq": "0095",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.8,
+    "scale": 118,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 10,
+    "scale": 118,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.8,
+    "scale": 118,
+    "seq": "0095"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0095",
+ "started_at": "2026-12-25T14:57:58.426Z",
+ "ended_at": "2026-12-25T14:58:15.748Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 95 --id 95 --profile twotab --force"
+}

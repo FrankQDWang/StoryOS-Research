@@ -1,0 +1,148 @@
+{
+ "id": "seq-0096",
+ "seed": 96,
+ "profile": "twotab",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.84,
+  "end": 2.84
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 3844,
+   "same": true,
+   "concurrent": false,
+   "body": "测绘员在旧仓库的二楼替别人守了一夜的炉火，天就亮了。",
+   "body2": "送信的邮差在晒网的空场边替别人守了一夜的炉火，门在身后合上。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 4889,
+   "same": true,
+   "concurrent": true,
+   "body": "送信的邮差在没有路牌的岔口用粉笔在地上画了一条线，没有回头。",
+   "body2": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，门在身后合上。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 160,
+   "same": false,
+   "concurrent": true,
+   "body": "测绘员在灯塔底下的石阶上把怀表贴在耳朵上，雨点落在铁皮上。",
+   "body2": "守灯的人在漏雨的候船室里听见有人喊自己的小名，雨点落在铁皮上。"
+  },
+  {
+   "op": "enter",
+   "sel": 289,
+   "where": "mid"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6405,
+   "where": "mid",
+   "body": "守灯的人在灯塔底下的石阶上听见有人喊自己的小名，雨点落在铁皮上。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 4221,
+   "same": true,
+   "concurrent": true,
+   "body": "阿禾在堤岸尽头听见有人喊自己的小名，没有回头。",
+   "body2": "测绘员在漏雨的候船室里听见有人喊自己的小名，钟敲了四下。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 7751,
+   "same": true,
+   "concurrent": false,
+   "body": "老周在旧仓库的二楼把怀表贴在耳朵上，雨点落在铁皮上。",
+   "body2": "渡口的哑巴在退潮后的滩涂上把一封没有署名的信折了又折，风忽然停了。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "two_tab",
+   "sel": 8723,
+   "same": true,
+   "concurrent": true,
+   "body": "测绘员在堤岸尽头翻出一张褪色的海图，谁也没有说话。",
+   "body2": "送信的邮差在堤岸尽头把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7077,
+   "where": "end",
+   "body": "她的弟弟在堤岸尽头把半截蜡烛按灭在碗里，钟敲了四下。"
+  },
+  {
+   "op": "enter",
+   "sel": 1404,
+   "where": "mid"
+  }
+ ],
+ "signature": "bff49ca15f90ed9e",
+ "signature_normalized": "none;none;type45ms;type_fast||empty,p1,c1,nohist,nofault|",
+ "result": "blocked",
+ "blocked_reason": "执行器错误：keyboard.type: Target page, context or browser has been closed",
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 599,
+   "ms": 336,
+   "save_state_after": null
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 0,
+  "ok": 0,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 943,
+  "per_op_ms": [
+   336
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 424,
+    "scale": 0,
+    "seq": "0096"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.5,
+    "scale": 0,
+    "seq": "0096",
+    "dom_ms": 10
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0096",
+ "started_at": "2026-12-25T14:58:15.749Z",
+ "ended_at": "2026-12-25T14:58:16.692Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 96 --id 96 --profile twotab --force"
+}

@@ -1,0 +1,218 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "save_stuck",
+   "chapter": "C1 第一章",
+   "at_op": 11,
+   "expected_excerpt": "⟦\n船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。@C1\n\nN4@送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。@C1N5⟧@",
+   "actual_excerpt": "⟦船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3⟧@",
+   "diff": {
+    "at": 0,
+    "expected_length": 174,
+    "actual_length": 106,
+    "expected_only": "\n船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。@C1\n\nN4@送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。@C1N5",
+    "actual_only": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3"
+   },
+   "context": "final",
+   "note": "页面一直没有把输入保存完；“实际”是公开读取接口返回的服务端正文",
+   "server_equals_expected": false,
+   "chars_only_in_this_browser": 68,
+   "save_state": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "68",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": [
+    "状态行：保存中"
+   ],
+   "editor_shows_expected": true,
+   "save_requests": 6,
+   "save_statuses_tail": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    "fault:net::ERR_CONNECTION_FAILED"
+   ],
+   "natural_503": 0,
+   "seconds_since_last_save_request": 136,
+   "outcome_query_polls": 498,
+   "outcome_query_still_polling": true,
+   "injected_fault_earlier": "abort"
+  }
+ ],
+ "page": {
+  "heading": "第一章",
+  "paras": [
+   "",
+   "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。@C1",
+   "",
+   "N4@送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。@C1N5@"
+  ],
+  "para_ids": [
+   "01a2adb6-e127-7f50-9cbe-79e1d41c2622",
+   "01a2adb7-f973-7a33-9943-f5ab5bb9c5b7",
+   "01a2adb7-5cb5-7c28-b4d7-6fbc56ff5a6d",
+   "01a2adb7-ab3c-72f3-8849-0389dbf0dbfe"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saving",
+   "text": "保存中",
+   "unsettled": "68",
+   "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+   "frontier": "5",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adb6-e126-7d81-be07-7b2a40e671f1",
+    "title": "第一章",
+    "current": true
+   }
+  ],
+  "count": "本章 174 字",
+  "focus": "BODY"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "\n船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。@C1\n\nN4@送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。@C1N5@",
+   "confirmed": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 2786,
+   "ms": 28,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4013,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 5485,
+   "ms": 20,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 7270,
+   "ms": 27,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 9574,
+   "ms": 24,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 12128,
+   "ms": 5,
+   "status": null,
+   "failure": "net::ERR_CONNECTION_FAILED",
+   "faulted": true,
+   "tab": 0
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 326,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 347,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 26
+  },
+  {
+   "t": 390,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 424,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 48
+  },
+  {
+   "t": 2779,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 4004,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 5473,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 7265,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 3
+  },
+  {
+   "t": 9557,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 12122,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 102417,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 22
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

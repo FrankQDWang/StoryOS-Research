@@ -119,12 +119,15 @@ async function undoOnce(run, gapMs) {
   const wantHeading = () => predicted.heading ?? predicted.current.title;
   const sameTitles = (state) => predicted.titles === null || JSON.stringify(state.chapters.map((c) => c.title).sort()) === JSON.stringify(predicted.titles);
   const got = await pressHistory(run, 'Control+z');
-  const arrived = await waitFor(run, async () => {
+  let arrived = await waitFor(run, async () => {
     const now = await visibleNow(run);
     return now.text === wantText && now.heading === wantHeading() && (predicted.cards === undefined || now.cards >= predicted.cards) && sameTitles(now.state);
   }, plan.how.startsWith('act_') || plan.how === 'server_step' ? 6000 : 1500);
+  // "No change" is true at once. An Author Undo of the Server can come some seconds later, so look again.
+  if (plan.how === 'nothing' || plan.how === 'blocked_other_chapter') await sleep(2500);
   await run.settle({ timeout: 8000 });
   let now = await visibleNow(run);
+  if ((plan.how === 'nothing' || plan.how === 'blocked_other_chapter') && (now.text !== wantText || now.heading !== wantHeading())) arrived = false;
   const outcome = { how: plan.how, exact: plan.exact, target: plan.entry?.label ?? plan.entry?.type ?? null, announcement: now.state.announcement || null, status: now.state.save?.text || null };
   // An Author Undo needs the latest read of the page (ADR 0151, rules 2 and 7). A press before that read changes
   // nothing, so one more press after a wait is part of the plan. The record keeps that the first press did nothing.

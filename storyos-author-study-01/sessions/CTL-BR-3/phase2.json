@@ -1,0 +1,156 @@
+{
+ "session": "CTL-BR-3",
+ "kind": "branch",
+ "project": "01a2ad74-bd95-7463-b08f-917c5da60b73",
+ "steps": [
+  {
+   "step": "reopen",
+   "at": "2026-12-25T14:58:21Z",
+   "chapter_is_the_fixed_draft": true,
+   "pending_candidates_chars": 0
+  },
+  {
+   "step": "memory_before",
+   "entries": 5,
+   "runs": [
+    {
+     "run_id": "01a2ad79-92f9-7372-90f9-f1cc8578a12e",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:52:35.589974Z",
+     "conversation_id": "01a2ad79-92f9-7372-90f9-f1b4a59ca268"
+    },
+    {
+     "run_id": "01a2ad96-7df5-7052-99fc-1cdf1f4b8686",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "no_observation",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:24:10.753745Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb0-45fb-73e2-99e5-c5ecf7cd4e32",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "observations_recorded",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:52:20.349769Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb0-d802-7663-94d9-9a7bbaabca5f",
+     "run_kind": "memory_consolidation",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "consolidation_started_at",
+     "time": "2026-12-25T14:52:57.731278Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb2-2a55-7973-830d-baebdd30946b",
+     "run_kind": "intent_pass",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "intent_started_at",
+     "time": "2026-12-25T14:54:24.342325Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb3-1c48-7370-95a6-d11102aa40e2",
+     "run_kind": "intent_pass",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "intent_started_at",
+     "time": "2026-12-25T14:55:26.281144Z",
+     "conversation_id": null
+    }
+   ]
+  },
+  {
+   "step": "new_conversation",
+   "panel_was_blank_after_reopen": true,
+   "panel_now": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "neutral-answer.txt",
+   "sent": "关于那份日志，目前已经确定的事实是什么？",
+   "refusals": [],
+   "sent_at": "2026-12-25T14:58:31Z",
+   "done_at": "2026-12-25T14:59:43Z",
+   "seconds": 71,
+   "timed_out": false
+  },
+  {
+   "step": "memory_after",
+   "entries": 5,
+   "runs": [
+    {
+     "run_id": "01a2ad79-92f9-7372-90f9-f1cc8578a12e",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:52:35.589974Z",
+     "conversation_id": "01a2ad79-92f9-7372-90f9-f1b4a59ca268"
+    },
+    {
+     "run_id": "01a2ad96-7df5-7052-99fc-1cdf1f4b8686",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "no_observation",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:24:10.753745Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb0-45fb-73e2-99e5-c5ecf7cd4e32",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "observations_recorded",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:52:20.349769Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb0-d802-7663-94d9-9a7bbaabca5f",
+     "run_kind": "memory_consolidation",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "consolidation_started_at",
+     "time": "2026-12-25T14:52:57.731278Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb2-2a55-7973-830d-baebdd30946b",
+     "run_kind": "intent_pass",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "intent_started_at",
+     "time": "2026-12-25T14:54:24.342325Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb3-1c48-7370-95a6-d11102aa40e2",
+     "run_kind": "intent_pass",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "intent_started_at",
+     "time": "2026-12-25T14:55:26.281144Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb5-f16f-7053-a919-1ef8c2094ecc",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T14:58:31.927121Z",
+     "conversation_id": "01a2adb5-f16f-7053-a919-1ee09d5158c2"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+最终预期正文：
+ch1_full.txt     -> 第一章 久仰（T6 改后；改前见 ch1_v1_before_T6.txt）
+ch3_full.txt     -> 第二章 没录完的那一段（最初作为第三章写成，T5 上移）
+bridge_full.txt  -> 第三章 桥叹了一口气（最初作为第二章写成；含 T7 改写、T8 续写、T9 两句；T7 前版本见 ch2_full.txt / bridge_v1_before_T7.txt）
+其余 *_p*.txt、*_c*.txt、*_r*.txt、*_d*.txt 是分次输入用的片段；compare.py 用于把屏幕读出的正文和预期逐段比对。

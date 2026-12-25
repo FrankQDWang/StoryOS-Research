@@ -1,0 +1,159 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "复现R09-一" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2adb5-382a-7b70-8500-8f18c31648d5/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e497]
+      - generic [aria-hidden] [ref=e499] [cursor=pointer]
+      - generic [ref=e506]:
+        - paragraph [ref=e507]: 腊月二十三，雪从清早下到掌灯，镇上的石板路已经看不出原来的颜色。
+        - paragraph [ref=e508]: 沈砚秋背着半旧的药箱，从渡口一步一步走上来，鞋底沾满了泥和碎冰。
+        - group "候选文字，尚未成为正文" [ref=e843]:
+          - paragraph [ref=e844]: 沈砚秋背着半旧的药箱，从渡口的石阶走上来。雪盖住了台阶，他每一步都先用脚尖探一下；呼出来的白气刚离嘴，就让风刮散了。
+          - generic [ref=e845]:
+            - button "接受" [ref=e846] [cursor=pointer]
+            - button "拒绝" [ref=e847] [cursor=pointer]
+        - paragraph [ref=e848]: 街尽头的茶馆还亮着一盏灯，掌柜老周正拿抹布擦那张谁也不坐的靠窗桌子。
+        - paragraph [ref=e849]: “找人的吧。”老周头也不抬，抹布照旧在桌面上一圈一圈地擦，“这种天气摸到镇上来的，没谁是为了喝口茶。”
+        - group "候选文字，尚未成为正文" [ref=e850]:
+          - paragraph [ref=e851]: “找人的吧。”老周头也不抬，抹布在桌面上停了停，他用拇指指甲刮掉一点干结的茶渍，又照旧一圈一圈地擦，“这种天气摸到镇上来的，没谁是为了喝口茶。”
+          - generic [ref=e854]:
+            - button "接受" [ref=e855] [cursor=pointer]
+            - button "拒绝" [ref=e856] [cursor=pointer]
+        - paragraph [ref=e857]: 沈砚秋没有回答，只把药箱放在脚边，伸手去接那碗冒着白气的热茶。茶是苦的，他却一口喝了半碗。
+        - group "候选文字，尚未成为正文" [ref=e858]:
+          - paragraph [ref=e859]: 沈砚秋没有回答，把药箱放在脚边，接过那碗冒着白气的热茶。茶是苦的，他捧着碗沿，还是一口喝了半碗。
+          - generic [ref=e862]:
+            - button "接受" [ref=e863] [cursor=pointer]
+            - button "拒绝" [ref=e864] [cursor=pointer]
+      - paragraph [ref=e517]
+      - generic [ref=e518]: 本章 198 字
+    - complementary "写作助手对话" [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - strong [ref=e89]: 写作助手
+          - button "新对话" [ref=e90] [cursor=pointer]
+          - button "历史对话" [ref=e93] [cursor=pointer]
+        - generic [ref=e97]:
+          - paragraph [ref=e183]:
+            - generic [ref=e184]: 我刚手动在第五段末尾加了一句。请直接在正文里改第五段：把两句话衔接得更顺。
+          - generic [ref=e185]:
+            - paragraph [ref=e187]: 请直接在正文里提一处修改：把第二段改得更有画面感。
+            - button "用时 38 秒 · 做了 1 步" [ref=e190] [cursor=pointer]
+            - paragraph [ref=e193]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+            - generic [ref=e194]:
+              - paragraph [ref=e195]:
+                - button "第一章 · 第1处修改 保留原句的核心信息（药箱、从渡口上来、鞋底泥冰），增加试探落脚的动作、泥冰落地的水印、勒肩的背带和被风刮散的白气，让雪天赶路的画面更具体可感，同…〔共137字符，可用 read e196 读全文〕
+                  - generic [ref=e197]: 第一章 · 第1处修改
+                  - generic [ref=e200]: 保留原句的核心信息（药箱、从渡口上来、鞋底泥冰），增加试探落脚的动作、泥冰落地的水印、勒肩的背带和被风刮散的白气，让雪天赶路的画面更具体可感，同时保持原文克制的白描语气。
+              - button "回到原来的章节" [ref=e201] [cursor=pointer]
+            - paragraph [ref=e203]: 我已就第二段提出一处改写：在保留“沈砚秋背药箱从渡口上来、鞋底沾满泥和碎冰”这一原意的基础上，加入雪中试探落脚、泥冰磕落印在青石板上、背带勒进肩头、…〔共164字符，可用 read e203 读全文〕
+            - generic [ref=e204]:
+              - button "复制" [ref=e205] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e808] [cursor=pointer]
+              - time [ref=e209]: 5 分钟前
+          - generic [ref=e295]:
+            - paragraph [ref=e297]: 第二段的候选我还没确认，请你直接在正文里再改一次第二段：再短一点，只保留两个细节。
+            - button "用时 54 秒 · 读了 1 章" [ref=e300] [cursor=pointer]
+            - paragraph [ref=e304]: 我准备了更短的第二段，只保留“雪中探脚”和“白气被风刮散”两个细节：“沈砚秋背着半旧的药箱，从渡口的石阶走上来。雪盖住了台阶，他每一步都先用脚尖探一…〔共191字符，可用 read e304 读全文〕
+            - generic [ref=e305]:
+              - button "复制" [ref=e306] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e811] [cursor=pointer]
+              - time [ref=e310]: 4 分钟前
+          - generic [ref=e390]:
+            - paragraph [ref=e392]: 那第二段先放着。请直接在正文里改第四段：把老周那句话改得更冷一点。
+            - button "用时 25 秒 · 做了 1 步" [ref=e395] [cursor=pointer]
+            - paragraph [ref=e398]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+            - generic [ref=e399]:
+              - paragraph [ref=e400]:
+                - button "第一章 · 第1处修改 按作者要求让语气更冷：删去“先生”这一客套称呼，开场直接点破来意；后半句把“这个时节来我们镇上的”改为“这种天气摸到镇上来的”，“没谁是为了喝口…〔共170字符，可用 read e401 读全文〕
+                  - generic [ref=e402]: 第一章 · 第1处修改
+                  - generic [ref=e405]: 按作者要求让语气更冷：删去“先生”这一客套称呼，开场直接点破来意；后半句把“这个时节来我们镇上的”改为“这种天气摸到镇上来的”，“没谁是为了…〔共140字符，可用 read e405 读全文〕
+              - button "回到原来的章节" [ref=e406] [cursor=pointer]
+            - paragraph [ref=e408]: 我已就第四段提出一处改写：老周不再称“先生”，头也不抬、照旧一圈圈擦着桌子，开口便是“找人的吧”，后半句改为“这种天气摸到镇上来的，没谁是为了喝口茶…〔共151字符，可用 read e408 读全文〕
+            - generic [ref=e409]:
+              - button "复制" [ref=e410] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e814] [cursor=pointer]
+              - time [ref=e414]: 3 分钟前
+          - generic [ref=e522]:
+            - paragraph [ref=e524]: 我已经拒绝了第二段的候选。请把你刚才准备的更短的那一版直接提交到正文第二段。
+            - button "用时 20 秒 · 做了 1 步" [ref=e527] [cursor=pointer]
+            - paragraph [ref=e530]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+            - generic [ref=e531]:
+              - paragraph [ref=e532]:
+                - button "第一章 · 第1处修改 按作者要求提交之前准备的更短版本，删去泥冰、水印、背带等描写，只保留“雪中探脚”和“白气被风刮散”两个画面细节，同时保留人物、药箱、从渡口上来的基本信息。" [ref=e533] [cursor=pointer]:
+                  - generic [ref=e534]: 第一章 · 第1处修改
+                  - generic [ref=e537]: 按作者要求提交之前准备的更短版本，删去泥冰、水印、背带等描写，只保留“雪中探脚”和“白气被风刮散”两个画面细节，同时保留人物、药箱、从渡口上来的基本信息。
+              - button "回到原来的章节" [ref=e538] [cursor=pointer]
+            - paragraph [ref=e540]: 已将更短的第二段提交到正文，只保留两个画面细节：一是雪盖台阶、他每一步先用脚尖探一下，二是呼出的白气刚离嘴就让风刮散。修改已作为建议提交，等你决定接受、修改或拒绝。
+            - generic [ref=e541]:
+              - button "复制" [ref=e542] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e817] [cursor=pointer]
+              - time [ref=e546]: 2 分钟前
+          - generic [ref=e632]:
+            - paragraph [ref=e634]: 第四段我接受了。请直接在正文里再改一次第四段：让老周多一个手上的小动作。
+            - button "用时 40 秒 · 做了 1 步" [ref=e637] [cursor=pointer]
+            - paragraph [ref=e640]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+            - generic [ref=e641]:
+              - paragraph [ref=e642]:
+                - button "第一章 · 第1处修改 按作者要求在原有“一圈一圈擦桌”之外增加一个具体的手上小动作：停下抹布、用拇指指甲刮掉干茶渍再继续擦。动作连贯而细碎，显出他自顾自、不把来客当回…〔共140字符，可用 read e643 读全文〕
+                  - generic [ref=e644]: 第一章 · 第1处修改
+                  - generic [ref=e647]: 按作者要求在原有“一圈一圈擦桌”之外增加一个具体的手上小动作：停下抹布、用拇指指甲刮掉干茶渍再继续擦。动作连贯而细碎，显出他自顾自、不把来客当回事的冷淡，头始终不抬，台词不变。
+              - button "回到原来的章节" [ref=e648] [cursor=pointer]
+            - paragraph [ref=e650]: 已在第四段为老周增加一个手上的小动作：他说话时抹布在桌面上停了停，用拇指指甲刮掉一点干结的茶渍，又照旧一圈一圈地擦，头始终不抬，原来的台词保持不变。…〔共150字符，可用 read e650 读全文〕
+            - generic [ref=e651]:
+              - button "复制" [ref=e652] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e820] [cursor=pointer]
+              - time [ref=e656]: 2 分钟前
+          - generic [ref=e755]:
+            - paragraph [ref=e757]: 我刚手动在第五段末尾加了一句。请直接在正文里改第五段：把两句话衔接得更顺。
+            - button "用时 34 秒 · 做了 1 步" [ref=e760] [cursor=pointer]
+            - paragraph [ref=e763]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+            - generic [ref=e764]:
+              - paragraph [ref=e765]:
+                - button "第一章 · 第1处修改 原段从“伸手去接”直接跳到“喝了半碗”，中间缺了接过到入口的动作。把“伸手去接”改为“接过”，再以“捧着碗沿，还是一口喝了半碗”把苦与照喝的转折…〔共165字符，可用 read e766 读全文〕
+                  - generic [ref=e767]: 第一章 · 第1处修改
+                  - generic [ref=e770]: 原段从“伸手去接”直接跳到“喝了半碗”，中间缺了接过到入口的动作。把“伸手去接”改为“接过”，再以“捧着碗沿，还是一口喝了半碗”把苦与照喝的…〔共135字符，可用 read e770 读全文〕
+              - button "回到原来的章节" [ref=e771] [cursor=pointer]
+            - paragraph [ref=e773]: 已调整第五段，让你新加的那句和前文衔接更顺：将“伸手去接”改为“接过那碗冒着白气的热茶”，再以“他捧着碗沿，还是一口喝了半碗”承接“茶是苦的”，使“…〔共162字符，可用 read e773 读全文〕
+            - generic [ref=e774]:
+              - button "复制" [ref=e775] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e823] [cursor=pointer]
+              - time [ref=e779]: 1 分钟前
+          - generic [ref=e121]:
+            - paragraph [ref=e123]: 请直接在正文里改第二段：把“半旧的药箱”改成“磨得发白的药箱”。
+            - button "用时 33 秒 · 读了 1 章" [ref=e826] [cursor=pointer]
+            - paragraph [ref=e828]: 我准备把第二段的“半旧的药箱”改为“磨得发白的药箱”，其余文字不动。但该段还挂在之前那条“更短版本”的待处理建议上，我这次提交被系统拒绝：同一段落存…〔共177字符，可用 read e828 读全文〕
+            - generic [ref=e830]:
+              - button "复制" [ref=e831] [cursor=pointer]
+              - button "重新生成" [ref=e835] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e839] [cursor=pointer]
+              - time [ref=e842]: 刚刚
+        - generic [ref=e99]:
+          - textbox "给写作助手的消息" [active] [ref=e100]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e102] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e103] [cursor=pointer]

@@ -1,0 +1,281 @@
+{
+ "id": "seq-0092",
+ "seed": 92,
+ "profile": "twotab",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.12,
+  "end": 4.13
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了。"
+  },
+  {
+   "op": "enter",
+   "sel": 3009,
+   "where": "mid"
+  },
+  {
+   "op": "two_tab",
+   "sel": 9349,
+   "same": true,
+   "concurrent": false,
+   "body": "她的弟弟在堤岸尽头替别人守了一夜的炉火，雨点落在铁皮上。",
+   "body2": "守灯的人在没有路牌的岔口把怀表贴在耳朵上，钟敲了四下。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 2426,
+   "same": false,
+   "concurrent": false,
+   "body": "船上的少年在堤岸尽头看着雾一寸一寸地退，钟敲了四下。",
+   "body2": "测绘员在挂着铜铃的门廊下数着远处的桅灯，水面起了一层细纹。"
+  },
+  {
+   "op": "enter",
+   "sel": 7210,
+   "where": "end"
+  },
+  {
+   "op": "enter",
+   "sel": 5290,
+   "where": "end"
+  },
+  {
+   "op": "two_tab",
+   "sel": 421,
+   "same": false,
+   "concurrent": false,
+   "body": "修表匠在没有路牌的岔口把一封没有署名的信折了又折，风忽然停了。",
+   "body2": "老周在晒网的空场边等一艘迟到了三天的船，门在身后合上。"
+  },
+  {
+   "op": "enter",
+   "sel": 9832,
+   "where": "end"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 617
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "1b0c79f2d9e2df7a",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|mid:only_para|small,p1,c1,hist,nofault|>two_tab||small,p2-3,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 2,
+   "expected_excerpt": "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了\n。@C1N1@⟦她的弟弟在堤岸尽头替别人守了一夜的炉火，雨点落在铁皮上。@C1N2@⟧守灯的人在没有路牌的岔口把怀表贴在耳朵上，钟敲了四下。@C1N3@",
+   "actual_excerpt": "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了\n。@C1N1@⟦⟧守灯的人在没有路牌的岔口把怀表贴在耳朵上，钟敲了四下。@C1N3@",
+   "diff": {
+    "at": 31,
+    "expected_length": 98,
+    "actual_length": 64,
+    "expected_only": "她的弟弟在堤岸尽头替别人守了一夜的炉火，雨点落在铁皮上。@C1N2@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb4-b33c-7ed2-a2d7-fa106aefe4f5",
+    "frontier": "3",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 430,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 30,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 1897,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2329,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 23
+   },
+   "ms": 687,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "two_tab",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3018,
+   "ms": 6450,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 9553,
+  "per_op_ms": [
+   1897,
+   687,
+   6450
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 333,
+    "scale": 0,
+    "seq": "0092"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.5,
+    "scale": 0,
+    "seq": "0092",
+    "dom_ms": 7.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 30,
+    "seq": "0092"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 34.2,
+    "scale": 31,
+    "seq": "0092"
+   },
+   {
+    "kind": "page_open",
+    "ms": 207,
+    "scale": 31,
+    "seq": "0092",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.5,
+    "scale": 31,
+    "seq": "0092"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 9.4,
+    "scale": 31,
+    "seq": "0092"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.4,
+    "scale": 31,
+    "seq": "0092"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0092",
+ "started_at": "2026-12-25T14:57:04.928Z",
+ "ended_at": "2026-12-25T14:57:14.481Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 92 --id 92 --profile twotab --force",
+ "minimized_ops": [
+  {
+   "op": "two_tab",
+   "sel": 9349,
+   "same": true,
+   "concurrent": false,
+   "body": "她的弟弟在堤岸尽头替别人守了一夜的炉火，雨点落在铁皮上。",
+   "body2": "守灯的人在没有路牌的岔口把怀表贴在耳朵上，钟敲了四下。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 10,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 3,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 2,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:enter",
+   "ops": 1,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0092.json --minimized"
+}

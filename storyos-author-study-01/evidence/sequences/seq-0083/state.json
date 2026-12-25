@@ -1,0 +1,323 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 回声2",
+   "at_op": 10,
+   "expected_excerpt": "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合\n上。@C2N2@⟦测绘员在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。@C2N3@⟧守灯的人在灯塔底下的石阶上听见有人喊自己的小名，风忽然停了。@C2N4@",
+   "actual_excerpt": "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合\n上。@C2N2@⟦⟧守灯的人在灯塔底下的石阶上听见有人喊自己的小名，风忽然停了。@C2N4@",
+   "diff": {
+    "at": 36,
+    "expected_length": 107,
+    "actual_length": 72,
+    "expected_only": "测绘员在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。@C2N3@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adad-487e-78b3-8775-8539ae74ddd2",
+    "frontier": "9",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "回声2",
+  "paras": [
+   "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合",
+   "上。@C2N2@测绘员在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。@C2N3@"
+  ],
+  "para_ids": [
+   "01a2adad-2d1c-7cb3-8a03-2835c6125abb",
+   "01a2adad-3927-7393-9113-77896cddb3a9"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adad-487e-78b3-8775-8539ae74ddd2",
+   "frontier": "9",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adad-2571-7472-99ed-88f45d07cca3",
+    "title": "第一章",
+    "current": false
+   },
+   {
+    "id": "01a2adad-2d10-7490-be0f-e2e174c6cf31",
+    "title": "回声2",
+    "current": true
+   }
+  ],
+  "count": "本章 71 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "守灯的人在灯塔\n底下的石阶上翻出一张褪色的海图，没有回头。@C1N1@",
+   "confirmed": "守灯的人在灯塔\n底下的石阶上翻出一张褪色的海图，没有回头。@C1N1@"
+  },
+  {
+   "chapter": "C2",
+   "title": "回声2",
+   "deleted": false,
+   "expected": "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合\n上。@C2N2@",
+   "confirmed": "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合\n上。@C2N2@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 2214,
+   "ms": 31,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4274,
+   "ms": 33,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 5911,
+   "ms": 37,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 8061,
+   "ms": 15,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 9761,
+   "ms": 22,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 10786,
+   "ms": 11,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 11125,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 740,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 44
+  },
+  {
+   "t": 784,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 48
+  },
+  {
+   "t": 888,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 59
+  },
+  {
+   "t": 950,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 25
+  },
+  {
+   "t": 2196,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 17
+  },
+  {
+   "t": 2715,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 2731,
+   "kind": "/api/v1/projects/:id/volumes/:id/chapters",
+   "status": 200,
+   "ms": 60
+  },
+  {
+   "t": 2815,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 2827,
+   "kind": "/api/v1/projects/:id/current-chapter",
+   "status": 200,
+   "ms": 22
+  },
+  {
+   "t": 4255,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 5467,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 37
+  },
+  {
+   "t": 5511,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 17
+  },
+  {
+   "t": 5900,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 6870,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 22
+  },
+  {
+   "t": 6897,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 18
+  },
+  {
+   "t": 7201,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 7206,
+   "kind": "/api/v1/projects/:id/current-chapter",
+   "status": 200,
+   "ms": 17
+  },
+  {
+   "t": 8053,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 8746,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 8752,
+   "kind": "/api/v1/projects/:id/current-chapter",
+   "status": 200,
+   "ms": 21
+  },
+  {
+   "t": 8940,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 14
+  },
+  {
+   "t": 8955,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 9754,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 10779,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 10831,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 10835,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 11115,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

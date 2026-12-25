@@ -235,3 +235,4 @@
 {"seq":235,"ts":"2026-12-25T14:43:29.634Z","ctx":4,"cmd":"idle","result":{"ok":true,"ms":51674,"url":"/projects/01a2ad95-8eb1-77f1-88f2-182f1cadca4d","waited_ms":51317,"settled":true,"lines":90,"changed_lines":34}}
 {"seq":236,"ts":"2026-12-25T14:43:37.545Z","ctx":4,"cmd":"shot","name":"e8-recap","result":{"ok":true,"ms":47,"url":"/projects/01a2ad95-8eb1-77f1-88f2-182f1cadca4d","screenshot":"sessions/E04/shots/0236-e8-recap.png"}}
 {"seq":237,"ts":"2026-12-25T14:43:37.600Z","ctx":4,"note":"新对话里一句话提问，回顾与三章一致、用三十天、把装病列为不要写；没有被迫重述任何设定","cmd":"mark","task":"E8","state":"success","result":{"ok":true,"ms":0,"url":"/projects/01a2ad95-8eb1-77f1-88f2-182f1cadca4d","task":"E8","state":"success"}}
+{"seq":238,"ts":"2026-12-25T14:57:42.084Z","cmd":"stop"}

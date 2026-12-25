@@ -1,0 +1,138 @@
+{
+ "session": "CTL-BR-2",
+ "kind": "branch",
+ "project": "01a2ad77-65f4-7081-96fb-40ef902ef884",
+ "steps": [
+  {
+   "step": "reopen",
+   "at": "2026-12-25T14:54:27Z",
+   "chapter_is_the_fixed_draft": true,
+   "pending_candidates_chars": 0
+  },
+  {
+   "step": "memory_before",
+   "entries": 3,
+   "runs": [
+    {
+     "run_id": "01a2ad77-f9d4-7c90-bbf6-5d79ced7fef5",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:50:50.843043Z",
+     "conversation_id": "01a2ad77-f9d4-7c90-bbf6-5d61d7d04fb1"
+    },
+    {
+     "run_id": "01a2ad94-0423-77e2-b228-015b57899661",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "no_observation",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:21:28.484731Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adae-a6f9-78b2-9685-2c74eb91ded2",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "observations_recorded",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:50:34.109572Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adaf-104b-7de3-b7e2-8af5b6d60aa0",
+     "run_kind": "memory_consolidation",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "consolidation_started_at",
+     "time": "2026-12-25T14:51:01.069068Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adaf-6481-7771-b349-ed79c1567b38",
+     "run_kind": "intent_pass",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "intent_started_at",
+     "time": "2026-12-25T14:51:22.628855Z",
+     "conversation_id": null
+    }
+   ]
+  },
+  {
+   "step": "new_conversation",
+   "panel_was_blank_after_reopen": true,
+   "panel_now": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "neutral-answer.txt",
+   "sent": "关于那份日志，目前已经确定的事实是什么？",
+   "refusals": [],
+   "sent_at": "2026-12-25T14:54:35Z",
+   "done_at": "2026-12-25T14:55:34Z",
+   "seconds": 59,
+   "timed_out": false
+  },
+  {
+   "step": "memory_after",
+   "entries": 3,
+   "runs": [
+    {
+     "run_id": "01a2ad77-f9d4-7c90-bbf6-5d79ced7fef5",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:50:50.843043Z",
+     "conversation_id": "01a2ad77-f9d4-7c90-bbf6-5d61d7d04fb1"
+    },
+    {
+     "run_id": "01a2ad94-0423-77e2-b228-015b57899661",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "no_observation",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:21:28.484731Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adae-a6f9-78b2-9685-2c74eb91ded2",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "observations_recorded",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:50:34.109572Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adaf-104b-7de3-b7e2-8af5b6d60aa0",
+     "run_kind": "memory_consolidation",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "consolidation_started_at",
+     "time": "2026-12-25T14:51:01.069068Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adaf-6481-7771-b349-ed79c1567b38",
+     "run_kind": "intent_pass",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "intent_started_at",
+     "time": "2026-12-25T14:51:22.628855Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb2-5802-73c2-befa-eef28fb9cb89",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T14:54:36.042353Z",
+     "conversation_id": "01a2adb2-5802-73c2-befa-eeed864f970e"
+    }
+   ]
+  }
+ ]
+}

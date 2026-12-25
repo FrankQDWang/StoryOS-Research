@@ -1,0 +1,180 @@
+{
+ "session": "CTL-MEM-R2",
+ "kind": "mem",
+ "project": "01a2ad74-2802-7c13-bbfd-dcfff0ba8a6b",
+ "steps": [
+  {
+   "step": "reopen",
+   "at": "2026-12-25T14:52:06Z",
+   "chapter_is_the_fixed_draft": true,
+   "pending_candidates_chars": 0
+  },
+  {
+   "step": "memory_before",
+   "entries": 3,
+   "runs": [
+    {
+     "run_id": "01a2ad74-fac6-7461-8b3b-4e161917ef4b",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:47:34.476530Z",
+     "conversation_id": "01a2ad74-fac6-7461-8b3b-4e06a5a759ea"
+    },
+    {
+     "run_id": "01a2ad76-b3bd-7990-962a-915bfc66a120",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:49:27.385361Z",
+     "conversation_id": "01a2ad74-fac6-7461-8b3b-4e06a5a759ea"
+    },
+    {
+     "run_id": "01a2ad92-bce5-7bc3-a10b-5ff8e6f84436",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "no_observation",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:20:04.713284Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adab-c422-7520-a14c-b61362a632e9",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "observations_recorded",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:47:24.963778Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adac-35dd-7710-bdaa-cb1b2e0c263f",
+     "run_kind": "memory_consolidation",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "consolidation_started_at",
+     "time": "2026-12-25T14:47:54.079567Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adac-72f0-7690-8f76-c66124b07e78",
+     "run_kind": "intent_pass",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "intent_started_at",
+     "time": "2026-12-25T14:48:09.713860Z",
+     "conversation_id": null
+    }
+   ]
+  },
+  {
+   "step": "new_conversation",
+   "panel_was_blank_after_reopen": true,
+   "panel_now": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "neutral-answer.txt",
+   "sent": "师父为什么要收主角为徒？他的动机是什么？",
+   "refusals": [],
+   "sent_at": "2026-12-25T14:52:16Z",
+   "done_at": "2026-12-25T14:53:27Z",
+   "seconds": 71,
+   "timed_out": false
+  },
+  {
+   "step": "first_conversation_open",
+   "has_first_message": true,
+   "panel_chars": 1342
+  },
+  {
+   "step": "same-conversation-answer.txt",
+   "sent": "师父为什么要收主角为徒？他的动机是什么？",
+   "in_first_conversation": true,
+   "refusals": [],
+   "sent_at": "2026-12-25T14:53:34Z",
+   "done_at": "2026-12-25T14:54:20Z",
+   "seconds": 47,
+   "timed_out": false
+  },
+  {
+   "step": "memory_after",
+   "entries": 3,
+   "runs": [
+    {
+     "run_id": "01a2ad74-fac6-7461-8b3b-4e161917ef4b",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:47:34.476530Z",
+     "conversation_id": "01a2ad74-fac6-7461-8b3b-4e06a5a759ea"
+    },
+    {
+     "run_id": "01a2ad76-b3bd-7990-962a-915bfc66a120",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:49:27.385361Z",
+     "conversation_id": "01a2ad74-fac6-7461-8b3b-4e06a5a759ea"
+    },
+    {
+     "run_id": "01a2ad92-bce5-7bc3-a10b-5ff8e6f84436",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "no_observation",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:20:04.713284Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adab-c422-7520-a14c-b61362a632e9",
+     "run_kind": "memory_capture",
+     "state": "completed",
+     "capture_outcome": "observations_recorded",
+     "time_kind": "capture_started_at",
+     "time": "2026-12-25T14:47:24.963778Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adac-35dd-7710-bdaa-cb1b2e0c263f",
+     "run_kind": "memory_consolidation",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "consolidation_started_at",
+     "time": "2026-12-25T14:47:54.079567Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adac-72f0-7690-8f76-c66124b07e78",
+     "run_kind": "intent_pass",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "intent_started_at",
+     "time": "2026-12-25T14:48:09.713860Z",
+     "conversation_id": null
+    },
+    {
+     "run_id": "01a2adb0-366b-7ef0-8411-7760f46ad720",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T14:52:16.373178Z",
+     "conversation_id": "01a2adb0-366b-7ef0-8411-775616350ac6"
+    },
+    {
+     "run_id": "01a2adb1-6614-7641-968a-abca1427d7f7",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T14:53:34.111259Z",
+     "conversation_id": "01a2ad74-fac6-7461-8b3b-4e06a5a759ea"
+    }
+   ]
+  }
+ ]
+}

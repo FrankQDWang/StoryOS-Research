@@ -1,0 +1,561 @@
+{
+ "id": "seq-0084",
+ "seed": 84,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 8.51,
+  "end": 7.36
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在挂着铜铃的门廊下数着远处的桅灯，没有回头。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 9599,
+   "where": "end",
+   "body": "她的弟弟在退潮后的滩涂上翻出一张褪色的海图，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1475,
+   "where": "mid",
+   "body": "卖盐的女人在挂着铜铃的门廊下等一艘迟到了三天的船，没有回头。"
+  },
+  {
+   "op": "paste",
+   "sel": 2066,
+   "size": 3000,
+   "multi": false,
+   "text_seed": 412043736
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 1352,
+   "body": "老周在灯塔底下的石阶上数着远处的桅灯，谁也没有说话。",
+   "gap_ms": 600
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 657,
+   "body": "修表匠在灯塔底下的石阶上把怀表贴在耳朵上，门在身后合上。",
+   "gap_ms": 150,
+   "profile": "same"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1708,
+   "where": "mid",
+   "body": "她的弟弟在旧仓库的二楼把怀表贴在耳朵上，钟敲了四下。"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 1202,
+   "body": "守灯的人在灯塔底下的石阶上替别人守了一夜的炉火，风忽然停了。",
+   "gap_ms": 600
+  },
+  {
+   "op": "type_fast",
+   "sel": 7076,
+   "where": "start",
+   "body": "阿禾在漏雨的候船室里替别人守了一夜的炉火，水面起了一层细纹。"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 4422,
+   "body": "阿禾在灯塔底下的石阶上数着远处的桅灯，钟敲了四下。",
+   "gap_ms": 150,
+   "profile": "same"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2817,
+   "where": "mid",
+   "body": "守灯的人在挂着铜铃的门廊下用粉笔在地上画了一条线，风忽然停了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6507,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上把怀表贴在耳朵上，钟敲了四下。"
+  }
+ ],
+ "signature": "1f1d4e2d06306231",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>type_fast|mid|small,p1,c1,hist,nofault|>paste|3000|small,p1,c1,hist,nofault|>reload|settled|large,p1,c1,hist,nofault|>type_then_reload|save_started|large,p1,c1,nohist,nofault|gap600>type_then_reopen|same:no_save_started|large,p1,c1,nohist,nofault|gap150>reload|settled|large,p1,c1,nohist,nofault|>type_fast|mid|large,p1,c1,nohist,nofault|>type_then_reload|save_started|large,p1,c1,hist,nofault|gap600>type_fast|start|large,p1,c1,nohist,nofault|>type_then_reopen|same:no_save_started|large,p1,c1,hist,nofault|gap150>type_fast|mid|large,p1,c1,nohist,nofault|>type_fast|end|large,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 496,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在挂着铜铃的门廊下数着远处的桅灯，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 18
+    }
+   },
+   "ms": 948,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1445,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在退潮后的滩涂上翻出一张褪色的海图，水面起了一层细纹。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 15,
+     "max_gap_ms": 21
+    }
+   },
+   "ms": 1231,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2677,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 27,
+    "text": "卖盐的女人在挂着铜铃的门廊下等一艘迟到了三天的船，没有回头。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 18
+    }
+   },
+   "ms": 1115,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3793,
+   "variant": "3000",
+   "resolved": {
+    "para": 0,
+    "chars": 2988
+   },
+   "ms": 633,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 4427,
+   "variant": "settled",
+   "ms": 313,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_then_reload",
+   "pre": "large,p1,c1,nohist,nofault",
+   "t": 4741,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 1430,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_then_reopen",
+   "pre": "large,p1,c1,nohist,nofault",
+   "t": 6171,
+   "variant": "same:no_save_started",
+   "timing": "gap150",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 0
+   },
+   "ms": 1718,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "reload",
+   "pre": "large,p1,c1,nohist,nofault",
+   "t": 7890,
+   "variant": "settled",
+   "ms": 247,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "large,p1,c1,nohist,nofault",
+   "t": 8138,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 1709,
+    "text": "她的弟弟在旧仓库的二楼把怀表贴在耳朵上，钟敲了四下。@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 20
+    }
+   },
+   "ms": 932,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_then_reload",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 9072,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 1669,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "large,p1,c1,nohist,nofault",
+   "t": 10742,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "阿禾在漏雨的候船室里替别人守了一夜的炉火，水面起了一层细纹。@C1N10@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 14,
+     "max_gap_ms": 23
+    }
+   },
+   "ms": 1131,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_then_reopen",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 11874,
+   "variant": "same:no_save_started",
+   "timing": "gap150",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 0
+   },
+   "ms": 1742,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "type_fast",
+   "pre": "large,p1,c1,nohist,nofault",
+   "t": 13616,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 2818,
+    "text": "守灯的人在挂着铜铃的门廊下用粉笔在地上画了一条线，风忽然停了。@C1N12@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 21
+    }
+   },
+   "ms": 1009,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "type_fast",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 14629,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上把怀表贴在耳朵上，钟敲了四下。@C1N13@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 15,
+     "max_gap_ms": 23
+    }
+   },
+   "ms": 1197,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 12,
+  "ok": 12,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 16309,
+  "per_op_ms": [
+   948,
+   1231,
+   1115,
+   633,
+   313,
+   1430,
+   1718,
+   247,
+   932,
+   1669,
+   1131,
+   1742,
+   1009,
+   1197
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 404,
+    "scale": 0,
+    "seq": "0084"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.9,
+    "scale": 0,
+    "seq": "0084",
+    "dom_ms": 8.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.5,
+    "scale": 33,
+    "seq": "0084"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.8,
+    "scale": 33,
+    "seq": "0084",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15,
+    "scale": 70,
+    "seq": "0084"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.9,
+    "scale": 70,
+    "seq": "0084",
+    "dom_ms": 2.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.3,
+    "scale": 106,
+    "seq": "0084"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 14.2,
+    "scale": 3094,
+    "seq": "0084",
+    "pasted": 2988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.7,
+    "scale": 3094,
+    "seq": "0084"
+   },
+   {
+    "kind": "page_open",
+    "ms": 182,
+    "scale": 3094,
+    "seq": "0084",
+    "how": "reload"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 3126,
+    "seq": "0084"
+   },
+   {
+    "kind": "page_open",
+    "ms": 187,
+    "scale": 3126,
+    "seq": "0084",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "page_open",
+    "ms": 287,
+    "scale": 3160,
+    "seq": "0084",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.2,
+    "scale": 3160,
+    "seq": "0084"
+   },
+   {
+    "kind": "page_open",
+    "ms": 138,
+    "scale": 3160,
+    "seq": "0084",
+    "how": "reload"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.2,
+    "scale": 3160,
+    "seq": "0084",
+    "dom_ms": 7.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.2,
+    "scale": 3192,
+    "seq": "0084"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 32.9,
+    "scale": 3228,
+    "seq": "0084"
+   },
+   {
+    "kind": "page_open",
+    "ms": 204,
+    "scale": 3228,
+    "seq": "0084",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.7,
+    "scale": 3228,
+    "seq": "0084",
+    "dom_ms": 5.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 3265,
+    "seq": "0084"
+   },
+   {
+    "kind": "page_open",
+    "ms": 260,
+    "scale": 3297,
+    "seq": "0084",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 3297,
+    "seq": "0084"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.4,
+    "scale": 3297,
+    "seq": "0084",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.9,
+    "scale": 3335,
+    "seq": "0084"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.7,
+    "scale": 3335,
+    "seq": "0084",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.5,
+    "scale": 3370,
+    "seq": "0084"
+   },
+   {
+    "kind": "page_open",
+    "ms": 169,
+    "scale": 3370,
+    "seq": "0084",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:50:19.092Z",
+ "ended_at": "2026-12-25T14:50:35.401Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 84 --id 84 --profile lifecycle --force"
+}

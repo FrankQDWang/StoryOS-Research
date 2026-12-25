@@ -1,0 +1,462 @@
+{
+ "id": "seq-0081",
+ "seed": 81,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.71,
+  "end": 6.2
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上替别人守了一夜的炉火，没有回头。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7194,
+   "where": "start",
+   "body": "卖盐的女人在灯塔底下的石阶上用粉笔在地上画了一条线，没有回头。"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 9230,
+   "body": "渡口的哑巴在灯塔底下的石阶上听见有人喊自己的小名，天就亮了。",
+   "gap_ms": 900,
+   "profile": "fresh"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "paste",
+   "sel": 6428,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 813069661
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 114,
+   "body": "测绘员在漏雨的候船室里翻出一张褪色的海图，钟敲了四下。",
+   "gap_ms": 600
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2692
+  },
+  {
+   "op": "two_tab",
+   "sel": 8014,
+   "same": true,
+   "concurrent": false,
+   "body": "船上的少年在挂着铜铃的门廊下听见有人喊自己的小名，风忽然停了。",
+   "body2": "修表匠在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 6427,
+   "body": "她的弟弟在旧仓库的二楼翻出一张褪色的海图，没有回头。",
+   "gap_ms": 400,
+   "profile": "fresh"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 120
+  },
+  {
+   "op": "enter",
+   "sel": 2921,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1289,
+   "where": "end",
+   "body": "渡口的哑巴在挂着铜铃的门廊下数着远处的桅灯，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 8533,
+   "body": "卖盐的女人在漏雨的候船室里把怀表贴在耳朵上，谁也没有说话。",
+   "gap_ms": 150,
+   "profile": "same"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "signature": "2a478a8c634a3445",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|start|small,p1,c1,hist,nofault|>type_then_reopen|fresh:save_started|small,p1,c1,hist,nofault|gap900>reload|settled|small,p1,c1,nohist,nofault|>paste|1000|small,p1,c1,nohist,nofault|>type_then_reload|save_started|mid,p1,c1,hist,nofault|gap600>switch_chapter|same_chapter|mid,p1,c1,nohist,nofault|>two_tab||mid,p1,c1,nohist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 7,
+   "expected_excerpt": "，@C1N5@测绘员在漏雨的候船室里翻出一张褪色的海图，钟敲了四下。@C1N6@⟦船上的少年在挂着铜铃的门廊下听见有人喊自己的小名，风忽然停了。@C1N7@⟧修表匠在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@C1N8@",
+   "actual_excerpt": "，@C1N5@测绘员在漏雨的候船室里翻出一张褪色的海图，钟敲了四下。@C1N6@⟦⟧修表匠在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@C1N8@",
+   "diff": {
+    "at": 1129,
+    "expected_length": 1205,
+    "actual_length": 1168,
+    "expected_only": "船上的少年在挂着铜铃的门廊下听见有人喊自己的小名，风忽然停了。@C1N7@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adab-54d8-7772-a69a-e8a3bd2efc84",
+    "frontier": "6",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 520,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上替别人守了一夜的炉火，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 61
+    }
+   },
+   "ms": 2276,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2797,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "卖盐的女人在灯塔底下的石阶上用粉笔在地上画了一条线，没有回头。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 65
+    }
+   },
+   "ms": 2534,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_then_reopen",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5332,
+   "variant": "fresh:save_started",
+   "timing": "gap900",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1
+   },
+   "ms": 3805,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 9139,
+   "variant": "settled",
+   "ms": 301,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "paste",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 9441,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 470,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_then_reload",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 9912,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 3077,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "switch_chapter",
+   "pre": "mid,p1,c1,nohist,nofault",
+   "t": 12990,
+   "variant": "same_chapter",
+   "ms": 452,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "two_tab",
+   "pre": "mid,p1,c1,nohist,nofault",
+   "t": 13442,
+   "ms": 7016,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 8,
+  "ok": 8,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 20665,
+  "per_op_ms": [
+   2276,
+   2534,
+   3805,
+   301,
+   470,
+   3077,
+   452,
+   7016
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 414,
+    "scale": 0,
+    "seq": "0081"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16,
+    "scale": 0,
+    "seq": "0081",
+    "dom_ms": 7.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 35,
+    "seq": "0081"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.9,
+    "scale": 35,
+    "seq": "0081",
+    "dom_ms": 4.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.9,
+    "scale": 72,
+    "seq": "0081"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.3,
+    "scale": 108,
+    "seq": "0081"
+   },
+   {
+    "kind": "page_open",
+    "ms": 334,
+    "scale": 108,
+    "seq": "0081",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "page_open",
+    "ms": 196,
+    "scale": 108,
+    "seq": "0081",
+    "how": "reload"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 15.9,
+    "scale": 1096,
+    "seq": "0081",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.4,
+    "scale": 1096,
+    "seq": "0081"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 70.7,
+    "scale": 1129,
+    "seq": "0081"
+   },
+   {
+    "kind": "page_open",
+    "ms": 282,
+    "scale": 1129,
+    "seq": "0081",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "page_open",
+    "ms": 172,
+    "scale": 1129,
+    "seq": "0081",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.9,
+    "scale": 1129,
+    "seq": "0081"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 31.1,
+    "scale": 1129,
+    "seq": "0081"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.2,
+    "scale": 1129,
+    "seq": "0081"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0081",
+ "started_at": "2026-12-25T14:46:40.596Z",
+ "ended_at": "2026-12-25T14:47:01.261Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 81 --id 81 --profile lifecycle --force",
+ "minimized_ops": [
+  {
+   "op": "type_then_reload",
+   "sel": 114,
+   "body": "测绘员在漏雨的候船室里翻出一张褪色的海图，钟敲了四下。",
+   "gap_ms": 600
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2692
+  },
+  {
+   "op": "two_tab",
+   "sel": 8014,
+   "same": true,
+   "concurrent": false,
+   "body": "船上的少年在挂着铜铃的门廊下听见有人喊自己的小名，风忽然停了。",
+   "body2": "修表匠在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 14,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 8,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 7,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 6,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_then_reopen",
+   "ops": 5,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:reload",
+   "ops": 4,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:paste",
+   "ops": 3,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0081.json --minimized"
+}

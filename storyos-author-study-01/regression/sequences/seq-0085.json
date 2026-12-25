@@ -1,0 +1,480 @@
+{
+ "id": "seq-0085",
+ "seed": 85,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 7.36,
+  "end": 6.62
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "渡口的哑巴在灯塔底下的石阶上看着雾一寸一寸地退，风忽然停了。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "enter",
+   "sel": 6854,
+   "where": "start"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1211
+  },
+  {
+   "op": "type_fast",
+   "sel": 5881,
+   "where": "end",
+   "body": "船上的少年在晒网的空场边看着雾一寸一寸地退，水面起了一层细纹。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 3011,
+   "body": "她的弟弟在旧仓库的二楼数着远处的桅灯，雨点落在铁皮上。",
+   "gap_ms": 300
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "夜航"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 2641,
+   "body": "测绘员在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。",
+   "gap_ms": 0,
+   "profile": "same"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 2993,
+   "body": "卖盐的女人在漏雨的候船室里把怀表贴在耳朵上，钟敲了四下。",
+   "gap_ms": 100
+  }
+ ],
+ "signature": "f494a18eca137436",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>reload|settled|small,p1,c1,hist,nofault|>reopen|same|small,p1,c1,nohist,nofault|>enter|start:only_para|small,p1,c1,nohist,nofault|>reopen|same|small,p2-3,c1,hist,nofault|>switch_chapter|same_chapter|small,p2-3,c1,nohist,nofault|>type_fast|end|small,p2-3,c1,nohist,nofault|>reload|settled|small,p2-3,c1,hist,nofault|>type_then_reload|no_save_started|small,p2-3,c1,nohist,nofault|gap300>new_chapter|menu_below|small,p2-3,c1,nohist,nofault|>type_then_reopen||empty,p1,c2,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "unconfirmed_loss",
+   "chapter": "C2 夜航2",
+   "at_op": 10,
+   "expected_excerpt": "测绘员在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@⟦C2N4@⟧",
+   "actual_excerpt": "测绘员在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@⟦⟧",
+   "diff": {
+    "at": 34,
+    "expected_length": 39,
+    "actual_length": 34,
+    "expected_only": "C2N4@",
+    "actual_only": ""
+   },
+   "context": "reopen_same_after_input",
+   "lost_chars": 5,
+   "confirmed_length": 0,
+   "warning_before": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saving",
+    "save_requests_started": 0,
+    "close_dialogs": 1,
+    "profile": "same"
+   },
+   "warning_after": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "server_equals_visible": true,
+   "server_equals_expected": false,
+   "dialogs": [
+    {
+     "type": "beforeunload",
+     "message": "",
+     "at_op": 10
+    }
+   ]
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 533,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在灯塔底下的石阶上看着雾一寸一寸地退，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 16,
+     "max_gap_ms": 30
+    }
+   },
+   "ms": 1070,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1605,
+   "variant": "settled",
+   "ms": 322,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "reopen",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 1927,
+   "variant": "same",
+   "ms": 787,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "enter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 2715,
+   "variant": "start:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "start"
+   },
+   "ms": 444,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reopen",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3160,
+   "variant": "same",
+   "ms": 683,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 3844,
+   "variant": "same_chapter",
+   "ms": 423,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 4267,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "船上的少年在晒网的空场边看着雾一寸一寸地退，水面起了一层细纹。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 16
+    }
+   },
+   "ms": 929,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "reload",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5198,
+   "variant": "settled",
+   "ms": 234,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_then_reload",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 5433,
+   "variant": "no_save_started",
+   "timing": "gap300",
+   "resolved": {
+    "para": 1,
+    "save_requests_started": 0,
+    "save_state_before": "saving"
+   },
+   "ms": 1309,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 6742,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "夜航2"
+   },
+   "ms": 309,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_then_reopen",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 7051,
+   "ms": 3004,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [
+  {
+   "type": "beforeunload",
+   "message": "",
+   "at_op": 10
+  }
+ ],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 10140,
+  "per_op_ms": [
+   1070,
+   322,
+   787,
+   444,
+   683,
+   423,
+   929,
+   234,
+   1309,
+   309,
+   3004
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 433,
+    "scale": 0,
+    "seq": "0085"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.4,
+    "scale": 0,
+    "seq": "0085",
+    "dom_ms": 9.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.5,
+    "scale": 36,
+    "seq": "0085"
+   },
+   {
+    "kind": "page_open",
+    "ms": 195,
+    "scale": 36,
+    "seq": "0085",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 234,
+    "scale": 36,
+    "seq": "0085",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 37,
+    "seq": "0085"
+   },
+   {
+    "kind": "page_open",
+    "ms": 186,
+    "scale": 37,
+    "seq": "0085",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.4,
+    "scale": 37,
+    "seq": "0085",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 74,
+    "seq": "0085"
+   },
+   {
+    "kind": "page_open",
+    "ms": 130,
+    "scale": 74,
+    "seq": "0085",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 145,
+    "scale": 107,
+    "seq": "0085",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.1,
+    "scale": 107,
+    "seq": "0085"
+   },
+   {
+    "kind": "page_open",
+    "ms": 196,
+    "scale": 39,
+    "seq": "0085",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 39,
+    "seq": "0085"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0085",
+ "started_at": "2026-12-25T14:50:35.402Z",
+ "ended_at": "2026-12-25T14:50:45.542Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 85 --id 85 --profile lifecycle --force",
+ "minimized_ops": [
+  {
+   "op": "reload"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1211
+  },
+  {
+   "op": "type_fast",
+   "sel": 5881,
+   "where": "end",
+   "body": "船上的少年在晒网的空场边看着雾一寸一寸地退，水面起了一层细纹。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 3011,
+   "body": "她的弟弟在旧仓库的二楼数着远处的桅灯，雨点落在铁皮上。",
+   "gap_ms": 300
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "夜航"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 2641,
+   "body": "测绘员在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。",
+   "gap_ms": 0,
+   "profile": "same"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 12,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 11,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 10,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:reload",
+   "ops": 9,
+   "result": "fail",
+   "invariant": "new_chapter",
+   "same": false
+  },
+  {
+   "note": "remove 1:reopen",
+   "ops": 9,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 1:enter",
+   "ops": 8,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 1:reopen",
+   "ops": 7,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0085.json --minimized"
+}

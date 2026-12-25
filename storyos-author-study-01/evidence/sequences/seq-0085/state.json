@@ -1,0 +1,262 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "unconfirmed_loss",
+   "chapter": "C2 夜航2",
+   "at_op": 10,
+   "expected_excerpt": "测绘员在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@⟦C2N4@⟧",
+   "actual_excerpt": "测绘员在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@⟦⟧",
+   "diff": {
+    "at": 34,
+    "expected_length": 39,
+    "actual_length": 34,
+    "expected_only": "C2N4@",
+    "actual_only": ""
+   },
+   "context": "reopen_same_after_input",
+   "lost_chars": 5,
+   "confirmed_length": 0,
+   "warning_before": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saving",
+    "save_requests_started": 0,
+    "close_dialogs": 1,
+    "profile": "same"
+   },
+   "warning_after": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "server_equals_visible": true,
+   "server_equals_expected": false,
+   "dialogs": [
+    {
+     "type": "beforeunload",
+     "message": "",
+     "at_op": 10
+    }
+   ]
+  }
+ ],
+ "page": {
+  "heading": "夜航2",
+  "paras": [
+   "测绘员在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@"
+  ],
+  "para_ids": [
+   "01a2adae-c6d5-7123-8ff8-f8f1284f6f71"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adae-cc72-7a43-b432-18654cca0c92",
+   "frontier": "7",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adae-ad58-7c31-94d6-f27ec1453041",
+    "title": "第一章",
+    "current": false
+   },
+   {
+    "id": "01a2adae-c6d2-74b0-82d0-0ff36756cc92",
+    "title": "夜航2",
+    "current": true
+   }
+  ],
+  "count": "本章 34 字",
+  "focus": "BODY"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "\n渡口的哑巴在灯塔底下的石阶上看着雾一寸一寸地退，风忽然停了。@C1N1@船上的少年在晒网的空场边看着雾一寸一寸地退，水面起了一层细纹。@C1N2@她的弟弟在旧仓库的二楼数着远处的桅灯，雨点落在铁皮上。@C1N3@",
+   "confirmed": "\n渡口的哑巴在灯塔底下的石阶上看着雾一寸一寸地退，风忽然停了。@C1N1@船上的少年在晒网的空场边看着雾一寸一寸地退，水面起了一层细纹。@C1N2@她的弟弟在旧仓库的二楼数着远处的桅灯，雨点落在铁皮上。@C1N3@"
+  },
+  {
+   "chapter": "C2",
+   "title": "夜航2",
+   "deleted": false,
+   "expected": "测绘员在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@C2N4@",
+   "confirmed": ""
+  }
+ ],
+ "saves": [
+  {
+   "t": 1424,
+   "ms": 24,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 2763,
+   "ms": 12,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4997,
+   "ms": 13,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 6512,
+   "ms": 26,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 8289,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 314,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 328,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 23
+  },
+  {
+   "t": 377,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 18
+  },
+  {
+   "t": 401,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 1416,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 2498,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 12
+  },
+  {
+   "t": 2522,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 2756,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 3627,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 3643,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 4988,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 6122,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges"
+  },
+  {
+   "t": 6502,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 6838,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 14
+  },
+  {
+   "t": 6852,
+   "kind": "/api/v1/projects/:id/volumes/:id/chapters",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 6891,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 6899,
+   "kind": "/api/v1/projects/:id/current-chapter",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 7953,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 8283,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  }
+ ],
+ "dialogs": [
+  {
+   "type": "beforeunload",
+   "message": "",
+   "at_op": 10
+  }
+ ],
+ "page_errors": []
+}

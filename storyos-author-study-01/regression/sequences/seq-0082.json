@@ -1,0 +1,709 @@
+{
+ "id": "seq-0082",
+ "seed": 82,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.84,
+  "end": 3.79
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在旧仓库的二楼数着远处的桅灯，雨点落在铁皮上。"
+  },
+  {
+   "op": "paste",
+   "sel": 8425,
+   "size": 8000,
+   "multi": true,
+   "text_seed": 928720993
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 455,
+   "body": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，门在身后合上。",
+   "gap_ms": 400,
+   "profile": "same"
+  },
+  {
+   "op": "paste",
+   "sel": 6313,
+   "size": 3000,
+   "multi": false,
+   "text_seed": 39916996
+  },
+  {
+   "op": "type_fast",
+   "sel": 2396,
+   "where": "start",
+   "body": "修表匠在灯塔底下的石阶上用粉笔在地上画了一条线，谁也没有说话。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5676,
+   "where": "end",
+   "body": "测绘员在挂着铜铃的门廊下数着远处的桅灯，钟敲了四下。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3102,
+   "where": "end",
+   "body": "送信的邮差在堤岸尽头用粉笔在地上画了一条线，水面起了一层细纹。"
+  },
+  {
+   "op": "undo",
+   "times": 5,
+   "gap_ms": 900
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 4284,
+   "body": "修表匠在挂着铜铃的门廊下把一封没有署名的信折了又折，雨点落在铁皮上。",
+   "gap_ms": 600
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "潮信"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 120
+  }
+ ],
+ "signature": "8bb8cb94dc450501",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>paste|8000_multi|small,p1,c1,hist,nofault|>type_then_reopen|same:save_started|large,p2-3,c1,hist,nofault|gap400>paste|3000|large,p2-3,c1,nohist,nofault|>type_fast|start|large,p2-3,c1,hist,nofault|>type_fast|end|large,p2-3,c1,hist,nofault|>type_fast|end|large,p2-3,c1,hist,nofault|>undo|x5:page_step+page_step+page_step+page_step+server_step|large,p2-3,c1,hist,nofault|gap900>type_then_reload|no_save_started|large,p2-3,c1,nohist,nofault|gap600>reload|settled|large,p2-3,c1,nohist,nofault|>new_chapter||large,p2-3,c1,nohist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "new_chapter",
+   "chapter": "C1 第一章",
+   "at_op": 10,
+   "expected_excerpt": "⟦潮信2⟧",
+   "actual_excerpt": "⟦第一章⟧",
+   "diff": {
+    "at": 0,
+    "expected_length": 3,
+    "actual_length": 3,
+    "expected_only": "潮信2",
+    "actual_only": "第一章"
+   },
+   "note": "新章没有打开"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 536,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在旧仓库的二楼数着远处的桅灯，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 61
+    }
+   },
+   "ms": 2134,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2671,
+   "variant": "8000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 7990
+   },
+   "ms": 727,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_then_reopen",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 3408,
+   "variant": "same:save_started",
+   "timing": "gap400",
+   "resolved": {
+    "para": 2,
+    "save_requests_started": 1
+   },
+   "ms": 3361,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "paste",
+   "pre": "large,p2-3,c1,nohist,nofault",
+   "t": 6771,
+   "variant": "3000",
+   "resolved": {
+    "para": 1,
+    "chars": 2988
+   },
+   "ms": 479,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 7251,
+   "variant": "start",
+   "resolved": {
+    "para": 2,
+    "at": "start",
+    "text": "修表匠在灯塔底下的石阶上用粉笔在地上画了一条线，谁也没有说话。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 57
+    }
+   },
+   "ms": 2606,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 9858,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在挂着铜铃的门廊下数着远处的桅灯，钟敲了四下。@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 67
+    }
+   },
+   "ms": 2310,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 12169,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在堤岸尽头用粉笔在地上画了一条线，水面起了一层细纹。@C1N9@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2570,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "undo",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 14740,
+   "variant": "x5:page_step+page_step+page_step+page_step+server_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "paste",
+      "announcement": null,
+      "status": "保存中"
+     },
+     {
+      "how": "server_step",
+      "exact": false,
+      "target": "paste",
+      "announcement": null,
+      "status": "保存中",
+      "actual": "no_change"
+     }
+    ]
+   },
+   "ms": 46974,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 8,
+   "op": "type_then_reload",
+   "pre": "large,p2-3,c1,nohist,nofault",
+   "t": 61715,
+   "variant": "no_save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 0,
+    "save_state_before": "saving"
+   },
+   "ms": 12897,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 9,
+   "op": "reload",
+   "pre": "large,p2-3,c1,nohist,nofault",
+   "t": 74613,
+   "variant": "settled",
+   "ms": 10311,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 10,
+   "op": "new_chapter",
+   "pre": "large,p2-3,c1,nohist,nofault",
+   "t": 84925,
+   "ms": 10139,
+   "save_state_after": "saving"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "paste",
+   "announcement": null,
+   "status": "保存中"
+  },
+  {
+   "kind": "undo_grouping",
+   "at_op": 7,
+   "how": "server_step",
+   "exact": false,
+   "target": "paste",
+   "announcement": null,
+   "status": "保存中",
+   "actual": "no_change",
+   "expected_length": 34,
+   "actual_length": 8059,
+   "restored_text": false
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 7,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "1",
+    "revision": "01a2adb6-008a-7be0-9fc2-4e1e23e4451b",
+    "frontier": "4",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": null,
+   "waited_ms": 4047
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 8,
+   "context": "reload_after_input",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "42",
+    "revision": "01a2adb6-008a-7be0-9fc2-4e1e23e4451b",
+    "frontier": "4",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": [
+    "状态行：保存中"
+   ]
+  },
+  {
+   "kind": "warning_after_reload_after_input",
+   "at_op": 8,
+   "texts": [
+    "状态行：保存中"
+   ]
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 9,
+   "context": "reload",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "42",
+    "revision": "01a2adb6-008a-7be0-9fc2-4e1e23e4451b",
+    "frontier": "4",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": [
+    "状态行：保存中"
+   ]
+  },
+  {
+   "kind": "warning_after_reload",
+   "at_op": 9,
+   "texts": [
+    "状态行：保存中"
+   ]
+  }
+ ],
+ "saves": {
+  "requests": 11,
+  "ok": 10,
+  "faulted": 0,
+  "failed": 1,
+  "natural_503": 1,
+  "outcome_query_polls": 273
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 95163,
+  "per_op_ms": [
+   2134,
+   727,
+   3361,
+   479,
+   2606,
+   2310,
+   2570,
+   46974,
+   12897,
+   10311,
+   10139
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 419,
+    "scale": 0,
+    "seq": "0082"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.3,
+    "scale": 0,
+    "seq": "0082",
+    "dom_ms": 9.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 34,
+    "seq": "0082"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 12.9,
+    "scale": 8024,
+    "seq": "0082",
+    "pasted": 7990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24,
+    "scale": 8024,
+    "seq": "0082"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22,
+    "scale": 8059,
+    "seq": "0082"
+   },
+   {
+    "kind": "page_open",
+    "ms": 357,
+    "scale": 8059,
+    "seq": "0082",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 16.7,
+    "scale": 11047,
+    "seq": "0082",
+    "pasted": 2988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.8,
+    "scale": 11047,
+    "seq": "0082"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13,
+    "scale": 11047,
+    "seq": "0082",
+    "dom_ms": 4.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.1,
+    "scale": 11084,
+    "seq": "0082"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.9,
+    "scale": 11084,
+    "seq": "0082",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25,
+    "scale": 11116,
+    "seq": "0082"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.1,
+    "scale": 11116,
+    "seq": "0082",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.7,
+    "scale": 11153,
+    "seq": "0082"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19,
+    "scale": 11153,
+    "seq": "0082"
+   },
+   {
+    "kind": "undo",
+    "ms": 6,
+    "scale": 11153,
+    "seq": "0082",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.6,
+    "scale": 11116,
+    "seq": "0082"
+   },
+   {
+    "kind": "undo",
+    "ms": 6,
+    "scale": 11116,
+    "seq": "0082",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.5,
+    "scale": 11084,
+    "seq": "0082"
+   },
+   {
+    "kind": "undo",
+    "ms": 7.3,
+    "scale": 11084,
+    "seq": "0082",
+    "via": "page"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.3,
+    "scale": 11047,
+    "seq": "0082",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 158,
+    "scale": 8100,
+    "seq": "0082",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "page_open",
+    "ms": 273,
+    "scale": 8100,
+    "seq": "0082",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0082",
+ "started_at": "2026-12-25T14:58:17.807Z",
+ "ended_at": "2026-12-25T14:59:52.970Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 82 --id 82 --profile lifecycle --force",
+ "minimized_ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在旧仓库的二楼数着远处的桅灯，雨点落在铁皮上。"
+  },
+  {
+   "op": "paste",
+   "sel": 8425,
+   "size": 8000,
+   "multi": true,
+   "text_seed": 928720993
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 455,
+   "body": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，门在身后合上。",
+   "gap_ms": 400,
+   "profile": "same"
+  },
+  {
+   "op": "paste",
+   "sel": 6313,
+   "size": 3000,
+   "multi": false,
+   "text_seed": 39916996
+  },
+  {
+   "op": "type_fast",
+   "sel": 2396,
+   "where": "start",
+   "body": "修表匠在灯塔底下的石阶上用粉笔在地上画了一条线，谁也没有说话。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5676,
+   "where": "end",
+   "body": "测绘员在挂着铜铃的门廊下数着远处的桅灯，钟敲了四下。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3102,
+   "where": "end",
+   "body": "送信的邮差在堤岸尽头用粉笔在地上画了一条线，水面起了一层细纹。"
+  },
+  {
+   "op": "undo",
+   "times": 5,
+   "gap_ms": 900
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 4284,
+   "body": "修表匠在挂着铜铃的门廊下把一封没有署名的信折了又折，雨点落在铁皮上。",
+   "gap_ms": 600
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "潮信"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 120
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 13,
+   "result": "pass",
+   "invariant": null,
+   "same": false
+  }
+ ],
+ "minimized_verified": false,
+ "flaky": true,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0082.json --minimized"
+}

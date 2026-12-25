@@ -79,3 +79,27 @@ seq-0079 lifecycle seed=79 → pass 36s sig=3723d1036be68e1b
 seq-0080 lifecycle seed=80 → fail [two_tab_silent_loss @op7] 21s sig=bdbde994e2cebe80
 seq-0076 lifecycle seed=76 → fail [unconfirmed_loss @op8] 41s sig=81b082a35b004478
 seq-0081 lifecycle seed=81 → fail [two_tab_silent_loss @op7] 21s sig=2a478a8c634a3445
+seq-0083 lifecycle seed=83 → fail [two_tab_silent_loss @op10] 13s sig=14dc8b52f5780c93
+seq-0084 lifecycle seed=84 → pass 16s sig=1f1d4e2d06306231
+seq-0082 lifecycle seed=82 → fail [silent_overwrite @op12] 32s sig=2bd7f26466fad702
+seq-0086 lifecycle seed=86 → pass 41s sig=1f4533191e98b35c
+seq-0085 lifecycle seed=85 → fail [unconfirmed_loss @op10] 10s sig=f494a18eca137436
+seq-0088 lifecycle seed=88 → pass 17s sig=77f6602dda1f4cc1
+seq-0087 lifecycle seed=87 → fail [unconfirmed_loss @op6] 14s sig=60b0a3bb3a9c1489
+seq-0090 twotab seed=90 → fail [two_tab_silent_loss @op4] 22s sig=f440ee3a16521335
+seq-0089 twotab seed=89 → fail [two_tab_silent_loss @op3] 70s sig=ab0f46a5ff34b6e6
+seq-0091 twotab seed=91 → fail [two_tab_silent_loss @op7] 21s sig=e24069ceccab470c
+seq-0092 twotab seed=92 → fail [two_tab_silent_loss @op2] 10s sig=1b0c79f2d9e2df7a
+seq-0093 twotab seed=93 → fail [two_tab_silent_loss @op2] 12s sig=95335c8a71f7763e
+seq-0095 twotab seed=95 → blocked (执行器错误：apiRequestContext.get: Target page, context or browser has been closed) 17s sig=a81e28a086ad1c66
+seq-0096 twotab seed=96 → blocked (执行器错误：keyboard.type: Target page, context or browser has been closed) 1s sig=bff49ca15f90ed9e
+seq-0094 twotab seed=94 → fail [two_tab_silent_loss @op3] 7s sig=98a84d27c6d44e17
+seq-0097 fault_control seed=9700 → pass 13s sig=9adc2750e5eee95b
+seq-0099 已有结果，跳过（--force 重跑）
+seq-0100 已有结果，跳过（--force 重跑）
+seq-0101 fault_drop seed=9700 → pass 13s sig=31e8d5efb3d60af8
+seq-0102 已有结果，跳过（--force 重跑）
+seq-0098 fault_delay seed=9700 → pass 26s sig=1468ecdda60ceb88
+seq-0103 fault_control seed=9701 → pass 17s sig=54919842c784d0b7
+seq-0104 fault_delay seed=9701 → pass 24s sig=b5f87c3e553135f0
+seq-0105 fault_abort seed=9701 → blocked (执行器错误：page.evaluate: Target page, context or browser has been closed) 72s sig=5a47b4cb5fa7d468

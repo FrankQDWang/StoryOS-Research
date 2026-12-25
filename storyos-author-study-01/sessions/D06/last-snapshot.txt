@@ -1,0 +1,250 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "驿火" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "卷一 青石" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章 夜火" [active] [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第二章 马厩" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "第三章 候信" [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+              - listitem [ref=e74]:
+                - button "第四章 晒料" [ref=e75] [cursor=pointer]
+                - button "章菜单" [ref=e76] [cursor=pointer]
+              - listitem [ref=e81]:
+                - button "第五章 渡黑水" [ref=e82] [cursor=pointer]
+                - button "章菜单" [ref=e83] [cursor=pointer]
+              - listitem [ref=e88]:
+                - button "第六章 白草黄芦" [ref=e89] [cursor=pointer]
+                - button "章菜单" [ref=e90] [cursor=pointer]
+              - listitem [ref=e95]:
+                - button "第七章 野狐驿" [ref=e96] [cursor=pointer]
+                - button "章菜单" [ref=e97] [cursor=pointer]
+              - listitem [ref=e102]:
+                - button "第八章 临朔" [ref=e103] [cursor=pointer]
+                - button "章菜单" [ref=e104] [cursor=pointer]
+              - listitem [ref=e109]:
+                - button "第九章 朔庭城" [ref=e110] [cursor=pointer]
+                - button "章菜单" [ref=e111] [cursor=pointer]
+          - listitem [ref=e116]:
+            - generic [ref=e117]:
+              - button "折叠卷" [expanded] [ref=e118] [cursor=pointer]
+              - generic [ref=e121]:
+                - generic "卷二 朔庭" [ref=e122]
+                - button "卷菜单" [ref=e123] [cursor=pointer]
+            - list [ref=e128]:
+              - listitem [ref=e129]:
+                - button "第十章 槐荫馆" [ref=e130] [cursor=pointer]
+                - button "章菜单" [ref=e131] [cursor=pointer]
+              - listitem [ref=e136]:
+                - button "第十一章 墙外市声" [ref=e137] [cursor=pointer]
+                - button "章菜单" [ref=e138] [cursor=pointer]
+              - listitem [ref=e143]:
+                - button "第十二章 换药" [ref=e144] [cursor=pointer]
+                - button "章菜单" [ref=e145] [cursor=pointer]
+              - listitem [ref=e150]:
+                - button "第十三章 候节帅" [ref=e151] [cursor=pointer]
+                - button "章菜单" [ref=e152] [cursor=pointer]
+              - listitem [ref=e157]:
+                - button "第十四章 节堂" [ref=e158] [cursor=pointer]
+                - button "章菜单" [ref=e159] [cursor=pointer]
+              - listitem [ref=e164]:
+                - button "第十五章 添岗" [ref=e165] [cursor=pointer]
+                - button "章菜单" [ref=e166] [cursor=pointer]
+              - listitem [ref=e171]:
+                - button "第十六章 城南消息" [ref=e172] [cursor=pointer]
+                - button "章菜单" [ref=e173] [cursor=pointer]
+              - listitem [ref=e178]:
+                - button "第十七章 馆中长日" [ref=e179] [cursor=pointer]
+                - button "章菜单" [ref=e180] [cursor=pointer]
+              - listitem [ref=e185]:
+                - button "第十八章 秋鼓" [ref=e186] [cursor=pointer]
+                - button "章菜单" [ref=e187] [cursor=pointer]
+          - listitem [ref=e192]:
+            - generic [ref=e193]:
+              - button "折叠卷" [expanded] [ref=e194] [cursor=pointer]
+              - generic [ref=e197]:
+                - generic "卷三 南行" [ref=e198]
+                - button "卷菜单" [ref=e199] [cursor=pointer]
+            - list [ref=e204]:
+              - listitem [ref=e205]:
+                - button "第十九章 槐叶" [ref=e206] [cursor=pointer]
+                - button "章菜单" [ref=e207] [cursor=pointer]
+              - listitem [ref=e212]:
+                - button "第二十章 旧图" [ref=e213] [cursor=pointer]
+                - button "章菜单" [ref=e214] [cursor=pointer]
+              - listitem [ref=e219]:
+                - button "第二十一章 东柳堡" [ref=e220] [cursor=pointer]
+                - button "章菜单" [ref=e221] [cursor=pointer]
+              - listitem [ref=e226]:
+                - button "第二十二章 苦水铺" [ref=e227] [cursor=pointer]
+                - button "章菜单" [ref=e228] [cursor=pointer]
+              - listitem [ref=e233]:
+                - button "第二十三章 盐池" [ref=e234] [cursor=pointer]
+                - button "章菜单" [ref=e235] [cursor=pointer]
+              - listitem [ref=e240]:
+                - button "第二十四章 三眼井" [ref=e241] [cursor=pointer]
+                - button "章菜单" [ref=e242] [cursor=pointer]
+              - listitem [ref=e247]:
+                - button "第二十五章 石炭沟" [ref=e248] [cursor=pointer]
+                - button "章菜单" [ref=e249] [cursor=pointer]
+              - listitem [ref=e254]:
+                - button "第二十六章 沙蒿坡" [ref=e255] [cursor=pointer]
+                - button "章菜单" [ref=e256] [cursor=pointer]
+              - listitem [ref=e261]:
+                - button "第二十七章 饮马川" [ref=e262] [cursor=pointer]
+                - button "章菜单" [ref=e263] [cursor=pointer]
+          - listitem [ref=e268]:
+            - generic [ref=e269]:
+              - button "折叠卷" [expanded] [ref=e270] [cursor=pointer]
+              - generic [ref=e273]:
+                - generic "卷四 归驿" [ref=e274]
+                - button "卷菜单" [ref=e275] [cursor=pointer]
+            - list [ref=e280]:
+              - listitem [ref=e281]:
+                - button "第二十八章 饮马驿" [ref=e282] [cursor=pointer]
+                - button "章菜单" [ref=e283] [cursor=pointer]
+              - listitem [ref=e288]:
+                - button "第二十九章 牛栏驿" [ref=e289] [cursor=pointer]
+                - button "章菜单" [ref=e290] [cursor=pointer]
+              - listitem [ref=e295]:
+                - button "第三十章 长亭驿" [ref=e296] [cursor=pointer]
+                - button "章菜单" [ref=e297] [cursor=pointer]
+              - listitem [ref=e302]:
+                - button "第三十一章 清水驿" [ref=e303] [cursor=pointer]
+                - button "章菜单" [ref=e304] [cursor=pointer]
+              - listitem [ref=e309]:
+                - button "第三十二章 三岔驿" [ref=e310] [cursor=pointer]
+                - button "章菜单" [ref=e311] [cursor=pointer]
+              - listitem [ref=e316]:
+                - button "第三十三章 落雁驿" [ref=e317] [cursor=pointer]
+                - button "章菜单" [ref=e318] [cursor=pointer]
+              - listitem [ref=e323]:
+                - button "第三十四章 板桥驿" [ref=e324] [cursor=pointer]
+                - button "章菜单" [ref=e325] [cursor=pointer]
+              - listitem [ref=e330]:
+                - button "第三十五章 柳林驿" [ref=e331] [cursor=pointer]
+                - button "章菜单" [ref=e332] [cursor=pointer]
+              - listitem [ref=e337]:
+                - button "第三十六章 驿火" [ref=e338] [cursor=pointer]
+                - button "章菜单" [ref=e339] [cursor=pointer]
+      - generic [ref=e344]:
+        - link "项目设置" [ref=e345] [cursor=pointer]:
+          - /url: /projects/01a2ad99-1777-7633-8a17-0e4c1442db3b/settings
+        - button "导出稿件" [ref=e351] [cursor=pointer]
+    - generic [ref=e354]:
+      - button "更多" [ref=e355] [cursor=pointer]
+      - heading "第一章 夜火" [level=2] [ref=e1191]
+      - generic [aria-hidden] [ref=e1193] [cursor=pointer]
+      - generic [ref=e1219]:
+        - paragraph [ref=e1220]: 承熙十一年九月初三，夜，二更刚过，青石驿的狗先叫了起来。
+        - paragraph [ref=e1221]: 韩拾那时还没有睡。他坐在驿厅西头的小案后面，就着一盏油灯誊这个月的驿册。哪一日过了几道文书，换了几匹马，支了几斗料，一笔一笔，都要抄成两份，一份留驿，一份月底递往州里。这活儿没有人催，可他每晚都抄，抄完了才肯睡。
+        - paragraph [ref=e1222]: 青石驿是个小驿。它在黑水河的南岸，背靠一道长满青石的矮岭，驿名就是这么来的。从这里往北到朔庭城，是三百二十里。往南到都城永宁，是一千四百里。驿里有马十七匹，驿卒九人，再加上他这个驿丞，一共十条人命，守着一条路。
+        - paragraph [ref=e1223]: 狗叫得很凶，不是冲着野物的那种叫法。
+        - paragraph [ref=e1224]: 韩拾放下笔，侧耳听了听。北边的驿道上有马蹄声，很乱，一脚深一脚浅，是一匹跑脱了力的马。
+        - paragraph [ref=e1225]: 他站起来，顺手把灯芯拨亮了些。
+        - paragraph [ref=e1226]: “九叔！”
+        - paragraph [ref=e1227]: “听见了。”庞九斤的声音从门房里传出来，带着刚醒的痰音，“北边来的，一匹马。这个钟点，不是好事。”
+        - paragraph [ref=e1228]: 庞九斤今年六十岁，在青石驿待了四十多年，瘸了一条左腿，走路时身子往左一沉一沉的，像一条吃水不匀的船。他披着一件老羊皮袄从门房里出来，手里已经提上了灯笼。
+        - paragraph [ref=e1229]: 两个人刚走到驿门口，那匹马就到了。
+        - paragraph [ref=e1230]: 它是冲着驿门外的灯光来的，到了跟前却收不住脚，前腿一软，整个身子往前栽，把背上的人甩出去一丈多远。马倒在地上，四条腿蹬了几下，嘴里涌出带血的白沫，就不动了。
+        - paragraph [ref=e1231]: 韩拾先看的不是马，是人。
+        - paragraph [ref=e1232]: 那人脸朝下趴在驿道的车辙里，背上斜插着三支赤羽，在灯笼底下红得发黑。
+        - paragraph [ref=e1233]: 三支赤羽。八百里加急。
+        - paragraph [ref=e1234]: 韩拾在青石驿做了六年驿丞，这样的赤羽，一共只见过两回。头一回是承熙七年，朔庭换节度使；第二回是前年，北边下了一场五十年不遇的大雪。两回都是从南往北送的，是朝廷的敕书。
+        - paragraph [ref=e1235]: 从北往南的三支赤羽，他一回也没有见过。
+        - paragraph [ref=e1236]: “搭把手。”他说。
+        - paragraph [ref=e1237]: 他和庞九斤把那人翻过来。是个三十来岁的汉子，方脸，嘴唇干得裂开了几道血口子，两只眼睛半睁着，眼珠子却不会转。他的左手死死攥着胸前的一条皮带，皮带上系着一只竹筒，筒口封着蜡。
+        - paragraph [ref=e1238]: “哪一驿的？”韩拾凑到他耳边问，“姓什么？”
+        - paragraph [ref=e1239]: 那人的喉咙里咕噜了一声。
+        - paragraph [ref=e1240]: “白草驿……鲁……鲁大有。”
+        - paragraph [ref=e1241]: 白草驿是北边的头一站，离这里三十里。这人韩拾不认得，白草驿的急脚他认得四个，没有姓鲁的。可是驿路上的急脚常常调换，认不全也是常事。
+        - paragraph [ref=e1242]: 鲁大有说完这几个字，眼睛往上一翻，人就软了。韩拾探了探他的鼻息，还有，只是很弱。
+        - paragraph [ref=e1243]: “抬到东厢去，灌点热水。”他对闻声赶出来的两个驿卒说，“栓子，去把他的马拖到路边，别挡着道。”
+        - paragraph [ref=e1244]: 竹筒已经到了他的手里。
+        - paragraph [ref=e1245]: 按规矩，加急文书到驿，驿丞要验三样东西：验封，验印，验程限。验完了，在随筒的程单上签上到驿的时刻，换人换马，立刻续递。一刻也不许耽搁。耽搁加急一个时辰，杖八十；耽搁一日，斩。
+        - paragraph [ref=e1246]: 他回到驿厅，把竹筒放在案上，把油灯挪近。
+        - paragraph [ref=e1247]: 筒口的蜡是完好的。他用小刀剔开蜡封，从里面倒出两样东西。一样是程单，一张窄窄的黄纸，上面写着发驿、收处和沿途各驿签押的格子。一样是文书本身，装在一只黄绫的封套里，封套的合口处压着一块封泥，封泥上钤着印。
+        - paragraph [ref=e1248]: 程单上写的是：发驿，朔庭城驿。收处，永宁内枢院。
+        - paragraph [ref=e1249]: 内枢院。朝里管机密文书的地方，寻常的官员连它的门朝哪边开都不知道。
+        - paragraph [ref=e1250]: 韩拾把封套拿起来，凑到灯下去看那块封泥。
+        - paragraph [ref=e1251]: 他看了一眼，手就停住了。
+        - paragraph [ref=e1252]: 驿路上走的文书，封泥是有定规的。寻常公文用青泥，军报用黄泥，只有加急，才许用朱泥。朱泥要调丹砂，颜色是正红，像新漆的门。这一条，他背得比自己的名字还熟。
+        - paragraph [ref=e1253]: 眼前这块封泥不是朱红。
+        - paragraph [ref=e1254]: 它是一种发暗的紫褐色，像干了很久的血，又像熟过头的桑葚。印文倒是钤得端正，六个字，他认了认，是“朔庭节度使印”。
+        - paragraph [ref=e1255]: “九叔，你来看。”
+        - paragraph [ref=e1256]: 庞九斤一沉一沉地走过来，把灯笼搁在地上，眯着眼睛看了半晌。
+        - paragraph [ref=e1257]: “是不是灯底下瞧着发暗？”
+        - paragraph [ref=e1258]: 韩拾又点了一盏灯，两盏并在一处。封泥还是紫褐色。他用指甲在封泥的边上极轻地刮了一下，刮下来一点粉末，在指肚上捻开。粉末也是紫的。
+        - paragraph [ref=e1259]: “不是灯的事。”他说。
+        - paragraph [ref=e1260]: 驿厅里静了下来。外面，栓子拖马的声音一顿一顿地响。
+        - paragraph [ref=e1261]: “驿规第十七条。”韩拾说。他的声音不大，像是说给自己听。“凡加急，封泥朱色，印文清晰。不符者，退回发驿核验，不得续递。”
+        - paragraph [ref=e1262]: “拾哥儿。”庞九斤叫了他一声。
+        - paragraph [ref=e1263]: 整个青石驿，只有庞九斤这样叫他。二十八年前的冬天，是庞九斤在驿门口的雪地里把他拾回来的，所以他叫韩拾。襁褓上绣着一个“韩”字，所以他姓韩。除此以外，关于自己的来历，他知道的不比别人多。
+        - paragraph [ref=e1264]: “拾哥儿，你听九叔一句。”庞九斤把声音压得很低，“换马，签押，把它递下去。三支赤羽，写明了送内枢院，这不是咱们这种人该掂量的东西。封泥是红是紫，自有永宁的大人们去看。你把它扣在手里，耽搁一日就是一个斩字。”
+        - paragraph [ref=e1265]: “续递了不符的加急，也是一个斩字。”韩拾说，“第十七条后面还有半句，九叔你教我背的时候没有漏过。‘驿丞知而续递者，与作伪同罪。’”
+        - paragraph [ref=e1266]: 庞九斤不说话了。
+        - paragraph [ref=e1267]: 韩拾知道他为什么不说话。这部驿规，是庞九斤一条一条教给他的。他七岁开蒙，没有先生，用的就是驿厅墙上贴的那张驿规。庞九斤拿一根马鞭指着，指一个字，念一个字。…〔共178字符，可用 read e1267 读全文〕
+        - paragraph [ref=e1268]: “也许是朔庭那边的丹砂用完了，拿别的泥顶了一顶。”庞九斤终于说，声音有些发虚，“边地上，缺东少西是常事。”
+        - paragraph [ref=e1269]: “也许是。”韩拾说，“那就更该退回去问一句。问明白了，补一道朱泥，再递不迟。”
+        - paragraph [ref=e1270]: “来回六百四十里。”
+        - paragraph [ref=e1271]: “我知道。”
+        - paragraph [ref=e1272]: “这是加急。”
+        - paragraph [ref=e1273]: “我知道。”
+        - paragraph [ref=e1274]: 他把封套轻轻放回案上，没有再碰那块封泥。他的右手不知不觉摸到了腰间。那里用一根旧皮绳系着半枚铜鱼符，是他从记事起就带在身上的东西。鱼符只有左半边，鱼腹上刻着“青石”两个字，断口处有一排细细的齿。庞九斤说，是当年裹在襁褓里的。
+        - paragraph [ref=e1275]: 每逢拿不定主意的时候，他就会去摸它。铜是凉的，齿口有一点硌手。
+        - paragraph [ref=e1276]: 驿门外又有了动静。
+        - paragraph [ref=e1277]: 按驿路上的规矩，加急过境，本驿要在烽台上举火一炬。下一驿望见了火，就知道有加急要到，提前把人和马备在路口，文书一到，接了就走，连马都不用勒住。一驿传一驿，火比马快。从朔庭到永宁，四十多座烽台，一夜之间可以一路亮过去。
+        - paragraph [ref=e1278]: 青石驿的烽台在驿后的矮岭上，是一座一人多高的石墩子，上面常年堆着浸过油的柴。
+        - paragraph [ref=e1279]: 栓子站在驿厅门口，手里举着一支点着了的火把，火光把他那张还没有长开的脸映得通红。
+        - paragraph [ref=e1280]: “驿丞，马拖开了。”他喘着气说，“烽台举不举火？南边柳林驿还等着呢。”
+        - paragraph [ref=e1281]: 韩拾看着那支火把。
+        - paragraph [ref=e1282]: 只要他点一下头，栓子就会跑上矮岭，把那堆柴点着。三十里外的柳林驿会看见火光，会备好马。再过小半个时辰，就会有一个急脚等在路口，伸着手，等着接这只竹筒。
+        - paragraph [ref=e1283]: 到那时候，他就再也没有理由把它留下了。
+        - paragraph [ref=e1284]: “不举。”他说。
+        - paragraph [ref=e1285]: 栓子愣住了。“驿丞？”
+        - paragraph [ref=e1286]: “把火把熄了。”韩拾说，“今夜青石驿没有加急过境。”
+        - paragraph [ref=e1287]: 栓子看看他，又看看庞九斤。庞九斤闭着眼睛，把脸扭向一边，脸上的皱纹在灯影里一道一道，深得像刀刻的。过了很久，他才朝栓子摆了摆手。
+        - paragraph [ref=e1288]: 火把被按进了门边的水缸里，嗤的一声，冒出一股白烟。
+        - paragraph [ref=e1289]: 韩拾把程单摊开，在“青石驿”那一格里提笔写字。他没有写续递的时刻。他写的是：
+        - paragraph [ref=e1290]: 九月初三夜二更到驿。验封泥色紫褐，与制不符。依驿规第十七条，留驿待核。驿丞韩拾。
+        - paragraph [ref=e1291]: 写完了，他把笔搁下，吹了吹纸上的墨。
+        - paragraph [ref=e1292]: “九叔，东厢那个人，今夜你替我看着些。等他醒了，我有话问他。”
+        - paragraph [ref=e1293]: “问什么？”
+        - paragraph [ref=e1294]: “问他这只竹筒，是谁交到他手上的。”
+        - paragraph [ref=e1295]: 庞九斤没有应声。他提起地上的灯笼，一沉一沉地往东厢走，走到门口，又停下来，背对着韩拾说了一句话。
+        - paragraph [ref=e1296]: “拾哥儿，这驿站从前烧过一回。我不想看它再烧第二回。”
+        - paragraph [ref=e1297]: 韩拾知道那一场火。那是景和十二年的冬天，就是他被拾回来的那个冬天，驿厅的老房梁上至今还留着烧黑的印子。可是庞九斤从来不肯多讲，今夜忽然提起来，他想问一句为什么。
+        - paragraph [ref=e1298]: 庞九斤已经出去了。
+        - paragraph [ref=e1299]: 夜很深了。驿后的矮岭上，那座烽台黑沉沉地立着，没有一点火光。三十里外的柳林驿，今夜什么也不会看见。
+      - paragraph [ref=e1300]
+      - generic [ref=e1301]: 本章 3266 字
+    - complementary "写作助手对话" [ref=e558]:
+      - generic [ref=e559]:
+        - generic [ref=e560]:
+          - strong [ref=e561]: 写作助手
+          - button "新对话" [disabled] [ref=e562]
+          - button "历史对话" [ref=e565] [cursor=pointer]
+        - generic [ref=e571]:
+          - textbox "给写作助手的消息" [ref=e572]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e574] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e575] [cursor=pointer]

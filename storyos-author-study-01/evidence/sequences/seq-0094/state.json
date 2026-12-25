@@ -1,0 +1,211 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 3,
+   "expected_excerpt": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然\n停了。@C1N1@修表匠在⟦灯塔底下的石阶上用粉笔在地上画了一条线，门在身后合上。@C1N2@修表匠在⟧挂着铜铃的门廊下看着雾一寸一寸地退，水面起了一层细纹。@C1N3@",
+   "actual_excerpt": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然\n停了。@C1N1@修表匠在⟦⟧挂着铜铃的门廊下看着雾一寸一寸地退，水面起了一层细纹。@C1N3@",
+   "diff": {
+    "at": 39,
+    "expected_length": 109,
+    "actual_length": 72,
+    "expected_only": "灯塔底下的石阶上用粉笔在地上画了一条线，门在身后合上。@C1N2@修表匠在",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb5-c94a-70a3-a081-9410369cae8b",
+    "frontier": "3",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "第一章",
+  "paras": [
+   "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然",
+   "停了。@C1N1@修表匠在灯塔底下的石阶上用粉笔在地上画了一条线，门在身后合上。@C1N2@"
+  ],
+  "para_ids": [
+   "01a2adb5-bb93-7a80-8d48-291c8308d793",
+   "01a2adb5-c0c8-71b6-ba66-c8600743080f"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adb5-c94a-70a3-a081-9410369cae8b",
+   "frontier": "3",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adb5-bb8f-7681-a87e-55094ccfab76",
+    "title": "第一章",
+    "current": true
+   }
+  ],
+  "count": "本章 72 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然\n停了。@C1N1@",
+   "confirmed": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然\n停了。@C1N1@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 1277,
+   "ms": 22,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 1701,
+   "ms": 22,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 3813,
+   "ms": 29,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4761,
+   "ms": 11,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 5096,
+   "ms": 15,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 297,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 307,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 38
+  },
+  {
+   "t": 379,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 26
+  },
+  {
+   "t": 408,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 1268,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 1687,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 2909,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 2927,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 3797,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 4755,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 4808,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 4818,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 5087,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

@@ -1,0 +1,307 @@
+{
+ "id": "seq-0094",
+ "seed": 94,
+ "profile": "twotab",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.84,
+  "end": 3.08
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然停了。"
+  },
+  {
+   "op": "enter",
+   "sel": 8241,
+   "where": "mid"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 9789
+  },
+  {
+   "op": "two_tab",
+   "sel": 2987,
+   "same": true,
+   "concurrent": false,
+   "body": "修表匠在灯塔底下的石阶上用粉笔在地上画了一条线，门在身后合上。",
+   "body2": "修表匠在挂着铜铃的门廊下看着雾一寸一寸地退，水面起了一层细纹。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 1126,
+   "same": true,
+   "concurrent": false,
+   "body": "她的弟弟在旧仓库的二楼把半截蜡烛按灭在碗里，门在身后合上。",
+   "body2": "阿禾在堤岸尽头翻出一张褪色的海图，门在身后合上。"
+  },
+  {
+   "op": "enter",
+   "sel": 4834,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 8329,
+   "where": "end",
+   "body": "阿禾在灯塔底下的石阶上等一艘迟到了三天的船，水面起了一层细纹。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 3077,
+   "same": true,
+   "concurrent": true,
+   "body": "她的弟弟在漏雨的候船室里等一艘迟到了三天的船，门在身后合上。",
+   "body2": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2188,
+   "where": "mid",
+   "body": "渡口的哑巴在堤岸尽头听见有人喊自己的小名，雨点落在铁皮上。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 4083,
+   "same": true,
+   "concurrent": false,
+   "body": "阿禾在灯塔底下的石阶上听见有人喊自己的小名，水面起了一层细纹。",
+   "body2": "送信的邮差在挂着铜铃的门廊下把半截蜡烛按灭在碗里，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 9545,
+   "where": "start",
+   "body": "送信的邮差在漏雨的候船室里把一封没有署名的信折了又折，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 8387,
+   "where": "mid",
+   "body": "阿禾在晒网的空场边用粉笔在地上画了一条线，门在身后合上。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2343
+  }
+ ],
+ "signature": "98a84d27c6d44e17",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|mid:only_para|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p2-3,c1,hist,nofault|>two_tab||small,p2-3,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 3,
+   "expected_excerpt": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然\n停了。@C1N1@修表匠在⟦灯塔底下的石阶上用粉笔在地上画了一条线，门在身后合上。@C1N2@修表匠在⟧挂着铜铃的门廊下看着雾一寸一寸地退，水面起了一层细纹。@C1N3@",
+   "actual_excerpt": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然\n停了。@C1N1@修表匠在⟦⟧挂着铜铃的门廊下看着雾一寸一寸地退，水面起了一层细纹。@C1N3@",
+   "diff": {
+    "at": 39,
+    "expected_length": 109,
+    "actual_length": 72,
+    "expected_only": "灯塔底下的石阶上用粉笔在地上画了一条线，门在身后合上。@C1N2@修表匠在",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb5-c94a-70a3-a081-9410369cae8b",
+    "frontier": "3",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 543,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在没有路牌的岔口翻出一张褪色的海图，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 17
+    }
+   },
+   "ms": 931,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1475,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 25
+   },
+   "ms": 599,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 2075,
+   "variant": "same_chapter",
+   "ms": 683,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "two_tab",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 2758,
+   "ms": 3788,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 6640,
+  "per_op_ms": [
+   931,
+   599,
+   683,
+   3788
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 439,
+    "scale": 0,
+    "seq": "0094"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.2,
+    "scale": 0,
+    "seq": "0094",
+    "dom_ms": 6.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.6,
+    "scale": 34,
+    "seq": "0094"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.7,
+    "scale": 35,
+    "seq": "0094"
+   },
+   {
+    "kind": "page_open",
+    "ms": 221,
+    "scale": 35,
+    "seq": "0094",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.8,
+    "scale": 35,
+    "seq": "0094"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.2,
+    "scale": 35,
+    "seq": "0094"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 35,
+    "seq": "0094"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0094",
+ "started_at": "2026-12-25T14:58:17.815Z",
+ "ended_at": "2026-12-25T14:58:24.455Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 94 --id 94 --profile twotab --force",
+ "minimized_ops": [
+  {
+   "op": "two_tab",
+   "sel": 2987,
+   "same": true,
+   "concurrent": false,
+   "body": "修表匠在灯塔底下的石阶上用粉笔在地上画了一条线，门在身后合上。",
+   "body2": "修表匠在挂着铜铃的门廊下看着雾一寸一寸地退，水面起了一层细纹。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 13,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 4,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "failing_operation_alone",
+   "ops": 1,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0094.json --minimized"
+}

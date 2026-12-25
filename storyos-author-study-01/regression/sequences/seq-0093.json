@@ -1,0 +1,317 @@
+{
+ "id": "seq-0093",
+ "seed": 93,
+ "profile": "twotab",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.12,
+  "end": 4.12
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "她的弟弟在晒网的空场边翻出一张褪色的海图，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 9567,
+   "where": "end",
+   "body": "渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 1977,
+   "same": true,
+   "concurrent": false,
+   "body": "送信的邮差在灯塔底下的石阶上替别人守了一夜的炉火，没有回头。",
+   "body2": "送信的邮差在挂着铜铃的门廊下听见有人喊自己的小名，门在身后合上。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 2908,
+   "same": true,
+   "concurrent": false,
+   "body": "船上的少年在旧仓库的二楼听见有人喊自己的小名，天就亮了。",
+   "body2": "卖盐的女人在晒网的空场边数着远处的桅灯，风忽然停了。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "夜航"
+  },
+  {
+   "op": "two_tab",
+   "sel": 6750,
+   "same": true,
+   "concurrent": true,
+   "body": "阿禾在漏雨的候船室里听见有人喊自己的小名，水面起了一层细纹。",
+   "body2": "修表匠在没有路牌的岔口替别人守了一夜的炉火，谁也没有说话。"
+  },
+  {
+   "op": "enter",
+   "sel": 7595,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 8743,
+   "where": "end",
+   "body": "测绘员在挂着铜铃的门廊下听见有人喊自己的小名，天就亮了。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 330,
+   "same": false,
+   "concurrent": false,
+   "body": "守灯的人在旧仓库的二楼等一艘迟到了三天的船，钟敲了四下。",
+   "body2": "船上的少年在挂着铜铃的门廊下翻出一张褪色的海图，天就亮了。"
+  },
+  {
+   "op": "enter",
+   "sel": 3517,
+   "where": "end"
+  },
+  {
+   "op": "enter",
+   "sel": 1228,
+   "where": "end"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "enter",
+   "sel": 5209,
+   "where": "end"
+  }
+ ],
+ "signature": "95335c8a71f7763e",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>two_tab||small,p1,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 2,
+   "expected_excerpt": "@渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。@C1N2@送信的邮差在⟦灯塔底下的石阶上替别人守了一夜的炉火，没有回头。@C1N3@送信的邮差在⟧挂着铜铃的门廊下听见有人喊自己的小名，门在身后合上。@C1N4@",
+   "actual_excerpt": "@渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。@C1N2@送信的邮差在⟦⟧挂着铜铃的门廊下听见有人喊自己的小名，门在身后合上。@C1N4@",
+   "diff": {
+    "at": 74,
+    "expected_length": 142,
+    "actual_length": 106,
+    "expected_only": "灯塔底下的石阶上替别人守了一夜的炉火，没有回头。@C1N3@送信的邮差在",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb4-c386-70f1-8950-0d766c1c6f93",
+    "frontier": "3",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 400,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在晒网的空场边翻出一张褪色的海图，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2285,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2686,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 61
+    }
+   },
+   "ms": 2233,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "two_tab",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4919,
+   "ms": 6611,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 11580,
+  "per_op_ms": [
+   2285,
+   2233,
+   6611
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 319,
+    "scale": 0,
+    "seq": "0093"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 19.1,
+    "scale": 0,
+    "seq": "0093",
+    "dom_ms": 7.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.5,
+    "scale": 35,
+    "seq": "0093"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.3,
+    "scale": 35,
+    "seq": "0093",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.5,
+    "scale": 68,
+    "seq": "0093"
+   },
+   {
+    "kind": "page_open",
+    "ms": 187,
+    "scale": 68,
+    "seq": "0093",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.4,
+    "scale": 68,
+    "seq": "0093"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 8.5,
+    "scale": 68,
+    "seq": "0093"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.8,
+    "scale": 68,
+    "seq": "0093"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0093",
+ "started_at": "2026-12-25T14:57:07.179Z",
+ "ended_at": "2026-12-25T14:57:18.759Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 93 --id 93 --profile twotab --force",
+ "minimized_ops": [
+  {
+   "op": "two_tab",
+   "sel": 1977,
+   "same": true,
+   "concurrent": false,
+   "body": "送信的邮差在灯塔底下的石阶上替别人守了一夜的炉火，没有回头。",
+   "body2": "送信的邮差在挂着铜铃的门廊下听见有人喊自己的小名，门在身后合上。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 13,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 3,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 2,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 1,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0093.json --minimized"
+}

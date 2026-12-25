@@ -1,0 +1,440 @@
+{
+ "id": "seq-0088",
+ "seed": 88,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.59,
+  "end": 5.75
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在漏雨的候船室里把半截蜡烛按灭在碗里，天就亮了。"
+  },
+  {
+   "op": "reopen",
+   "profile": "fresh"
+  },
+  {
+   "op": "enter",
+   "sel": 2959,
+   "where": "mid"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2131,
+   "where": "end",
+   "body": "阿禾在晒网的空场边把一封没有署名的信折了又折，钟敲了四下。"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "reopen",
+   "profile": "fresh"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 920,
+   "body": "测绘员在没有路牌的岔口用粉笔在地上画了一条线，风忽然停了。",
+   "gap_ms": 600
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 9335,
+   "body": "船上的少年在没有路牌的岔口看着雾一寸一寸地退，雨点落在铁皮上。",
+   "gap_ms": 600
+  },
+  {
+   "op": "type_fast",
+   "sel": 3247,
+   "where": "start",
+   "body": "老周在堤岸尽头用粉笔在地上画了一条线，风忽然停了。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "77f6602dda1f4cc1",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>reopen|fresh|small,p1,c1,hist,nofault|>enter|mid:only_para|small,p1,c1,nohist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>undo|x2:page_step+page_step|small,p2-3,c1,hist,nofault|gap400>reopen|fresh|small,p1,c1,nohist,nofault|>type_then_reload|save_started|small,p1,c1,nohist,nofault|gap600>type_then_reload|save_started|small,p1,c1,nohist,nofault|gap600>type_fast|start|small,p1,c1,nohist,nofault|>reopen|same|small,p1,c1,hist,nofault|>reload|settled|small,p1,c1,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 494,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在漏雨的候船室里把半截蜡烛按灭在碗里，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 55,
+     "max_gap_ms": 70
+    }
+   },
+   "ms": 2394,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "reopen",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2890,
+   "variant": "fresh",
+   "ms": 781,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "enter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 3672,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 2
+   },
+   "ms": 443,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 4118,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "阿禾在晒网的空场边把一封没有署名的信折了又折，钟敲了四下。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 61
+    }
+   },
+   "ms": 2523,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 6642,
+   "variant": "x2:page_step+page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1526,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "reopen",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 8169,
+   "variant": "fresh",
+   "ms": 788,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 8961,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 2591,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 11553,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 2615,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 14168,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "老周在堤岸尽头用粉笔在地上画了一条线，风忽然停了。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 1970,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "reopen",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 16139,
+   "variant": "same",
+   "ms": 674,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 16814,
+   "variant": "settled",
+   "ms": 200,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "page_step",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 8,
+  "ok": 8,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 17375,
+  "per_op_ms": [
+   2394,
+   781,
+   443,
+   2523,
+   1526,
+   788,
+   2591,
+   2615,
+   1970,
+   674,
+   200
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 416,
+    "scale": 0,
+    "seq": "0088"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 17.3,
+    "scale": 0,
+    "seq": "0088",
+    "dom_ms": 9.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 48.4,
+    "scale": 35,
+    "seq": "0088"
+   },
+   {
+    "kind": "page_open",
+    "ms": 235,
+    "scale": 35,
+    "seq": "0088",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20,
+    "scale": 36,
+    "seq": "0088"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.9,
+    "scale": 36,
+    "seq": "0088",
+    "dom_ms": 5.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.7,
+    "scale": 71,
+    "seq": "0088"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17,
+    "scale": 71,
+    "seq": "0088"
+   },
+   {
+    "kind": "undo",
+    "ms": 11.6,
+    "scale": 71,
+    "seq": "0088",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.6,
+    "scale": 36,
+    "seq": "0088"
+   },
+   {
+    "kind": "undo",
+    "ms": 7.3,
+    "scale": 36,
+    "seq": "0088",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 250,
+    "scale": 35,
+    "seq": "0088",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.2,
+    "scale": 70,
+    "seq": "0088"
+   },
+   {
+    "kind": "page_open",
+    "ms": 123,
+    "scale": 70,
+    "seq": "0088",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.1,
+    "scale": 107,
+    "seq": "0088"
+   },
+   {
+    "kind": "page_open",
+    "ms": 112,
+    "scale": 107,
+    "seq": "0088",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7,
+    "scale": 107,
+    "seq": "0088",
+    "dom_ms": 3.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.5,
+    "scale": 138,
+    "seq": "0088"
+   },
+   {
+    "kind": "page_open",
+    "ms": 179,
+    "scale": 138,
+    "seq": "0088",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 98,
+    "scale": 138,
+    "seq": "0088",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 109,
+    "scale": 138,
+    "seq": "0088",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:53:03.963Z",
+ "ended_at": "2026-12-25T14:53:21.338Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 88 --id 88 --profile lifecycle --force"
+}

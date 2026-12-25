@@ -1,0 +1,409 @@
+{
+ "id": "seq-0090",
+ "seed": 90,
+ "profile": "twotab",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.42,
+  "end": 5.93
+ },
+ "ops": [
+  {
+   "op": "two_tab",
+   "sel": 7020,
+   "same": false,
+   "concurrent": false,
+   "body": "船上的少年在没有路牌的岔口听见有人喊自己的小名，门在身后合上。",
+   "body2": "修表匠在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。"
+  },
+  {
+   "op": "enter",
+   "sel": 7303,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7283,
+   "where": "start",
+   "body": "船上的少年在退潮后的滩涂上等一艘迟到了三天的船，风忽然停了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5132,
+   "where": "start",
+   "body": "船上的少年在没有路牌的岔口听见有人喊自己的小名，天就亮了。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 7012,
+   "same": true,
+   "concurrent": false,
+   "body": "守灯的人在旧仓库的二楼用粉笔在地上画了一条线，水面起了一层细纹。",
+   "body2": "修表匠在挂着铜铃的门廊下用粉笔在地上画了一条线，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2232,
+   "where": "end",
+   "body": "渡口的哑巴在旧仓库的二楼把一封没有署名的信折了又折，没有回头。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 3888,
+   "same": false,
+   "concurrent": true,
+   "body": "卖盐的女人在灯塔底下的石阶上把怀表贴在耳朵上，门在身后合上。",
+   "body2": "修表匠在挂着铜铃的门廊下用粉笔在地上画了一条线，雨点落在铁皮上。"
+  },
+  {
+   "op": "enter",
+   "sel": 6691,
+   "where": "mid"
+  },
+  {
+   "op": "type_fast",
+   "sel": 8660,
+   "where": "end",
+   "body": "测绘员在漏雨的候船室里翻出一张褪色的海图，水面起了一层细纹。"
+  },
+  {
+   "op": "enter",
+   "sel": 2814,
+   "where": "mid"
+  }
+ ],
+ "signature": "f440ee3a16521335",
+ "signature_normalized": "none;none;type45ms;two_tab|diff_para:both_kept|empty,p1,c1,nohist,nofault|sequential>enter|end:last_para|small,p2-3,c1,nohist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>type_fast|start|small,p2-3,c1,hist,nofault|>two_tab||small,p2-3,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 4,
+   "expected_excerpt": "有@C1N1@修表匠在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N3@⟦守灯的人在旧仓库的二楼用粉笔在地上画了一条线，水面起了一层细纹。@C1N6@⟧修表匠在挂着铜铃的门廊下用粉笔在地上画了一条线，水面起了一层细纹。@C1N7@\n",
+   "actual_excerpt": "有@C1N1@修表匠在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N3@⟦⟧修表匠在挂着铜铃的门廊下用粉笔在地上画了一条线，水面起了一层细纹。@C1N7@\n",
+   "diff": {
+    "at": 85,
+    "expected_length": 234,
+    "actual_length": 196,
+    "expected_only": "守灯的人在旧仓库的二楼用粉笔在地上画了一条线，水面起了一层细纹。@C1N6@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb1-97f3-7bb2-8077-0718fce6d273",
+    "frontier": "8",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "two_tab",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 638,
+   "variant": "diff_para:both_kept",
+   "timing": "sequential",
+   "resolved": {
+    "para_a": 0,
+    "para_b": 1,
+    "second_tab_was_stale": true
+   },
+   "ms": 8500,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 9139,
+   "variant": "end:last_para",
+   "resolved": {
+    "para": 1,
+    "at": "end"
+   },
+   "ms": 436,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9577,
+   "variant": "end",
+   "resolved": {
+    "para": 2,
+    "at": "end",
+    "text": "船上的少年在退潮后的滩涂上等一艘迟到了三天的船，风忽然停了。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2475,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12053,
+   "variant": "start",
+   "resolved": {
+    "para": 2,
+    "at": "start",
+    "text": "船上的少年在没有路牌的岔口听见有人喊自己的小名，天就亮了。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2430,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "two_tab",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14484,
+   "ms": 7005,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "two_tab",
+   "at_op": 0,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": false,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  }
+ ],
+ "saves": {
+  "requests": 11,
+  "ok": 11,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 21559,
+  "per_op_ms": [
+   8500,
+   436,
+   2475,
+   2430,
+   7005
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 504,
+    "scale": 0,
+    "seq": "0090"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.1,
+    "scale": 1,
+    "seq": "0090"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.8,
+    "scale": 1,
+    "seq": "0090",
+    "dom_ms": 10.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 15,
+    "seq": "0090"
+   },
+   {
+    "kind": "page_open",
+    "ms": 197,
+    "scale": 15,
+    "seq": "0090",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 15,
+    "seq": "0090"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 10.5,
+    "scale": 15,
+    "seq": "0090"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.1,
+    "scale": 15,
+    "seq": "0090"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.3,
+    "scale": 86,
+    "seq": "0090"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4,
+    "scale": 86,
+    "seq": "0090",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.6,
+    "scale": 122,
+    "seq": "0090"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.5,
+    "scale": 122,
+    "seq": "0090",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 157,
+    "seq": "0090"
+   },
+   {
+    "kind": "page_open",
+    "ms": 262,
+    "scale": 157,
+    "seq": "0090",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 157,
+    "seq": "0090"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 10.4,
+    "scale": 157,
+    "seq": "0090"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.7,
+    "scale": 157,
+    "seq": "0090"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0090",
+ "started_at": "2026-12-25T14:53:29.602Z",
+ "ended_at": "2026-12-25T14:53:51.161Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 90 --id 90 --profile twotab --force",
+ "minimized_ops": [
+  {
+   "op": "two_tab",
+   "sel": 7012,
+   "same": true,
+   "concurrent": false,
+   "body": "守灯的人在旧仓库的二楼用粉笔在地上画了一条线，水面起了一层细纹。",
+   "body2": "修表匠在挂着铜铃的门廊下用粉笔在地上画了一条线，水面起了一层细纹。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 10,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 5,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:two_tab",
+   "ops": 4,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:enter",
+   "ops": 3,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 2,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 1,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0090.json --minimized"
+}

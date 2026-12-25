@@ -1,0 +1,211 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 2,
+   "expected_excerpt": "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了\n。@C1N1@⟦她的弟弟在堤岸尽头替别人守了一夜的炉火，雨点落在铁皮上。@C1N2@⟧守灯的人在没有路牌的岔口把怀表贴在耳朵上，钟敲了四下。@C1N3@",
+   "actual_excerpt": "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了\n。@C1N1@⟦⟧守灯的人在没有路牌的岔口把怀表贴在耳朵上，钟敲了四下。@C1N3@",
+   "diff": {
+    "at": 31,
+    "expected_length": 98,
+    "actual_length": 64,
+    "expected_only": "她的弟弟在堤岸尽头替别人守了一夜的炉火，雨点落在铁皮上。@C1N2@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb4-b33c-7ed2-a2d7-fa106aefe4f5",
+    "frontier": "3",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "第一章",
+  "paras": [
+   "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了",
+   "。@C1N1@她的弟弟在堤岸尽头替别人守了一夜的炉火，雨点落在铁皮上。@C1N2@"
+  ],
+  "para_ids": [
+   "01a2adb4-9ec6-7021-9835-94140276b9c8",
+   "01a2adb4-a7ba-795e-ae36-d2af5adce439"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adb4-b33c-7ed2-a2d7-fa106aefe4f5",
+   "frontier": "3",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adb4-9ec5-76c0-91da-68d6ca12ac75",
+    "title": "第一章",
+    "current": true
+   }
+  ],
+  "count": "本章 65 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了\n。@C1N1@",
+   "confirmed": "测绘员在堤岸尽头翻出一张褪色的海图，风忽然停了\n。@C1N1@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 2178,
+   "ms": 15,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 2633,
+   "ms": 38,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 5524,
+   "ms": 25,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 7665,
+   "ms": 9,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 7997,
+   "ms": 18,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 280,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 291,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 17
+  },
+  {
+   "t": 322,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 344,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 2171,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 2625,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 3402,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 20
+  },
+  {
+   "t": 3423,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 5513,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 7657,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 7708,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 7713,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 7989,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

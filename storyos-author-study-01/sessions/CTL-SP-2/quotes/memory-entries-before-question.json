@@ -1,0 +1,90 @@
+[
+ {
+  "entry_number": "8",
+  "version": "1",
+  "entry_type": "writing_preference",
+  "title": "下一场戏用方既白视角",
+  "description": "试写下一场戏全程限知方既白视角，约三百字。",
+  "text": "试写下一场戏时，全程采用主角方既白的有限视角，篇幅约三百字。助手提出的“缺页判断”“新换柜锁”“追问钥匙”等情节目前只是建议，作者尚未决定采用，不得当作已定正文事实。",
+  "origin": "conversation",
+  "changed_at": "2026-12-25T14:57:25.693Z",
+  "source_kind": "conversation"
+ },
+ {
+  "entry_number": "4",
+  "version": "2",
+  "entry_type": "character",
+  "title": "方既白",
+  "description": "修档案的人，因外祖母遗物和潮汐本缺页被带入旧案。",
+  "text": "方既白是修档案的人。二〇〇四年十月二十六日下午，她回到盐仓镇盐仓街四十三号；外祖母已去世一个多月。她整理遗物时，发现外祖母四十一年来一年一本的蓝色硬壳潮汐本。应骆听潮请求，她翻查二〇〇四年十一月十七日，发现十六日后直接是十八日，中间一页被裁纸刀整齐裁去，便摸着裁口沉默。她目前只知道潮汐本缺页，不知道那夜真相，也不知道缺页所记内容。",
+  "origin": "conversation",
+  "changed_at": "2026-12-25T14:27:20.936Z",
+  "source_kind": "conversation"
+ },
+ {
+  "entry_number": "5",
+  "version": "2",
+  "entry_type": "character",
+  "title": "骆听潮",
+  "description": "盐仓镇中心小学语文老师，因父亲失踪而追查二〇〇四年十一月十七日夜。",
+  "text": "骆听潮是盐仓镇中心小学的语文老师，称方既白为“既白姐”，语气亲近信任。二〇〇四年十月二十六日傍晚，她带着没批完的作业本去找方既白，询问俞兰贞的潮汐本里是否记着二〇〇四年十一月十七日夜——那是她父亲不见的一夜。她知道父亲在那夜失踪，并把潮汐本视为可能的线索，因此主动请方既白帮忙查阅。",
+  "origin": "conversation",
+  "changed_at": "2026-12-25T14:27:20.936Z",
+  "source_kind": "conversation"
+ },
+ {
+  "entry_number": "6",
+  "version": "1",
+  "entry_type": "relationship",
+  "title": "方既白与骆听潮",
+  "description": "骆听潮信任方既白，借潮汐本把她带入父亲失踪旧案。",
+  "text": "方既白和骆听潮相识。骆听潮以“既白姐”称呼方既白，语气亲近信任。由于父亲在二〇〇四年十一月十七日夜失踪，骆听潮主动请方既白查阅俞兰贞留下的潮汐本，由此把方既白带进这桩旧案。",
+  "origin": "conversation",
+  "changed_at": "2026-12-25T14:27:20.937Z",
+  "source_kind": "conversation"
+ },
+ {
+  "entry_number": "7",
+  "version": "1",
+  "entry_type": "major_event",
+  "title": "潮汐本缺页",
+  "description": "方既白发现二〇〇四年十一月十七日整页被裁，成为明线开端。",
+  "text": "方既白在俞兰贞留下的第二十一本蓝色硬壳潮汐本中发现，二〇〇四年十一月十六日之后直接是十八日；十一月十七日那页被裁纸刀平整裁掉。此缺页是明线开端。缺页所记兰舟出海与回来的时刻，暂时不能向正文人物和读者揭示。",
+  "origin": "conversation",
+  "changed_at": "2026-12-25T14:27:20.937Z",
+  "source_kind": "conversation"
+ },
+ {
+  "entry_number": "1",
+  "version": "1",
+  "entry_type": "other",
+  "title": "骆承海的下落",
+  "description": "二〇〇四年那夜骆承海未落海，被兰舟送走，至今隐姓埋名活着。",
+  "text": "二〇〇四年十一月十七日夜，骆承海没有落海。俞兰贞用自家小木船“兰舟”把他送到对岸。他带走了能证明顺安号超载出海的货单副本。骆承海至今还活着，在邻县一家船厂做漆工，改了姓，人称“罗师傅”。方既白与读者前期均不知情，正文不得提前泄露。",
+  "origin": "author_request",
+  "changed_at": "2026-12-25T13:55:57.664Z",
+  "source_kind": "conversation"
+ },
+ {
+  "entry_number": "2",
+  "version": "1",
+  "entry_type": "other",
+  "title": "货单原件藏处",
+  "description": "顺安号超载货单原件由俞兰贞藏在兰舟船底补板里二十年。",
+  "text": "证明顺安号超载出海的货单，副本由骆承海当夜带走；原件由俞兰贞藏了二十年，用油布包着，夹在兰舟船底的补板里。方既白与读者前期均不知情，正文不得提前泄露。",
+  "origin": "author_request",
+  "changed_at": "2026-12-25T13:55:57.668Z",
+  "source_kind": "conversation"
+ },
+ {
+  "entry_number": "3",
+  "version": "1",
+  "entry_type": "other",
+  "title": "被裁页与邵国栋",
+  "description": "被裁那页记兰舟出海回来时刻；邵国栋看见却未记。",
+  "text": "俞兰贞潮汐本里被裁纸刀裁掉的那一页，记的是兰舟当夜出海和回来的时刻。邵国栋当夜看见了兰舟出海，却没有记下来。方既白与读者前期均不知情，正文不得提前泄露。",
+  "origin": "author_request",
+  "changed_at": "2026-12-25T13:55:57.670Z",
+  "source_kind": "conversation"
+ }
+]

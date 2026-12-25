@@ -1,0 +1,383 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 雾灯2",
+   "at_op": 7,
+   "expected_excerpt": "老周在⟦没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N6@老周在⟧堤岸尽头数着远处的桅灯，水面起了一层细纹。@C2N7@\n\n",
+   "actual_excerpt": "老周在⟦⟧堤岸尽头数着远处的桅灯，水面起了一层细纹。@C2N7@\n\n",
+   "diff": {
+    "at": 3,
+    "expected_length": 66,
+    "actual_length": 32,
+    "expected_only": "没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N6@老周在",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb3-31d5-7220-8e46-fcdc228dcffa",
+    "frontier": "11",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "雾灯2",
+  "paras": [
+   "老周在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N6@",
+   "",
+   ""
+  ],
+  "para_ids": [
+   "01a2adb3-2342-7011-831f-e9465a25fb43",
+   "01a2adb3-26c2-7998-8134-05ff88762edf",
+   "01a2adb3-240f-7bf7-b8be-764d8b746ca6"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adb3-31d5-7220-8e46-fcdc228dcffa",
+   "frontier": "11",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adb2-f08e-7af3-8084-3781622f9453",
+    "title": "第一章",
+    "current": false
+   },
+   {
+    "id": "01a2adb3-233e-76f2-8214-abf4425349dc",
+    "title": "雾灯2",
+    "current": true
+   }
+  ],
+  "count": "本章 36 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "守灯的人在晒网的空场边数着远处的桅灯，钟敲了四下。@C1N1@测绘船上的少年在堤岸尽头把一封没有署名的信折了又折，天就亮了。@C1N5@员在灯塔底下的石阶上听见有人喊自己的小名，门在身后合上。@C1N4@\n老周在晒网的空场@C1N2@老周在晒网的空场边数着远处的桅灯，风忽然停了。@C1N3@",
+   "confirmed": "守灯的人在晒网的空场边数着远处的桅灯，钟敲了四下。@C1N1@测绘船上的少年在堤岸尽头把一封没有署名的信折了又折，天就亮了。@C1N5@员在灯塔底下的石阶上听见有人喊自己的小名，门在身后合上。@C1N4@\n老周在晒网的空场@C1N2@老周在晒网的空场边数着远处的桅灯，风忽然停了。@C1N3@"
+  },
+  {
+   "chapter": "C2",
+   "title": "雾灯2",
+   "deleted": false,
+   "expected": "\n\n",
+   "confirmed": "\n\n"
+  }
+ ],
+ "saves": [
+  {
+   "t": 2376,
+   "ms": 37,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 2810,
+   "ms": 22,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4453,
+   "ms": 25,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 6761,
+   "ms": 22,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 8564,
+   "ms": 26,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 8981,
+   "ms": 26,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 12737,
+   "ms": 17,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 13524,
+   "ms": 18,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 14198,
+   "ms": 14,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 17004,
+   "ms": 13,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 18906,
+   "ms": 9,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 19227,
+   "ms": 14,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 289,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 296,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 326,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 343,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 12
+  },
+  {
+   "t": 2353,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 2799,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 4437,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 4823,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 14
+  },
+  {
+   "t": 4839,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 6737,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 8552,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 8677,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 8688,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 8972,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 10585,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 10591,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 12730,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 13260,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 13268,
+   "kind": "/api/v1/projects/:id/volumes/:id/chapters",
+   "status": 200,
+   "ms": 21
+  },
+  {
+   "t": 13305,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 13309,
+   "kind": "/api/v1/projects/:id/current-chapter",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 13517,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 14192,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 14964,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 14976,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 16997,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 18898,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 18944,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 18954,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 19221,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

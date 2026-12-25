@@ -75,16 +75,23 @@ def session_record(directory):
     trace = load_lines(os.path.join(directory, "trace.jsonl"))
     net = load_lines(os.path.join(directory, "net.jsonl"))
     windows = task_windows(events)
+    # The independent review of the session. A task whose reported success the raw record contradicts counts as failed.
+    review = load_json(os.path.join(directory, "review.json"), {}) or {}
+    verdicts = {str(t.get("id")): t.get("verdict") for t in review.get("tasks", [])}
     tasks = []
     for task in result.get("tasks", []):
         tid = str(task.get("id"))
         window = windows.get(tid, {})
         outcome = task.get("outcome")
+        reported = outcome
+        if verdicts.get(tid) == "contradicted" and outcome in ("success", "rescued", "partial"):
+            outcome = "failed"
         actions = window.get("actions", 0)
         # A valid task has an author intent (from the metadata), a completion condition, real actions and a result.
         defined = any(str(t.get("id")) == tid for t in meta.get("tasks", []))
         valid = bool(defined and outcome in ATTEMPTED and actions >= 2)
         tasks.append({"id": tid, "outcome": outcome, "actions": actions, "valid": valid,
+                      "reported_outcome": reported, "review_verdict": verdicts.get(tid),
                       "rescued": bool(task.get("rescued")), "misoperations": task.get("misoperations") or 0,
                       "reported_actions": task.get("actions")})
     real_runs = [t for t in trace if any((u or {}).get("kind") == "reported" for u in t.get("usage", []))]

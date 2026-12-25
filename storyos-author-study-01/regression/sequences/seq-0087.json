@@ -1,0 +1,501 @@
+{
+ "id": "seq-0087",
+ "seed": 87,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.81,
+  "end": 3.96
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "卖盐的女人在挂着铜铃的门廊下用粉笔在地上画了一条线，门在身后合上。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 1774,
+   "same": false,
+   "concurrent": true,
+   "body": "修表匠在旧仓库的二楼等一艘迟到了三天的船，没有回头。",
+   "body2": "卖盐的女人在漏雨的候船室里翻出一张褪色的海图，门在身后合上。"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 9153,
+   "body": "送信的邮差在漏雨的候船室里等一艘迟到了三天的船，钟敲了四下。",
+   "gap_ms": 100
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 3993,
+   "body": "阿禾在漏雨的候船室里数着远处的桅灯，水面起了一层细纹。",
+   "gap_ms": 600
+  },
+  {
+   "op": "type_fast",
+   "sel": 8616,
+   "where": "mid",
+   "body": "渡口的哑巴在晒网的空场边把怀表贴在耳朵上，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 8364,
+   "where": "mid",
+   "body": "渡口的哑巴在退潮后的滩涂上把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 8984,
+   "body": "守灯的人在晒网的空场边用粉笔在地上画了一条线，雨点落在铁皮上。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 2622,
+   "body": "修表匠在退潮后的滩涂上把一封没有署名的信折了又折，门在身后合上。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 5890,
+   "body": "阿禾在退潮后的滩涂上把半截蜡烛按灭在碗里，水面起了一层细纹。",
+   "gap_ms": 0,
+   "profile": "same"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 735,
+   "body": "送信的邮差在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。",
+   "gap_ms": 100
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "two_tab",
+   "sel": 4080,
+   "same": false,
+   "concurrent": true,
+   "body": "测绘员在没有路牌的岔口看着雾一寸一寸地退，水面起了一层细纹。",
+   "body2": "修表匠在旧仓库的二楼翻出一张褪色的海图，风忽然停了。"
+  }
+ ],
+ "signature": "60b0a3bb3a9c1489",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>two_tab|diff_para:both_kept|small,p1,c1,hist,nofault|concurrent>type_then_reload|no_save_started|small,p2-3,c1,nohist,nofault|gap100>type_then_reload|save_started|small,p2-3,c1,nohist,nofault|gap600>type_fast|mid|small,p2-3,c1,nohist,nofault|>type_fast|mid|small,p2-3,c1,hist,nofault|>type_then_reload||small,p2-3,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "unconfirmed_loss",
+   "chapter": "C1 第一章",
+   "at_op": 6,
+   "expected_excerpt": "@有回头。@C1N3@守灯的人在晒网的空场边用粉笔在地上画了一条线，雨点落在铁皮⟦上。@C1N9@⟧\n修表匠在旧仓库的@C1N2@卖盐的女人在漏雨的候船室里翻出一张褪色的海图，门在",
+   "actual_excerpt": "@有回头。@C1N3@守灯的人在晒网的空场边用粉笔在地上画了一条线，雨点落在铁皮⟦⟧\n修表匠在旧仓库的@C1N2@卖盐的女人在漏雨的候船室里翻出一张褪色的海图，门在",
+   "diff": {
+    "at": 178,
+    "expected_length": 306,
+    "actual_length": 298,
+    "expected_only": "上。@C1N9@",
+    "actual_only": ""
+   },
+   "context": "reload_after_input",
+   "lost_chars": 8,
+   "confirmed_length": 269,
+   "warning_before": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saving",
+    "save_requests_started": 0
+   },
+   "warning_after": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "server_equals_visible": true,
+   "server_equals_expected": false,
+   "dialogs": [
+    {
+     "type": "beforeunload",
+     "message": "",
+     "at_op": 6
+    }
+   ]
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 411,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在挂着铜铃的门廊下用粉笔在地上画了一条线，门在身后合上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 39,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 20
+    }
+   },
+   "ms": 992,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "two_tab",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1403,
+   "variant": "diff_para:both_kept",
+   "timing": "concurrent",
+   "resolved": {
+    "para_a": 0,
+    "para_b": 1,
+    "second_tab_was_stale": true
+   },
+   "ms": 4799,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_then_reload",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 6203,
+   "variant": "no_save_started",
+   "timing": "gap100",
+   "resolved": {
+    "para": 1,
+    "save_requests_started": 0,
+    "save_state_before": "saving"
+   },
+   "ms": 1166,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_then_reload",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 7370,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 1,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 1262,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 8635,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 7,
+    "text": "渡口的哑巴在晒网的空场边把怀表贴在耳朵上，水面起了一层细纹。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 15,
+     "max_gap_ms": 30
+    }
+   },
+   "ms": 1033,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9668,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 97,
+    "text": "渡口的哑巴在退潮后的滩涂上把一封没有署名的信折了又折，水面起了一层细纹。@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 42,
+     "delay_ms": 8,
+     "real_ms_per_char": 14,
+     "max_gap_ms": 21
+    }
+   },
+   "ms": 1245,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_then_reload",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10914,
+   "ms": 2858,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "two_tab",
+   "at_op": 1,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": true,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  }
+ ],
+ "saves": {
+  "requests": 11,
+  "ok": 11,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [
+  {
+   "type": "beforeunload",
+   "message": "",
+   "at_op": 6
+  }
+ ],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 13919,
+  "per_op_ms": [
+   992,
+   4799,
+   1166,
+   1262,
+   1033,
+   1245,
+   2858
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 313,
+    "scale": 0,
+    "seq": "0087"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.1,
+    "scale": 0,
+    "seq": "0087",
+    "dom_ms": 6.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.8,
+    "scale": 39,
+    "seq": "0087"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 40,
+    "seq": "0087"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.8,
+    "scale": 40,
+    "seq": "0087",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.6,
+    "scale": 54,
+    "seq": "0087"
+   },
+   {
+    "kind": "page_open",
+    "ms": 199,
+    "scale": 54,
+    "seq": "0087",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.7,
+    "scale": 54,
+    "seq": "0087"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 54,
+    "seq": "0087"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 54,
+    "seq": "0087"
+   },
+   {
+    "kind": "page_open",
+    "ms": 151,
+    "scale": 158,
+    "seq": "0087",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 158,
+    "seq": "0087"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.2,
+    "scale": 191,
+    "seq": "0087"
+   },
+   {
+    "kind": "page_open",
+    "ms": 158,
+    "scale": 191,
+    "seq": "0087",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.7,
+    "scale": 191,
+    "seq": "0087",
+    "dom_ms": 9.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.7,
+    "scale": 227,
+    "seq": "0087"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.5,
+    "scale": 227,
+    "seq": "0087",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 269,
+    "seq": "0087"
+   },
+   {
+    "kind": "page_open",
+    "ms": 167,
+    "scale": 306,
+    "seq": "0087",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.7,
+    "scale": 306,
+    "seq": "0087"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0087",
+ "started_at": "2026-12-25T14:52:06.749Z",
+ "ended_at": "2026-12-25T14:52:20.668Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 87 --id 87 --profile lifecycle --force",
+ "minimized_ops": [
+  {
+   "op": "type_fast",
+   "sel": 8364,
+   "where": "mid",
+   "body": "渡口的哑巴在退潮后的滩涂上把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 8984,
+   "body": "守灯的人在晒网的空场边用粉笔在地上画了一条线，雨点落在铁皮上。",
+   "gap_ms": 0
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 13,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 7,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 6,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:two_tab",
+   "ops": 5,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_then_reload",
+   "ops": 4,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_then_reload",
+   "ops": 3,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 2,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0087.json --minimized"
+}

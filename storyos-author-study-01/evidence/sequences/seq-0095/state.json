@@ -1,0 +1,231 @@
+{
+ "result": "blocked",
+ "blocked": "执行器错误：apiRequestContext.get: Target page, context or browser has been closed",
+ "failures": [],
+ "page": null,
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "卖盐的女人在晒网的空场边用粉笔在地上画了一条线，谁也没有说话。@C1N1@她的弟弟在晒网的空场边听见有人喊自己的小名，谁也没有说话。@C1N3@\n她的弟弟在晒网的@C1N2@修表匠在旧仓库的二楼翻出一张褪色的海图，天就亮了。@C1N4@",
+   "confirmed": "卖盐的女人在晒网的空场边用粉笔在地上画了一条线，谁也没有说话。@C1N1@她的弟弟在晒网的空场边听见有人喊自己的小名，谁也没有说话。@C1N3@\n她的弟弟在晒网的@C1N2@修表匠在旧仓库的二楼翻出一张褪色的海图，天就亮了。@C1N4@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 2566,
+   "ms": 23,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 3028,
+   "ms": 24,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4622,
+   "ms": 17,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 7144,
+   "ms": 22,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 9230,
+   "ms": 9,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 9548,
+   "ms": 12,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 13391,
+   "ms": 19,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 15517,
+   "ms": 10,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 15835,
+   "ms": 19,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 282,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 296,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 18
+  },
+  {
+   "t": 330,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 351,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 2556,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 3019,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 4614,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 4957,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 19
+  },
+  {
+   "t": 4977,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 7129,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 9224,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 9265,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 9271,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 9540,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 11126,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 11130,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 11429,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 11451,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 13383,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 15508,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 15556,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 15561,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 15827,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

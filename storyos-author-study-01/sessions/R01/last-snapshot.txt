@@ -1,43 +1,43 @@
 - main [ref=f9e2]:
-  - generic [ref=f9e90]:
-    - separator "调整目录宽度" [ref=f9e91]
-    - separator "调整写作助手宽度" [ref=f9e92]
-    - complementary [ref=f9e93]:
-      - generic [ref=f9e95]:
-        - heading [level=1] [ref=f9e97]:
-          - button "复现R01-10" [ref=f9e98] [cursor=pointer]
-        - button "搜索稿件" [ref=f9e102] [cursor=pointer]
-        - button "新建" [ref=f9e107] [cursor=pointer]
-      - navigation "稿件目录" [ref=f9e110]:
-        - list [ref=f9e111]:
-          - listitem [ref=f9e112]:
-            - generic [ref=f9e113]:
-              - button "折叠卷" [expanded] [ref=f9e114] [cursor=pointer]
-              - generic [ref=f9e117]:
-                - generic "第一卷" [ref=f9e118]
-                - button "卷菜单" [ref=f9e119] [cursor=pointer]
-            - list [ref=f9e124]:
-              - listitem [ref=f9e125]:
-                - button "第一章" [ref=f9e126] [cursor=pointer]
-                - button "章菜单" [ref=f9e127] [cursor=pointer]
-      - generic [ref=f9e132]:
-        - link "项目设置" [ref=f9e133] [cursor=pointer]:
-          - /url: /projects/01a2adac-caf5-72a3-b317-d381dcacb3fe/settings
-        - button "导出稿件" [ref=f9e139] [cursor=pointer]
-    - generic [ref=f9e142]:
-      - button "更多" [ref=f9e143] [cursor=pointer]
-      - heading "第一章" [level=2] [ref=f9e149]
-      - paragraph [ref=f9e152]
-      - paragraph [ref=f9e153]
-      - generic [ref=f9e154]: 本章 0 字
-    - complementary "写作助手对话" [ref=f9e158]:
-      - generic [ref=f9e159]:
-        - generic [ref=f9e160]:
-          - strong [ref=f9e161]: 写作助手
-          - button "新对话" [disabled] [ref=f9e162]
-          - button "历史对话" [ref=f9e165] [cursor=pointer]
-        - generic [ref=f9e171]:
-          - textbox "给写作助手的消息" [ref=f9e172]:
+  - generic [ref=f9e218]:
+    - separator "调整目录宽度" [ref=f9e219]
+    - separator "调整写作助手宽度" [ref=f9e220]
+    - complementary [ref=f9e221]:
+      - generic [ref=f9e223]:
+        - heading [level=1] [ref=f9e225]:
+          - button "复现R01-26" [ref=f9e226] [cursor=pointer]
+        - button "搜索稿件" [ref=f9e230] [cursor=pointer]
+        - button "新建" [ref=f9e235] [cursor=pointer]
+      - navigation "稿件目录" [ref=f9e238]:
+        - list [ref=f9e239]:
+          - listitem [ref=f9e240]:
+            - generic [ref=f9e241]:
+              - button "折叠卷" [expanded] [ref=f9e242] [cursor=pointer]
+              - generic [ref=f9e245]:
+                - generic "第一卷" [ref=f9e246]
+                - button "卷菜单" [ref=f9e247] [cursor=pointer]
+            - list [ref=f9e252]:
+              - listitem [ref=f9e253]:
+                - button "第一章" [ref=f9e254] [cursor=pointer]
+                - button "章菜单" [ref=f9e255] [cursor=pointer]
+      - generic [ref=f9e260]:
+        - link "项目设置" [ref=f9e261] [cursor=pointer]:
+          - /url: /projects/01a2adb2-ecc5-70d0-9eb3-4b18ed2441ab/settings
+        - button "导出稿件" [ref=f9e267] [cursor=pointer]
+    - generic [ref=f9e270]:
+      - button "更多" [ref=f9e271] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=f9e277]
+      - paragraph [ref=f9e280]
+      - paragraph [ref=f9e281]
+      - generic [ref=f9e282]: 本章 0 字
+    - complementary "写作助手对话" [ref=f9e286]:
+      - generic [ref=f9e287]:
+        - generic [ref=f9e288]:
+          - strong [ref=f9e289]: 写作助手
+          - button "新对话" [disabled] [ref=f9e290]
+          - button "历史对话" [ref=f9e293] [cursor=pointer]
+        - generic [ref=f9e299]:
+          - textbox "给写作助手的消息" [ref=f9e300]:
             - /placeholder: 给写作助手发消息…
-          - button "豆包 Seed 2.1 Pro 中" [ref=f9e174] [cursor=pointer]
-    - button "收起写作助手" [expanded] [ref=f9e175] [cursor=pointer]
+          - button "豆包 Seed 2.1 Pro 中" [ref=f9e302] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f9e303] [cursor=pointer]

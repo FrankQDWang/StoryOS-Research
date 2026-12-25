@@ -1,0 +1,323 @@
+{
+ "id": "seq-0097",
+ "seed": 9700,
+ "profile": "fault_control",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.84,
+  "end": 2.92
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在晒网的空场边等一艘迟到了三天的船，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2899,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。"
+  },
+  {
+   "op": "fault_on",
+   "kind": "none",
+   "delay_ms": 7046,
+   "times": 2
+  },
+  {
+   "op": "paste",
+   "sel": 5715,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 463570358
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 5852
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 7965,
+   "body": "渡口的哑巴在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。",
+   "gap_ms": 120
+  },
+  {
+   "op": "fault_off",
+   "kind": "none"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5535,
+   "where": "end",
+   "body": "渡口的哑巴在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "signature": "9adc2750e5eee95b",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>fault_on|control|small,p1,c1,hist,nofault|>paste|1000|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|mid,p1,c1,hist,nofault|>type_then_switch|end|mid,p1,c1,hist,nofault|>fault_off|control|mid,p1,c1,hist,nofault|>type_fast|end|mid,p1,c1,hist,nofault|>reopen|same|mid,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 367,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在晒网的空场边等一艘迟到了三天的船，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2206,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2574,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 2463,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "fault_on",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5039,
+   "variant": "control",
+   "ms": 0,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5040,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 608,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "switch_chapter",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 5648,
+   "variant": "same_chapter",
+   "ms": 678,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_then_switch",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 6327,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 59
+    }
+   },
+   "ms": 2153,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "fault_off",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 8481,
+   "variant": "control",
+   "ms": 0,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 8482,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 43,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 2858,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "reopen",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 11341,
+   "variant": "same",
+   "ms": 903,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 12638,
+  "per_op_ms": [
+   2206,
+   2463,
+   0,
+   608,
+   678,
+   2153,
+   0,
+   2858,
+   903
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 289,
+    "scale": 0,
+    "seq": "0097"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13,
+    "scale": 0,
+    "seq": "0097",
+    "dom_ms": 5.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 34,
+    "seq": "0097"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.5,
+    "scale": 34,
+    "seq": "0097",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.3,
+    "scale": 70,
+    "seq": "0097"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 8.8,
+    "scale": 1058,
+    "seq": "0097",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 1058,
+    "seq": "0097"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.7,
+    "scale": 1058,
+    "seq": "0097",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.7,
+    "scale": 1092,
+    "seq": "0097"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.6,
+    "scale": 1092,
+    "seq": "0097",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.6,
+    "scale": 1135,
+    "seq": "0097"
+   },
+   {
+    "kind": "page_open",
+    "ms": 330,
+    "scale": 1135,
+    "seq": "0097",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 122,
+    "scale": 1135,
+    "seq": "0097",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:58:16.692Z",
+ "ended_at": "2026-12-25T14:58:29.330Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 9700 --id 97 --profile fault_control --force"
+}

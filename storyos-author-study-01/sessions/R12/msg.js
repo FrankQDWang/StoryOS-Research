@@ -1,0 +1,4 @@
+(()=>{const q=[...document.querySelectorAll('[role=alert],[role=status],[aria-live],[class*=toast],[class*=error],[class*=notice],[class*=banner],[class*=warning]')].filter(e=>!e.querySelector('h2,nav')).map(e=>(e.getAttribute('role')||e.className)+':'+e.innerText.trim().slice(0,160)).filter(s=>!/:$/.test(s));
+ const a=document.activeElement;
+ const tree=[...document.querySelectorAll('nav[aria-label="稿件目录"] li li')].map(li=>{const b=li.querySelector('button');const i=li.querySelector('input');return (li.querySelector('[aria-current]')||li.matches('[aria-current]')?'*':'')+(i?'[输入框:'+i.value+']':(b?b.innerText.trim():'?'))});
+ return {msgs:[...new Set(q)], active:(window.__d?window.__d(a):a.tagName), h2:(document.querySelector('h2')||{}).innerText, count:(document.body.innerText.match(/本章 [\d,]+ 字/)||[])[0], tree};})()

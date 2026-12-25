@@ -229,3 +229,4 @@
 {"seq":229,"ts":"2026-12-25T14:24:55.157Z","ctx":1,"note":"再Tab两次到“第一章”","cmd":"press","key":"Tab","times":2,"result":{"ok":true,"ms":365,"url":"/projects/01a2ad90-7c40-7d03-8a10-a73456ea0e8a","changed_lines":1}}
 {"seq":230,"ts":"2026-12-25T14:24:55.581Z","ctx":1,"note":"回车打开第一章做最后核对","cmd":"press","key":"Enter","result":{"ok":true,"ms":369,"url":"/projects/01a2ad90-7c40-7d03-8a10-a73456ea0e8a","lines":61,"changed_lines":10}}
 {"seq":231,"ts":"2026-12-25T14:25:03.695Z","ctx":1,"cmd":"shot","name":"final-ch1-after-reload","result":{"ok":true,"ms":30,"url":"/projects/01a2ad90-7c40-7d03-8a10-a73456ea0e8a","screenshot":"sessions/D04/shots/0231-final-ch1-after-reload.png"}}
+{"seq":232,"ts":"2026-12-25T14:57:41.748Z","cmd":"stop"}

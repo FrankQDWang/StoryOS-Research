@@ -1,0 +1,209 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 2,
+   "expected_excerpt": "@渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。@C1N2@送信的邮差在⟦灯塔底下的石阶上替别人守了一夜的炉火，没有回头。@C1N3@送信的邮差在⟧挂着铜铃的门廊下听见有人喊自己的小名，门在身后合上。@C1N4@",
+   "actual_excerpt": "@渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。@C1N2@送信的邮差在⟦⟧挂着铜铃的门廊下听见有人喊自己的小名，门在身后合上。@C1N4@",
+   "diff": {
+    "at": 74,
+    "expected_length": 142,
+    "actual_length": 106,
+    "expected_only": "灯塔底下的石阶上替别人守了一夜的炉火，没有回头。@C1N3@送信的邮差在",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adb4-c386-70f1-8950-0d766c1c6f93",
+    "frontier": "3",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "第一章",
+  "paras": [
+   "她的弟弟在晒网的空场边翻出一张褪色的海图，雨点落在铁皮上。@C1N1@渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。@C1N2@送信的邮差在灯塔底下的石阶上替别人守了一夜的炉火，没有回头。@C1N3@"
+  ],
+  "para_ids": [
+   "01a2adb4-a77e-76b3-ab26-ca14b82b9619"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adb4-c386-70f1-8950-0d766c1c6f93",
+   "frontier": "3",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adb4-a77d-7391-9b77-86b32ba1a45b",
+    "title": "第一章",
+    "current": true
+   }
+  ],
+  "count": "本章 104 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "她的弟弟在晒网的空场边翻出一张褪色的海图，雨点落在铁皮上。@C1N1@渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。@C1N2@",
+   "confirmed": "她的弟弟在晒网的空场边翻出一张褪色的海图，雨点落在铁皮上。@C1N1@渡口的哑巴在堤岸尽头翻出一张褪色的海图，门在身后合上。@C1N2@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 2449,
+   "ms": 17,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4775,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 7444,
+   "ms": 17,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 9728,
+   "ms": 9,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 10047,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 265,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 272,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 293,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 304,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 2443,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 4768,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 5298,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 12
+  },
+  {
+   "t": 5311,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 7436,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 9721,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 9763,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 9768,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 10038,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

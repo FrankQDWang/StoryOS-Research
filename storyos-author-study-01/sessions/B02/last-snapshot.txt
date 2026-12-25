@@ -1,155 +1,64 @@
-- main [ref=f2e2]:
-  - generic [ref=f2e3]:
-    - separator "调整目录宽度" [ref=f2e4]
-    - separator "调整写作助手宽度" [ref=f2e5]
-    - complementary [ref=f2e6]:
-      - generic [ref=f2e8]:
-        - heading [level=1] [ref=f2e10]:
-          - button "驿火" [ref=f2e11] [cursor=pointer]
-        - button "搜索稿件" [ref=f2e15] [cursor=pointer]
-        - button "新建" [ref=f2e20] [cursor=pointer]
-      - navigation "稿件目录" [ref=f2e23]:
-        - list [ref=f2e24]:
-          - listitem [ref=f2e25]:
-            - generic [ref=f2e26]:
-              - button "折叠卷" [expanded] [ref=f2e27] [cursor=pointer]
-              - generic [ref=f2e30]:
-                - generic "第一卷" [ref=f2e31]
-                - button "卷菜单" [ref=f2e32] [cursor=pointer]
-            - list [ref=f2e37]:
-              - listitem [ref=f2e38]:
-                - button "紫褐封泥" [ref=f2e253] [cursor=pointer]
-                - button "章菜单" [ref=f2e40] [cursor=pointer]
-              - listitem [ref=f2e52]:
-                - button "半枚鱼符" [ref=f2e53] [cursor=pointer]
-                - button "章菜单" [ref=f2e54] [cursor=pointer]
-              - listitem [ref=f2e45]:
-                - button "死在马厩的人" [ref=f2e286] [cursor=pointer]
-                - button "章菜单" [ref=f2e47] [cursor=pointer]
-              - listitem [ref=f2e59]:
-                - button "北渡黑水" [ref=f2e60] [cursor=pointer]
-                - button "章菜单" [ref=f2e61] [cursor=pointer]
-      - generic [ref=f2e66]:
-        - link "项目设置" [ref=f2e67] [cursor=pointer]:
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "驿火" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "紫褐封泥" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "半枚鱼符" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "死在马厩的人" [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+              - listitem [ref=e74]:
+                - button "北渡黑水" [ref=e75] [cursor=pointer]
+                - button "章菜单" [ref=e76] [cursor=pointer]
+      - generic [ref=e81]:
+        - link "项目设置" [ref=e82] [cursor=pointer]:
           - /url: /projects/01a2ad9e-2dd3-7d01-bbfd-450018b78180/settings
-        - button "导出稿件" [ref=f2e73] [cursor=pointer]
-    - generic [ref=f2e76]:
-      - button "更多" [ref=f2e77] [cursor=pointer]
-      - heading "死在马厩的人" [level=2] [ref=f2e1163]
-      - generic [aria-hidden] [ref=f2e1165] [cursor=pointer]
-      - generic [active] [ref=f2e1181]:
-        - paragraph [ref=f2e1182]: 初四清晨，天还没有亮透，庞九斤在马厩门口喊了一声“拾哥儿”，声音不对。韩拾一夜没合眼，听见这一声，抓起竹筒塞进怀里才出门。
-        - paragraph [ref=f2e1183]: 马厩里，昨夜那个急脚仰面躺在草料堆旁边，眼睛睁着，手里还攥着半截缰绳。姜汤他喝了，东厢的铺他没有睡，不知道什么时候自己摸到了马厩。韩拾蹲下去探他的鼻息，又摸了摸颈侧，皮肉已经硬了。身上没有刀口，没有勒痕，只有十个指甲是乌青的。
-        - paragraph [ref=f2e1184]: “半夜我起来看过一回马，他还坐在这儿，说要守着马。”庞九斤说，“我叫他回屋，他摆手。一句话也没多说。”
-        - paragraph [ref=f2e1185]: 韩拾翻了翻死者的衣襟。腰牌没有，过所没有，连急脚人人都带的驿券也没有。一个跑加急的人，身上干净得像刚从河里捞出来。那匹黄骠马倒还活着，卧在槽边，见人来了，耳朵动了一下。
-        - paragraph [ref=f2e1186]: 院子里响起蹄声，不紧不慢，到门口停了。一个女子牵着一匹青骢马进来，背着信袋，裤脚上全是露水。她看见地上的人，站住了。
-        - paragraph [ref=f2e1187]: “驿丞。”她说，“我是北路的急脚苏迟，送朔庭到临河的常行公牒，按例在青石驿换签。”
-        - paragraph [ref=f2e1188]: “苏姑娘来得不巧。”韩拾站起来，“驿里死了人。”
-        - paragraph [ref=f2e1189]: 苏迟没有往后退。她把缰绳搭在桩上，走过来看了一眼死者的脸，摇头说不认得。又去看那匹黄骠马，伸手拨开马胯上的毛，说：“人我不认得，马我认得。这是朔庭马坊的火印，‘朔’字少一点，是军中的马，不是驿马。驿路上的急脚，骑不到这种马。”
-        - paragraph [ref=f2e1190]: 韩拾把这句话记下了。军马，假封泥，没有驿券的急脚。三样东西摆在一起，哪一样都不合规矩。
-        - paragraph [ref=f2e1272]
-        - paragraph [ref=f2e1273]: 九叔，把马厩的门锁上。”他说，“这个人不报县。”
-        - paragraph [ref=f2e1274]: 庞九斤看着他，说：“拾哥儿，驿里死了过路的官差，按规矩当日报县。这是你自己背给我听的。”
-        - paragraph [ref=f2e1275]: “规矩我记得。”韩拾说，“可县里的人来了，头一件事就是问他送的是什么。信到了县尉手里，就再也回不到发驿了。封泥的事没有问明白以前，这个人和这封信，都不能出青石驿的门。”
-        - paragraph [ref=f2e1283]: 苏迟在一旁换好了签，却没有上马。她看着韩拾说：“驿丞，瞒报人命，不比误了加急的罪轻。”
-        - paragraph [ref=f2e1284]: “我知道。”韩拾说，“苏姑娘只当今早没有进过这个院子。”
-        - paragraph [ref=f2e1285]: 入夜以后，韩拾和庞九斤把尸首抬进后院的冰窖。那口窖是夏天存冰、镇马料用的，入秋就空了，平日没有人去。庞九斤放下灯，掰开死者的嘴看了一眼舌根，说：“黑的…〔共208字符〕
-        - paragraph [ref=f2e1276]: 庞九斤应了一声，却没有动，看着他怀里鼓起的那一块，问：“信呢？信也交给县里？”
-        - paragraph [ref=f2e1277]: “信不交。”韩拾说，“信是驿路上的东西，县里管不着。人是死在我驿里的，这个要报。”
-        - paragraph [ref=f2e1278]: 苏迟在一旁换好了签，却没有上马。她看着韩拾说：“驿丞，县里的人来了，头一件事就是问他送的是什么。到那时候，交不交就不由你了。”
-        - paragraph [ref=f2e1279]: 韩拾没有回答。小栓已经把车赶出了院门，车轮压着霜，往南去了。
-      - paragraph [ref=f2e1196]
-      - generic [ref=f2e1197]:
-        - generic [ref=f2e1198]: 本章 1184 字
-        - generic [ref=f2e1200]: 保存中
-    - complementary "写作助手对话" [ref=f2e109]:
-      - generic [ref=f2e110]:
-        - generic [ref=f2e111]:
-          - strong [ref=f2e112]: 写作助手
-          - button "新对话" [ref=f2e113] [cursor=pointer]
-          - button "历史对话" [ref=f2e116] [cursor=pointer]
-        - generic [ref=f2e120]:
-          - paragraph [ref=f2e1044]:
-            - generic [ref=f2e1045]: 我想推翻一条剧情：《死在马厩的人》里韩拾让小栓去临河县衙报案。新走向是他不报县，把尸首悄悄停进后院冰窖。先不要改任何正文，只告诉我四章里哪些段落会受影响，我自己改。
-          - generic [ref=f2e1005]:
-            - generic [ref=f2e1006]:
-              - list [ref=f2e1007]:
-                - listitem [ref=f2e1008]:
-                  - generic [ref=f2e1011]: 第 3 章 半枚鱼符（第 9 段）
-              - paragraph [ref=f2e1012]: 只改我选中的这一段：把庞九斤摸鱼符断齿的动作写得更具体，不加新情节，不超过一百字，别动其他段落和其他章。
-            - button "用时 35 秒 · 做了 2 步" [ref=f2e1015] [cursor=pointer]
-            - paragraph [ref=f2e1018]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
-            - paragraph [ref=f2e1019]: 用了技能：局部去机器腔
-            - generic [ref=f2e1020]:
-              - paragraph [ref=f2e1021]:
-                - button "半枚鱼符 · 第1处修改 保留原段落全部信息，只把“一颗一颗摸”具体化为指腹压住、沿断口碾过、停住再摸一遍，未增加情节。" [ref=f2e1022] [cursor=pointer]:
-                  - generic [ref=f2e1023]: 半枚鱼符 · 第1处修改
-                  - generic [ref=f2e1026]: 保留原段落全部信息，只把“一颗一颗摸”具体化为指腹压住、沿断口碾过、停住再摸一遍，未增加情节。
-              - button "回到原来的章节" [ref=f2e1027] [cursor=pointer]
-            - paragraph [ref=f2e1029]: 已只修改你选中的这一段，把摸断齿的动作细化为指腹压齿、沿断口碾过、停住再摸一遍；没有新增情节，也没有动其他段落或章节。
-            - generic [ref=f2e1030]:
-              - button "复制" [ref=f2e1031] [cursor=pointer]
-              - button "从这里分出新对话" [ref=f2e1105] [cursor=pointer]
-              - time [ref=f2e1035]: 5 分钟前
-          - generic [ref=f2e411]:
-            - paragraph [ref=f2e418]: 我想推翻一条剧情：《死在马厩的人》里韩拾让小栓去临河县衙报案。新走向是他不报县，把尸首悄悄停进后院冰窖。先不要改任何正文，只告诉我四章里哪些段落会受影响，我自己改。
-            - button "用时 1 分 0 秒 · 读了 3 章" [ref=f2e1108] [cursor=pointer]
-            - generic [ref=f2e1109]:
-              - paragraph [ref=f2e1110]: 四章我都通读完了。下面按章列出受“不报县、尸首停进后院冰窖”这一改动影响的段落，只做梳理，未改任何正文。
-              - paragraph [ref=f2e1111]:
-                - strong [ref=f2e1112]: 第三章《死在马厩的人》（改动的中心）
-              - paragraph [ref=f2e1113]:
-                - strong [ref=f2e1114]: 必改：
-              - list [ref=f2e1115]:
-                - listitem [ref=f2e1116]: “‘九叔，叫小栓套车。’他说……请仵作来验。尸首不要动，马厩的门锁上。”——全段核心就是报县决定，与新走向正面冲突，须重写为停尸冰窖的处置。
-                - listitem [ref=f2e1117]: “庞九斤应了一声，却没有动……‘信呢？信也交给县里？’”——庞九斤的发问建立在报县前提上，要随上一段一起改。
-                - listitem [ref=f2e1118]: “‘信不交。’……‘人是死在我驿里的，这个要报。’”——韩拾这句直接立论“人要报官”，与新走向相反，必改。
-                - listitem [ref=f2e1119]: 苏迟：“县里的人来了，头一件事就是问他送的是什么……”——整段警告以县里来人成立，须删改或换成别的提醒。
-                - listitem [ref=f2e1120]: 结尾：“小栓已经把车赶出了院门……往南去了。”——这是本章收尾钩子，报县动作消失后，章末要另给一个停尸冰窖的收束。
-              - paragraph [ref=f2e1121]:
-                - strong [ref=f2e1122]: 不受影响、可保留：
-                - text: 清晨发现尸首、验看尸身（指甲乌青）、搜出无腰牌驿券、苏迟进店换签、认出黄骠马是军马这几段都不涉及报县，可原样保留。注意“指甲乌青”是现场所见，不依赖仵作，改后仍成立。
-              - paragraph [ref=f2e1123]:
-                - strong [ref=f2e1124]: 第四章《北渡黑水》（连带重写量最大）
-              - paragraph [ref=f2e1125]: 这一章前半章整段建立在县里到场之上：
-              - list [ref=f2e1126]:
-                - listitem [ref=f2e1127]: “初五午后，临河县的人到了……屠县尉，带着仵作和两个差役……”——须整段删改。
-                - listitem [ref=f2e1128]: “‘驿路文书，不归县里验。’”——对话前提消失。
-                - listitem [ref=f2e1129]:
-                  - text: 屠县尉论物证、仵作验出“指甲乌青，舌根发黑，是中毒，毒下在什么里头，验不出来”——
-                  - strong [ref=f2e1130]: 重点：改后“中毒、舌根发黑”这个结论失去了信息来源
-                  - text: （原来由仵作给出）。你需要另安排人查验，否则后文毒杀判断没有着落。
-                - listitem [ref=f2e1131]:
-                  - text: “屠县尉走的时候留下一个差役守着马厩……明日带公文来取竹筒……‘等不到明日了。’”——
-                  - strong [ref=f2e1132]: 韩拾初六出逃的直接动机就在这里
-                  - text: （县里次日来强取竹筒）。不报县后，必须另给他一个出逃的由头和时间压力。
-                - listitem [ref=f2e1133]: 初六出逃、留印留字条、庞九斤塞炒面鞋底——出逃本身可保留，但“压着一张交代文书的字条”原来是向县里/驿站交代，不报县后这张字条的对象和措辞要斟酌。
-              - paragraph [ref=f2e1134]:
-                - strong [ref=f2e1135]: 可保留：
-                - text: 黑水河渡口苏迟牵马相等、“往北的路我熟”，不受报县线影响；黄骠马由苏迟带出驿站，在悄悄处理尸首的走向下反而更顺。
-              - paragraph [ref=f2e1136]:
-                - strong [ref=f2e1137]: 第一、二章
-              - paragraph [ref=f2e1138]:
-                - text: 两章均无报县、仵作、差役内容，时间线（初三夜急脚到、在东厢喝姜汤、初四晨死于马厩）与停尸冰窖不冲突，
-                - strong [ref=f2e1139]: 无需改动
-                - text: 。第一章“马牵到马厩”、第二章“急脚在东厢喝过了姜汤”都可保留。
-              - paragraph [ref=f2e1140]:
-                - strong [ref=f2e1141]: 两个需要你补位的缺口
-              - list [ref=f2e1142]:
-                - listitem [ref=f2e1143]:
-                  - strong [ref=f2e1144]: 验尸信息
-                  - text: ：删掉仵作后，“中毒、舌根发黑”由谁发现、凭什么判断，需要新落点。
-                - listitem [ref=f2e1145]:
-                  - strong [ref=f2e1146]: 出逃动机
-                  - text: ：删掉屠县尉后，第四章“等不到明日了”的紧迫感要换新来源（比如冰窖只能暂藏、苏迟带来的消息、或追捕者另有来路）。
-              - paragraph [ref=f2e1147]: 另外提醒一点：后院冰窖在前四章从未出现过，新写时最好顺手交代一句它的位置和用途，免得读者觉得突兀。
-            - generic [ref=f2e1149]:
-              - button "复制" [ref=f2e1150] [cursor=pointer]
-              - button "重新生成" [ref=f2e1201] [cursor=pointer]
-              - button "从这里分出新对话" [ref=f2e1158] [cursor=pointer]
-              - time [ref=f2e1161]: 1 分钟前
-        - generic [ref=f2e122]:
-          - textbox "给写作助手的消息" [ref=f2e123]:
+        - button "导出稿件" [ref=e88] [cursor=pointer]
+    - generic [ref=e91]:
+      - button "更多" [ref=e92] [cursor=pointer]
+      - heading "北渡黑水" [level=2] [ref=e98]
+      - generic [aria-hidden] [ref=e100] [cursor=pointer]
+      - generic [ref=e113]:
+        - paragraph [ref=e114]: 初五一整天，青石驿照常开门，照常换马。韩拾坐在值房里签押，过驿的公牒一件没有少登，只有那只竹筒不在簿上。午后有一个临河县的差役路过讨水喝，在马厩门口站了站，问那匹黄骠马是谁的。庞九斤说是驿里新补的脚力，差役点点头，喝完水走了。
+        - paragraph [ref=e115]: 韩拾在窗后看着那人走远，回身对庞九斤说：“瞒不了几天。等不到别人来问了。”
+        - paragraph [ref=e116]: “冰窖里那一个，我看着。”庞九斤说，“入了冬就更不怕了。你只管走你的。”
+        - paragraph [ref=e117]: 初六天没亮，他从后门出了驿站。竹筒捆在背上，鱼符贴在胸口，驿丞的印留在值房的案上，压着一张交代文书的字条。庞九斤没有来送，只在他的褡裢里塞了一包炒面和一双新纳的鞋底。
+        - paragraph [ref=e118]: 黑水河的渡口有人在等。苏迟牵着霜蹄站在水边，另一只手里牵着那匹黄骠马。
+        - paragraph [ref=e119]: “驿丞。”她说，“往北的路我熟。”
+        - paragraph [ref=e120]: 韩拾看着那匹黄骠马，说：“这是死人的马。”
+        - paragraph [ref=e121]: “也是朔庭马坊的马。”苏迟说，“马认得回槽的路。驿丞要一驿一驿问回去，它比哪一张驿券都管用。它在哪一驿的槽前肯停，那人就是从哪一驿换的鞍。”
+        - paragraph [ref=e122]: 韩拾没有立刻答应。他把驿规里能用的条文在心里过了一遍：急脚不得擅离本路，驿丞不得擅离本驿，军马不得私骑。三条里，他今早已经犯了一条，再添两条，数目上也不过是一个死罪。
+        - paragraph [ref=e123]: “苏姑娘是北路的急脚，南路的事与你无干。”他说，“为什么等在这里？”
+        - paragraph [ref=e124]: 苏迟把霜蹄的肚带又紧了一扣，没有看他。“我爹是朔庭的军户。信里要是写了朔庭的什么事，我得比永宁先知道。”
+      - paragraph [ref=e125]
+      - generic [ref=e126]: 本章 591 字
+    - complementary "写作助手对话" [ref=e130]:
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - strong [ref=e133]: 写作助手
+          - button "新对话" [disabled] [ref=e134]
+          - button "历史对话" [ref=e137] [cursor=pointer]
+        - generic [ref=e143]:
+          - textbox "给写作助手的消息" [ref=e144]:
             - /placeholder: 给写作助手发消息…
-          - button "豆包 Seed 2.1 Pro 中" [ref=f2e125] [cursor=pointer]
-    - button "收起写作助手" [expanded] [ref=f2e126] [cursor=pointer]
+          - button "豆包 Seed 2.1 Pro 中" [ref=e146] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e147] [cursor=pointer]

@@ -88,6 +88,156 @@
     "outcome": "no_observation",
     "run_effect": null
    }
+  },
+  {
+   "run_id": "01a2adab-c422-7520-a14c-b61362a632e9",
+   "run_kind": "memory_capture",
+   "state": "completed",
+   "time": "2026-12-25T14:47:24.963778Z",
+   "conversation_id": null,
+   "capture_outcome": "observations_recorded",
+   "task_outcome": "observations_recorded",
+   "result_kinds": null,
+   "operations": [
+    "record_memory_observations"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "record_memory_observations",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adac-35be-7052-bed9-52bf251e976d"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "observations_recorded",
+    "run_effect": "memory_observations"
+   }
+  },
+  {
+   "run_id": "01a2adac-35dd-7710-bdaa-cb1b2e0c263f",
+   "run_kind": "memory_consolidation",
+   "state": "completed",
+   "time": "2026-12-25T14:47:54.079567Z",
+   "conversation_id": null,
+   "capture_outcome": null,
+   "task_outcome": "applied",
+   "result_kinds": null,
+   "operations": [
+    "apply_memory_operations"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "apply_memory_operations",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adac-6dbb-74b0-9f3c-b6e69c572bdb"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "applied",
+    "run_effect": "memory_write"
+   }
+  },
+  {
+   "run_id": "01a2adac-72f0-7690-8f76-c66124b07e78",
+   "run_kind": "intent_pass",
+   "state": "completed",
+   "time": "2026-12-25T14:48:09.713860Z",
+   "conversation_id": null,
+   "capture_outcome": null,
+   "task_outcome": "recorded",
+   "result_kinds": null,
+   "operations": [
+    "record_character_intent"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "record_character_intent",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adac-9d75-7011-a3e6-6faed44630b8"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "recorded",
+    "run_effect": "character_intent"
+   }
+  },
+  {
+   "run_id": "01a2adb0-366b-7ef0-8411-7760f46ad720",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T14:52:16.373178Z",
+   "conversation_id": "01a2adb0-366b-7ef0-8411-775616350ac6",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": null,
+   "operations": [
+    "read_memory_entry",
+    "read_memory_entry",
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adb0-645a-7431-b5f1-7ec467681438"
+    },
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adb0-645b-7780-82f5-c27d000aed8e"
+    },
+    {
+     "position": "1",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2adb1-22e4-7501-a92f-3cb2ea50475a"
+    }
+   ],
+   "background": null
+  },
+  {
+   "run_id": "01a2adb1-6614-7641-968a-abca1427d7f7",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T14:53:34.111259Z",
+   "conversation_id": "01a2ad74-fac6-7461-8b3b-4e06a5a759ea",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": null,
+   "operations": [
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2adb1-f9e7-76c2-87f9-618944cb8d0e"
+    }
+   ],
+   "background": null
   }
  ]
 }

@@ -1,0 +1,510 @@
+{
+ "id": "seq-0083",
+ "seed": 83,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 7.37,
+  "end": 8.17
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在灯塔底下的石阶上翻出一张褪色的海图，没有回头。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "回声"
+  },
+  {
+   "op": "type_fast",
+   "sel": 4655,
+   "where": "end",
+   "body": "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合上。"
+  },
+  {
+   "op": "reopen",
+   "profile": "fresh"
+  },
+  {
+   "op": "enter",
+   "sel": 1250,
+   "where": "mid"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1532
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "enter",
+   "sel": 3999,
+   "where": "mid"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 9289
+  },
+  {
+   "op": "two_tab",
+   "sel": 8327,
+   "same": true,
+   "concurrent": false,
+   "body": "测绘员在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。",
+   "body2": "守灯的人在灯塔底下的石阶上听见有人喊自己的小名，风忽然停了。"
+  },
+  {
+   "op": "paste",
+   "sel": 4946,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 977733185
+  },
+  {
+   "op": "type_fast",
+   "sel": 5418,
+   "where": "end",
+   "body": "老周在灯塔底下的石阶上把半截蜡烛按灭在碗里，谁也没有说话。"
+  }
+ ],
+ "signature": "14dc8b52f5780c93",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>new_chapter|top|small,p1,c1,hist,nofault|>type_fast|end|empty,p1,c2,hist,nofault|>reopen|fresh|small,p1,c2,hist,nofault|>enter|mid:only_para|small,p1,c2,nohist,nofault|>reopen|same|small,p2-3,c2,hist,nofault|>switch_chapter|other_chapter|small,p2-3,c2,nohist,nofault|>undo|x1:blocked_other_chapter|small,p1,c2,nohist,nofault|gap400>enter|mid:only_para|small,p1,c2,nohist,nofault|>switch_chapter|other_chapter|small,p2-3,c2,hist,nofault|>two_tab||small,p2-3,c2,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 回声2",
+   "at_op": 10,
+   "expected_excerpt": "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合\n上。@C2N2@⟦测绘员在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。@C2N3@⟧守灯的人在灯塔底下的石阶上听见有人喊自己的小名，风忽然停了。@C2N4@",
+   "actual_excerpt": "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合\n上。@C2N2@⟦⟧守灯的人在灯塔底下的石阶上听见有人喊自己的小名，风忽然停了。@C2N4@",
+   "diff": {
+    "at": 36,
+    "expected_length": 107,
+    "actual_length": 72,
+    "expected_only": "测绘员在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。@C2N3@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adad-487e-78b3-8775-8539ae74ddd2",
+    "frontier": "9",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 1197,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在灯塔底下的石阶上翻出一张褪色的海图，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 19,
+     "max_gap_ms": 31
+    }
+   },
+   "ms": 1260,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2459,
+   "variant": "top",
+   "resolved": {
+    "title": "回声2"
+   },
+   "ms": 600,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 3063,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在灯塔底下的石阶上翻出一张褪色的海图，门在身后合上。@C2N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 19,
+     "max_gap_ms": 37
+    }
+   },
+   "ms": 1488,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "reopen",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 4552,
+   "variant": "fresh",
+   "ms": 1263,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "small,p1,c2,nohist,nofault",
+   "t": 5818,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 27
+   },
+   "ms": 473,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "reopen",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 6292,
+   "variant": "same",
+   "ms": 819,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c2,nohist,nofault",
+   "t": 7112,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "第一章"
+   },
+   "ms": 187,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "undo",
+   "pre": "small,p1,c2,nohist,nofault",
+   "t": 7300,
+   "variant": "x1:blocked_other_chapter",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "blocked_other_chapter",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null,
+      "message": "无法撤销：最近的修改在《回声2》里，请先到那一章撤销。"
+     }
+    ]
+   },
+   "ms": 539,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "enter",
+   "pre": "small,p1,c2,nohist,nofault",
+   "t": 7840,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 7
+   },
+   "ms": 609,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 8450,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "回声2"
+   },
+   "ms": 378,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "two_tab",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 8829,
+   "ms": 3764,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "blocked_other_chapter",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null,
+   "message": "无法撤销：最近的修改在《回声2》里，请先到那一章撤销。"
+  }
+ ],
+ "saves": {
+  "requests": 7,
+  "ok": 7,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 12671,
+  "per_op_ms": [
+   1260,
+   600,
+   1488,
+   1263,
+   473,
+   819,
+   187,
+   539,
+   609,
+   378,
+   3764
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 915,
+    "scale": 0,
+    "seq": "0083"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.9,
+    "scale": 0,
+    "seq": "0083",
+    "dom_ms": 7.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23,
+    "scale": 34,
+    "seq": "0083"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 24.4,
+    "scale": 0,
+    "seq": "0083",
+    "dom_ms": 8.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 32.6,
+    "scale": 35,
+    "seq": "0083"
+   },
+   {
+    "kind": "page_open",
+    "ms": 501,
+    "scale": 35,
+    "seq": "0083",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 31.3,
+    "scale": 36,
+    "seq": "0083"
+   },
+   {
+    "kind": "page_open",
+    "ms": 270,
+    "scale": 36,
+    "seq": "0083",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 88,
+    "scale": 34,
+    "seq": "0083"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 35,
+    "seq": "0083"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 22,
+    "scale": 36,
+    "seq": "0083"
+   },
+   {
+    "kind": "page_open",
+    "ms": 193,
+    "scale": 36,
+    "seq": "0083",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.9,
+    "scale": 36,
+    "seq": "0083"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 10.1,
+    "scale": 36,
+    "seq": "0083"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.8,
+    "scale": 36,
+    "seq": "0083"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0083",
+ "started_at": "2026-12-25T14:48:54.614Z",
+ "ended_at": "2026-12-25T14:49:07.285Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 83 --id 83 --profile lifecycle --force",
+ "minimized_ops": [
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1532
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "enter",
+   "sel": 3999,
+   "where": "mid"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 9289
+  },
+  {
+   "op": "two_tab",
+   "sel": 8327,
+   "same": true,
+   "concurrent": false,
+   "body": "测绘员在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。",
+   "body2": "守灯的人在灯塔底下的石阶上听见有人喊自己的小名，风忽然停了。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 13,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 11,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 10,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:new_chapter",
+   "ops": 9,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 8,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:reopen",
+   "ops": 7,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:enter",
+   "ops": 6,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0083.json --minimized"
+}

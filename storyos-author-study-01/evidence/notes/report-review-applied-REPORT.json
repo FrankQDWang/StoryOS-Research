@@ -1,0 +1,660 @@
+[
+ {
+  "quote": "- **长篇上操作快**：十万字作品里切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量",
+  "reviewer": 1,
+  "importance": "must",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in metrics/latency.jsonl (switch_chapter scale max 189). One sentence written for comments 1, 23 and 48."
+ },
+ {
+  "quote": "日常编辑和保存是可靠的：预置十万字的作品上 6 项任务全部完成，",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in metrics/summary.json: B08 has 7 valid tasks (T6 failed, T1 not valid), D06 has 6. The answer now says 13 valid tasks, 12 completed."
+ },
+ {
+  "quote": "第二天接着写时，正文都在原处；",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in sessions/B01, B02, B04 review.json (34, 83, 98 characters). Merged with comment 49."
+ },
+ {
+  "quote": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人自然步骤 19 次 0 次被拒 |",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in sessions/R04/repro-check.json (18 valid attempts). The clause on the 6 refused attempts was not added: not checked and not needed."
+ },
+ {
+  "quote": "| F-01 重开后撤销 | R13、R19、R03 | 已复现 | 含重开 6 次里 6 次；补了重做键的阳性对照和恢",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-01 reproduction.by and findings/F-01.md. R03 is now side evidence; the count is worded as in the record, shortened."
+ },
+ {
+  "quote": "没有做独立复现的条目（都是 P2 或 P3）及原因写在各自的记录里：模型单次输出不确定（F-15、F-16、F-17）、",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings.json: 8 not_attempted; F-06, F-12, F-20 have a status. The list is corrected and the three are named."
+ },
+ {
+  "quote": "没有跑的自动化部分：用真实模型的操作序列（序号 127–146）和保存滞后矩阵（序号 147–200）被排在后面，改由第",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in regression/README.md line 175 and failures.md (19 + 20 + 54 + 3 = 96 of 248). Written with reviewer 2's plain words; serial numbers left out for the reader."
+ },
+ {
+  "quote": "结论的可信度受三条测试限制约束：没有真人、没有真实输入法、没有真的隔夜。",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed: findings.json has TL-01 to TL-05. The sentence now says five limits and names the three most important."
+ },
+ {
+  "quote": "最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排半天真人补测以解除三条测试限制；把 `regres",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-01 and F-28 regression fields and NEXT.md checklist. One sentence written for comments 9, 31 and 79."
+ },
+ {
+  "quote": "10. **是否安排一次真人补测**：真实中文输入法、真实的标签页切换、真实的 Word 粘贴、真的隔一夜，本研究都做不",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in NEXT.md items 5 and 6 (second day)."
+ },
+ {
+  "quote": "说定之后、后台整理完成之前的半小时里，新对话不知道这件事（F-15）。",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings/F-15.md (7 of 9 wrote memory at once, 2 did not; window not tested). Written into answer 2 without the constant-behavior claim."
+ },
+ {
+  "quote": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次出现，包括有界面浏览器里两个真实窗口并排",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-02.md frequency note (24 + 6; 5 headed, 7 independent browsers, 17 tabs, 1 delayed read)."
+ },
+ {
+  "quote": "- F-04（P2）写得很快（一分钟内上屏超过 120 次）时保存会停到下一分钟；这时马上换设备打开会少末尾几个到几十个",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-04.md (142-419 characters at 238-261 commits per minute)."
+ },
+ {
+  "quote": "要求保密的真相在试写里被写出过一次，助手自查还说没有泄露。",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in evidence/controls/README.md (1 of 3) and findings/F-16.md."
+ },
+ {
+  "quote": "4. **一次保存失败后页面不重发（F-03，P1）**：两份产品记录互相不一致（一份规定只查询不重发，另一份按“会重试",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-03 author_decision and design-intent/save.md (three records)."
+ },
+ {
+  "quote": "| F-08 跨段选中后输入 | R01、R15 | 部分复现 | 只在测试工具的“直接上屏”输入下出现，真实输入法未验",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed: R01 verdict reproduced, R15 partially_reproduced."
+ },
+ {
+  "quote": "| F-05 没有已保存依据 | R06 | 已复现 | “保存中”只在某个字超过约 5 秒没存上时出现 |",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-05 reproduction.by [R06, R08]."
+ },
+ {
+  "quote": "| F-09 光标不在正文时打字 | R02、R16 | 部分复现 | 悄悄丢字成立；“写到错误位置”是工具造成的 |",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-09 reproduction.by [R02, R16, R12]."
+ },
+ {
+  "quote": "实验时间：北京时间 2026 年 12 月 25 日傍晚至 26 日。",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in BASELINE.md (frozen 21:08). Written as '21 时至 26 日凌晨的一个晚上' without an end hour."
+ },
+ {
+  "quote": "## 等您决定的事项：11 项",
+  "reviewer": 2,
+  "importance": "must",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed: 28 records have a decision question and REPORT named 8. The list now has 16 items: 'which first', 'adopt the sequences' and one item that points to the other 20 records in PRODUCT-INSIGHTS.md. The heading stays in the required form. The words 'the only list' were not added, because NEXT.md and PRODUCT-INSIGHTS.md are not files of this task."
+ },
+ {
+  "quote": "2. **两处同开一章会悄悄盖掉已保存的句子（F-02，P0）**：请决定处理方向（提示并给找回入口／让作者选保留哪边／",
+  "reviewer": 2,
+  "importance": "must",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed: no definitions in the report. The block '怎么读这份报告' comes directly after the item list (the report must start with the items) and defines F-, P0-P3 and 有记录的有意设计. The level question of F-02 is in one item for all level disputes (item 6), not in a separate item."
+ },
+ {
+  "quote": "第二轮由没有参与原会话的复现者，在新作品、新浏览器环境里重做；每份复现记录再由第二位读者对照原始事件核对。",
+  "reviewer": 2,
+  "importance": "must",
+  "action": "applied",
+  "reason": "Confirmed in protocol/PROTOCOL.md section 1 (all roles are agents). The block '怎么读这份报告' says that all work was done by AI programs and names each role."
+ },
+ {
+  "quote": "- **长篇上操作快**：十万字作品里切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量",
+  "reviewer": 2,
+  "importance": "must",
+  "action": "applied",
+  "reason": "Same correction as comment 1."
+ },
+ {
+  "quote": "- 结果包 `StoryOS-Study-Results.zip`（同一目录，已脱敏，不含凭据、依赖缓存和数据库）。",
+  "reviewer": 2,
+  "importance": "must",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed: PACKAGE.md shows handoff 6, the zip has no PRODUCT-INSIGHTS.md and is untracked. The line now says that the package is not in the repository, must be built again after the final report, and how to check it. The words 'same as the last commit' were not used: the package was not built again in this task (it is another file)."
+ },
+ {
+  "quote": "没有做独立复现的条目（都是 P2 或 P3）及原因写在各自的记录里：模型单次输出不确定（F-15、F-16、F-17）、",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Same correction as comment 6, with the plain reasons of reviewer 2."
+ },
+ {
+  "quote": "**其余要点**（各一句）：",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-06 (P2, 18/32) and findings/F-06.md. A line for F-06 is added with its limits."
+ },
+ {
+  "quote": "3. **重开后撤销键能撤掉上次已保存的正文、能撤掉整章、不能重做（F-01，P1）**：这是有记录的有意设计。请决定维",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings.json F-01 author_decision. The level dispute is in item 6 with the reasons of both sides."
+ },
+ {
+  "quote": "5. **多段带格式的粘贴贴不进去（F-28，P1）**：判断为缺陷。两种修法里，“放行安全策略里的那个策略名”会改动安",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed. Item 5 uses plain words for the security setting; the level question moved to item 6."
+ },
+ {
+  "quote": "11. **交接草稿和链路证据的去向**：`handoff/` 里的草稿按要求没有发布为 Issue；真实模型的链路证据",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in BLOCKED.md BL-04. Split into items 14 and 15 with the terms explained."
+ },
+ {
+  "quote": "数量目标全部达到；结论的可信度受三条测试限制约束：没有真人、没有真实输入法、没有真的隔夜。",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Same correction as comment 8."
+ },
+ {
+  "quote": "见 `NEXT.md`。最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排半天真人补测以解除三条测试",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Same correction as comment 9 (F-02, F-03, F-27 have failing sequences; F-01 and F-28 have none)."
+ },
+ {
+  "quote": "没有跑的自动化部分：用真实模型的操作序列（序号 127–146）和保存滞后矩阵（序号 147–200）被排在后面，改由第",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Same correction as comment 7."
+ },
+ {
+  "quote": "| 发现 | — | <!--n:findings-->36<!--/n--> 条：P0 <!--n:p0-->1<!-",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in metrics/summary.json (28 + 5 + 3 = 36). Uses the marker product_findings, which harness/fill-report.py knows."
+ },
+ {
+  "quote": "**状态：COMPLETE（以 `python3 harness/verify.py` 的结果为准，见文末）。**",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in harness/verify.py. The line keeps 'COMPLETE' first, as the task requires, and says what the check covers and what it does not judge."
+ },
+ {
+  "quote": "`python3 harness/verify.py` 的输出写在 `verification.json`；本报告里带标",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in verification.json (19 checks). The section gives the result of the last recorded run and says to run the programs again; verify.py was not run here because it writes verification.json."
+ },
+ {
+  "quote": "受控替身没有用于任何计入真实模型目标的实验。",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in evidence/controls/README.md and metrics/summary.json (sequences.real_model 0)."
+ },
+ {
+  "quote": "- F-10（P2）换标签页或换浏览器回到作品，写作助手面板是空白的新对话；原来的讨论要点一个只有图标的按钮才能找回。",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-10.md (button '历史对话')."
+ },
+ {
+  "quote": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人自然步骤 19 次 0 次被拒 |",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Same correction as comment 4."
+ },
+ {
+  "quote": "**F-03（P1，数据）一次保存请求失败后，页面不重发，停在“保存中”；之后写的字只留在这个浏览器里，给助手的消息也发",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "'注入故障' is defined in '怎么读这份报告' and again in the F-03 paragraph; '合成作者' is replaced by '测试账号' or '模拟作者'."
+ },
+ {
+  "quote": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次出现，包括有界面浏览器里两个真实窗口并排",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "'有界面浏览器' is defined in '怎么读这份报告'; the F-02 paragraph says which attempts were in a browser without a screen."
+ },
+ {
+  "quote": "日常编辑和保存是可靠的：预置十万字的作品上 6 项任务全部完成，<!--n:sequences-->152<!--/n-",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "'固定种子序列' and '对照实验' are defined in '怎么读这份报告', before first use in the conclusion."
+ },
+ {
+  "quote": "4. **一次保存失败后页面不重发（F-03，P1）**：两份产品记录互相不一致（一份规定只查询不重发，另一份按“会重试",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-03 author_decision. The second question (what the screen shows) is added to item 4."
+ },
+ {
+  "quote": "被测版本 `b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a`。实验时间：北京时间 20",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "The version and time paragraph moved below the item list and the commands moved to '验证结果'. The full commit hash is kept."
+ },
+ {
+  "quote": "| F-01 重开后撤销 | R13、R19、R03 | 已复现 | 含重开 6 次里 6 次；补了重做键的阳性对照和恢",
+  "reviewer": 2,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "R03 marked as side evidence; '阳性对照', '记录部分得到支持' and '自愈' are replaced by plain words."
+ },
+ {
+  "quote": "唯一的环境问题是容器里产品的模型客户端连不到模型域名，用本机转发器经会话代理解决，产品程序没有改动（`BLOCKED.m",
+  "reviewer": 2,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in BLOCKED.md BL-01. Plain words used; BL- is defined in '怎么读这份报告'."
+ },
+ {
+  "quote": "| 有效用户任务 | 200 个 | <!--n:valid_tasks-->227<!--/n--> 个：成功 <!-",
+  "reviewer": 2,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in metrics/sequences-summary.json (seq-0108, tool error). '救援' and '受阻' explained in the table."
+ },
+ {
+  "quote": "- **盲测作者**：每位模拟作者是一个独立的代理，只拿到自己的画像、目标、素材和屏幕上看得见的内容，看不到任务书、源码",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in PROTOCOL.md section 1. '代理' replaced by '程序'; '单人标注', '黑盒实验' and '应用外的预期结果' are replaced by plain words."
+ },
+ {
+  "quote": "- **长篇上操作快**：十万字作品里切换章节的中位用时 41 毫秒，输入回显 9 毫秒，保存确认 16 毫秒（本机测量",
+  "reviewer": 3,
+  "importance": "must",
+  "action": "applied",
+  "reason": "Same correction as comment 1."
+ },
+ {
+  "quote": "第二天接着写时，正文都在原处；绊脚的地方是写作助手面板变成空白的新对话（F-10），以及只在对话里说定的事在新对话里查不",
+  "reviewer": 3,
+  "importance": "must",
+  "action": "applied",
+  "reason": "Same correction as comment 3, with '有时' added for F-15."
+ },
+ {
+  "quote": "但有四种情形会让作者失去文字或失去控制，而且屏幕上都没有提示：同一章开在两处（F-02）、重开后按撤销键（F-01）、一",
+  "reviewer": 3,
+  "importance": "must",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-01.md, F-02.md, F-03.md, F-28.md. The sentence now says that the screen does not explain what happened, gives the conditions, and gives the number of author sessions (2 of 32)."
+ },
+ {
+  "quote": "**F-03（P1，数据）一次保存请求失败后，页面不重发，停在“保存中”；之后写的字只留在这个浏览器里，给助手的消息也发",
+  "reviewer": 3,
+  "importance": "must",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings/F-03.md (confidence 中; 4 observations of the full 5 minutes, all injected; 10 attempts watched 9-32 seconds; 63 of 66 recovered; cause from source only). The title is kept and '可信度中' is added; the limits are in the first sentences of the paragraph."
+ },
+ {
+  "quote": "不注入时也发生过 4 次，都在多位合成作者共用一台服务器时。服务器其实已收到、只是回信丢了的情况会自己恢复。真实弱网、电",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-03.md limits (whether a real weak network takes this path is unknown)."
+ },
+ {
+  "quote": "四轮独立复现在“旧页面一直可见、没刷新、改同一段”的条件下 30 次里 30 次出现，包括有界面浏览器里两个真实窗口并排",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings/F-02.md. The paragraph gives 24 + 6 and the split by environment (24 in a browser with no screen). 0 of 32 is in the first paragraph of the section. '27 confirmed, 3 inferred' and 'one letter key, 1 time' were left out for length."
+ },
+ {
+  "quote": "真人切回标签页时页面多半会先自己更新，这一点只有模拟证据。",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-02.md ('不能当作减轻因素')."
+ },
+ {
+  "quote": "复现者逐项打开过章菜单、卷菜单、“更多”、项目设置、搜索、历史对话和导出，没有找到回收站或历史版本；屏幕上唯一的提示是一",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-01.md (0.1 second on the local service; '归档' list not viewed; server not checked; small works)."
+ },
+ {
+  "quote": "3. **重开后撤销键能撤掉上次已保存的正文、能撤掉整章、不能重做（F-01，P1）**：这是有记录的有意设计。请决定维",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-01.md. Item 3 says which part is recorded design; item 6 has the level dispute."
+ },
+ {
+  "quote": "5. **多段带格式的粘贴贴不进去（F-28，P1）**：判断为缺陷。",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-28.md ('很可能的缺陷', source read only)."
+ },
+ {
+  "quote": "Ctrl+Shift+V 每次都成功，产品里改用剪切再粘贴也成功，但界面上没有任何线索。",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-28.md (17 of 17, not after Ctrl+A; cut and paste 1 time; 12 paragraphs, 555 characters)."
+ },
+ {
+  "quote": "- F-04（P2）写得很快（一分钟内上屏超过 120 次）时保存会停到下一分钟；这时马上换设备打开会少末尾几个到几十个",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings/F-04.md. The line now says 'in the reproductions of the test tool', '全新浏览器环境', and that real authors' speed is unknown. The level dispute is in item 6. The online limit was left out for length."
+ },
+ {
+  "quote": "- F-18（P2）等助手回复时屏幕长时间只有“正在处理…”；结果通道出问题时可以一直停在那里，而刷新后回复其实已经在了",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-18.md (injected faults, 1 time each; 2 refreshes showed the reply, 1 did not help)."
+ },
+ {
+  "quote": "- F-11、F-13（P2）撤销键与助手的候选文字混在一起时结果难以预料；对着待确认的候选说“再改一版”一定失败，界面",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings/F-11.md and F-13.md (R09 5 of 5; recorded rule). Shortened: the detail of the older rejected candidate was left out."
+ },
+ {
+  "quote": "- F-20、F-21（P2）没有办法把一章移到另一卷；一分钟内建章、切章、改名超过十次就被限制，提示不说要等多久。",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-20.md and F-21.md (drag not tested; limit not checked online)."
+ },
+ {
+  "quote": "- F-27（P2）按 Ctrl+A 全选后，粘贴、字母键、回车、剪切都没有反应，也没有提示；退格和输入法上屏却会清空或",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings-src/F-27.brief.json caveats."
+ },
+ {
+  "quote": "- F-05（P2）正常情况下写作页没有任何“已保存”的依据；“保存中”消失也不等于都存好了。",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings-src/F-05.brief.json caveats."
+ },
+ {
+  "quote": "大体能，而且这是本次测到的最稳的一面：对照实验里，被否决的方案在之后 6 次都没有回来，确认的方案 3 次都被采用，并存",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in evidence/controls/README.md and mem-control.md limits. F-17 is now named in the same answer."
+ },
+ {
+  "quote": "问题在边缘：助手有时把自己展开的内容记成“作者已定”（F-14）；作者要求保密的真相在试写里被写出过（F-16）；说定之",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings/F-15.md (4 sessions, no independent reproduction, window not tested). Written without the '30 分钟' constant and without the label RH-02."
+ },
+ {
+  "quote": "日常编辑和保存是可靠的：预置十万字的作品上 6 项任务全部完成，<!--n:sequences-->152<!--/n-",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in MANIFEST.md (77,464 generated characters), findings/RH-03.md, findings/F-21.md. The task count is 13 valid tasks with 12 completed, not 14 and 13: B08 T1 is not a valid task in metrics/summary.json."
+ },
+ {
+  "quote": "没有跑的自动化部分：用真实模型的操作序列（序号 127–146）和保存滞后矩阵（序号 147–200）被排在后面，改由第",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Same correction as comment 7, with the two questions that have no answer."
+ },
+ {
+  "quote": "带 `<!--n:…-->` 标记的数字由 `python3 harness/fill-report.py` 从原始记录",
+  "reviewer": 3,
+  "importance": "must",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in harness/verify.py (regex [a-z_]+; 6 keys compared). The statement is in '验证结果'; the top says only that a program fills the numbers."
+ },
+ {
+  "quote": "**状态：COMPLETE（以 `python3 harness/verify.py` 的结果为准，见文末）。** 数量",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in harness/verify.py and harness/metrics.py. The status line and the next sentence are corrected."
+ },
+ {
+  "quote": "- **盲测作者**：每位模拟作者是一个独立的代理，只拿到自己的画像、目标、素材和屏幕上看得见的内容，看不到任务书、源码",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in PROTOCOL.md sections 1, 4 and 9. The bullet now gives the accessibility structure, no hard isolation, the injected rules file, the words in the group C brief and the 5 void first attempts. 'No check was done afterwards' was not written: it could not be confirmed."
+ },
+ {
+  "quote": "- **被否决的方案不会回来**：对照实验里，作者否决一个方案后，在同一对话和新对话里各问 3 次，6 次都没有把它当成",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in evidence/controls/mem-control.md limits."
+ },
+ {
+  "quote": "- **没问就不编**：问一件从没讨论过的事，3 次都回答稿子里没写。",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in evidence/controls/README.md and findings F-14, F-17."
+ },
+ {
+  "quote": "6. **写作页是否显示“已保存”的依据（F-05）**：现在不显示是有记录的有意设计；首次使用组的 8 位模拟作者都无",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings/RH-01.md."
+ },
+ {
+  "quote": "| F-01 重开后撤销 | R13、R19、R03 | 已复现 | 含重开 6 次里 6 次；补了重做键的阳性对照和恢",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Same correction as comment 5."
+ },
+ {
+  "quote": "| F-07 发消息偶发被拒 | R04 | 部分复现 | 单人自然步骤 19 次 0 次被拒 |",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied_in_other_words",
+  "reason": "Same correction as comment 4."
+ },
+ {
+  "quote": "| F-18、F-24 等待与停止 | R14 | 部分复现 | 轻请求 22–32 秒；回复是逐字出现的 |",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in sessions/R14/repro-check.json (22-42 seconds; at least 57 seconds with no change in 4 heavy requests)."
+ },
+ {
+  "quote": "可信度高的含义是“现象本身被独立复现且第二位读者认为不是工具造成的”，不包括真人会多常遇到。",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings.json confidence_reason of F-22, F-09, F-12."
+ },
+ {
+  "quote": "最要紧的三件：处理 F-02、F-01、F-03、F-28 四条；安排半天真人补测以解除三条测试限制；把 `regres",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Same correction as comment 9; the sentence says that a human test can make the limits smaller but cannot remove them."
+ },
+ {
+  "quote": "REPORT.md 的“等您决定的事项：11 项”只覆盖 8 条发现（F-02、F-01、F-03、F-28、F-05、",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "Item 16 says that 20 more records have a decision question and where they are."
+ },
+ {
+  "quote": "F-06（P2，DATA，“输入很快时编辑器停止接收输入”，32 个作者会话里 18 个出现，复现状态“已复现”）没有出",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "F-06 has a line in '其余要点'; F-06 and F-12 are named below the reproduction table."
+ },
+ {
+  "quote": "24 条失败序列和 1 条受阻序列没有按现象给出分解：两处同开一章 13 条、保存失败后停滞 4 条（0099、0100",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "Answer 3 gives the 24 failed sequences by phenomenon (13, 4, 4, 2, 1), from regression/failures.md."
+ },
+ {
+  "quote": "定级争议只写了 F-02 和 F-28。另有三条没有写进报告：F-01 两位复现者主张 P0（记录里请作者同时确认级别）",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "Item 6 lists the level disputes of F-02, F-01, F-28, F-04 and F-10 (findings.json severity_note)."
+ },
+ {
+  "quote": "四条最重要的发现在 32 个作者自然任务里的出现数没有写全：F-02 是 0/32，F-03 是 1/32（B02），报",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "The section '最重要的发现' gives the occurrences of the four findings (0, 1, 1, 0 of 32); the failed-task paragraph gives 229 reported, 227 valid."
+ },
+ {
+  "quote": "One authoritative list of the items that wait for the author",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied_in_other_words",
+  "reason": "REPORT.md now holds the full count through item 16. NEXT.md, PRODUCT-INSIGHTS.md and progress.md are not files of this task."
+ },
+ {
+  "quote": "A short '怎么读' block at the top of REPORT.md (FINDINGS.md and",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "Block '怎么读这份报告' added after the item list."
+ },
+ {
+  "quote": "A plain statement in REPORT.md that every role in the study ",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "The block says that all work was done by AI programs and that no person did or checked a step."
+ },
+ {
+  "quote": "What the author can do now to avoid the four severe cases be",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "Four lines '修好之前，您可以这样避开' added from the workaround fields of findings.json (F-02, F-01, F-03, F-28)."
+ },
+ {
+  "quote": "A final consistency step before delivery: the result package",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied_in_other_words",
+  "reason": "REPORT.md gives the result of the last recorded run and says that the package and the checks must run again. The package and verification.json were not built again: they are other files."
+ },
+ {
+  "quote": "REPORT.md 没有 F-06 的任何描述（P2、数据类、32 个作者会话里 18 个出现：输入很快时编辑器停止接收",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "Same as missing item 2, with the limits of F-06."
+ },
+ {
+  "quote": "四条最重要的发现没有并排给出“可信度”和“作者会话里的出现数”。记录是：F-02 高、0/32；F-01 高、1/32（",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "Same as missing item 5; F-03 shows '可信度中'."
+ },
+ {
+  "quote": "级别异议只写了 F-02 和 F-28。记录里还有：F-01 两位复现者主张 P0；F-04 两位复现者主张 P1；F-",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "applied_in_other_words",
+  "reason": "Item 6 has the five disputes between roles. The notes on F-20 and F-08 are conditions of one level, not disputes, and stay in the records."
+ },
+ {
+  "quote": "F-02 的伴随现象没有写：旧页面第一次保存或重新可见后正文区被重画、光标离开正文，之后打的字进不了稿件也没有提示；两边",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "Item 2 asks whether the lost cursor is repaired with F-02; the F-02 paragraph describes it (findings/F-02.md)."
+ },
+ {
+  "quote": "BLOCKED.md 没有收录方法文件第 9 节里几项会影响结论的工具和环境问题：5 个实例（E04、D01、D02、D",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "applied_in_other_words",
+  "reason": "BLOCKED.md is not a file of this task. In REPORT.md the method summary now names the 5 void first attempts and says that the GitHub Issues were not read (design-intent/undo.md line 172)."
+ }
+]

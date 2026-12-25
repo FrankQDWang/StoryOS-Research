@@ -44,7 +44,8 @@
     3
    ],
    "severity_note": "定为 P1（控制权严重受损）而不是 P0：丢失由作者自己按撤销键引发，每按一次屏幕上看得见变化。复现者主张 P0（已保存的整章被删且找不回）。这是有记录的有意设计，需要作者决定是否保留。",
-   "handoff": "handoff/H-02-undo-after-reopen.md"
+   "handoff": "handoff/H-02-undo-after-reopen.md",
+   "regression_script": "regression/scripts/f01-undo-after-reopen.mjs"
   },
   "F-02": {
    "rq": [
@@ -57,7 +58,8 @@
    "rq": [
     3
    ],
-   "handoff": "handoff/H-03-failed-save-not-sent-again.md"
+   "handoff": "handoff/H-03-failed-save-not-sent-again.md",
+   "regression_script": "regression/scripts/f03-failed-save-not-sent-again.mjs"
   },
   "F-04": {
    "rq": [
@@ -262,7 +264,8 @@
     3
    ],
    "handoff": "handoff/H-05-paste-and-select-all.md",
-   "severity_note": "协调者定为 P1：把写好的多段文字贴进正文、在产品里复制两段再粘贴，是带旧稿来的作者的基本操作；在测到的环境里每次都无效，而且屏幕上没有任何指向绕过办法的文字。核对者的异议：有绕过办法（Ctrl+Shift+V），按定义字面是 P2。只测了 Linux 上自动化驱动的 Chromium，真实的 Word 和其他浏览器测过之后可按结果调整。"
+   "severity_note": "协调者定为 P1：把写好的多段文字贴进正文、在产品里复制两段再粘贴，是带旧稿来的作者的基本操作；在测到的环境里每次都无效，而且屏幕上没有任何指向绕过办法的文字。核对者的异议：有绕过办法（Ctrl+Shift+V），按定义字面是 P2。只测了 Linux 上自动化驱动的 Chromium，真实的 Word 和其他浏览器测过之后可按结果调整。",
+   "regression_script": "regression/scripts/f28-formatted-paste.mjs"
   }
  }
 }

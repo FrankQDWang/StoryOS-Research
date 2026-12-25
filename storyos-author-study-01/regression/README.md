@@ -218,3 +218,29 @@ node harness/seq/runner.mjs --batch 1 248 --workers 2 --force
 | 章节切换 | 32 | 41 | 87.6 |
 | 撤销 | 144 | 6.8 | 11.6 |
 | 真实模型首次反馈 | 0 | 未测 | 未测 |
+
+## 针对单条发现的回归脚本
+
+固定种子序列只覆盖得到“纯文字输入与编辑”这一类操作。三条严重发现没有对应的失败序列，各写了一个独立的脚本（`regression/scripts/`）。每个脚本新建一部标题以“回归-”开头的作品，不调用模型，先做阳性对照（证明脚本的做法本身有效），再做正题，最后输出一行 JSON。
+
+| 脚本 | 对应发现 | 查什么 | 在被测版本上的结果 |
+|---|---|---|---|
+| `regression/scripts/f28-formatted-paste.mjs` | F-28 | 产品里复制两段再粘贴；带格式的三段粘贴到空白章和段尾；是否抛出页面错误 | 问题存在（退出码 1） |
+| `regression/scripts/f01-undo-after-reopen.mjs` | F-01 | 写两段并确认已保存，换一个全新的浏览器环境重开，连续按撤销，看正文和章是否还在、能否重做、再重开是否回来 | 问题存在（退出码 1）。这是有记录的有意设计，等作者决定；脚本把各项事实分开报告 |
+| `regression/scripts/f03-failed-save-not-sent-again.mjs` | F-03 | 在浏览器里让恰好一次保存请求失败（注入故障），撤掉故障后再写一句，等 20 秒，从另一个浏览器环境读服务器上的正文 | 问题存在（退出码 1）。不等满 5 分钟，“需要处理”的锁定不在脚本里 |
+
+运行（实例必须在运行；参数是合成用户的序号，默认 47）：
+
+```bash
+node regression/scripts/f28-formatted-paste.mjs 48
+```
+
+```bash
+node regression/scripts/f01-undo-after-reopen.mjs 48
+```
+
+```bash
+node regression/scripts/f03-failed-save-not-sent-again.mjs 48
+```
+
+退出码：1 表示问题存在，0 表示问题不在，2 表示受阻（实例没起来，或阳性对照没通过，这时结果不能算数）。每个脚本的步骤、三次运行结果、核对者的改动和限制写在 `evidence/regression-scripts/<脚本名>.md`。限制：自动化驱动的 Chromium，按键由工具发出，不是真实键盘和输入法；F-03 的故障是注入的。

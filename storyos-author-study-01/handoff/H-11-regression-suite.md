@@ -96,7 +96,15 @@ node harness/seq/runner.mjs --replay regression/sequences/seq-0244.json --minimi
 node harness/seq/runner.mjs --selfcheck
 ```
 
-The four replays (F-02, F-03, F-27, F-27) failed at `b0cbd8b`. Each replay makes a new Project and does not change the result file. F-28 has no sequence: do the steps of `sessions/R23/repro.json` by hand with `sessions/R23/clips/a-web.json`, on a page that the server supplies. F-01 has no failing sequence: `regression/sequences/seq-0064.json` passes. `regression/README.md` gives all commands, in Chinese.
+The four replays (F-02, F-03, F-27, F-27) failed at `b0cbd8b`. Each replay makes a new Project and does not change the result file. F-28 has no sequence, and F-01 has no failing sequence (`regression/sequences/seq-0064.json` passes). After this draft, the study added one self-contained script for each of F-28, F-01, and F-03:
+
+```bash
+node regression/scripts/f28-formatted-paste.mjs 48
+node regression/scripts/f01-undo-after-reopen.mjs 48
+node regression/scripts/f03-failed-save-not-sent-again.mjs 48
+```
+
+Each script makes a new Project, does a positive control first, and prints one line of JSON. Exit code 1 means that the problem is present, 0 means that it is absent, and 2 means that the run is blocked. At `b0cbd8b` each script gave exit code 1 in the run of the engineer, the run of the checker, and one more run. The F-03 script uses an injected fault in the browser. The F-01 script reports a recorded design, and the author decides (H-02). The notes are in `evidence/regression-scripts/` (Chinese). `regression/README.md` gives all commands, in Chinese.
 
 ## Priority
 

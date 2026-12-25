@@ -1,0 +1,330 @@
+[
+ {
+  "quote": "## 等您决定的事项：6 项",
+  "file": "NEXT.md",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed: REPORT.md says 11, PRODUCT-INSIGHTS.md says 12, NEXT.md says 6. NEXT.md keeps its own 6 lines (N equals the lines) and adds one sentence on the relation to the REPORT.md list. The sentence names the NEXT.md items and not the REPORT.md item numbers, because another editor changes REPORT.md and its numbers can move."
+ },
+ {
+  "quote": "2. **三条需要产品决定才能动手的条目**：F-02（两处同开一章怎样处理）、F-01（重开后撤销键的范围）、F-03",
+  "file": "NEXT.md",
+  "reviewer": 1,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings.json (F-28 author_decision), handoff/H-05 (6 items) and handoff/H-11. Item 2 now covers the four first-batch findings: F-02, F-01, F-03 need a decision before work; F-28 has two questions (security policy, blank lines). The level questions of F-02, F-01, F-28 are added in one clause."
+ },
+ {
+  "quote": "建议的顺序理由：H-05 原因明确、代价最小、对“带旧稿来的作者”是第一道门槛；H-03、H-01、H-02 都会让作者",
+  "file": "NEXT.md",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed. The sentence now says that the three drafts H-01, H-02, H-03 all need a decision of the author before work."
+ },
+ {
+  "quote": "- 没有测真的隔一夜；记忆的后台整理只按产品的 30 分钟安静期等待过。",
+  "file": "NEXT.md",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in evidence/controls/mem-control.json and branch-control.json (60.6 to 65.8 minutes from the decision). Replacement used."
+ },
+ {
+  "quote": "北京时间 23:35 起工具增加了模拟输入法组字和上屏的 `ime` 命令，依赖输入方式的发现都用它重做了一次",
+  "file": "BLOCKED.md",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in sessions/R18/events.jsonl (first ime at 15:13:36Z, Beijing 23:13) and R15, R16, R17, R19. Merged into the new BL-03 status text with the comment of reviewer 3 on the same cell."
+ },
+ {
+  "quote": "部分绕开：北京时间 23:50 起工具增加有界面模式（虚拟显示器），两个真实窗口并排的情形已实测（`sessions/R",
+  "file": "BLOCKED.md",
+  "reviewer": 1,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in sessions/R20/events.jsonl (15:34:42Z to 15:55:29Z). Replacement used."
+ },
+ {
+  "quote": "## 等您决定的事项：6 项",
+  "file": "NEXT.md",
+  "reviewer": 2,
+  "importance": "must",
+  "action": "applied_in_other_words",
+  "reason": "The comment is right: the counts differ and item 5 was a statement. The replacement was not used as written: no file has a list of 13 items (REPORT.md says 11 now), and the file rule requires a heading with N equal to the number of lines. NEXT.md keeps 6 lines, item 5 is now a question, and one sentence says that the items that are also in the REPORT.md list need one answer only and that the product decisions are in PRODUCT-INSIGHTS.md."
+ },
+ {
+  "quote": "2. **三条需要产品决定才能动手的条目**：F-02（两处同开一章怎样处理）、F-01（重开后撤销键的范围）、F-03",
+  "file": "NEXT.md",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed: the Options sections are in English, and findings/F-01.md, F-02.md, F-03.md, F-28.md each have a Chinese section 等作者决定. Item 2 now points to the four Chinese sections. For F-28 the text follows findings.json (two questions), not 'only when the author selects the policy repair', because the blank-line question stays open with each repair."
+ },
+ {
+  "quote": "建议的顺序理由：H-05 原因明确、代价最小、对“带旧稿来的作者”是第一道门槛；H-03、H-01、H-02 都会让作者",
+  "file": "NEXT.md",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed: H-01 says 'first', H-02 'second, after H-01', H-03 'high, after H-01'. The table rows are now H-01, H-02, H-03, H-05, item 1 names the drafts in this order, and the reason sentence is new. The text does not say that H-05 can start without a decision, because H-11 says the blank-line decision can change the expected text."
+ },
+ {
+  "quote": "3. **是否安排真人补测**：见下面“真人补测清单”，约半天，需要一位用中文输入法写作的人和一台装有 Word 的电脑",
+  "file": "NEXT.md",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed from the checklist (items 5 and 6 need a night, items 1 and 3 need a second device, Safari, Firefox, WeChat). Replacement used, the section title also changed."
+ },
+ {
+  "quote": "带 `<!--n:…-->` 标记的数字由 `python3 harness/fill-report.py` 写入。本文",
+  "file": "NEXT.md",
+  "reviewer": 2,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed: NEXT.md has no marked number. The marker sentence is removed, Issue and PR are explained in item 6, and the cost words of the table note are changed as proposed."
+ },
+ {
+  "quote": "| BL-08 | 研究仓库的可见性 | 授权写的是独立私有仓库，实际提供的 `StoryOS-Research` 是公",
+  "file": "BLOCKED.md",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed (BL-04 待归档, BL-08 waits, BL-03/05/06 need a test by a person). The heading with 3 items and a line on the labels are added before the table. '实际提供的' is now '实际使用的', because no evidence file says who made the repository."
+ },
+ {
+  "quote": "| BL-01 | 产品模型客户端直连模型域名 | 客户端不读代理设置，容器直连解析不到该域名，请求在发出前失败（Age",
+  "file": "BLOCKED.md",
+  "reviewer": 2,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "The BL-01 row uses the proposed plain text, and its statement agrees with BASELINE.md difference 1. The words 无头浏览器, 虚拟显示器/窗口管理器, live evidence, Agent Trace are replaced in BL-03, BL-04, BL-05."
+ },
+ {
+  "quote": "本目录是任务书《StoryOS 模拟作者实验 01》的全部研究产物：实验方法、合成画像与原创素材、脱敏原始记录、测试工具",
+  "file": "README.md",
+  "reviewer": 2,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "The comment is right. '13 项' was not used: REPORT.md says 11 now and no file has 13. README.md now starts with the heading (1 item: answer the list at the start of REPORT.md, with pointers to PRODUCT-INSIGHTS.md and NEXT.md). 合成作者 is 模拟作者, Dashboard is 看板 (explained once), and the sessions row names R21-B, CTL-MEM-R1-void, D-seq-*, pilot-00, seedcheck-00, selftest-00 (checked with ls sessions/)."
+ },
+ {
+  "quote": "建议的顺序理由：H-05 原因明确、代价最小、对“带旧稿来的作者”是第一道门槛；H-03、H-01、H-02 都会让作者",
+  "file": "NEXT.md",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied_in_other_words",
+  "reason": "All four points confirmed in findings/F-28.md (cause read from source only, 0 of 32 sessions, no task to paste an old manuscript), F-03 and F-01 (the screen shows a change but gives no explanation). The new reason sentence carries these limits and also the order change of reviewer 2."
+ },
+ {
+  "quote": "| 1 | `handoff/H-05-paste-and-select-all.md` | F-28（P1）、F-27",
+  "file": "NEXT.md",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings/F-28.md and findings.json F-27 (letters, digits, space, Enter have no effect; simulated IME replaces the text) and F-08 confidence. Row replaced; 'Chromium' is written as 自动化浏览器 and the risk cell says that the causes of F-28 and F-27 come from source reading with no run."
+ },
+ {
+  "quote": "| 1 | `handoff/H-03-failed-save-not-sent-again.md` | F-03（P1",
+  "file": "NEXT.md",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-03 (confidence 中, full result only with injected failures, server 503 mostly recovers, three records disagree). Replacement used."
+ },
+ {
+  "quote": "| 2 | `handoff/H-04-save-lag-and-saved-state.md` | F-04、F-05",
+  "file": "NEXT.md",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in findings.json F-04 preconditions and F-06 frequency. Replacement used (one table cell)."
+ },
+ {
+  "quote": "| 1 | `handoff/H-01-two-pages-one-chapter.md` | F-02（P0） | 同",
+  "file": "NEXT.md",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed in findings.json F-02 frequency (11 of 11 kept with different paragraphs). The cell says '改不同的段，对方的内容保留', because the record also says that the own sentence of the stale page is not fully kept."
+ },
+ {
+  "quote": "- 用真实模型的固定种子序列和保存滞后矩阵没有以自动序列的形式跑，改由第二轮复现覆盖。",
+  "file": "NEXT.md",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in regression/failures.md section 没有跑的部分（差额）. Replacement used, with the evidence path."
+ },
+ {
+  "quote": "这些是本研究做不到、而且会改变结论的项目。",
+  "file": "NEXT.md",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "One line. Replacement used."
+ },
+ {
+  "quote": "报告里带标记的数字不是手写的：`python3 harness/metrics.py` 从 `sessions/`、`r",
+  "file": "README.md",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in harness/verify.py: the pattern [a-z_]+ does not read keys with a digit, so 6 keys are compared, and only REPORT.md is read. Replacement used, plus a clause that the marked numbers of other files are not in the check."
+ },
+ {
+  "quote": "部分绕开：32 个作者会话用逐字直接插入（页面收不到按键和组字事件）；北京时间 23:35 起工具增加了模拟输入法组字和",
+  "file": "BLOCKED.md",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed: protocol section 9 states a requirement; findings/F-21.md, F-03.md and F-13.md say 没有重做; R15 to R19 did the redo for the five classes. Replacement used with the 23:13 time from the event records."
+ },
+ {
+  "quote": "没有以自动序列的形式跑；同样的问题由第二轮复现覆盖（`sessions/R06/`、`R08/`、`R10/`、`R17",
+  "file": "BLOCKED.md",
+  "reviewer": 3,
+  "importance": "should",
+  "action": "applied",
+  "reason": "Confirmed in regression/failures.md. The status cell uses the replacement, and the item cell and the effect cell now name the sequences that did not run."
+ },
+ {
+  "quote": "已补：第二轮用带格式的剪贴板内容和真实的复制按键重做（`sessions/R22/`、`sessions/R23/`）；",
+  "file": "BLOCKED.md",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied",
+  "reason": "Confirmed in protocol section 9 (00:40 entry) and findings/F-28.md limits 1, 5, 6. Replacement used."
+ },
+ {
+  "quote": "后台记忆整理按产品的固定等待时间运行（对话安静 30 分钟、正文安静 60 分钟），只有对照实验等够了这段时间",
+  "file": "BLOCKED.md",
+  "reviewer": 3,
+  "importance": "minor",
+  "action": "applied_in_other_words",
+  "reason": "Confirmed: findings/TL-03.md says 缩短的安静时间, evidence/controls/README.md says the experiment did not change the product, BASELINE.md has no such entry, and the measured waits were 60.6 to 65.8 minutes. BL-06 now says that the two times were not changed and that the control record governs. TL-03 is not in this task and was not edited."
+ },
+ {
+  "quote": "REPORT.md 的“等您决定的事项：11 项”只覆盖 8 条发现（F-02、F-01、F-03、F-28、F-05、",
+  "file": "(missing list)",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns the list at the start of REPORT.md only."
+ },
+ {
+  "quote": "F-06（P2，DATA，“输入很快时编辑器停止接收输入”，32 个作者会话里 18 个出现，复现状态“已复现”）没有出",
+  "file": "(missing list)",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns REPORT.md only."
+ },
+ {
+  "quote": "24 条失败序列和 1 条受阻序列没有按现象给出分解：两处同开一章 13 条、保存失败后停滞 4 条（0099、0100",
+  "file": "(missing list)",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns REPORT.md only."
+ },
+ {
+  "quote": "定级争议只写了 F-02 和 F-28。另有三条没有写进报告：F-01 两位复现者主张 P0（记录里请作者同时确认级别）",
+  "file": "(missing list)",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns REPORT.md only."
+ },
+ {
+  "quote": "四条最重要的发现在 32 个作者自然任务里的出现数没有写全：F-02 是 0/32，F-03 是 1/32（B02），报",
+  "file": "(missing list)",
+  "reviewer": 1,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns REPORT.md only."
+ },
+ {
+  "quote": "One authoritative list of the items that wait for the author",
+  "file": "(missing list)",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied_in_other_words",
+  "reason": "NEXT.md, README.md and BLOCKED.md now each say that the list at the start of REPORT.md is the one to answer and that a repeated item needs one answer. The full count stays with the editor of REPORT.md."
+ },
+ {
+  "quote": "A short '怎么读' block at the top of REPORT.md (FINDINGS.md and",
+  "file": "(missing list)",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied_in_other_words",
+  "reason": "The block for REPORT.md is not in this task. A short block with the labels that each file uses was added to NEXT.md and BLOCKED.md, and one line to README.md."
+ },
+ {
+  "quote": "A plain statement in REPORT.md that every role in the study ",
+  "file": "(missing list)",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "README.md and NEXT.md now say that each role is an AI program (protocol/PROTOCOL.md section 1)."
+ },
+ {
+  "quote": "What the author can do now to avoid the four severe cases be",
+  "file": "(missing list)",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "NEXT.md has a new section of four lines with the workarounds of F-02, F-01, F-03, F-28, from the section 绕行办法 of findings/F-02.md, F-01.md, F-03.md, F-28.md, with the limit that no person tried them."
+ },
+ {
+  "quote": "A final consistency step before delivery: the result package",
+  "file": "(missing list)",
+  "reviewer": 2,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "The step runs programs that write files outside this task (REPORT.md, verification.json, the zip). It stays with the coordinator."
+ },
+ {
+  "quote": "REPORT.md 没有 F-06 的任何描述（P2、数据类、32 个作者会话里 18 个出现：输入很快时编辑器停止接收",
+  "file": "(missing list)",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns REPORT.md only."
+ },
+ {
+  "quote": "四条最重要的发现没有并排给出“可信度”和“作者会话里的出现数”。记录是：F-02 高、0/32；F-01 高、1/32（",
+  "file": "(missing list)",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns REPORT.md only."
+ },
+ {
+  "quote": "级别异议只写了 F-02 和 F-28。记录里还有：F-01 两位复现者主张 P0；F-04 两位复现者主张 P1；F-",
+  "file": "(missing list)",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns REPORT.md only."
+ },
+ {
+  "quote": "F-02 的伴随现象没有写：旧页面第一次保存或重新可见后正文区被重画、光标离开正文，之后打的字进不了稿件也没有提示；两边",
+  "file": "(missing list)",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "not_applied",
+  "reason": "Concerns REPORT.md only."
+ },
+ {
+  "quote": "BLOCKED.md 没有收录方法文件第 9 节里几项会影响结论的工具和环境问题：5 个实例（E04、D01、D02、D",
+  "file": "(missing list)",
+  "reviewer": 3,
+  "importance": "missing",
+  "action": "applied",
+  "reason": "BLOCKED.md has two new rows: BL-10 (the check of the commit history and public Issues was done only in part: protocol section 7, evidence/diagnosis/save-pipeline.md section G, evidence/diagnosis/design-intent/undo.md line 172) and BL-11 (shared machine, one Worker before 21:33, load 9 to 11, 8 ms input, five void first attempts: protocol section 9 and findings/TL-02.md). NEXT.md has one line on BL-10. TL-04 is not repeated."
+ }
+]

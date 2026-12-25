@@ -144,7 +144,10 @@ def main():
             "design_intent": source.get("design_intent"),
             "limits": source.get("limits"),
             "acceptance": source.get("acceptance") or [],
-            "regression": source.get("regression"),
+            "regression": ((f"可重跑的脚本：`{note['regression_script']}`（在被测版本上运行的结果是“问题存在”，退出码 1；"
+                            f"说明见 `evidence/regression-scripts/{os.path.basename(note['regression_script'])[:-4]}.md`）。此前的记录：")
+                           if note.get("regression_script") else "") + text(source.get("regression")),
+            "regression_script": note.get("regression_script", ""),
             "author_decision": source.get("author_decision", ""),
             "handoff": note.get("handoff", ""),
             "brief": brief, "brief_checked": brief_checked,

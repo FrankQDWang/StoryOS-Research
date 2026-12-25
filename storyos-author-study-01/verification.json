@@ -80,7 +80,7 @@
   {
    "check": "report_numbers_consistent",
    "pass": true,
-   "detail": "22 numbers match"
+   "detail": "7 main numbers of REPORT.md equal the fresh count; 67 marked numbers in the report files equal the computed values"
   },
   {
    "check": "regression_selfcheck",

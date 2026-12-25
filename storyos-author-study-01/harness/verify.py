@@ -96,13 +96,36 @@ def run(study=STUDY, quiet=False):
         report = open(os.path.join(study, "REPORT.md"), encoding="utf-8").read()
     except FileNotFoundError:
         pass
-    quoted = dict(re.findall(r"<!--n:([a-z_]+)-->\s*(\d+)\s*<!--/n-->", report))
+    quoted = dict(re.findall(r"<!--n:([a-z0-9_]+)-->\s*(\d+)\s*<!--/n-->", report))
     actual = {"instances": inst["total"], "personas": inst["personas"], "valid_tasks": data["tasks"]["valid"],
               "real_multi_turn": data["real_model"]["count"], "sequences": data["sequences"]["distinct_signatures"],
               "findings": f["total"], "p0_p1": f["p0_p1"]}
     wrong = {k: (v, actual.get(k)) for k, v in quoted.items() if k in actual and int(v) != actual[k]}
+    compared = sum(1 for k in quoted if k in actual)
+    # Each other marked number, in each report file, must equal the value that fill-report.py computes.
+    others, other_count = {}, 0
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("fill_report", os.path.join(os.path.dirname(os.path.abspath(__file__)), "fill-report.py"))
+        filler = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(filler)
+        filler.STUDY = study
+        computed = filler.values()
+        for name in filler.FILES:
+            path = os.path.join(study, name)
+            if not os.path.exists(path):
+                continue
+            for key, value in re.findall(r"<!--n:([a-z0-9_]+)-->\s*(\d+)\s*<!--/n-->", open(path, encoding="utf-8").read()):
+                if key in computed:
+                    other_count += 1
+                    if int(value) != computed[key]:
+                        others[f"{name}:{key}"] = (value, computed[key])
+    except Exception as error:  # the self-test folder has no metrics file
+        others = {} if not os.path.exists(os.path.join(study, "metrics", "summary.json")) else {"fill-report": str(error)}
+    wrong.update(others)
     check(checks, "report_numbers_consistent", bool(quoted) and not wrong,
-          "no marked numbers in REPORT.md" if not quoted else (f"mismatch: {wrong}" if wrong else f"{len(quoted)} numbers match"))
+          "no marked numbers in REPORT.md" if not quoted else (f"mismatch: {wrong}" if wrong else
+          f"{compared} main numbers of REPORT.md equal the fresh count; {other_count} marked numbers in the report files equal the computed values"))
     # The regression self-check ran and reported its deliberate failures.
     selfcheck = metrics.load_json(os.path.join(study, "regression", "selfcheck.json"))
     check(checks, "regression_selfcheck", bool(selfcheck) and selfcheck.get("detected_all_planted_failures") is True,

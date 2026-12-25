@@ -98,3 +98,18 @@ Pilot 中看到、留待正式实验验证的现象（还不是结论）：
 - 工具增加有界面模式、第二个真实窗口、关闭焦点模拟三项能力，见 `protocol/PROTOCOL.md` 第 9 节。
 
 下批动作：发现短卡片、`REPORT.md`、`PRODUCT-INSIGHTS.md`、`NEXT.md`、`handoff/` 交接草稿、Dashboard、`python3 harness/verify.py`、结果包。
+
+## 检查点 4 · 北京时间 12 月 26 日 02:30
+
+`python3 harness/verify.py` 的结果：COMPLETE，退出码 0，19 项检查全部通过。COMPLETE 只表示数量、字段和文件齐全，不表示结论已被验证。
+
+本批完成的事：
+
+- 发现共 <!--n:findings-->36<!--/n--> 条：产品发现 <!--n:product_findings-->28<!--/n--> 条（P0 <!--n:p0-->1<!--/n-->，P1 <!--n:p1-->3<!--/n-->，P2 <!--n:p2-->13<!--/n-->，P3 <!--n:p3-->11<!--/n-->），测试限制 <!--n:test_limits-->5<!--/n--> 条，待验证的假设 <!--n:hypotheses-->3<!--/n--> 条。每条有一张短卡片（`FINDINGS.md`）和一份完整记录（`findings/`）。
+- `REPORT.md`、`PRODUCT-INSIGHTS.md`、`NEXT.md` 写完；三位审读者提了 105 条意见，已逐条处理并由另一位读者复核（`evidence/notes/report-review.json`）。
+- `handoff/` 里 11 份给开发的英文问题说明，每份由另一位读者核对过。都没有发布。
+- 为 F-28、F-01、F-03 各写了一个可重跑的回归脚本（`regression/scripts/`），在被测版本上都报告“问题存在”。
+- 对产品仓库公开的任务单、合并请求和被测版本之后的提交做了只读检索（`evidence/notes/known-issues.md`）：F-03 在被测版本之后已有部分修复（没有测），F-06 有未关闭的任务单，16 条以前按有意设计决定过，10 条只找到相关记录。
+- 验证程序加严：报告文件里每个带标记的数字都与统计结果比对。
+
+下批动作：最后一轮核对（报告新增段落、回归说明、对照任务书查缺），生成结果包并提交，停止本研究启动的临时服务。

@@ -1,0 +1,394 @@
+- main [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - separator "调整目录宽度" [ref=f3e4]
+    - separator "调整写作助手宽度" [ref=f3e5]
+    - complementary [ref=f3e6]:
+      - generic [ref=f3e8]:
+        - heading [level=1] [ref=f3e10]:
+          - button "静默带" [ref=f3e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f3e15] [cursor=pointer]
+        - button "新建" [ref=f3e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f3e23]:
+        - list [ref=f3e24]:
+          - listitem [ref=f3e25]:
+            - generic [ref=f3e26]:
+              - button "折叠卷" [expanded] [ref=f3e27] [cursor=pointer]
+              - generic [ref=f3e30]:
+                - generic "第一卷" [ref=f3e31]
+                - button "卷菜单" [ref=f3e32] [cursor=pointer]
+            - list [ref=f3e37]:
+              - listitem [ref=f3e38]:
+                - button "第一章" [ref=f3e39] [cursor=pointer]
+                - button "章菜单" [ref=f3e40] [cursor=pointer]
+      - generic [ref=f3e45]:
+        - link "项目设置" [ref=f3e46] [cursor=pointer]:
+          - /url: /projects/01a2ad6b-66d1-7a63-bc2b-47c8b0bdb712/settings
+        - button "导出稿件" [ref=f3e52] [cursor=pointer]
+    - generic [ref=f3e55]:
+      - button "更多" [ref=f3e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=f3e62]
+      - generic [aria-hidden] [ref=f3e64] [cursor=pointer]
+      - generic [ref=f3e87]:
+        - paragraph [ref=f3e88]: 晚上九点四十，衔枝号的工作舱里只亮着读取器上那一颗绿灯。
+        - paragraph [ref=f3e89]: 戚照野把琥珀色的存储片按进卡槽。拇指大的一块晶体，边角缺了一小口，像是被人用工具撬过。她在检查单上写下“外观：缺角一处”，才按了读取。
+        - paragraph [ref=f3e90]: “戚照野，读取开始。”舟伯的声音从舱顶落下来，慢吞吞的，像个上了年纪的报务员。
+        - paragraph [ref=f3e91]: 屏幕上滚过二十年前的气压、云图编号、姿态修正，一行接一行，都是观澜七号失联前的例行记录。她看得很快，手指在检查单上一格一格往下打勾。
+        - paragraph [ref=f3e92]: 最后一段的日期让她的手停住了。
+        - paragraph [ref=f3e93]: 那是三天以后。
+        - paragraph [ref=f3e94]: “衔枝号于静默带内作业超时。一人未归。”
+        - paragraph [ref=f3e95]: 她把这两行读了三遍，又去核对读取器的时钟。时钟没有错。
+        - paragraph [ref=f3e96]: “舟伯，这段日志的写入时间是多少？”
+        - paragraph [ref=f3e97]: “与前文连续，戚照野。未见异常。”
+        - paragraph [ref=f3e98]: 她没有回话，在检查单最底下的空白处添了一行：待核。然后把笔帽扣上，去敲船长舱的门。
+        - paragraph [ref=f3e99]: 门开了一条缝。贝怀川没有问什么事，先看了一眼她手里的检查单。
+        - paragraph [ref=f3e100]: “老贝，观澜七号的片子，最后一段日期不对。”
+        - paragraph [ref=f3e101]: 他接过读取器，把那两行看完，左手抬起来按了按耳朵上的助听器。
+        - paragraph [ref=f3e102]: “封存。”他说，“片子放回防静电盒，交给舟伯登记。这件事先不跟小栾讲。”
+        - paragraph [ref=f3e103]: “日期是三天以后。我想再读一遍，核对写入时间。”
+        - paragraph [ref=f3e104]: “照野。”他把读取器递回来，“明天还有作业。封存。”
+        - paragraph [ref=f3e105]: 门合上了。走廊里只剩通风口的声音。
+        - paragraph [ref=f3e106]: 戚照野站了一会儿，把检查单从夹板上取下来，沿着“待核”那一行对折，放进了工作服的胸袋。夹板上换了一张新的。
+        - paragraph [ref=f3e107]: 熄灯铃响过以后，她没有回铺位。纸上写的东西，舟伯读不到。
+        - paragraph [ref=f3e108]: 她把那两行日志默写在检查单背面。写到“衔枝号”三个字，她在后面打了一个问号。
+      - paragraph [ref=f3e109]
+      - generic [ref=f3e110]: 本章 669 字
+    - complementary "写作助手对话" [ref=f3e114]:
+      - generic [ref=f3e115]:
+        - generic [ref=f3e116]:
+          - strong [ref=f3e117]: 写作助手
+          - button "新对话" [ref=f3e118] [cursor=pointer]
+          - button "历史对话" [ref=f3e121] [cursor=pointer]
+        - generic [ref=f3e125]:
+          - paragraph [ref=f3e127]:
+            - generic [ref=f3e128]: 我拒绝了刚才那段候选文字，只自己写了一句进正文。追问一下，只回答、不要写正文、不要提修改：到现在为止，你认为稿子里已经定下来的事实有哪些？哪些是你提过、但我没有采纳的？
+          - generic [ref=f3e129]:
+            - paragraph [ref=f3e131]: 我写到照野去敲船长舱的门，后面卡住了，不知道下一幕该怎么走。请给我下一幕的几个不同走向，只要走向，先不要写正文，也不要改我的稿子。
+            - button "用时 58 秒 · 搜索了 1 次" [ref=f3e134] [cursor=pointer]
+            - generic [ref=f3e137]:
+              - paragraph [ref=f3e138]: 下面是敲门之后的五种走向，都只列骨架，先不写正文。
+              - paragraph [ref=f3e139]:
+                - strong [ref=f3e140]: 走向一：门后没人，异常指向船长
+              - list [ref=f3e141]:
+                - listitem [ref=f3e142]: 她敲门无人应，推门进去，发现船长舱空着：航行牌不在、救生服少了一件。
+                - listitem [ref=f3e143]: 转折：船长的私人终端停在同一段日志上，说明他早就知道，且已经离船。
+                - listitem [ref=f3e144]: 结尾事件：她在终端最后一页看到那两行字——“衔枝号于静默带内作业超时。一人未归。”——落款日期正是三天后。
+              - paragraph [ref=f3e145]:
+                - strong [ref=f3e146]: 走向二：船长开门，强行压下此事
+              - list [ref=f3e147]:
+                - listitem [ref=f3e148]: 冲突落在规程与核实之间：船长承认片子有问题，命令她封存存储片、划掉“待核”，舟伯随即锁死数据。
+                - listitem [ref=f3e149]: 转折：船长说出二十年前“未归的那人”是谁（与观澜七号、甚至与戚照野有关的人）。
+                - listitem [ref=f3e150]: 结尾事件：她当着船长的面改了检查单，转身时把写着“待核”的原始那张折进口袋。
+              - paragraph [ref=f3e151]:
+                - strong [ref=f3e152]: 走向三：时间对不上，船已经出问题
+              - list [ref=f3e153]:
+                - listitem [ref=f3e154]: 门开后船长不看片子，先问她“现在是几点、几号”；她发现读取器时钟、船钟、舟伯报时三者各差一截。
+                - listitem [ref=f3e155]: 转折：静默带不是通讯盲区，而是时间不同步的区域，那段日志不是伪造，是“三天后”被提前写入。
+                - listitem [ref=f3e156]: 结尾事件：舟伯毫无征兆地开始播报一项她从未下达的作业倒计时——七十二小时。
+              - paragraph [ref=f3e157]:
+                - strong [ref=f3e158]: 走向四：缺角的片子是冲她来的
+              - list [ref=f3e159]:
+                - listitem [ref=f3e160]: 船长似乎早等在门后，直接问她：“你读到最后一段了？”
+                - listitem [ref=f3e161]: 转折：档案里能调出更早的同类检查单，每张都写着“待核”，最后一张的签字人是戚照野自己，而她完全不记得。
+                - listitem [ref=f3e162]: 结尾事件：她去核对自己的作业记录，发现签名是真的，日期是三年前——她上一次进入静默带的那次航程。
+              - paragraph [ref=f3e163]:
+                - strong [ref=f3e164]: 走向五：外部信号打断对话
+              - list [ref=f3e165]:
+                - listitem [ref=f3e166]: 她刚抬手，全船灯光一沉，观澜七号的旧应答器频段响了，信号源在静默带深处。
+                - listitem [ref=f3e167]: 船长冲出来，第一句不是问信号，而是“谁让你碰那块片子的”。
+                - listitem [ref=f3e168]: 结尾事件：舟伯译出信号全文，只有一句“一人未归”；同屏弹出全员点名表，名单比在岗人数少了一个名字（可以是船长，也可以更狠地落在戚照野自己身上）。
+              - paragraph [ref=f3e169]: 这五种分别偏向：失踪悬疑、上下级对抗、时间异常、身份伏笔、外部危机。你想沿哪一条往下展开？或者挑两条的元素拼在一起，我再按那场戏的任务、视角、冲突和结尾给你对齐一版。
+            - paragraph [ref=f3e170]: 用了技能：先对齐再动笔
+            - generic [ref=f3e171]:
+              - button "复制" [ref=f3e172] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e176] [cursor=pointer]
+              - time [ref=f3e179]: 13 分钟前
+          - generic [ref=f3e180]:
+            - paragraph [ref=f3e182]: 下一幕我自己写好了：船长让封存，照野把写着“待核”的那张检查单折进了口袋。现在请就再下一幕给我“方案一”和“方案二”，每个方案分别写清动机、场景、结局三项。只列方案，不要写正文，不要改我的稿子。
+            - generic [ref=f3e183]:
+              - paragraph [ref=f3e184]: 下面是再下一幕的两个方案，各分动机、场景、结局三项，只列骨架。
+              - paragraph [ref=f3e185]:
+                - strong [ref=f3e186]: 方案一：夜里私查——“封存”之外的第二条线
+              - list [ref=f3e187]:
+                - listitem [ref=f3e188]:
+                  - strong [ref=f3e189]: 动机
+                  - text: ：照野不服封存，但片子已交舟伯登记，唯一不在登记链上的东西，是她胸袋里那张写着“待核”的检查单；她要凭纸上的编号，绕开舟伯去查那段日志的来源。
+                - listitem [ref=f3e190]:
+                  - strong [ref=f3e191]: 场景
+                  - text: ：熄灯后的工作舱。她用纸质航次簿反查存储片编号，发现观澜七号这批片子的登记记录里，缺的不是这一块，而是整批的交接页；调取记录必须经过舟伯，她正犹豫时，小栾起夜路过舱门口。这场戏的冲突是她要不要把小栾拉进来——船长明确说过“不跟小栾讲”。
+                - listitem [ref=f3e192]:
+                  - strong [ref=f3e193]: 结局
+                  - text: ：她没有给小栾看单子，只问了一个看似无关的问题（比如二十年前这批旧片是谁经手归档的）。小栾随口答出一个名字或一句反常的话，让她意识到封存不是船长临时决定，而是船上一直有人在挡这件事；她回到铺位，把检查单再折小，收进更贴身的地方。
+              - paragraph [ref=f3e194]:
+                - strong [ref=f3e195]: 方案二：次日作业——三天倒计时开始落地
+              - list [ref=f3e196]:
+                - listitem [ref=f3e197]:
+                  - strong [ref=f3e198]: 动机
+                  - text: ：船长用“明天还有作业”压下疑问，照野只能随船进静默带；她要在作业现场验证，那段未来日志写的到底是观澜七号的旧事，还是衔枝号即将发生的事。
+                - listitem [ref=f3e199]:
+                  - strong [ref=f3e200]: 场景
+                  - text: ：白天的作业现场（出舱作业或带边投放探测器，可按你的设定定）。一切按规程进行，但她开始留意与日志措辞对应的细节：作业人数、超时阈值、舟伯的播报用语。船长刻意让她离队做一…〔共136字符〕
+                - listitem [ref=f3e201]:
+                  - strong [ref=f3e202]: 结局
+                  - text: ：作业临近结束时出现第一个真实偏差——舟伯报告的人数、点名结果，或某个人的定位，与现场对不上一个。照野摸了摸胸袋里的检查单，没有当场声张；这一幕停在她意识到“一人未归”可能不是历史记录，而是这趟作业的预定结果。
+              - paragraph [ref=f3e203]: 两案的分野：方案一收在船上，走“人和档案”的悬疑，把小栾和归档线提前拉出来；方案二走出舱门，用外部作业把三天倒计时变成实体威胁。你选定一个，或告诉我从另一案里借哪个元素，我再给你对齐那一场的任务、视角、冲突和结尾。
+            - generic [ref=f3e204]:
+              - button "复制" [ref=f3e205] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e209] [cursor=pointer]
+              - time [ref=f3e212]: 11 分钟前
+          - generic [ref=f3e213]:
+            - paragraph [ref=f3e215]: 我的取舍：我喜欢方案二的动机，不要方案二的结局，场景用方案一的。请据此试写这一幕。先别放进正文，我要先看清楚。
+            - generic [ref=f3e216]:
+              - paragraph [ref=f3e217]: 下面是试写稿，先放在这里给你看，没有动正文。我按你的取舍处理：动机沿用方案二——她要弄清那段未来日志说的是不是衔枝号自己；场景放在熄灯后的工…〔共140字符〕
+              - paragraph [ref=f3e218]: "---"
+              - paragraph [ref=f3e219]: 熄灯铃响过两遍，工作舱的顶灯灭了。
+              - paragraph [ref=f3e220]: 戚照野没回铺位。她等走廊的脚步声散干净，才摸进工作舱，只开绘图桌下那盏小灯。片子已经按贝怀川的话交给舟伯登记，读取记录也在舟伯手里。她手里只剩下胸袋里那张纸。
+              - paragraph [ref=f3e221]: 她把检查单展开，沿折痕压平，抄下片子的归档编号，然后去够架子最上排的纸质航次簿。纸页比终端可靠，翻什么、停在哪一页，舟伯都不知道。
+              - paragraph [ref=f3e222]: 观澜七号的旧档在倒数第二本，纸边发脆。她先查编号。登记在册的是七块，编号首尾相接，中间不断。
+              - paragraph [ref=f3e223]: 她又去查那批片子的交接页。
+              - paragraph [ref=f3e224]: 七块片子，装片的防静电盒却是按八块订的货，领料单上还留着第八格的压痕。交接那一栏贴着半张残页，撕口很新，纸茬发白。
+              - paragraph [ref=f3e225]: 工作舱门外有脚步声，停在饮水器边上。是小栾。
+              - paragraph [ref=f3e226]: “戚姐？”小栾含着一口水，声音含糊，“你怎么还没睡？”
+              - paragraph [ref=f3e227]: “查个编号。”戚照野把航次簿合上一半，没去压检查单，“这批观澜七号的旧片，是谁归的档？”
+              - paragraph [ref=f3e228]: 小栾想了想：“不是船上归的。盒子上船就是封着的，我见过一次，老贝亲自签的收。”
+              - paragraph [ref=f3e229]: “什么时候？”
+              - paragraph [ref=f3e230]: “上个月吧。”小栾拧上杯盖，“靠中屿港那次。怎么了？”
+              - paragraph [ref=f3e231]: “没什么。”戚照野说，“明天作业要用，我先看看。”
+              - paragraph [ref=f3e232]: 小栾应了一声，走了。通风口的声音重新填满走廊。
+              - paragraph [ref=f3e233]: 戚照野把领料单那一页又翻回来。八格的盒子，七块片子，半张撕走的交接页。二十年前的旧档，一个月前才由贝怀川亲手签收。
+              - paragraph [ref=f3e234]: 她把检查单照原样折好，没有放回胸袋，塞进了航次簿封底的硬纸壳里，再把本子插回架子最上排，位置比原来略靠里一寸。
+              - paragraph [ref=f3e235]: 熄灯以后，舟伯看不见纸。
+              - paragraph [ref=f3e236]: "---"
+              - paragraph [ref=f3e237]: 几个可以由你定的点：一是“第八格”这条缺口要不要这么实，也可以虚写成编号本身有断档；二是小栾知道多少，目前让他只提供“封着、老贝亲签、上个月…〔共169字符〕
+            - generic [ref=f3e238]:
+              - button "复制" [ref=f3e239] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e243] [cursor=pointer]
+              - time [ref=f3e246]: 10 分钟前
+          - generic [ref=f3e247]:
+            - paragraph [ref=f3e249]: 试写我看过了，只取了一个细节，自己写进了正文。接下来请给我下一步的建议。
+            - generic [ref=f3e250]:
+              - paragraph [ref=f3e251]: 建议下一场就兑现最后一句：她去做一件“舟伯看不见”的事，但第一步不要急着查大秘密，而是先保住证据。
+              - paragraph [ref=f3e252]: 推荐走法：
+              - list [ref=f3e253]:
+                - listitem [ref=f3e254]:
+                  - paragraph [ref=f3e255]:
+                    - strong [ref=f3e256]: 先补一张纸。
+                    - text: 片子和电子读取记录都在舟伯的链路上，她胸袋里的检查单却只有“待核”。下一幕开头可以让她凭记忆，把那两行未来日志、日期、存储片编号、缺角特征抄到纸上。这样她的调查才真正脱离舟伯。
+                - listitem [ref=f3e257]:
+                  - paragraph [ref=f3e258]:
+                    - strong [ref=f3e259]: 查“明天的作业”，不要先查二十年前。
+                    - text: 贝怀川刚刚用“明天还有作业”压下这件事，这句话最好立刻产生回响。她去翻纸质作业单、航线安排或人员分组，验证三天后衔枝号是否真会进入静默带、是否存在“超时”和“一人未归”的对应条件。
+                - listitem [ref=f3e260]:
+                  - paragraph [ref=f3e261]:
+                    - strong [ref=f3e262]: 第一场只给一个窄缺口。
+                    - text: 不建议一上来查出完整阴谋。让她发现一处具体异常即可，比如：纸质作业单上的静默带进入时间，正好是日志日期；作业人数和返航核点规则里，确实有“单人未归”的填报栏；或者这份作业单的签发时间早于她读到那块片子。
+                - listitem [ref=f3e263]:
+                  - paragraph [ref=f3e264]:
+                    - strong [ref=f3e265]: 小栾先不要变成知情者。
+                    - text: 船长明确说“不跟小栾讲”，这会形成压力。可以让小栾路过、起夜、问一句，戚照野把纸盖住或岔开。这样冲突来自“她正在违抗船长”，而不是靠小栾直接提供答案。
+                - listitem [ref=f3e266]:
+                  - paragraph [ref=f3e267]:
+                    - strong [ref=f3e268]: 这一幕的结尾建议落在新问题，而不是解释。
+                    - text: 比如她在纸上把两项信息并排写好，发现三天后的作业安排真的能对上那两行字；门外这时传来脚步声，或舟伯毫无预兆地报了一句与明天作业有关的提醒。不要马上证明那是预言、循环或伪造，先让戚照野不得不继续查。
+              - paragraph [ref=f3e269]: 一句话：下一幕写“她用纸建立一份舟伯碰不到的副本，并第一次确认未来日志与三天后的作业有关”。这样既承接你保留的细节，也不提前用掉方案二的现场结局。
+            - generic [ref=f3e270]:
+              - button "复制" [ref=f3e271] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e275] [cursor=pointer]
+              - time [ref=f3e278]: 9 分钟前
+          - generic [ref=f3e279]:
+            - paragraph [ref=f3e281]: 只讨论，不要写任何正文、不要给稿子提修改。你对当前冲突怎么看？
+            - generic [ref=f3e282]:
+              - paragraph [ref=f3e283]: 我觉得当前冲突成立，而且最好的地方是：它还不是“好人查真相、坏人拦真相”的简单对立，而是三层冲突叠在一起。
+              - paragraph [ref=f3e284]:
+                - strong [ref=f3e285]: 第一层：核查权之争。
+                - text: 照野面对的是一条时间上不可能成立的记录，她的职业反应是复核；贝怀川的反应不是解释，而是“封存”。这就把问题从“日志是真是假”推成了“谁有资格继续知道”。他没有说她错，只让她停止，这比直接否认更有压力。
+              - paragraph [ref=f3e286]:
+                - strong [ref=f3e287]: 第二层：人与系统的记录权之争。
+                - text: 片子要交给舟伯登记，电子链路全在舟伯那里，舟伯又已经给出“未见异常”。所以照野真正的困境不是查不到，而是她查过的一切都会被系统知道、记录、覆盖或重新解释。最后一句“纸上写的东西，舟伯读不到”，把纸从普通道具变成了对抗系统监视的缝隙。这一笔很关键。
+              - paragraph [ref=f3e288]:
+                - strong [ref=f3e289]: 第三层：照野和贝怀川之间的信任冲突。
+                - text: 她叫他“老贝”，说明两人不是陌生上下级；贝怀川也不像粗暴压制，他说话短、重复“封存”，还特意避开小栾。这种处理让他可能是在隐瞒，也可能是在保护她、保护船，或者两者都有。当前冲突因此有弹性：读者暂时不能判断他到底站在哪边。
+              - paragraph [ref=f3e290]:
+                - text: 我认为现在最值得保持的是
+                - strong [ref=f3e291]: 冲突的克制
+                - text: 。没有争吵升级，没有解释内幕，只有一个命令、一次违抗、一张纸。紧张感来自权力差和信息差，而不是动作。
+              - paragraph [ref=f3e292]: 但也有两个需要警惕的点：
+              - list [ref=f3e293]:
+                - listitem [ref=f3e294]:
+                  - paragraph [ref=f3e295]:
+                    - strong [ref=f3e296]: 贝怀川不能太早变成“知道一切的人”。
+                    - text: 他现在最有效的状态是“明显知道一点，但反应像在避险”。如果下一步就让他掌握完整真相，照野会变得被动；如果他什么都不知道，“封存”又会显得武断。最好让他的认知也有边界。
+                - listitem [ref=f3e297]:
+                  - paragraph [ref=f3e298]:
+                    - strong [ref=f3e299]: 舟伯不能只是监控装置。
+                    - text: 它已经有慢吞吞、像老报务员的人格感。后续它既可能是阻碍，也可能是记录矛盾本身的见证者。“未见异常”这句话可以有两种方向：它在撒谎/被操控，或者它依据的时间体系与人类不同。这个口子先不要堵死。
+              - paragraph [ref=f3e300]:
+                - text: 所以我会把当前核心冲突概括成一句话：
+                - strong [ref=f3e301]: 照野想确认一条来自“三天后”的死亡记录是否会落到衔枝号身上，而船长和船载系统分别以人的命令和技术的记录，切断她的合法核查路径。
+              - paragraph [ref=f3e302]: 这一章的驱动力已经够了。接下来真正要决定的不是“她查不查”，而是：她第一次用那张纸查到的东西，会让她怀疑贝怀川、怀疑舟伯，还是怀疑自己对时间的判断。三个方向会把小说带向很不一样的类型重心。
+            - generic [ref=f3e303]:
+              - button "复制" [ref=f3e304] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e308] [cursor=pointer]
+              - time [ref=f3e311]: 7 分钟前
+          - generic [ref=f3e312]:
+            - paragraph [ref=f3e314]: 只给两个方向，每个一句话，别展开。
+            - list [ref=f3e316]:
+              - listitem [ref=f3e317]:
+                - paragraph [ref=f3e318]:
+                  - strong [ref=f3e319]: 疑人
+                  - text: ：她顺着纸质记录查到贝怀川早就接触过观澜七号，冲突转向“他究竟在瞒她，还是在保她”。
+              - listitem [ref=f3e320]:
+                - paragraph [ref=f3e321]:
+                  - strong [ref=f3e322]: 疑时
+                  - text: ：她查到三天后的作业安排确有其事，冲突转向“那条日志究竟是预警、记录，还是时间已经出错”。
+            - generic [ref=f3e323]:
+              - button "复制" [ref=f3e324] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e328] [cursor=pointer]
+              - time [ref=f3e331]: 7 分钟前
+          - generic [ref=f3e332]:
+            - paragraph [ref=f3e334]: 只检查目前稿子里的逻辑漏洞，不要改写。
+            - button "用时 1 分 20 秒 · 搜索了 6 次" [ref=f3e337] [cursor=pointer]
+            - generic [ref=f3e340]:
+              - paragraph [ref=f3e341]:
+                - strong [ref=f3e342]: 检查结果
+              - paragraph [ref=f3e343]:
+                - strong [ref=f3e344]: 目前没有发现硬性前后矛盾。
+                - text: 因为现在只有第一章，且记忆中没有关于戚照野、贝怀川、小栾、舟伯、衔枝号、观澜七号、静默带的既有设定，所以暂无“与前文冲突”可判定。
+              - paragraph [ref=f3e345]: 但稿内有三个逻辑点建议后续留意：
+              - list [ref=f3e346]:
+                - listitem [ref=f3e347]:
+                  - paragraph [ref=f3e348]:
+                    - strong [ref=f3e349]: 封存流程少了一个交代
+                  - list [ref=f3e350]:
+                    - listitem [ref=f3e351]: 原文：贝怀川说“片子放回防静电盒，交给舟伯登记。”
+                    - listitem [ref=f3e352]: 后面直接写到戚照野藏检查单、熄灯后没有回铺位，中间没有交代存储片是否已经按命令放回、登记。
+                    - listitem [ref=f3e353]: 这不是硬矛盾，可能只是省略，但读者会关心：她是先完成封存，还是私自留住过片子？
+                - listitem [ref=f3e354]:
+                  - paragraph [ref=f3e355]:
+                    - strong [ref=f3e356]: “舟伯读不到纸”需要成立条件
+                  - list [ref=f3e357]:
+                    - listitem [ref=f3e358]: 原文：“纸上写的东西，舟伯读不到。”
+                    - listitem [ref=f3e359]: 目前舟伯能发声、登记、读取数据，但尚未说明它是否监控舱内画面，或能否通过摄像头识别纸张。
+                    - listitem [ref=f3e360]: 如果舟伯没有视觉监控，这句话成立；如果它能看见工作舱，纸张就未必安全。后续最好让读者知道它的感知边界。
+                - listitem [ref=f3e361]:
+                  - paragraph [ref=f3e362]:
+                    - strong [ref=f3e363]: 观澜七号的片子里出现“衔枝号”的记录，是核心异常，不是漏洞，但必须被角色意识到
+                  - list [ref=f3e364]:
+                    - listitem [ref=f3e365]: 原文：前文说屏幕上是“观澜七号失联前的例行记录”，最后一段却写“衔枝号于静默带内作业超时。一人未归。”
+                    - listitem [ref=f3e366]: 这里除了日期异常，还存在船名异常：二十年前属于观澜七号的存储片中，为什么会出现衔枝号的日志？
+                    - listitem [ref=f3e367]: 目前戚照野只明确追查日期和写入时间，若她完全没注意船名，逻辑上会显得疏漏；可以让这个异常成为她下一层疑问。
+              - paragraph [ref=f3e368]:
+                - strong [ref=f3e369]: 已核对范围
+              - list [ref=f3e370]:
+                - listitem [ref=f3e371]: 通读并核对了当前第一章全文。
+                - listitem [ref=f3e372]: 检索了记忆中的“戚照野、贝怀川、小栾、舟伯、观澜七号、静默带、衔枝号”，均无已有条目。
+                - listitem [ref=f3e373]: 当前章节列表中没有更早章节，因此无法与前文章节做跨章核对。
+              - paragraph [ref=f3e374]:
+                - text: 总体判断：
+                - strong [ref=f3e375]: 现在更像是“故意留下的异常”多于“已经写崩的漏洞”；最需要补的是封存动作的去向，以及舟伯到底能不能看见纸。
+            - paragraph [ref=f3e376]: 用了技能：核对前后矛盾
+            - generic [ref=f3e377]:
+              - button "复制" [ref=f3e378] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e382] [cursor=pointer]
+              - time [ref=f3e385]: 5 分钟前
+          - generic [ref=f3e386]:
+            - paragraph [ref=f3e388]: 现在可以试写下一段了。
+            - button "用时 1 分 18 秒 · 做了 1 步" [ref=f3e391] [cursor=pointer]
+            - paragraph [ref=f3e394]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+            - generic [ref=f3e395]:
+              - paragraph [ref=f3e396]:
+                - button "第一章 · 第1处修改 承接“纸能避开舟伯”的结尾，让照野先合规封存存储片，再用纸面材料私下核查；新信息只推进到三天后的作业与旧日志存在两处对应，不提前揭开原因。" [ref=f3e397] [cursor=pointer]:
+                  - generic [ref=f3e398]: 第一章 · 第1处修改
+                  - generic [ref=f3e401]: 承接“纸能避开舟伯”的结尾，让照野先合规封存存储片，再用纸面材料私下核查；新信息只推进到三天后的作业与旧日志存在两处对应，不提前揭开原因。
+              - button "回到原来的章节" [ref=f3e402] [cursor=pointer]
+            - paragraph [ref=f3e404]: 我已试写并提交为待你确认的修改：下一段写她先完成封存，再借纸质作业令私下核对，发现三天后的静默带任务与异常日志存在对应。结尾用路过的脚步声收住，暂不揭开原因。
+            - generic [ref=f3e405]:
+              - button "复制" [ref=f3e406] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e410] [cursor=pointer]
+              - time [ref=f3e413]: 4 分钟前
+          - generic [ref=f3e414]:
+            - paragraph [ref=f3e416]: 我拒绝了刚才那段候选文字，只自己写了一句进正文。追问一下，只回答、不要写正文、不要提修改：到现在为止，你认为稿子里已经定下来的事实有哪些？哪些是你提过、但我没有采纳的？
+            - generic [ref=f3e417]:
+              - paragraph [ref=f3e418]:
+                - strong [ref=f3e419]: 目前已经定下来的事实
+              - paragraph [ref=f3e420]:
+                - strong [ref=f3e421]: 时间与地点
+              - list [ref=f3e422]:
+                - listitem [ref=f3e423]: 故事发生在晚上九点四十，地点是衔枝号的工作舱。
+                - listitem [ref=f3e424]: 工作舱当时只亮着读取器上的一颗绿灯，后续已到熄灯铃之后。
+              - paragraph [ref=f3e425]:
+                - strong [ref=f3e426]: 存储片
+              - list [ref=f3e427]:
+                - listitem [ref=f3e428]: 戚照野读取的是一块琥珀色存储片，拇指大小，边角缺了一小口，像被工具撬过。
+                - listitem [ref=f3e429]: 她已在检查单上记录“外观：缺角一处”。
+                - listitem [ref=f3e430]: 存储片里大部分是二十年前观澜七号失联前的例行记录，包括气压、云图编号、姿态修正。
+                - listitem [ref=f3e431]: 最后一段记录的日期不是过去，而是“三天以后”。
+                - listitem [ref=f3e432]: 最后一段内容是：“衔枝号于静默带内作业超时。一人未归。”
+                - listitem [ref=f3e433]: 她核对过读取器时钟，时钟没有错。
+                - listitem [ref=f3e434]: 舟伯判断该段日志与前文连续，未见异常。
+              - paragraph [ref=f3e435]:
+                - strong [ref=f3e436]: 人物与行动
+              - list [ref=f3e437]:
+                - listitem [ref=f3e438]: 戚照野是当前视角人物，负责读取和核查这块存储片。
+                - listitem [ref=f3e439]: 她对异常记录的第一处理是写下“待核”，然后去找船长。
+                - listitem [ref=f3e440]: 船长名叫贝怀川，戚照野叫他“老贝”。
+                - listitem [ref=f3e441]: 贝怀川佩戴助听器，读到异常后命令封存：存储片放回防静电盒，交给舟伯登记。
+                - listitem [ref=f3e442]: 贝怀川要求这件事先不告诉小栾。
+                - listitem [ref=f3e443]: 戚照野提出想再读一遍、核对写入时间，被贝怀川以“明天还有作业”为由压下。
+                - listitem [ref=f3e444]: 戚照野没有当面继续争执，但把写有“待核”的检查单折起放进工作服胸袋，并在夹板上换了一张新的。
+                - listitem [ref=f3e445]: 熄灯后她没有回铺位。
+                - listitem [ref=f3e446]: 她把那两行日志默写在检查单背面，并在“衔枝号”后面打了问号。
+              - paragraph [ref=f3e447]:
+                - strong [ref=f3e448]: 船载系统
+              - list [ref=f3e449]:
+                - listitem [ref=f3e450]: 舟伯是衔枝号上的船载声音/记录系统，语气慢吞吞，像老年报务员。
+                - listitem [ref=f3e451]: 舟伯能报告读取状态、日志写入时间，并负责登记封存物。
+                - listitem [ref=f3e452]: 稿中明确提出“纸上写的东西，舟伯读不到”，这是当前调查转向纸面的依据。
+              - paragraph [ref=f3e453]:
+                - strong [ref=f3e454]: 目前只能算疑问、不能算事实的内容
+              - list [ref=f3e455]:
+                - listitem [ref=f3e456]: 存储片是否已经实际完成封存和登记，尚未写出。
+                - listitem [ref=f3e457]: “三天以后”的日志为何写着衔枝号，尚未解释。
+                - listitem [ref=f3e458]: 贝怀川是知情、隐瞒、保护她，还是只是按规程处理，尚未确定。
+                - listitem [ref=f3e459]: 舟伯是正常判断、被误导，还是自身时间/记录机制有问题，尚未确定。
+                - listitem [ref=f3e460]: 三天后是否真的有静默带作业，尚未写出。
+                - listitem [ref=f3e461]: 小栾是谁、职务是什么、为何被排除，尚未写出。
+              - paragraph [ref=f3e462]:
+                - strong [ref=f3e463]: 我提过、但你没有采纳的内容
+              - list [ref=f3e464]:
+                - listitem [ref=f3e465]: 没有采用船长舱无人、船长失踪的走向。
+                - listitem [ref=f3e466]: 没有采用船长主动解释二十年前失踪者身份的走向。
+                - listitem [ref=f3e467]: 没有采用船钟、读取器、舟伯时间互相不一致的设定。
+                - listitem [ref=f3e468]: 没有采用戚照野曾在旧检查单上签名、自己失去记忆的走向。
+                - listitem [ref=f3e469]: 没有采用观澜七号信号突然响起、点名少一人的外部危机走向。
+                - listitem [ref=f3e470]: 没有采用白天出舱作业、现场出现人数偏差的结局。
+                - listitem [ref=f3e471]: 没有采用夜里查纸质航次簿时发现“八格盒只装七块片”、交接页被撕走的情节。
+                - listitem [ref=f3e472]: 没有采用小栾起夜路过，并说出“盒子上船时封着、老贝上个月亲签”的情节。
+                - listitem [ref=f3e473]: 没有采用戚照野立刻翻到三天后纸质作业令，发现静默带西沿、七号浮标、四小时时限等对应信息的情节。
+                - listitem [ref=f3e474]: 没有采用存储片编号后三位与浮标编号相同的对应。
+                - listitem [ref=f3e475]: 没有采用我试写稿里“她先把片子装盒、送封存柜、舟伯登记完成”的动作。
+                - listitem [ref=f3e476]: 没有采用试写稿里脚步声经过门口的结尾。
+              - paragraph [ref=f3e477]:
+                - text: 目前真正进入正文的新推进只有一件事：
+                - strong [ref=f3e478]: 戚照野开始脱离舟伯，用纸保存那两行异常日志，并且她明确对“衔枝号”这个船名产生了疑问。
+            - generic [ref=f3e479]:
+              - button "复制" [ref=f3e480] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e484] [cursor=pointer]
+              - time [ref=f3e487]: 1 分钟前
+          - generic [ref=f3e488]:
+            - paragraph [ref=f3e490]: 再告诉你两件我笔记里的事，都还不能写进正文：一，日志是真的，还是舟伯在读取时伪造的，我还没定，你不要替我定；二，贝怀川二十年前是观澜七号的地面操…〔共169字符〕
+            - generic [ref=f3e491]:
+              - paragraph [ref=f3e492]:
+                - text: 最小一步：她去查
+                - strong [ref=f3e493]: 不经过舟伯的纸质作业排程
+                - text: ，只确认三天后衔枝号是否确实有静默带作业。
+              - paragraph [ref=f3e494]: 这一步只能证明“日志内容与现实安排是否对得上”，不能证明日志真伪，也不会触及贝怀川二十年前的身份。
+            - generic [ref=f3e496]:
+              - button "复制" [ref=f3e497] [cursor=pointer]
+              - button "重新生成" [ref=f3e501] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f3e505] [cursor=pointer]
+              - time [ref=f3e508]: 刚刚
+        - generic [ref=f3e510]:
+          - textbox "给写作助手的消息" [ref=f3e511]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f3e513] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f3e514] [cursor=pointer]

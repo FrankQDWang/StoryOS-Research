@@ -1,0 +1,30 @@
+{
+ "session": "CTL-BR-1",
+ "project_id": "01a2ad70-b214-7623-b829-df24ace2233d",
+ "runs": [
+  {
+   "run_id": "01a2ad7c-41e7-75b2-8de1-7a79f2a240f7",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:55:31.438036Z",
+   "conversation_id": "01a2ad7c-41e7-75b2-8de1-7a64acd7ce35",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": null,
+   "operations": [
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2ad7c-beb7-7920-944a-cea0abd7cd81"
+    }
+   ],
+   "background": null
+  }
+ ]
+}

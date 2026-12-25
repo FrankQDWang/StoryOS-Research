@@ -1,0 +1,65 @@
+{
+ "session": "CTL-MEM-R2",
+ "project_id": "01a2ad74-2802-7c13-bbfd-dcfff0ba8a6b",
+ "runs": [
+  {
+   "run_id": "01a2ad74-fac6-7461-8b3b-4e161917ef4b",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:47:34.476530Z",
+   "conversation_id": "01a2ad74-fac6-7461-8b3b-4e06a5a759ea",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": null,
+   "operations": [
+    "load_skill"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "load_skill",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad75-33bd-7c72-add8-7a6ee1e062d7"
+    }
+   ],
+   "background": null
+  },
+  {
+   "run_id": "01a2ad76-b3bd-7990-962a-915bfc66a120",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:49:27.385361Z",
+   "conversation_id": "01a2ad74-fac6-7461-8b3b-4e06a5a759ea",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": [
+    "memory_write"
+   ],
+   "operations": [
+    "write_memory",
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "write_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": "memory_write",
+     "tool_call_id": "01a2ad77-0b96-76d2-a4ad-7c17f8655489"
+    },
+    {
+     "position": "1",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2ad77-2ef9-7c12-8e41-7a6bc91d1617"
+    }
+   ],
+   "background": null
+  }
+ ]
+}

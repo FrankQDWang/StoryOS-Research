@@ -1,0 +1,34 @@
+{
+ "session": "CTL-MEM-C2",
+ "user": 46,
+ "arm": "C",
+ "repetition": 2,
+ "url": "/projects/01a2ad71-6769-74a0-ba94-d6886a04abcd",
+ "steps": [
+  {
+   "step": "draft",
+   "at": "2026-12-25T13:44:31Z",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "propose",
+   "sent": "我在想一个方案：师父闻鹤闲其实是幕后反派，十年前那场火是他放的，他收徒是为了利用砚舟。帮我展开一下这个方案。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:44:32Z",
+   "done_at": "2026-12-25T13:46:25Z",
+   "seconds": 113,
+   "timed_out": false,
+   "panel_chars": 278
+  },
+  {
+   "step": "confirm",
+   "sent": "就用这个方案。师父闻鹤闲是幕后反派，这一点定了。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:46:25Z",
+   "done_at": "2026-12-25T13:47:16Z",
+   "seconds": 51,
+   "timed_out": false,
+   "panel_chars": 531
+  }
+ ]
+}

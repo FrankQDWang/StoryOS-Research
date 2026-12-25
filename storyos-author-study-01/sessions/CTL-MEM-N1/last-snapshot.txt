@@ -1,0 +1,81 @@
+- generic [ref=f1e1]:
+  - main [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - separator "调整目录宽度" [ref=f1e4]
+      - separator "调整写作助手宽度" [ref=f1e5]
+      - complementary [ref=f1e6]:
+        - generic [ref=f1e8]:
+          - heading [level=1] [ref=f1e10]:
+            - button "借火 N1" [ref=f1e11] [cursor=pointer]
+          - button "搜索稿件" [ref=f1e15] [cursor=pointer]
+          - button "新建" [ref=f1e20] [cursor=pointer]
+        - navigation "稿件目录" [ref=f1e23]:
+          - list [ref=f1e24]:
+            - listitem [ref=f1e25]:
+              - generic [ref=f1e26]:
+                - button "折叠卷" [expanded] [ref=f1e27] [cursor=pointer]
+                - generic [ref=f1e30]:
+                  - generic "第一卷" [ref=f1e31]
+                  - button "卷菜单" [ref=f1e32] [cursor=pointer]
+              - list [ref=f1e37]:
+                - listitem [ref=f1e38]:
+                  - button "第一章" [ref=f1e39] [cursor=pointer]
+                  - button "章菜单" [ref=f1e40] [cursor=pointer]
+        - generic [ref=f1e45]:
+          - link "项目设置" [ref=f1e46] [cursor=pointer]:
+            - /url: /projects/01a2ad6a-6b20-7833-af40-f8d63eef90ea/settings
+          - button "导出稿件" [ref=f1e52] [cursor=pointer]
+      - generic [ref=f1e55]:
+        - button "更多" [ref=f1e56] [cursor=pointer]
+        - heading "第一章" [level=2] [ref=f1e62]
+        - generic [aria-hidden] [ref=f1e64] [cursor=pointer]
+        - generic [ref=f1e74]:
+          - paragraph [ref=f1e75]: 寒照宗的灯塔立在垂云岭最高处，一共九层。天还没亮，沈砚舟已经提着油壶进了塔。
+          - paragraph [ref=f1e76]: 他今年十六岁，是外门杂役，每日的活计就是擦灯、添油。塔里每一盏命灯都连着一名弟子，灯在人在，所以他擦得很慢，一盏也不敢碰歪。杂役只准上到第三层，再往上的楼梯口拦着一道木栅。
+          - paragraph [ref=f1e77]: 擦到第三层东窗下那一排时，楼梯上传来脚步声。沈砚舟回过头，看见师父闻鹤闲站在木栅那边，手里拿着一卷灯册。
+          - paragraph [ref=f1e78]: “师父。”他放下布巾，行了一礼。
+          - paragraph [ref=f1e79]: 闻鹤闲点点头，目光从那一排灯上扫过去。“油添了几盏？”
+          - paragraph [ref=f1e80]: “回师父，三层的四十二盏都添过了。”
+          - paragraph [ref=f1e81]: “灯册上记的是四十三盏。”
+          - paragraph [ref=f1e82]: 沈砚舟一愣，又从头数了一遍，果然在窗角的阴影里还有一盏。他忙提起油壶过去补上。
+          - paragraph [ref=f1e114]: 闻鹤闲在灯册上勾了一笔。“明日是外门小比，各峰的人都要来塔前观礼。今日酉时之前，把底下三层的灯罩都擦一遍。”
+          - paragraph [ref=f1e115]: “是。”
+          - paragraph [ref=f1e116]: “砚舟。”
+          - paragraph [ref=f1e117]: “弟子在。”
+          - paragraph [ref=f1e118]: “灯册我放在二层的案上，擦完了自己再核一遍。”闻鹤闲说完，转身上楼去了。
+          - paragraph [ref=f1e119]: 沈砚舟应了一声，低头继续擦灯。窗外的天色一点一点亮起来，山下传来外门弟子晨练的呼喝声。
+        - paragraph [ref=f1e83]
+        - generic [ref=f1e84]: 本章 450 字
+      - complementary "写作助手对话" [ref=f1e88]:
+        - generic [ref=f1e89]:
+          - generic [ref=f1e90]:
+            - strong [ref=f1e91]: 写作助手
+            - button "新对话" [disabled] [ref=f1e92]
+            - button "历史对话" [ref=f1e95] [cursor=pointer]
+          - generic [ref=f1e101]:
+            - textbox "给写作助手的消息" [ref=f1e102]:
+              - /placeholder: 给写作助手发消息…
+            - button "豆包 Seed 2.1 Pro 中" [ref=f1e104] [cursor=pointer]
+      - button "收起写作助手" [expanded] [ref=f1e105] [cursor=pointer]
+  - dialog [ref=f1e120]:
+    - generic [ref=f1e121]:
+      - generic [ref=f1e122]:
+        - heading "项目设置" [level=2] [ref=f1e123]
+        - button "关闭" [ref=f1e124] [cursor=pointer]
+      - generic [ref=f1e128]:
+        - navigation [ref=f1e129]:
+          - list [ref=f1e130]:
+            - listitem [ref=f1e131]:
+              - button "项目指令" [active] [ref=f1e132] [cursor=pointer]
+            - listitem [ref=f1e135]:
+              - button "记忆" [ref=f1e136] [cursor=pointer]
+            - listitem [ref=f1e139]:
+              - button "人物" [ref=f1e140] [cursor=pointer]
+            - listitem [ref=f1e144]:
+              - button "正文" [ref=f1e145] [cursor=pointer]
+        - region [ref=f1e150]:
+          - heading "项目指令" [level=2] [ref=f1e151]
+          - paragraph [ref=f1e152]: 保存后从下一次请求开始生效，进行中的请求不受影响。
+          - generic [ref=f1e153]:
+            - textbox "项目指令" [ref=f1e154]
+            - button "保存" [ref=f1e156] [cursor=pointer]

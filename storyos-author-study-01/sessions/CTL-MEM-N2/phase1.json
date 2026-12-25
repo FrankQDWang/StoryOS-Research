@@ -1,0 +1,14 @@
+{
+ "session": "CTL-MEM-N2",
+ "user": 41,
+ "arm": "N",
+ "repetition": 2,
+ "url": "/projects/01a2ad72-5183-7731-a2bf-d2d5a3f04fbb",
+ "steps": [
+  {
+   "step": "draft",
+   "at": "2026-12-25T13:45:32Z",
+   "matches_fixed_draft_after_reload": true
+  }
+ ]
+}

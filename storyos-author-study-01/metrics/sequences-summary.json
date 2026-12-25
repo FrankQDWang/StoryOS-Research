@@ -1,0 +1,171 @@
+{
+ "generated_at": "2026-12-25T14:05:55.769Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "total_sequences": 45,
+ "distinct_signatures": 45,
+ "duplicate_signatures": 0,
+ "target_distinct": 100,
+ "shortfall": 55,
+ "results": {
+  "pass": 43,
+  "fail": 2
+ },
+ "results_by_link": {
+  "none": {
+   "pass": 43,
+   "fail": 2
+  },
+  "real_model": {}
+ },
+ "by_injected_fault": {
+  "none": {
+   "sequences": 45,
+   "pass": 43,
+   "fail": 2
+  }
+ },
+ "by_profile": {
+  "selkeys_shift_arrows_within_type": 1,
+  "selkeys_shift_arrows_within_paste": 1,
+  "selkeys_shift_arrows_within_backspace": 1,
+  "selkeys_shift_arrows_cross_type": 1,
+  "selkeys_shift_arrows_cross_paste": 1,
+  "selkeys_shift_arrows_cross_backspace": 1,
+  "selkeys_home_shift_end_within_type": 1,
+  "selkeys_home_shift_end_within_paste": 1,
+  "selkeys_home_shift_end_within_backspace": 1,
+  "selkeys_home_shift_end_cross_type": 1,
+  "selkeys_home_shift_end_cross_paste": 1,
+  "selkeys_home_shift_end_cross_backspace": 1,
+  "selkeys_triple_click_within_type": 1,
+  "selkeys_triple_click_within_paste": 1,
+  "selkeys_triple_click_within_backspace": 1,
+  "selkeys_triple_click_cross_type": 1,
+  "selkeys_triple_click_cross_paste": 1,
+  "selkeys_triple_click_cross_backspace": 1,
+  "enterundo_mid_first_plain": 1,
+  "enterundo_mid_middle_plain": 1,
+  "enterundo_mid_last_plain": 1,
+  "enterundo_start_first_plain": 1,
+  "enterundo_start_middle_plain": 1,
+  "enterundo_start_last_plain": 1,
+  "enterundo_end_first_plain": 1,
+  "enterundo_end_middle_plain": 1,
+  "enterundo_end_last_plain": 1,
+  "enterundo_mid_first_typed": 1,
+  "enterundo_mid_middle_redo": 1,
+  "enterundo_mid_last_typed": 1,
+  "selkeys_ctrl_a_cross_type_dwell": 1,
+  "selkeys_ctrl_a_cross_type_two_lines_dwell": 1,
+  "selkeys_ctrl_a_cross_paste_dwell": 1,
+  "selkeys_shift_up_backward_cross_type_dwell": 1,
+  "selkeys_shift_up_backward_cross_type_two_lines_dwell": 1,
+  "selkeys_shift_up_backward_cross_paste_dwell": 1,
+  "selkeys_mouse_drag_cross_type_dwell": 1,
+  "selkeys_mouse_drag_cross_type_two_lines_dwell": 1,
+  "selkeys_mouse_drag_cross_paste_dwell": 1,
+  "selkeys_shift_click_cross_type_dwell": 1,
+  "selkeys_shift_click_cross_type_two_lines_dwell": 1,
+  "selkeys_shift_click_cross_paste_dwell": 1,
+  "selkeys_ctrl_a_cross_backspace_dwell": 1,
+  "selkeys_ctrl_a_cross_paste": 1,
+  "selkeys_ctrl_a_cross_type": 1
+ },
+ "by_category": {
+  "input": {
+   "sequences": 45,
+   "operations": 92
+  },
+  "lifecycle": {
+   "sequences": 43,
+   "operations": 43
+  },
+  "undo_redo": {
+   "sequences": 43,
+   "operations": 76
+  }
+ },
+ "by_operation": {
+  "enter": 12,
+  "paste": 45,
+  "redo": 32,
+  "reload": 43,
+  "select_keys": 33,
+  "type_fast": 2,
+  "undo": 44
+ },
+ "failures_by_invariant": {
+  "silent_overwrite": 2
+ },
+ "failures": [
+  {
+   "id": "seq-0233",
+   "profile": "selkeys_ctrl_a_cross_paste_dwell",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "silent_overwrite",
+   "description": "silent_overwrite：第 2 步 select_keys(ctrl_a:cross:paste:dwell3000) 后，C1 第一章 预期「守灯的人在漏雨的候船室里把怀表贴在耳朵上，谁也没有说话。@C1N3」实际「@C1N1@船上的少年在灯塔底下的石阶上把一封没有署名的信折了又折，没有回头。老」",
+   "minimized_ops": 2,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0233.json --minimized",
+   "evidence": "evidence/sequences/seq-0233"
+  },
+  {
+   "id": "seq-0244",
+   "profile": "selkeys_ctrl_a_cross_paste",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "silent_overwrite",
+   "description": "silent_overwrite：第 2 步 select_keys(ctrl_a:cross:paste:dwell350) 后，C1 第一章 预期「测绘员在晒网的空场边等一艘迟到了三天的船，门在身后合上。@C1N3」实际「@C1N1@修表匠在旧仓库的二楼等一艘迟到了三天的船，钟敲了四下。船上的少年在晒」",
+   "minimized_ops": 2,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0244.json --minimized",
+   "evidence": "evidence/sequences/seq-0244"
+  }
+ ],
+ "blocked": [],
+ "observation_counts": {
+  "redo_grouping": 4,
+  "selection": 33,
+  "undo": 42,
+  "undo_grouping": 4
+ },
+ "latency": {
+  "input_echo": {
+   "n": 2,
+   "median_ms": 11.5,
+   "p90_ms": 14.8,
+   "max_ms": 15.6
+  },
+  "page_open": {
+   "n": 86,
+   "median_ms": 121,
+   "p90_ms": 157.5,
+   "max_ms": 263
+  },
+  "paste_echo": {
+   "n": 45,
+   "median_ms": 17.1,
+   "p90_ms": 20.6,
+   "max_ms": 35.2
+  },
+  "project_create_and_open": {
+   "n": 45,
+   "median_ms": 304,
+   "p90_ms": 395.4,
+   "max_ms": 451
+  },
+  "save_confirm": {
+   "n": 198,
+   "median_ms": 17.5,
+   "p90_ms": 26.2,
+   "max_ms": 40.9
+  },
+  "undo": {
+   "n": 46,
+   "median_ms": 8.5,
+   "p90_ms": 11.5,
+   "max_ms": 18.2
+  }
+ }
+}

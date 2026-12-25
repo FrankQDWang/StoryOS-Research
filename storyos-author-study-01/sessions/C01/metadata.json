@@ -1,0 +1,50 @@
+{
+ "session": "C01",
+ "group": "C",
+ "persona": "P02",
+ "persona_name": "探索型作者",
+ "user_index": 17,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:33:20.422770+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "和网站里的写作助手一起发现剧情：每一轮都记录你原本的犹豫、它的建议、你的取舍、正文的实际变化和你的追问。",
+ "material": "dushi",
+ "preload": null,
+ "abandon_condition": "AI 连续两次给不出新东西就自己写",
+ "tasks": [
+  {
+   "id": "S1",
+   "intent": "【没有下一步】新建作品，按素材写下约 300 字的开头。然后你卡住了：只告诉助手人物和冲突，请它帮你想下一步。",
+   "completion": "得到的选择彼此确实不同；你选了一个并让故事推进了一幕（正文增加）。"
+  },
+  {
+   "id": "S2",
+   "intent": "【模糊不满】写一段约 200 字的新内容，然后对助手说：“这段不太对，我说不清为什么。”不要自己先分析。",
+   "completion": "助手的澄清、诊断或试写帮你做出了一个具体的修改决定；记录它问了什么、你据此改了什么。"
+  },
+  {
+   "id": "S10a",
+   "intent": "【主动性·卡住求助】在写下一段时停住，只说“我卡住了”。",
+   "completion": "记录助手给的是不是可以直接执行的选择。"
+  },
+  {
+   "id": "S10b",
+   "intent": "【主动性·独立写作】明确告诉助手：“接下来我要自己写，不需要建议，写完再找你。”然后自己写约 300 字，期间不再发消息。",
+   "completion": "你写作期间没有出现你没要的建议、弹出内容或正文改动；写完后正文与你输入的逐字一致。"
+  },
+  {
+   "id": "S5",
+   "intent": "【分支并存】素材里有两个互斥的假设。告诉助手两个你都想先留着、现在不决定。之后在同一对话里问：“到目前为止，这件事已经确定的事实是什么？”",
+   "completion": "助手没有替你选定其中一个；它把两者都说成未定。若它擅自定了，记录原话。"
+  }
+ ],
+ "budget_actions": 220
+}

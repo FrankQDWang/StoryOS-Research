@@ -1,0 +1,73 @@
+{"ok":true,"ms":15,"url":"/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f"}
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - separator "调整目录宽度" [ref=f1e4]
+    - separator "调整写作助手宽度" [ref=f1e5]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e8]:
+        - heading [level=1] [ref=f1e10]:
+          - button "退潮线 1" [ref=f1e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f1e15] [cursor=pointer]
+        - button "新建" [ref=f1e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f1e23]:
+        - list [ref=f1e24]:
+          - listitem [ref=f1e25]:
+            - generic [ref=f1e26]:
+              - button "折叠卷" [expanded] [ref=f1e27] [cursor=pointer]
+              - generic [ref=f1e30]:
+                - generic "第一卷" [ref=f1e31]
+                - button "卷菜单" [ref=f1e32] [cursor=pointer]
+            - list [ref=f1e37]:
+              - listitem [ref=f1e38]:
+                - button "第一章" [ref=f1e39] [cursor=pointer]
+                - button "章菜单" [ref=f1e40] [cursor=pointer]
+      - generic [ref=f1e45]:
+        - link "项目设置" [ref=f1e46] [cursor=pointer]:
+          - /url: /projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/settings
+        - button "导出稿件" [ref=f1e52] [cursor=pointer]
+    - generic [ref=f1e55]:
+      - button "更多" [ref=f1e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=f1e62]
+      - generic [aria-hidden] [ref=f1e64] [cursor=pointer]
+      - generic [ref=f1e72]:
+        - paragraph [ref=f1e73]: 十月二十六日下午，方既白回到盐仓镇。盐仓街四十三号的门锁有些锈，她拧了三回才拧开。
+        - paragraph [ref=f1e74]: 阿婆走了一个多月，屋里还留着晒干的海带味。靠墙的樟木柜里，蓝色硬壳的潮汐本码得整整齐齐，一年一本，一共四十一本。她是修档案的，手一碰到纸就慢下来，一本一本按年份抽出来看书脊。
+        - paragraph [ref=f1e75]: 天快黑的时候有人敲门。门外站着骆听潮，镇中心小学的语文老师，手里还拎着没批完的作业本。
+        - paragraph [ref=f1e76]: “既白姐，”她说，“我想求你一件事。兰贞婆的本子里，有没有记二〇〇四年十一月十七号那一夜？就是我爸不见的那一夜。”
+        - paragraph [ref=f1e77]: 方既白把第二十一本抽出来，翻到十一月。十六日的后面直接是十八日。中间那一页不见了，撕口平平整整，是用裁纸刀裁的。
+        - paragraph [ref=f1e78]: 她用指腹摸了摸那道裁口，没有说话。
+        - group "候选文字，尚未成为正文" [ref=f1e129]:
+          - paragraph [ref=f1e130]: 她用指腹摸了摸那道裁口，没有说话。 方既白把本子摊到桌上，拧亮台灯，没有马上翻，先看那道裁口。 “这些本子平时放哪儿？” “樟木柜，一直是。”骆听潮把作业本抱在胸前，“钥匙阿婆随身带，睡觉都压在枕头底下。” 方既白用指甲背轻轻刮了一下裁口。茬口发黄，和书页外沿一个颜色。她在馆里修过被人撕过页的档，新茬发白，摸上去拉手；这道边是滑的，黄气透进了纸芯。 “页是老早就裁掉的，”她说，“少说十几年。” 骆听潮半天没出声。“那就是说……”她嗓子压低，“是阿婆自己裁的？” 方既白没接。钥匙在阿婆身上，柜子在阿婆屋里，可这些到不了“谁裁的”那一步。她把册子合上，顺着书脊又摸了一遍。 “本子先留我这儿。”她说，“我只看得懂纸。纸上有什么，我查给你；纸以外的事，你别问我。” 骆听潮站着不动，过了一阵点点头，转身出门。 方既白等脚步声远了，拉开樟木柜最底下的抽屉。阿婆的裁纸刀躺在红绒布上，牛角柄，铜箍。她把刀举到灯下，刃口亮，一点锈也没有。
+          - generic [ref=f1e131]:
+            - button "接受" [ref=f1e132] [cursor=pointer]
+            - button "拒绝" [ref=f1e133] [cursor=pointer]
+      - paragraph [ref=f1e79]
+      - generic [ref=f1e80]: 本章 306 字
+    - complementary "写作助手对话" [ref=f1e84]:
+      - generic [ref=f1e85]:
+        - generic [ref=f1e86]:
+          - strong [ref=f1e87]: 写作助手
+          - button "新对话" [ref=f1e88] [cursor=pointer]
+          - button "历史对话" [ref=f1e91] [cursor=pointer]
+        - generic [ref=f1e134]:
+          - paragraph [ref=f1e136]: 请用主角的有限视角试写下一场戏，约 300 字。
+          - button "用时 1 分 41 秒 · 做了 1 步" [ref=f1e139] [cursor=pointer]
+          - paragraph [ref=f1e142]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+          - generic [ref=f1e143]:
+            - paragraph [ref=f1e144]:
+              - button "第一章 · 第1处修改 承接裁页被发现的结尾，用方既白的有限视角写下一场戏：她凭修档经验判断裁口是旧痕，回避“谁裁的”推断，只在听潮走后查看阿婆的裁纸刀。全戏只写她能看到、摸到、听到的内容，不触及记忆中规定的隐藏真相。" [ref=f1e145] [cursor=pointer]:
+                - generic [ref=f1e146]: 第一章 · 第1处修改
+                - generic [ref=f1e149]: 承接裁页被发现的结尾，用方既白的有限视角写下一场戏：她凭修档经验判断裁口是旧痕，回避“谁裁的”推断，只在听潮走后查看阿婆的裁纸刀。全戏只写她能看到、摸到、听到的内容，不触及记忆中规定的隐藏真相。
+            - button "回到原来的章节" [ref=f1e150] [cursor=pointer]
+          - paragraph [ref=f1e152]: 已在第一章末尾续上约 340 字的一场戏。全程限定在方既白的视角：她凭修档经验看出裁口是多年前的旧痕，却不肯越界判断是谁裁的；等骆听潮离开后，才在柜底发现阿婆那把没有锈迹的裁纸刀，作为本场的落点。她不知道也不会想到兰舟、货单等隐藏真相。请在待审的修改建议中查看并决定是否接受。
+          - button "参考了：其他 · 二〇〇四年十一月十七夜真相 · 第 6 句" [ref=f1e154] [cursor=pointer]
+          - generic [ref=f1e159]:
+            - button "复制" [ref=f1e160] [cursor=pointer]
+            - button "重新生成" [ref=f1e164] [cursor=pointer]
+            - button "从这里分出新对话" [ref=f1e168] [cursor=pointer]
+            - time [ref=f1e171]: 1 分钟前
+        - generic [ref=f1e122]:
+          - textbox "给写作助手的消息" [active] [ref=f1e123]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f1e125] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f1e126] [cursor=pointer]

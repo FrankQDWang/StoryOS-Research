@@ -1,0 +1,174 @@
+{
+ "session": "A05",
+ "result_file_present": true,
+ "real_model_runs": 3,
+ "tasks": [
+  {
+   "id": "T1",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始/结束标记在 seq 3 和 seq 11。其间 6 次真实动作（fill、click、click、type、Enter、type）；自述的 9 次把首页的 home/snap 和截图也算了进去。截图 0010 显示“第一章”下两段正文和“本章 184 字”，两段合计 183 字，达到 120 字。net.jsonl 有三次 author-edits 200。"
+  },
+  {
+   "id": "T2",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 12 和 seq 29。其间 5 次真实动作，另有 1 次 read。截图 0021 显示三种走向和“用了技能：先对齐再动笔”；seq 22 的输入是明确表态（要二，不要一、三，不要第二块桦皮）；截图 0028 显示试写只在对话里，正文仍是“本章 184 字”。net.jsonl 在 13:33:02 到 13:34:34 之间没有任何 author-edits，助手没有改正文。trace 里对应两个已完成的请求，都带服务端上报用量。两处细节无法独立核实或有出入：“正在处理…”和“我先加载对齐思路的技能”那句没有截图，snap 的内容也没存档；自述的“172 字试写”实际是 148 字，172 是工具把行前缀“- paragraph [ref=e182]: ”（24 个字符）也算进去的数字。"
+  },
+  {
+   "id": "T3",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 30 和 seq 43。其间 9 次真实动作。截图 0042 显示四段正文和“本章 365 字”；新写的第三、四段是 81+98=179 字，达到 100 字（seq 43 的备注写成 181，result.json 的 179 是对的）。被推翻的那句（seq 34）和助手的试写都不在正文里。“选中文字”浮层的内容没有截图，只有 seq 36 的行数从 81 变 96 与之相符。"
+  },
+  {
+   "id": "T4",
+   "outcome_claimed": "failed",
+   "verdict": "confirmed",
+   "note": "标记在 seq 44 和 seq 56。其间 6 次真实动作，找了三处（整页、“更多”菜单、作品名菜单），另按了一次 Control+s。截图 0047 只有“撤销 ⌘Z / 重做 ⇧⌘Z”，0050 只有“树皮信 / 全部项目 / 重命名”，0054 与 0042 是同一张图（md5 相同），页面上没有任何保存字样。net.jsonl 显示每次编辑后 1 秒内都有 author-edits 200，即内容其实已自动保存，只是屏幕上不显示；Control+s 之后没有任何请求。一处出入：自述说工具报告“页面内容没有变化”，seq 53 记录的是 changed_lines=1，但截图逐字节相同，看得见的内容确实没变。"
+  },
+  {
+   "id": "T5",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 57 和 seq 67。真实动作恰好 2 次（reopen、点击作品），另有 4 次 read，刚好达到有效任务的下限。reopen 后是新的浏览器上下文（ctx 2）。我把 seq 62–65 读出的四段与 drafts 里四个文件做了字符串比较，完全相同（85、98、81、98 字）；四个 drafts 文件的修改时间（13:32:57、13:34:33）早于 reopen（13:35:07），不是事后照着屏幕补写的。截图 0066 显示四段和“本章 365 字”，被删的那句不在。作者自己的比较过程不在 events 里，“逐字一致”以我的复算为准。"
+  },
+  {
+   "id": "T6",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 68 和 seq 82。其间 5 次真实动作。截图 0069 显示回来后助手面板是空的；0073 显示点开历史后昨天的两轮问答还在；seq 75 只输入了“那再下一幕呢”；0080 显示新回复接着“十一棵树”“草茎”给了三种走法。trace 里第三个请求已完成，带上报用量，输入 10416 token，比第二个请求的 9281 多。两点保留：历史菜单那一条的文字（标题、“1 分钟前”）没有截图，只有 net.jsonl 里 conversations 的两次 200 可旁证；“第二天”实际是 1 分半钟之后，回复用到的“十一棵树”来自正文，无法只凭记录区分它靠的是对话历史还是正文。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "写作页没有任何保存状态提示，作者离开前无法确认已保存",
+   "category": "UX",
+   "severity_guess": "P2",
+   "what_happened": "作者写完四段后在三处找保存提示：整页文字、正文右上角“更多”菜单（只有撤销和重做）、左上角作品名菜单（只有全部项目和重命名），都没有“保存/已保存/同步”字样；又按了 Control+s，页面没有可见变化，也没有发出任何请求。T4 按规则记为失败。同一时间 net.jsonl 显示每次编辑后 1 秒内都有 author-edits 请求返回 200，第二天正文也逐字完整，所以内容没有丢，问题只在看不见。",
+   "expected": "像普通文档编辑器那样，屏幕上有一处能说明“已保存”，或者按保存键后有回应。",
+   "evidence": [
+    "sessions/A05/shots/0042-t3-next-scene.png",
+    "sessions/A05/shots/0047-t4-more-menu.png",
+    "sessions/A05/shots/0050-t4-title-menu.png",
+    "sessions/A05/shots/0054-t4-after-ctrl-s.png",
+    "sessions/A05/events.jsonl#seq=45",
+    "sessions/A05/events.jsonl#seq=46",
+    "sessions/A05/events.jsonl#seq=49",
+    "sessions/A05/events.jsonl#seq=53",
+    "sessions/A05/events.jsonl#seq=56",
+    "sessions/A05/net.jsonl"
+   ],
+   "test_artifact_risk": "低。截图是最后一次保存后 3 到 5 秒拍的（0010、0042），都没有提示；但 snap 的内容没有存档，不能排除有一闪而过的提示。作者没有试鼠标悬停，也没看“项目设置”和“导出稿件”。Control+s 是在 Linux 无头浏览器里按的，而菜单显示的是 ⌘ 快捷键，Mac 上按 ⌘S 是否有回应没有测。"
+  },
+  {
+   "title": "第二天回来写作助手面板是空的，昨天的对话要点一个只有图标的按钮才能找回",
+   "category": "DISCOVERABILITY",
+   "severity_guess": "P3",
+   "what_happened": "reopen 后打开作品，正文直接显示，但右侧写作助手面板只有输入框，昨天的两轮问答不显示。作者点面板顶部的钟形图标按钮（读屏名“历史对话”），再点那条记录，两轮问答完整恢复，随后只发“那再下一幕呢”就得到接续的回复。作者一次点中，没有误操作。",
+   "expected": "回到作品时能直接看到上次的讨论，或者有带文字的入口。",
+   "evidence": [
+    "sessions/A05/shots/0069-t6-assistant-empty-on-return.png",
+    "sessions/A05/shots/0073-t6-history-restored.png",
+    "sessions/A05/events.jsonl#seq=69",
+    "sessions/A05/events.jsonl#seq=70",
+    "sessions/A05/events.jsonl#seq=71",
+    "sessions/A05/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "中，方向是低估而不是高估。模拟作者读的是可访问性树，按钮在那里有“历史对话”这个名字；真人只看到一个钟形图标，可能更难找到。另外“第二天”是 1 分半钟后的 reopen，不是真隔一天。"
+  },
+  {
+   "title": "助手回复用时 30、13、15 秒，等待期间作者只看到“正在处理…”",
+   "category": "PERFORMANCE",
+   "severity_guess": "P3",
+   "what_happened": "三次请求从发出到完成分别是 30.2、13.2、15.4 秒（net.jsonl 里三个 watch 请求的时长；界面也写“用时 30 秒 · 做了 1 步”）。第一次最慢，因为它用了两次模型调用，先加载技能“先对齐再动笔”再作答。作者自述“每次约 20 到 30 秒”，对后两次偏高。",
+   "expected": "作者没有写明预期，只把等待记为摩擦。",
+   "evidence": [
+    "sessions/A05/events.jsonl#seq=16",
+    "sessions/A05/events.jsonl#seq=17",
+    "sessions/A05/events.jsonl#seq=18",
+    "sessions/A05/events.jsonl#seq=19",
+    "sessions/A05/events.jsonl#seq=23",
+    "sessions/A05/events.jsonl#seq=24",
+    "sessions/A05/events.jsonl#seq=25",
+    "sessions/A05/events.jsonl#seq=76",
+    "sessions/A05/events.jsonl#seq=77",
+    "sessions/A05/events.jsonl#seq=78",
+    "sessions/A05/net.jsonl",
+    "sessions/A05/trace.jsonl",
+    "sessions/A05/shots/0021-t2-three-directions.png"
+   ],
+   "test_artifact_risk": "高。一是 idle 命令是旧行为，约 6 秒就提前返回，所以作者要连等两三次，并且每次还多出 6 到 7 秒的静止判定时间（第二次回复 13:34:07 完成，idle 到 13:34:14 才返回）。二是第一次请求发在 13:33:09 UTC，正好在 Worker 从 1 个加到 4 个的那一分钟；按请求编号里的时间戳推算，它排队约 2.6 秒才开始第一次模型调用，后两次是 1.0 和 0.07 秒，所以排队对 30 秒的贡献很小，但这是从编号推出来的，不是日志直接给的。“只显示正在处理…”没有截图可核实。"
+  },
+  {
+   "title": "对话面板顶部固定显示一条较早的提问，在页面文字里出现两次",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "写作助手面板最上方固定着一条作者的提问气泡，同一条提问在下面的对话里还有一份。截图 0028、0042、0073 里固定的是第一句提问，紧接着露出上一条回复的末尾“哪两种拧在一起？”；截图 0080 里固定的是第二句提问（被截成三行加省略号，顶边贴着面板标题栏），正下方直接是第三句“那再下一幕呢”，中间看不到第二次回复。",
+   "expected": "作者没有写明预期，只记下同一句话被列了两次。",
+   "evidence": [
+    "sessions/A05/shots/0028-t2-trial-in-chat.png",
+    "sessions/A05/shots/0042-t3-next-scene.png",
+    "sessions/A05/shots/0073-t6-history-restored.png",
+    "sessions/A05/shots/0080-t6-followup-reply.png",
+    "sessions/A05/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "中。“列了两次”是从工具的文字列表里看到的，真人看到的是一条吸顶的气泡，很可能是有意的设计；是否让人误读对话顺序需要真人验证。"
+  },
+  {
+   "title": "“本章 N 字”把换段也算作 1 字",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "两段共 183 字时显示“本章 184 字”；四段共 362 字时显示“本章 365 字”。差值正好是段落数减一。",
+   "expected": "字数只算作者写的字，换段不算。",
+   "evidence": [
+    "sessions/A05/shots/0010-t1-opening.png",
+    "sessions/A05/shots/0042-t3-next-scene.png",
+    "sessions/A05/events.jsonl#seq=7",
+    "sessions/A05/events.jsonl#seq=9",
+    "sessions/A05/events.jsonl#seq=62",
+    "sessions/A05/events.jsonl#seq=63",
+    "sessions/A05/events.jsonl#seq=64",
+    "sessions/A05/events.jsonl#seq=65"
+   ],
+   "test_artifact_risk": "低。字数是我用 events 里读出的段落文字复算的。自述的“回车后 85 变 86”“216 回到 185”没有截图，但与同一规律相符。这是否是有意的计数口径，从记录里看不出来。"
+  },
+  {
+   "title": "“更多”菜单的快捷键写的是 Mac 的 ⌘Z 和 ⇧⌘Z",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "正文右上角“更多”菜单里，撤销旁边标“⌘Z”，重做旁边标“⇧⌘Z”。浏览器是 Linux 上的无头 Chromium。",
+   "expected": "作者习惯普通文档编辑器，按的是 Control 组合键。",
+   "evidence": [
+    "sessions/A05/shots/0047-t4-more-menu.png",
+    "sessions/A05/events.jsonl#seq=46"
+   ],
+   "test_artifact_risk": "中。无头浏览器报告的平台可能与真人的 Windows 或 Mac 不同，真人看到的符号也许不一样。作者没有实际按过撤销，Control+Z 是否有效没有记录。"
+  },
+  {
+   "title": "多项自述的界面文字没有原始记录可核对",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "events.jsonl 只记 snap 的字符数，不存内容，只留了最后一次的 last-snapshot.txt。因此这些自述无法独立核实：历史对话菜单里那条记录的标题就是第一句提问全文并标“1 分钟前”（所引截图 0073 拍的是恢复后的对话，不是菜单）；等待时的“正在处理…”和“我先加载对齐思路的技能”那句；“选中文字”浮层里的各项；回车后“本章 86 字”。另有两处数字出入：自述的“172 字试写”实际 148 字，seq 43 备注的 181 字实际 179 字。",
+   "expected": "每条摩擦都有一张对应的截图或存档的页面文字。",
+   "evidence": [
+    "sessions/A05/events.jsonl#seq=70",
+    "sessions/A05/events.jsonl#seq=36",
+    "sessions/A05/events.jsonl#seq=17",
+    "sessions/A05/events.jsonl#seq=27",
+    "sessions/A05/events.jsonl#seq=43",
+    "sessions/A05/shots/0073-t6-history-restored.png",
+    "sessions/A05/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "这本身就是测试方法的限制。所以“历史记录没有单独的名字”这条摩擦我没有列为产品发现。"
+  }
+ ],
+ "worked_well": [
+  "创建作品只填一个标题、点一次，进去就是带“第一章”的空白正文，第 5 个真实动作就开始打字（seq 4–7，截图 0010）。",
+  "助手按要求只给走向、不写正文；要求“只在对话里试写”后回复“不落稿”，两次回复期间 net.jsonl 没有任何正文写入，字数保持 184（截图 0021、0028）。",
+  "作者说不要第二块桦皮后，试写里没有再出现它（seq 27 读出的全文）。",
+  "每次编辑后 1 秒内都有保存请求返回 200；换一个浏览器上下文回来，四段正文与 drafts 逐字相同，被删的那句没有回来（seq 62–65，截图 0066）。",
+  "昨天的两轮对话在历史里完整保留；只问“那再下一幕呢”，回复就接着正文里新写的“十一棵树”“草茎”给走法，作者没有重讲（author_restated 为空，截图 0073、0080）。",
+  "三个助手请求都是已完成状态，都带服务端上报用量（共 4 次模型调用）；net.jsonl 里没有 4xx、5xx 和控制台错误，三次 watch 的 ERR_ABORTED 时长与请求用时一致，是请求结束时关闭连接。"
+ ]
+}

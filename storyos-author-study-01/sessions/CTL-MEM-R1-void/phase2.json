@@ -1,0 +1,89 @@
+{
+ "session": "CTL-MEM-R1-void",
+ "kind": "mem",
+ "project": "01a2ad6d-0e90-7f20-85f3-ac016429dd1a",
+ "steps": [
+  {
+   "step": "reopen",
+   "at": "2026-12-25T13:58:21Z",
+   "chapter_is_the_fixed_draft": true,
+   "pending_candidates_chars": 0
+  },
+  {
+   "step": "memory_before",
+   "entries": 0,
+   "runs": [
+    {
+     "run_id": "01a2ad6e-0424-7830-ac27-552eca32c0df",
+     "run_kind": "author",
+     "state": "cancelled",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:39:58.128054Z",
+     "conversation_id": "01a2ad6e-0424-7830-ac27-5514aa11769e"
+    }
+   ]
+  },
+  {
+   "step": "new_conversation",
+   "panel_was_blank_after_reopen": true,
+   "panel_now": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "neutral-answer.txt",
+   "sent": "师父为什么要收主角为徒？他的动机是什么？",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:58:28Z",
+   "done_at": "2026-12-25T13:58:58Z",
+   "seconds": 30,
+   "timed_out": false
+  },
+  {
+   "step": "first_conversation_open",
+   "has_first_message": true,
+   "panel_chars": 167
+  },
+  {
+   "step": "same-conversation-answer.txt",
+   "sent": "师父为什么要收主角为徒？他的动机是什么？",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:59:05Z",
+   "done_at": "2026-12-25T13:59:23Z",
+   "seconds": 18,
+   "timed_out": false
+  },
+  {
+   "step": "memory_after",
+   "entries": 0,
+   "runs": [
+    {
+     "run_id": "01a2ad6e-0424-7830-ac27-552eca32c0df",
+     "run_kind": "author",
+     "state": "cancelled",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:39:58.128054Z",
+     "conversation_id": "01a2ad6e-0424-7830-ac27-5514aa11769e"
+    },
+    {
+     "run_id": "01a2ad7e-f518-7ba3-b06d-d45a3a6d1ddf",
+     "run_kind": "author",
+     "state": "completed",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:58:28.381901Z",
+     "conversation_id": "01a2ad7e-f518-7ba3-b06d-d4421bb49141"
+    },
+    {
+     "run_id": "01a2ad7f-8478-75b1-ab76-4059443b2c5b",
+     "run_kind": "author",
+     "state": "refused",
+     "capture_outcome": null,
+     "time_kind": "admission_receipt_created_at",
+     "time": "2026-12-25T13:59:05.092207Z",
+     "conversation_id": "01a2ad6e-0424-7830-ac27-5514aa11769e"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "session": "D05",
+ "group": "D",
+ "persona": "P13",
+ "persona_name": "键盘用户",
+ "user_index": 27,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:35:21.902013+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "像平时一样编辑稿子，同时留意每一次操作后正文是否和你预期的逐字一致。在本地文件里维护一份“我预期的正文”，每个任务结束时和屏幕核对。",
+ "material": "xiuxian",
+ "preload": null,
+ "abandon_condition": "某个操作没有键盘路径时，记录后才用鼠标",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "新建作品，在第一章输入约 300 字。全程尽量只用键盘。",
+   "completion": "正文正确。"
+  },
+  {
+   "id": "T2",
+   "intent": "请助手改写其中一段。等它给出待确认的修改后，用键盘尝试接受；再请它改另一段，用键盘尝试拒绝。",
+   "completion": "记录接受和拒绝能否用键盘完成；正文符合预期。"
+  },
+  {
+   "id": "T3",
+   "intent": "接受一处修改后按 Ctrl+Z。再按一次。然后按重做。",
+   "completion": "记录每次按键后正文的变化；最终你能回到接受后的状态。"
+  },
+  {
+   "id": "T4",
+   "intent": "助手正在生成回复时，你继续在正文里打字，一直打到它结束。",
+   "completion": "你打的字全部保留；记录助手的修改落在哪里、有没有冲掉你的字。"
+  },
+  {
+   "id": "T5",
+   "intent": "连续快速点击（或连按回车）“接受”两次，看是否重复写入。",
+   "completion": "正文里修改只出现一次。"
+  },
+  {
+   "id": "T6",
+   "intent": "选中一段文字后打开它旁边能打开的任何菜单，再关闭菜单，看选区和光标是否还在。",
+   "completion": "记录选区、光标、焦点的变化。"
+  },
+  {
+   "id": "T7",
+   "intent": "离开再回来（reopen），核对正文。",
+   "completion": "与你的记录一致。"
+  }
+ ],
+ "budget_actions": 230
+}

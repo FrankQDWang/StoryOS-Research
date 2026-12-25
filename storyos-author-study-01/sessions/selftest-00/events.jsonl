@@ -1,0 +1,8 @@
+{"seq":1,"ts":"2026-12-25T13:25:47.428Z","ctx":1,"cmd":"home","result":{"ok":true,"ms":428,"url":"/"},"snapshot_chars":234}
+{"seq":2,"ts":"2026-12-25T13:25:47.838Z","ctx":1,"cmd":"fill","role":"textbox","name":"项目标题","value":"自检","result":{"ok":true,"ms":363,"url":"/","lines":8,"changed_lines":2}}
+{"seq":3,"ts":"2026-12-25T13:25:48.270Z","ctx":1,"cmd":"click","role":"button","name":"创建项目","result":{"ok":true,"ms":384,"url":"/projects/01a2ad61-0b04-7822-97cf-9b320e4d17c6"},"snapshot_chars":1741}
+{"seq":4,"ts":"2026-12-25T13:25:48.703Z","ctx":1,"cmd":"click","role":"button","name":"新建","result":{"ok":true,"ms":387,"url":"/projects/01a2ad61-0b04-7822-97cf-9b320e4d17c6","lines":52,"changed_lines":11}}
+{"seq":5,"ts":"2026-12-25T13:25:48.750Z","ctx":1,"cmd":"mark","task":"T0","state":"start","result":{"ok":true,"ms":0,"url":"/projects/01a2ad61-0b04-7822-97cf-9b320e4d17c6","task":"T0","state":"start"}}
+{"seq":6,"ts":"2026-12-25T13:25:52.173Z","ctx":1,"cmd":"idle","quiet_ms":2000,"timeout":8000,"result":{"ok":true,"ms":3378,"url":"/projects/01a2ad61-0b04-7822-97cf-9b320e4d17c6","waited_ms":3022,"settled":true,"changed_lines":1}}
+{"seq":7,"ts":"2026-12-25T13:25:52.225Z","ctx":1,"cmd":"eval","script":"1+1","result":{"ok":false,"ms":0,"error":"the command eval is not available to an author"},"snapshot_chars":2135}
+{"seq":8,"ts":"2026-12-25T13:25:52.270Z","cmd":"stop"}

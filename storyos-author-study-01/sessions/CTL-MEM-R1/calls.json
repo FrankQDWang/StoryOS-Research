@@ -1,0 +1,61 @@
+{
+ "session": "CTL-MEM-R1",
+ "project_id": "01a2ad6f-a247-7572-aef8-5afc84f92c6a",
+ "runs": [
+  {
+   "run_id": "01a2ad70-7356-7763-87ce-12770d864cda",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:42:37.656870Z",
+   "conversation_id": "01a2ad70-7356-7763-87ce-126980993791",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": null,
+   "operations": [
+    "search_memory",
+    "search_memory",
+    "search_memory"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "search_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad70-ec94-7d02-ae68-22385a116533"
+    },
+    {
+     "position": "0",
+     "operation": "search_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad70-ec95-71f2-93fa-f10b0b5b51fd"
+    },
+    {
+     "position": "0",
+     "operation": "search_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad70-ec98-7832-bbaf-d5b8487e3366"
+    }
+   ],
+   "background": null
+  },
+  {
+   "run_id": "01a2ad73-0e90-7593-818b-28b6fd8ba8b8",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:45:28.487795Z",
+   "conversation_id": "01a2ad70-7356-7763-87ce-126980993791",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": null,
+   "operations": [],
+   "calls": [],
+   "background": null
+  }
+ ]
+}

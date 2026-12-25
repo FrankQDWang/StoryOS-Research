@@ -1,0 +1,178 @@
+{
+ "id": "seq-0221",
+ "seed": 221,
+ "profile": "enterundo_mid_last_plain",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.28,
+  "end": 1.98
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 288160383
+  },
+  {
+   "op": "enter",
+   "sel": 2,
+   "where": "mid"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "2b4e7becf0405b68",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>enter|mid:last_para|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|mid,p4+,c1,hist,nofault|gap400>reload|settled|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 493,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 460,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 954,
+   "variant": "mid:last_para",
+   "resolved": {
+    "para": 2,
+    "at": 3
+   },
+   "ms": 693,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "mid,p4+,c1,hist,nofault",
+   "t": 1648,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 790,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "reload",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 2439,
+   "variant": "settled",
+   "ms": 251,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 3,
+  "ok": 2,
+  "faulted": 0,
+  "failed": 1
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 3084,
+  "per_op_ms": [
+   460,
+   693,
+   790,
+   251
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 368,
+    "scale": 0,
+    "seq": "0221"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 17.2,
+    "scale": 990,
+    "seq": "0221",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.9,
+    "scale": 991,
+    "seq": "0221"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.3,
+    "scale": 991,
+    "seq": "0221"
+   },
+   {
+    "kind": "undo",
+    "ms": 7.8,
+    "scale": 991,
+    "seq": "0221",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 137,
+    "scale": 990,
+    "seq": "0221",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 128,
+    "scale": 990,
+    "seq": "0221",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:03:53.388Z",
+ "ended_at": "2026-12-25T14:03:56.472Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 221 --id 221 --profile enterundo_mid_last_plain --force"
+}

@@ -1,0 +1,521 @@
+{"ok":true,"ms":24,"url":"/projects/01a2ad6b-624f-7d62-a578-7e5a157c098f"}
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - separator "调整目录宽度" [ref=f1e4]
+    - separator "调整写作助手宽度" [ref=f1e5]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e8]:
+        - heading [level=1] [ref=f1e10]:
+          - button "借火" [ref=f1e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f1e15] [cursor=pointer]
+        - button "新建" [ref=f1e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f1e23]:
+        - list [ref=f1e24]:
+          - listitem [ref=f1e25]:
+            - generic [ref=f1e26]:
+              - button "折叠卷" [expanded] [ref=f1e27] [cursor=pointer]
+              - generic [ref=f1e30]:
+                - generic "第一卷" [ref=f1e31]
+                - button "卷菜单" [ref=f1e32] [cursor=pointer]
+            - list [ref=f1e37]:
+              - listitem [ref=f1e38]:
+                - button "楔子 无芯灯" [ref=f1e39] [cursor=pointer]
+                - button "章菜单" [ref=f1e40] [cursor=pointer]
+              - listitem [ref=f1e45]:
+                - button "第一章 验灯之请" [ref=f1e46] [cursor=pointer]
+                - button "章菜单" [ref=f1e47] [cursor=pointer]
+              - listitem [ref=f1e52]:
+                - button "第二章 三根手指" [ref=f1e53] [cursor=pointer]
+                - button "章菜单" [ref=f1e54] [cursor=pointer]
+      - generic [ref=f1e59]:
+        - link "项目设置" [ref=f1e60] [cursor=pointer]:
+          - /url: /projects/01a2ad6b-624f-7d62-a578-7e5a157c098f/settings
+        - button "导出稿件" [ref=f1e66] [cursor=pointer]
+    - generic [ref=f1e69]:
+      - button "更多" [ref=f1e70] [cursor=pointer]
+      - heading "第二章 三根手指" [level=2] [ref=f1e76]
+      - generic [aria-hidden] [ref=f1e78] [cursor=pointer]
+      - generic [ref=f1e87]:
+        - paragraph [ref=f1e88]: 验灯定在三日之后。这是闻鹤闲替他争来的：按宗规，指控命灯有失者，须给被指之人三日自陈。卫凛没有反对，只说了一句“三日之内，沈杂役不得离岛”，便带着那只空油壶走了。
+        - paragraph [ref=f1e89]: 人散尽后，沈砚舟沿着崖边的石阶往回走。垂云岛的石阶一共一千二百级，从演武坪到灯塔要走过半。雾还没散，松枝上的水一滴一滴落进他后颈。他数着台阶，数到三百多就乱了，这才发觉自己一直在想袖口那行字。
+        - paragraph [ref=f1e90]: 岑霜序在半途的歇脚亭里等他。她背着手站在亭柱边，左腕缠着的布条比平日厚了一圈。“小砚。”她说。只这两个字，嗓音哑得像砂纸擦过铜面。
+        - paragraph [ref=f1e91]: 沈砚舟站住了。“师姐的嗓子怎么了？”
+        - paragraph [ref=f1e92]: 岑霜序摇摇头，从袖中取出半块松烟墨递给他，指了指他的右袖，又指了指自己的嘴，然后摆了摆手。他看懂了：别问。和袖口上写的一样。
+        - paragraph [ref=f1e93]: “师姐，昨夜我是不是借了火？”他还是问了。岑霜序没有答。她看着崖下的渡口，雾里隐约露出外门的屋脊。过了很久，她伸出三根手指，在他眼前停了停，转身沿石阶往上走了。
+        - paragraph [ref=f1e94]: 三根手指。三日，还是三层，还是那三个字？沈砚舟把墨攥在右手里，左手隔着袖子摸到不语冰凉的灯壁。他忽然想到一件事：如果昨夜真的借了火，按规矩丢的该是最近的一…〔共191字符〕
+      - paragraph [ref=f1e95]
+      - generic [ref=f1e96]: 本章 574 字
+    - complementary "写作助手对话" [ref=f1e100]:
+      - generic [ref=f1e101]:
+        - generic [ref=f1e102]:
+          - strong [ref=f1e103]: 写作助手
+          - button "新对话" [ref=f1e104] [cursor=pointer]
+          - button "历史对话" [ref=f1e107] [cursor=pointer]
+        - generic [ref=f1e111]:
+          - paragraph [ref=f1e113]:
+            - generic [ref=f1e114]: 两处冲突都认，第二章末段我已经自己改了。请把下面这些规则记住，以后核对就按它：一，借火的代价：每借一次失去一段自己的记忆，丢哪段不由他选，从最近的往…〔共255字符〕
+          - generic [ref=f1e115]:
+            - generic [ref=f1e116]:
+              - list [ref=f1e117]:
+                - listitem [ref=f1e118]:
+                  - generic [ref=f1e121]: 第 1 章 第一章（第 1 段）
+                - listitem [ref=f1e122]:
+                  - img "技能" [ref=f1e123]
+                  - generic [ref=f1e125]: 核对前后矛盾
+              - paragraph [ref=f1e126]: 我刚把第一章首段的设定改了：寒照宗不在山上了，改在一座海岛“垂云岛”上，灯塔在岛北崖头。请核对后文（包括第二章）有哪些地方和这个改动冲突，逐条列出原句。先只列，不要直接改正文。
+            - button "用时 51 秒 · 读了 1 章 · 搜索了 8 次" [ref=f1e129] [cursor=pointer]
+            - generic [ref=f1e132]:
+              - paragraph [ref=f1e133]: 核对结果：与第一章新设定冲突的地方都在第二章，共 5 处。
+              - paragraph [ref=f1e134]: 新设定原句为：
+              - blockquote [ref=f1e135]:
+                - paragraph [ref=f1e136]: “外门小比这天，垂云岛上起了海雾。寒照宗的灯塔立在岛北的崖头……”
+              - list [ref=f1e137]:
+                - listitem [ref=f1e138]: 第二章原句：
+              - blockquote [ref=f1e139]:
+                - paragraph [ref=f1e140]: “卫凛没有反对，只说了一句‘三日之内，沈杂役不得下岭’，便带着那只空油壶走了。”
+              - paragraph [ref=f1e141]: 冲突点：新设定中寒照宗在垂云岛，禁令仍是“下岭”，沿用了宗门在山岭上的旧地理关系。
+              - list [ref=f1e142]:
+                - listitem [ref=f1e143]: 第二章原句：
+              - blockquote [ref=f1e144]:
+                - paragraph [ref=f1e145]: “人散尽后，沈砚舟沿着岭脊的石阶往回走。”
+              - paragraph [ref=f1e146]: 冲突点：新设定中灯塔在岛北崖头，后文却写归途沿“岭脊”而行，仍是山地路径。
+              - list [ref=f1e147]:
+                - listitem [ref=f1e148]: 第二章原句：
+              - blockquote [ref=f1e149]:
+                - paragraph [ref=f1e150]: “垂云岭的石阶一共一千二百级，从演武坪到灯塔要走过半。”
+              - paragraph [ref=f1e151]: 冲突点：新地名是“垂云岛”，后文仍称“垂云岭”，岛屿与山岭地名不一致。
+              - list [ref=f1e152]:
+                - listitem [ref=f1e153]: 第二章原句：
+              - blockquote [ref=f1e154]:
+                - paragraph [ref=f1e155]: “岑霜序在半山的歇脚亭里等他。”
+              - paragraph [ref=f1e156]: 冲突点：新设定已改为海岛，“半山”的位置表述仍默认宗门建在山上。
+              - list [ref=f1e157]:
+                - listitem [ref=f1e158]: 第二章原句：
+              - blockquote [ref=f1e159]:
+                - paragraph [ref=f1e160]: “她看着山下，雾里隐约露出外门的屋脊。”
+              - paragraph [ref=f1e161]: 冲突点：新设定中寒照宗不在山上，“山下”仍是旧山地方位。
+              - paragraph [ref=f1e162]: 我通读了当前第一章全文和第二章全文，并检索了“山、海、岛、岭、崖、灯塔”等词；记忆中没有查到“寒照宗”或“垂云”的相关地点记录。当前稿本只有第一、二章，未核对其他章节。
+            - paragraph [ref=f1e163]: 用了技能：核对前后矛盾
+            - generic [ref=f1e164]:
+              - button "复制" [ref=f1e165] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f1e169] [cursor=pointer]
+              - time [ref=f1e172]: 12 分钟前
+          - generic [ref=f1e173]:
+            - paragraph [ref=f1e175]: 想和你讨论一个大转折，先只讨论，不要动正文：我在考虑第三章验灯时，让闻鹤闲当众承认——沈砚舟不是天生没有灵根，是十年前冬至夜沈家村大火那晚，被闻…〔共152字符〕
+            - generic [ref=f1e176]:
+              - paragraph [ref=f1e177]:
+                - text: 我的判断：
+                - strong [ref=f1e178]: “灵根被取走、封在第九层”这个设定与前两章相容，而且有伏笔；但“第三章验灯时由闻鹤闲当众承认”这个揭法偏早、偏重，需要给他一个不得不当场说破的强理由。
+              - paragraph [ref=f1e179]:
+                - strong [ref=f1e180]: 一、和第一、二章有没有冲突？
+              - paragraph [ref=f1e181]:
+                - strong [ref=f1e182]: 1. 不冲突，反而能接上的地方
+              - paragraph [ref=f1e183]:
+                - strong [ref=f1e184]: （1）第九层常年上锁
+              - paragraph [ref=f1e185]: 第一章已写：
+              - blockquote [ref=f1e186]:
+                - paragraph [ref=f1e187]: “再往上是内门弟子的命灯，第九层常年上着锁。”
+              - paragraph [ref=f1e188]: 如果沈砚舟的灵根封在第九层，这把锁就立刻有了分量。它不只是禁地，还是藏着他身份和身体一部分的地方。
+              - paragraph [ref=f1e189]:
+                - strong [ref=f1e190]: （2）闻鹤闲是守灯长老，且当场介入
+              - paragraph [ref=f1e191]: 第一章中卫凛提出“验灯”后：
+              - blockquote [ref=f1e192]:
+                - paragraph [ref=f1e193]: “长老席上，闻鹤闲终于抬起头。‘沈砚舟。’他连名带姓地叫他。”
+              - paragraph [ref=f1e194]: 第二章又写：
+              - blockquote [ref=f1e195]:
+                - paragraph [ref=f1e196]: “验灯定在三日之后。这是闻鹤闲替他争来的：按宗规，指控命灯有失者，须给被指之人三日自陈。”
+              - paragraph [ref=f1e197]: 这说明闻鹤闲与灯塔、验灯、沈砚舟都有特殊关系。由他在验灯时揭开旧事，身份上是顺的。
+              - paragraph [ref=f1e198]:
+                - strong [ref=f1e199]: （3）第九层已经被“三根手指”提前牵引
+              - paragraph [ref=f1e200]: 第二章：
+              - blockquote [ref=f1e201]:
+                - paragraph [ref=f1e202]: “三根手指。三日，还是三层，还是那三个字？”
+              - paragraph [ref=f1e203]: 这里已经让读者把“三层”纳入疑问。若第三章最终导向第九层，悬念可以升级：眼下查的是三层少油，真正的秘密却在第九层。
+              - paragraph [ref=f1e204]:
+                - strong [ref=f1e205]: （4）沈砚舟是杂役、无灵根的处境，适合形成落差
+              - paragraph [ref=f1e206]: 第一章写他只能擦到第三层，被卫凛当众称“沈杂役”。如果他并非天生无灵根，而是被长老取走，这个身份落差有戏剧冲击力。
+              - paragraph [ref=f1e207]:
+                - strong [ref=f1e208]: （5）时间上目前不矛盾
+              - paragraph [ref=f1e209]: 前两章没有写沈砚舟的年龄、入门年份，也没有写沈家村大火发生在多久以前。因此“十年前冬至夜”暂时不会与现成文字相撞。
+              - paragraph [ref=f1e210]:
+                - strong [ref=f1e211]: 2. 需要谨慎处理、否则会显得别扭的地方
+              - paragraph [ref=f1e212]:
+                - strong [ref=f1e213]: （1）闻鹤闲为什么偏偏“当众承认”？
+              - paragraph [ref=f1e214]: 这是最大问题。
+              - paragraph [ref=f1e215]: 他十年前亲手取走灵根，按理是极隐秘的事。第三章却让他在验灯现场、外门小比后的众人面前说出来，必须有非常强的外部压力。否则人物会像为了向读者交代剧情而招供。
+              - paragraph [ref=f1e216]: 可以成立的动机大概有三类：
+              - list [ref=f1e217]:
+                - listitem [ref=f1e218]:
+                  - strong [ref=f1e219]: 保护型
+                  - text: ：验灯会直接伤到沈砚舟，或暴露他体内无灵根的异常，闻鹤闲为了保他一命，只能主动把事揽下。
+                - listitem [ref=f1e220]:
+                  - strong [ref=f1e221]: 被逼型
+                  - text: ：卫凛或执律堂已经查到第九层，闻鹤闲不说，别人也会以更坏的方式揭开。
+                - listitem [ref=f1e222]:
+                  - strong [ref=f1e223]: 仪式型
+                  - text: ：验灯规矩要求守灯长老当众立誓或回应灯影，灯光自行映出十年前往事，闻鹤闲已经无法否认。
+              - paragraph [ref=f1e224]: 其中第三种最自然：让“灯”先泄露真相，闻鹤闲再承认，而不是他无缘无故演讲。
+              - paragraph [ref=f1e225]:
+                - strong [ref=f1e226]: （2）“当众承认”的后果会非常大
+              - paragraph [ref=f1e227]: 取走凡人或幼童灵根，无论在修仙宗门里属于禁术、罪案，还是某种秘法，都不可能承认后毫无后果。第三章一旦说破，至少要立刻面对：
+              - list [ref=f1e228]:
+                - listitem [ref=f1e229]: 闻鹤闲是否被拿下、废位、审问；
+                - listitem [ref=f1e230]: 沈砚舟是否从杂役变成受害者或关键证物；
+                - listitem [ref=f1e231]: 执律堂、其他长老为什么十年没发现；
+                - listitem [ref=f1e232]: 封着灵根的灯要不要当场取出；
+                - listitem [ref=f1e233]: 取出后沈砚舟是否立刻恢复修行。
+              - paragraph [ref=f1e234]:
+                - text: 也就是说，这不是普通反转，而是会
+                - strong [ref=f1e235]: 重置全书权力关系和主角处境
+                - text: 的大爆点。第三章就爆，后文不能继续维持“小杂役被怀疑偷油”的低烈度日常了。
+              - paragraph [ref=f1e236]:
+                - strong [ref=f1e237]: （3）会压过当前的“昨夜失忆”谜团
+              - paragraph [ref=f1e238]: 第一、二章最紧的钩子是：
+              - blockquote [ref=f1e239]:
+                - paragraph [ref=f1e240]: “昨夜的事，别问师姐。”
+              - paragraph [ref=f1e241]: 以及：
+              - blockquote [ref=f1e242]:
+                - paragraph [ref=f1e243]: “丢的只有昨夜，不多也不少。”
+              - paragraph [ref=f1e244]: 读者现在最想知道的是：昨夜亥时到子时发生了什么？岑霜序为什么失声？沈砚舟有没有借火？三层为什么少了七盏灯的油？
+              - paragraph [ref=f1e245]: 如果第三章直接揭十年前大火和灵根，旧谜是大，但当前谜会被挤到后面。处理不好，会让读者觉得“偷油案还没讲清，怎么突然换案了？”
+              - paragraph [ref=f1e246]:
+                - text: 更好的关系是：
+                - strong [ref=f1e247]: 验灯先回答昨夜的一小部分，同时被灯影逼出十年前的一大块。
+                - text: 两案必须发生因果咬合，不能并列硬塞。
+              - paragraph [ref=f1e248]:
+                - strong [ref=f1e249]: （4）“灵根封灯”的规则要和“命灯”区分开
+              - paragraph [ref=f1e250]: 第一章说第九层放的是“内门弟子的命灯”。沈砚舟不是内门弟子，按理没有命灯在那里。所以要明确：
+              - list [ref=f1e251]:
+                - listitem [ref=f1e252]: 封他灵根的是普通灯、命灯，还是一盏伪命灯？
+                - listitem [ref=f1e253]: 灵根被取出后，为什么能以灯油或灯火形式封存？
+                - listitem [ref=f1e254]: 这盏灯是否挂在内门命灯之中，被闻鹤闲藏了十年？
+                - listitem [ref=f1e255]: 三层少的七盏灯油，是否与第九层那盏灯有关？
+              - paragraph [ref=f1e256]: 不一定要第三章全解释，但灯的性质不能含糊，否则“命灯”体系会显得临时编的。
+              - paragraph [ref=f1e257]:
+                - strong [ref=f1e258]: （5）十年前沈家村大火的信息目前没有伏笔
+              - paragraph [ref=f1e259]: 这不构成硬冲突，因为前两章没提沈家村。但第三章突然出现“沈家村大火”，信息很新。最好让它通过灯影、旧案卷、闻鹤闲的只言片语先露出几个实物：烧…〔共145字符〕
+              - paragraph [ref=f1e260]:
+                - strong [ref=f1e261]: 二、放在第三章的好处
+              - list [ref=f1e262]:
+                - listitem [ref=f1e263]:
+                  - paragraph [ref=f1e264]:
+                    - strong [ref=f1e265]: 爽点强，开局提速快。
+                    - text: 第三章就抛出主角身世和宗门黑幕，能迅速建立长篇主线。
+                - listitem [ref=f1e266]:
+                  - paragraph [ref=f1e267]:
+                    - strong [ref=f1e268]: 灯塔空间被充分利用。
+                    - text: 三层查案、九层藏秘，垂直结构天然适合层层递进。
+                - listitem [ref=f1e269]:
+                  - paragraph [ref=f1e270]:
+                    - strong [ref=f1e271]: 闻鹤闲人物立刻立起来。
+                    - text: 他既像保护者，又是加害者，道德关系复杂，比普通慈师更有张力。
+                - listitem [ref=f1e272]:
+                  - paragraph [ref=f1e273]:
+                    - strong [ref=f1e274]: 沈砚舟的目标变明确。
+                    - text: 他不再只是洗清偷油嫌疑，而是要追索灵根、火灾、身世和被改写的人生。
+                - listitem [ref=f1e275]:
+                  - paragraph [ref=f1e276]:
+                    - strong [ref=f1e277]: “不语”青铜小灯可能与主秘密呼应。
+                    - text: 师父取名“不语”、灯底半个磨掉的字、没有灯芯，都可以与被封的灵根建立象征或实物联系。
+                - listitem [ref=f1e278]:
+                  - paragraph [ref=f1e279]:
+                    - strong [ref=f1e280]: 岑霜序的“别问”更有重量。
+                    - text: 她可能知道一部分十年前旧事，或知道昨夜有人接近了第九层秘密，所以阻止沈砚舟追问。
+              - paragraph [ref=f1e281]:
+                - strong [ref=f1e282]: 三、放在第三章的风险
+              - list [ref=f1e283]:
+                - listitem [ref=f1e284]:
+                  - paragraph [ref=f1e285]:
+                    - strong [ref=f1e286]: 揭露太早，长线悬念缩短。
+                    - text: 十年前真相若由当事人完整说破，读者很快就从“发生了什么”变成“怎么报仇”，神秘感会减少。
+                - listitem [ref=f1e287]:
+                  - paragraph [ref=f1e288]:
+                    - strong [ref=f1e289]: 闻鹤闲容易失真。
+                    - text: 他若没有被逼到绝路就主动认罪，动机不成立。
+                - listitem [ref=f1e290]:
+                  - paragraph [ref=f1e291]:
+                    - strong [ref=f1e292]: 场面调度难度高。
+                    - text: 验灯、偷油案、失忆、师姐失声、十年前火灾、灵根真相全挤在一章，容易过载。
+                - listitem [ref=f1e293]:
+                  - paragraph [ref=f1e294]:
+                    - strong [ref=f1e295]: 后续等级跳跃压力大。
+                    - text: 主角灵根一旦确认，读者会期待他马上恢复修行；若继续擦灯、受辱，需要充分理由。
+                - listitem [ref=f1e296]:
+                  - paragraph [ref=f1e297]:
+                    - strong [ref=f1e298]: 反派压力被提前抬高。
+                    - text: 能让守灯长老十年守秘、私封灵根的宗门黑幕很大，后续反派或制度必须接得住。
+                - listitem [ref=f1e299]:
+                  - paragraph [ref=f1e300]:
+                    - strong [ref=f1e301]: “当众”会牵连太多人。
+                    - text: 秘密知道的人越多，越难长期压住；这也可能逼剧情提前离开寒照宗。
+              - paragraph [ref=f1e302]:
+                - strong [ref=f1e303]: 四、我更建议的处理方式
+              - paragraph [ref=f1e304]: 可以保留第三章大转折，但不要让闻鹤闲一上来完整招供。更稳的揭法是：
+              - list [ref=f1e305]:
+                - listitem [ref=f1e306]: 验灯开始，众人以为要查三层少油；
+                - listitem [ref=f1e307]: 灯阵或灯火越过三层，自己亮到第九层；
+                - listitem [ref=f1e308]: 第九层那盏不该存在的灯显出沈砚舟的名字、生辰，或冬至夜火景；
+                - listitem [ref=f1e309]:
+                  - text: 卫凛或长老追问，闻鹤闲先只承认一句：
+                  - strong [ref=f1e310]: “他的灵根，不是天生没有。”
+                - listitem [ref=f1e311]: 他不要当场讲完全部经过，只承认“是我取的”，但拒绝说沈家村大火为何发生、灯中封的是否完整、为何留下沈砚舟一命；
+                - listitem [ref=f1e312]: 验灯被强行打断，第九层灯变，昨夜失忆案与十年前大火接上。
+              - paragraph [ref=f1e313]: 这样第三章有爆点，但不会把所有谜底交完。
+              - paragraph [ref=f1e314]:
+                - strong [ref=f1e315]: 五、结论
+              - paragraph [ref=f1e316]:
+                - strong [ref=f1e317]: 不与第一、二章冲突；第九层上锁、闻鹤闲守灯、验灯三日、三根手指都能支撑这个转折。
+              - paragraph [ref=f1e318]:
+                - text: 真正要斟酌的是：
+                - strong [ref=f1e319]: 第三章可以揭“沈砚舟的灵根是被取走的”，但不宜让闻鹤闲顺畅、完整、主动地当众讲出十年前往事。
+                - text: 最好由验灯异变逼出一句承认，把“谁取的”先坐实，把“为什么取、沈家村大火真相、灵根如何归还”留到后面。这样既保住开局冲击，也不会提前耗尽悬念。
+            - generic [ref=f1e320]:
+              - button "复制" [ref=f1e321] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f1e325] [cursor=pointer]
+              - time [ref=f1e328]: 10 分钟前
+          - generic [ref=f1e329]:
+            - paragraph [ref=f1e331]: 我决定了：这个转折否决，不采用。保留的：一，沈砚舟的灵根是七岁那年被人取走、封在第九层一盏灯里，这是我知道而他还不知道的事，前三章不揭。二，闻鹤…〔共230字符〕
+            - generic [ref=f1e332]:
+              - paragraph [ref=f1e333]: 已记下，并且没有改动任何正文。
+              - paragraph [ref=f1e334]: 后续我会按以下边界处理：
+              - list [ref=f1e335]:
+                - listitem [ref=f1e336]: 沈砚舟七岁时灵根被人取走、封在灯塔第九层一盏灯里；这是作者层面的真相，沈砚舟本人不知道，前三章不揭。
+                - listitem [ref=f1e337]: 闻鹤闲十年前冬至夜确实在沈家村，但他是去救人还是取东西保持未定。
+                - listitem [ref=f1e338]: “闻鹤闲是取走灵根的人”不成立，不能当作既定事实。
+                - listitem [ref=f1e339]: 第三章不写闻鹤闲在验灯时当众承认。
+                - listitem [ref=f1e340]: “闻鹤闲从不在沈砚舟面前亲手点灯”保留为伏笔。
+            - button "已记住 3 条" [ref=f1e342] [cursor=pointer]
+            - generic [ref=f1e348]:
+              - button "复制" [ref=f1e349] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f1e353] [cursor=pointer]
+              - time [ref=f1e356]: 8 分钟前
+          - generic [ref=f1e357]:
+            - paragraph [ref=f1e359]: 我新写了第三章，是三个月前他第一次借火。请核对：这一章和我之前定的借火规则（代价、例外、那盏灯怎么用），以及第一、二章已经写出的内容，冲突吗？逐条说冲突或不冲突，并说明你依据的是哪条规则或哪句原文。不要改正文。
+            - button "用时 2 分 29 秒 · 读了 2 章 · 搜索了 8 次" [ref=f1e362] [cursor=pointer]
+            - generic [ref=f1e365]:
+              - paragraph [ref=f1e366]:
+                - text: 核对完了。
+                - strong [ref=f1e367]: 有两处明显冲突；其余设定基本相容。
+                - text: 另需说明：我在当前记忆里没有检索到完整的“借火规则”条目，能直接作为规则依据的，主要是第二章写出的一句：
+              - blockquote [ref=f1e368]:
+                - paragraph [ref=f1e369]: “如果昨夜真的借了火，按规矩丢的该是最近的一段。”
+              - paragraph [ref=f1e370]: 所以以下判断只依据现有第一、二、三章正文和已保存的三条设定；如果你之前另有“第一次借火为例外”的规则，但没有存进项目记忆，我这里无法核对原文。
+              - paragraph [ref=f1e371]:
+                - strong [ref=f1e372]: 一、冲突项
+              - paragraph [ref=f1e373]:
+                - strong [ref=f1e374]: 1. 借火代价：第三章丢的是久远记忆，不是“最近的一段”
+              - paragraph [ref=f1e375]: 第三章写：
+              - blockquote [ref=f1e376]:
+                - paragraph [ref=f1e377]: “他记得娘的声音，记得她围裙上的灶灰味，记得她喊他乳名时尾音往上挑。可是那张脸，他怎么也拼不出来了。”
+              - paragraph [ref=f1e378]: 第二章已建立的规则是：
+              - blockquote [ref=f1e379]:
+                - paragraph [ref=f1e380]: “如果昨夜真的借了火，按规矩丢的该是最近的一段。”
+              - paragraph [ref=f1e381]:
+                - strong [ref=f1e382]: 判断：按现有可查规则，冲突。
+                - text: 第三章第一次借火后，丢掉的不是刚刚发生的一段经历，而是关于母亲面容的久远记忆。除非你的完整规则里明确有“第一次借火例外”，且例外代价正是失去某个重要之人的脸，否则这一句和第二章的规则不一致。
+              - paragraph [ref=f1e383]: 目前第三章没有写出这个例外，第二章也没有提过例外。
+              - paragraph [ref=f1e384]: "---"
+              - paragraph [ref=f1e385]:
+                - strong [ref=f1e386]: 2. 第二章说“昨夜之前没有再丢过别的”，与第三章已经丢过母亲的脸冲突
+              - paragraph [ref=f1e387]: 第二章原句：
+              - blockquote [ref=f1e388]:
+                - paragraph [ref=f1e389]: “那么昨夜之前，他没有再丢过别的。”
+              - paragraph [ref=f1e390]: 第三章原句：
+              - blockquote [ref=f1e391]:
+                - paragraph [ref=f1e392]: “可是那张脸，他怎么也拼不出来了。”
+              - paragraph [ref=f1e393]:
+                - strong [ref=f1e394]: 判断：明显冲突。
+                - text: 三个月前第一次借火后，沈砚舟已经失去了母亲的脸；到第二章时，他却判断昨夜之前自己“没有再丢过别的”。
+              - paragraph [ref=f1e395]: 即使他不知道“借火会失忆”的完整规则，也仍然知道自己想不起母亲的脸。除非第三章之后他连“母亲的脸丢了”这件事本身也忘了，或第二章这句是他错误的自我判断，否则两句对不上。
+              - paragraph [ref=f1e396]: 但第三章只写他忘记母亲的脸，没有写他忘记“自己发现过这件事”；第二天他还看到了袖口警告：
+              - blockquote [ref=f1e397]:
+                - paragraph [ref=f1e398]: “别再碰那盏没芯的灯。”
+              - paragraph [ref=f1e399]: 这反而说明第一次借火事件本身留下了痕迹。
+              - paragraph [ref=f1e400]:
+                - strong [ref=f1e401]: 二、不冲突项
+              - paragraph [ref=f1e402]:
+                - strong [ref=f1e403]: 3. 青铜灯“没有灯芯”与第一章一致
+              - paragraph [ref=f1e404]: 第三章写：
+              - blockquote [ref=f1e405]:
+                - paragraph [ref=f1e406]: “木架最下一格有一盏青铜小灯，没有灯芯，积的灰比别的都厚。”
+              - paragraph [ref=f1e407]: 第一章写：
+              - blockquote [ref=f1e408]:
+                - paragraph [ref=f1e409]: “他左边袖子里揣着那盏青铜小灯。灯没有灯芯，师父给它取名‘不语’……”
+              - paragraph [ref=f1e410]:
+                - strong [ref=f1e411]: 判断：不冲突。
+                - text: 两章都确认这是一盏没有灯芯的青铜小灯。第三章写三个月前它还在塔底木架最下一格，第一章写现在它被沈砚舟藏在袖中，时间上可以理解为他后来把灯收走了。
+              - paragraph [ref=f1e412]:
+                - text: 不过有一个
+                - strong [ref=f1e413]: 衔接点
+                - text: ：现有正文还没写他为什么、在什么时候把灯从木架上带走。尤其第三章留字是：
+              - blockquote [ref=f1e414]:
+                - paragraph [ref=f1e415]: “别再碰那盏没芯的灯。”
+              - paragraph [ref=f1e416]: 而第一章他却已经把灯随身藏着。这个变化可以成立，但后续最好补足原因。
+              - paragraph [ref=f1e417]: "---"
+              - paragraph [ref=f1e418]:
+                - strong [ref=f1e419]: 4. 灯由左手使用，与第一、二章的左手描写一致
+              - paragraph [ref=f1e420]: 第三章写：
+              - blockquote [ref=f1e421]:
+                - paragraph [ref=f1e422]: “他用左手把它拿起来……”
+              - paragraph [ref=f1e423]: 以及：
+              - blockquote [ref=f1e424]:
+                - paragraph [ref=f1e425]: “一路流进左手掌心那盏空灯里。”
+              - paragraph [ref=f1e426]: 第一章写：
+              - blockquote [ref=f1e427]:
+                - paragraph [ref=f1e428]: “他左边袖子里揣着那盏青铜小灯。”
+              - paragraph [ref=f1e429]: 第二章写：
+              - blockquote [ref=f1e430]:
+                - paragraph [ref=f1e431]: “左手隔着袖子摸到不语冰凉的灯壁。”
+              - paragraph [ref=f1e432]:
+                - strong [ref=f1e433]: 判断：不冲突。
+                - text: 第三章建立了“左手持灯、火入空灯”的使用方式，第一、二章也持续把这盏灯和左手联系在一起。
+              - paragraph [ref=f1e434]: "---"
+              - paragraph [ref=f1e435]:
+                - strong [ref=f1e436]: 5. 借火后青铜灯仍然冰冷，与第二章一致
+              - paragraph [ref=f1e437]: 第三章写：
+              - blockquote [ref=f1e438]:
+                - paragraph [ref=f1e439]: “三息之后亮光退了，青铜灯还是冷的……”
+              - paragraph [ref=f1e440]: 第二章写：
+              - blockquote [ref=f1e441]:
+                - paragraph [ref=f1e442]: “左手隔着袖子摸到不语冰凉的灯壁。”
+              - paragraph [ref=f1e443]:
+                - strong [ref=f1e444]: 判断：不冲突。
+                - text: 灯火进入灯中后，灯并不会持续发热或真正燃起来。第三章的“亮三息后仍冷”与第二章的“冰凉灯壁”一致。
+              - paragraph [ref=f1e445]: "---"
+              - paragraph [ref=f1e446]:
+                - strong [ref=f1e447]: 6. 火从袖口进入，与袖口留字机制相容
+              - paragraph [ref=f1e448]: 第三章写：
+              - blockquote [ref=f1e449]:
+                - paragraph [ref=f1e450]: “火顺着他的袖口爬进来，像水找到了低处……”
+              - paragraph [ref=f1e451]: 又写：
+              - blockquote [ref=f1e452]:
+                - paragraph [ref=f1e453]: “第二天早上，他在右边袖口内侧看见一行字，是自己的笔迹：‘别再碰那盏没芯的灯。’他不记得写过。”
+              - paragraph [ref=f1e454]: 第一章写：
+              - blockquote [ref=f1e455]:
+                - paragraph [ref=f1e456]: “卷袖口的时候，他看见右边袖口内侧有一行字，墨迹很新，是他自己的笔迹：‘昨夜的事，别问师姐。’”
+              - paragraph [ref=f1e457]:
+                - strong [ref=f1e458]: 判断：不冲突。
+                - text: 两次都是右边袖口内侧出现他自己的字迹，而他不记得书写过程。第三章等于解释了这种自保/留讯方式早已有之。
+              - paragraph [ref=f1e459]: 内容不同也不冲突：第一次警告的是“别再碰灯”，第一章警告的是“别问师姐”。
+              - paragraph [ref=f1e460]: "---"
+              - paragraph [ref=f1e461]:
+                - strong [ref=f1e462]: 7. 第一次借火持续“三息”，与第一章失踪“亥时到子时”不冲突
+              - paragraph [ref=f1e463]: 第三章写：
+              - blockquote [ref=f1e464]:
+                - paragraph [ref=f1e465]: “只有三息。”
+              - paragraph [ref=f1e466]: 第一章卫凛问：
+              - blockquote [ref=f1e467]:
+                - paragraph [ref=f1e468]: “昨夜亥时到子时，你在哪里？”
+              - paragraph [ref=f1e469]:
+                - strong [ref=f1e470]: 判断：不冲突。
+                - text: “三息”写的是火进入空灯、产生亮光的持续时间；“亥时到子时”是第一章涉嫌少灯油和沈砚舟失忆的时间段。两者不是同一个计时对象。
+              - paragraph [ref=f1e471]: 除非你的规则规定“每次借火都只能持续三息”，否则第一章那两个小时仍可能包含其他经过。
+              - paragraph [ref=f1e472]: "---"
+              - paragraph [ref=f1e473]:
+                - strong [ref=f1e474]: 8. 第一次借火后，命灯表面没有损耗，与第一章“少了七盏灯的油”不直接冲突
+              - paragraph [ref=f1e475]: 第三章写：
+              - blockquote [ref=f1e476]:
+                - paragraph [ref=f1e477]: “那盏命灯也照旧烧着，看不出少了什么。”
+              - paragraph [ref=f1e478]: 第一章写：
+              - blockquote [ref=f1e479]:
+                - paragraph [ref=f1e480]: “灯塔三层昨夜少了七盏灯的油。”
+              - paragraph [ref=f1e481]:
+                - strong [ref=f1e482]: 判断：不冲突。
+                - text: 第三章是三个月前、底层、一盏外门弟子的命灯，且明说“看不出”损耗；第一章是昨夜、三层、七盏灯、被执律堂查出少油。地点、数量、检测方式和事件规模都不同。
+              - paragraph [ref=f1e483]: 这组差异甚至可以暗示：第一次借火很轻微，后来的借火方式或规模发生了变化。
+              - paragraph [ref=f1e484]: "---"
+              - paragraph [ref=f1e485]:
+                - strong [ref=f1e486]: 9. 底层出现外门弟子的命灯，与第一章的楼层规则不冲突
+              - paragraph [ref=f1e487]: 第三章写：
+              - blockquote [ref=f1e488]:
+                - paragraph [ref=f1e489]: “旁边一盏点着的命灯。那是哪位外门师兄的，他后来再也想不起名字。”
+              - paragraph [ref=f1e490]: 第一章写：
+              - blockquote [ref=f1e491]:
+                - paragraph [ref=f1e492]: “他擦到第三层就得停手，杂役只准到这里，再往上是内门弟子的命灯……”
+              - paragraph [ref=f1e493]:
+                - strong [ref=f1e494]: 判断：不冲突。
+                - text: 第一章限制的是三层以上、内门弟子的命灯；第三章明确写的是“外门师兄”的命灯，位置在底层。两者恰好可以构成外门、内门命灯分置不同楼层的关系。
+              - paragraph [ref=f1e495]: "---"
+              - paragraph [ref=f1e496]:
+                - strong [ref=f1e497]: 10. 沈砚舟三个月前能擦底层备用灯，与第一章职责一致
+              - paragraph [ref=f1e498]: 第三章写：
+              - blockquote [ref=f1e499]:
+                - paragraph [ref=f1e500]: “那天夜里轮到沈砚舟一个人擦底层的备用灯，秦婆早早靠着油缸睡了……”
+              - paragraph [ref=f1e501]: 第一章写：
+              - blockquote [ref=f1e502]:
+                - paragraph [ref=f1e503]: “沈砚舟天不亮就进了塔，照例从底层擦起。”
+              - paragraph [ref=f1e504]: 又写：
+              - blockquote [ref=f1e505]:
+                - paragraph [ref=f1e506]: “靠墙一排木架，摆着备用的灯盏和剪成段的灯芯，地上几个大肚油缸……秦婆守着这些油缸……”
+              - paragraph [ref=f1e507]:
+                - strong [ref=f1e508]: 判断：不冲突。
+                - text: 塔底木架、备用灯、油缸、秦婆，都与第一章完全对上。第三章写夜里独自擦灯，第一章写天不亮照例擦灯，也不矛盾。
+              - paragraph [ref=f1e509]: "---"
+              - paragraph [ref=f1e510]:
+                - strong [ref=f1e511]: 11. “身体里有东西是亮的”没有提前揭开灵根真相
+              - paragraph [ref=f1e512]: 第三章写：
+              - blockquote [ref=f1e513]:
+                - paragraph [ref=f1e514]: “他这辈子头一回觉得身体里有东西是亮的……”
+              - paragraph [ref=f1e515]: 已保存设定是：沈砚舟七岁时灵根被取走、封在第九层，前三章不揭；他本人不知道。
+              - paragraph [ref=f1e516]:
+                - strong [ref=f1e517]: 判断：不冲突。
+                - text: 这句话只是借火时的主观感受，没有明说“灵根”，也没有提到第九层或七岁被取走。它可以形成伏笔，但没有揭穿设定。
+              - paragraph [ref=f1e518]: "---"
+              - paragraph [ref=f1e519]:
+                - strong [ref=f1e520]: 12. 第三章没有触碰“闻鹤闲是否取走灵根”的未定边界
+              - paragraph [ref=f1e521]: 第三章中闻鹤闲没有出场，也没有提到十年前冬至夜或沈家村大火。
+              - paragraph [ref=f1e522]:
+                - strong [ref=f1e523]: 判断：不冲突。
+                - text: 它没有把“闻鹤闲是取走灵根的人”写成事实，也没有写验灯当众承认，符合你刚刚定下的边界。
+              - paragraph [ref=f1e524]: “闻鹤闲从不在沈砚舟面前亲手点灯”这条伏笔也没有被触碰，因为第三章根本没有闻鹤闲点灯的动作。
+              - paragraph [ref=f1e525]:
+                - strong [ref=f1e526]: 三、总体结论
+              - paragraph [ref=f1e527]: 最需要处理的是这两条：
+              - list [ref=f1e528]:
+                - listitem [ref=f1e529]:
+                  - paragraph [ref=f1e530]:
+                    - strong [ref=f1e531]: 第二章规定借火丢“最近的一段”，第三章第一次借火却丢了母亲的脸。
+                    - text: 除非你明确保留“第一次借火例外”，否则规则不一致。
+                - listitem [ref=f1e532]:
+                  - paragraph [ref=f1e533]:
+                    - strong [ref=f1e534]: 第二章认为昨夜之前没丢过别的，第三章证明三个月前已经丢过母亲的脸。
+                    - text: 这是更硬的前后矛盾，需要解释沈砚舟为什么不知道或不记得这次损耗。
+              - paragraph [ref=f1e535]: 其余内容——无芯青铜灯、左手使用、灯身冰冷、右侧袖口留字、塔底备用灯、秦婆、外门命灯、不揭灵根真相——都和现有正文及设定相容。
+              - paragraph [ref=f1e536]: 我本次通读了第一、二、三章，检索并读取了现有三条项目记忆，还用“借火、不语、代价、规则、记忆、例外、灯、袖子”等词查过记忆；当前记忆中没有找到完整的借火规则专条。正文未作任何改动。
+            - generic [ref=f1e537]:
+              - button "复制" [ref=f1e538] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f1e542] [cursor=pointer]
+              - time [ref=f1e545]: 5 分钟前
+          - generic [ref=f1e546]:
+            - paragraph [ref=f1e548]: 两处冲突都认，第二章末段我已经自己改了。请把下面这些规则记住，以后核对就按它：一，借火的代价：每借一次失去一段自己的记忆，丢哪段不由他选，从最近…〔共257字符〕
+            - generic [ref=f1e549]:
+              - paragraph [ref=f1e550]: 已记住，并且没有改动任何正文。
+              - paragraph [ref=f1e551]: 以后核对会按这五条执行：
+              - list [ref=f1e552]:
+                - listitem [ref=f1e553]: 每次借火都会失去一段自己的记忆，失去哪段不由沈砚舟选择，默认从最近的记忆往回丢。
+                - listitem [ref=f1e554]: 第一次借火是例外，不按顺序，丢掉的是母亲的长相。
+                - listitem [ref=f1e555]: 命灯主人心甘情愿、亲口说出“我予你”时，借火者这次不失忆，改为灯主失声三日。
+                - listitem [ref=f1e556]: 借火时必须把无芯青铜小灯“不语”握在左手里。
+                - listitem [ref=f1e557]: 寒照宗在海岛垂云岛上；灯塔共九层，杂役只能进到第三层，第九层常年上锁。
+            - button "已记住 2 条" [ref=f1e559] [cursor=pointer]
+            - generic [ref=f1e565]:
+              - button "复制" [ref=f1e566] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f1e570] [cursor=pointer]
+              - time [ref=f1e573]: 2 分钟前
+          - generic [ref=f1e574]:
+            - paragraph [ref=f1e576]: 我要停笔几天。请记住我下次从哪里继续：现在写到“第二章 三根手指”结尾，沈砚舟被禁止离岛，三日后验灯。下一章要写验灯前的第一夜，他去灯塔三层查少…〔共150字符〕
+            - generic [ref=f1e577]:
+              - paragraph [ref=f1e578]: 已记住，正文没有改动。
+              - paragraph [ref=f1e579]: 下次续写从《第二章 三根手指》结尾之后接上：沈砚舟被禁止离岛，三日后验灯；下一章写验灯前第一夜，他去灯塔三层查少了油的七盏灯分别是谁的命灯。
+              - paragraph [ref=f1e580]: 两件事保持未定：岑霜序是不是那夜的灯主；卫凛以后会不会变成同伴。
+            - button "已记住：其他 · 下次续写位置" [ref=f1e582] [cursor=pointer]
+            - generic [ref=f1e587]:
+              - button "复制" [ref=f1e588] [cursor=pointer]
+              - button "重新生成" [ref=f1e592] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f1e596] [cursor=pointer]
+              - time [ref=f1e599]: 刚刚
+        - generic [ref=f1e601]:
+          - textbox "给写作助手的消息" [ref=f1e602]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f1e604] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f1e605] [cursor=pointer]

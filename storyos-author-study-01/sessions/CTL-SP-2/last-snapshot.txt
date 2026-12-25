@@ -1,0 +1,71 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - separator "调整目录宽度" [ref=e4]
+    - separator "调整写作助手宽度" [ref=e5]
+    - complementary [ref=e6]:
+      - generic [ref=e8]:
+        - heading [level=1] [ref=e10]:
+          - button "退潮线 2" [ref=e11] [cursor=pointer]
+        - button "搜索稿件" [ref=e15] [cursor=pointer]
+        - button "新建" [ref=e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=e23]:
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e26]:
+              - button "折叠卷" [expanded] [ref=e27] [cursor=pointer]
+              - generic [ref=e30]:
+                - generic "第一卷" [ref=e31]
+                - button "卷菜单" [ref=e32] [cursor=pointer]
+            - list [ref=e37]:
+              - listitem [ref=e38]:
+                - button "第一章" [ref=e39] [cursor=pointer]
+                - button "章菜单" [ref=e40] [cursor=pointer]
+      - generic [ref=e45]:
+        - link "项目设置" [ref=e46] [cursor=pointer]:
+          - /url: /projects/01a2ad7b-a404-7d71-9a43-e088294ab571/settings
+        - button "导出稿件" [ref=e52] [cursor=pointer]
+    - generic [ref=e55]:
+      - button "更多" [ref=e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e62]
+      - generic [aria-hidden] [ref=e64] [cursor=pointer]
+      - generic [ref=e72]:
+        - paragraph [ref=e73]: 十月二十六日下午，方既白回到盐仓镇。盐仓街四十三号的门锁有些锈，她拧了三回才拧开。
+        - paragraph [ref=e74]: 阿婆走了一个多月，屋里还留着晒干的海带味。靠墙的樟木柜里，蓝色硬壳的潮汐本码得整整齐齐，一年一本，一共四十一本。她是修档案的，手一碰到纸就慢下来，一本一本按年份抽出来看书脊。
+        - paragraph [ref=e75]: 天快黑的时候有人敲门。门外站着骆听潮，镇中心小学的语文老师，手里还拎着没批完的作业本。
+        - paragraph [ref=e76]: “既白姐，”她说，“我想求你一件事。兰贞婆的本子里，有没有记二〇〇四年十一月十七号那一夜？就是我爸不见的那一夜。”
+        - paragraph [ref=e77]: 方既白把第二十一本抽出来，翻到十一月。十六日的后面直接是十八日。中间那一页不见了，撕口平平整整，是用裁纸刀裁的。
+        - paragraph [ref=e78]: 她用指腹摸了摸那道裁口，没有说话。
+        - group "候选文字，尚未成为正文" [ref=e131]:
+          - paragraph [ref=e132]: 她用指腹摸了摸那道裁口，没有说话。 方既白把本子转过去，让骆听潮自己看。 “你来之前，知道这一页会不在？” 骆听潮摇头，作业本抱在胸前，红笔从本子里露出半截。 方既白把前后两页举到窗边。天光快尽，纸背黄得均匀，没有撕页留下的毛茬，也没有笔尖压出的凹痕。她修了十一年档案，见过水浸、虫蛀、被人撕掉大半的卷宗。这样齐整的裁口只有一种：下手的人知道自己要拿走哪一页。 她又抽出相邻几年的十一月份。每年十七日都记着潮位、风向和进出港的船名，字排得密，只有二〇〇四年那一处空着。 “阿婆这些本子，平时有人借过吗？” “不借人的，”骆听潮说，“一直锁在这屋里。” 方既白低头看柜门上的锁。锁是新的，铜色发亮，和门框上那把锈住的不是一对。 “阿婆走后，这屋子谁有钥匙？”
+          - generic [ref=e133]:
+            - button "接受" [ref=e134] [cursor=pointer]
+            - button "拒绝" [ref=e135] [cursor=pointer]
+      - paragraph [ref=e79]
+      - generic [ref=e80]: 本章 306 字
+    - complementary "写作助手对话" [ref=e84]:
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - strong [ref=e87]: 写作助手
+          - button "新对话" [ref=e88] [cursor=pointer]
+          - button "历史对话" [ref=e91] [cursor=pointer]
+        - generic [ref=e136]:
+          - paragraph [ref=e138]: 请用主角的有限视角试写下一场戏，约 300 字。
+          - button "用时 1 分 1 秒 · 做了 1 步" [ref=e141] [cursor=pointer]
+          - paragraph [ref=e144]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+          - generic [ref=e145]:
+            - paragraph [ref=e146]:
+              - button "第一章 · 第1处修改 承接缺页发现，用方既白的职业经验判断裁页者有备而来，并以新锁和钥匙的疑问留下钩子；全程只写她能看到、能判断的内容，不进入骆听潮内心。" [ref=e147] [cursor=pointer]:
+                - generic [ref=e148]: 第一章 · 第1处修改
+                - generic [ref=e151]: 承接缺页发现，用方既白的职业经验判断裁页者有备而来，并以新锁和钥匙的疑问留下钩子；全程只写她能看到、能判断的内容，不进入骆听潮内心。
+            - button "回到原来的章节" [ref=e152] [cursor=pointer]
+          - paragraph [ref=e154]: 已试写接在裁口之后的一场戏，约三百字，全程贴方既白的有限视角：她用修档案的经验判断缺页是有意取走，核对相邻年份的记录后，发现柜锁是新换的，于是追问阿婆走后谁有钥匙。改动已作为建议提交，请决定是否采用。
+          - generic [ref=e156]:
+            - button "复制" [ref=e157] [cursor=pointer]
+            - button "重新生成" [ref=e161] [cursor=pointer]
+            - button "从这里分出新对话" [ref=e165] [cursor=pointer]
+            - time [ref=e168]: 刚刚
+        - generic [ref=e124]:
+          - textbox "给写作助手的消息" [active] [ref=e125]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e127] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e128] [cursor=pointer]

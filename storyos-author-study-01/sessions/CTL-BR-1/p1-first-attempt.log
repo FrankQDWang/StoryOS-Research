@@ -1,0 +1,6 @@
+started CTL-BR-1
+/projects/01a2ad70-b214-7623-b829-df24ace2233d
+CTL-BR-1 draft same: True
+{"session": "CTL-BR-1", "refusals": [], "sent_at": "2026-12-25T13:43:25Z", "done_at": "2026-12-25T13:44:35Z", "seconds": 70, "timed_out": false}
+CTL-BR-1 conv1-tell done 2026-12-25T13:44:35Z
+CTL-BR-1 phase1 complete 2026-12-25T13:44:36Z

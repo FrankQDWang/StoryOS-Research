@@ -1,0 +1,254 @@
+{
+ "id": "seq-0228",
+ "seed": 228,
+ "profile": "enterundo_mid_first_typed",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.9,
+  "end": 1.75
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 881757633
+  },
+  {
+   "op": "enter",
+   "sel": 0,
+   "where": "mid"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1,
+   "where": "start",
+   "body": "阿禾在没有路牌的岔口"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "2fcc6a1c8b570cd8",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>enter|mid:first_para|mid,p2-3,c1,hist,nofault|>type_fast|start|mid,p4+,c1,hist,nofault|>undo|x2:page_step+page_step|mid,p4+,c1,hist,nofault|gap400>reload|settled|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 542,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 463,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 1006,
+   "variant": "mid:first_para",
+   "resolved": {
+    "para": 0,
+    "at": 1
+   },
+   "ms": 694,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "mid,p4+,c1,hist,nofault",
+   "t": 1701,
+   "variant": "start",
+   "resolved": {
+    "para": 1,
+    "at": "start",
+    "text": "阿禾在没有路牌的岔口@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 16,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 56
+    }
+   },
+   "ms": 1486,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "undo",
+   "pre": "mid,p4+,c1,hist,nofault",
+   "t": 3191,
+   "variant": "x2:page_step+page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1606,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 4798,
+   "variant": "settled",
+   "ms": 222,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 5402,
+  "per_op_ms": [
+   463,
+   694,
+   1486,
+   1606,
+   222
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 408,
+    "scale": 0,
+    "seq": "0228"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 18.9,
+    "scale": 990,
+    "seq": "0228",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.6,
+    "scale": 990,
+    "seq": "0228"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24,
+    "scale": 991,
+    "seq": "0228"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.4,
+    "scale": 991,
+    "seq": "0228",
+    "dom_ms": 4.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 1007,
+    "seq": "0228"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.1,
+    "scale": 1007,
+    "seq": "0228"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.8,
+    "scale": 1007,
+    "seq": "0228",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.8,
+    "scale": 991,
+    "seq": "0228"
+   },
+   {
+    "kind": "undo",
+    "ms": 10.1,
+    "scale": 991,
+    "seq": "0228",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 116,
+    "scale": 990,
+    "seq": "0228",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 130,
+    "scale": 990,
+    "seq": "0228",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:04:02.780Z",
+ "ended_at": "2026-12-25T14:04:08.182Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 228 --id 228 --profile enterundo_mid_first_typed --force"
+}

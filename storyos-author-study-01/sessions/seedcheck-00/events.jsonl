@@ -1,0 +1,55 @@
+{"seq":1,"ts":"2026-12-25T13:44:50.438Z","ctx":1,"cmd":"home","result":{"ok":true,"ms":572,"url":"/"},"snapshot_chars":913}
+{"seq":2,"ts":"2026-12-25T13:44:52.977Z","ctx":1,"cmd":"click","role":"button","name":"种子自测·灯塔","result":{"ok":true,"ms":429,"url":"/projects/01a2ad71-3045-7c90-843f-bbb35013a180"},"snapshot_chars":2423}
+{"seq":3,"ts":"2026-12-25T13:44:54.067Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":12,"url":"/projects/01a2ad71-3045-7c90-843f-bbb35013a180"},"snapshot_chars":2423}
+{"seq":4,"ts":"2026-12-25T13:45:01.752Z","ctx":1,"cmd":"click","role":"button","name":"第一章 灯塔来信","result":{"ok":true,"ms":450,"url":"/projects/01a2ad71-3045-7c90-843f-bbb35013a180","lines":54,"changed_lines":13}}
+{"seq":5,"ts":"2026-12-25T13:45:02.869Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":7,"url":"/projects/01a2ad71-3045-7c90-843f-bbb35013a180"},"snapshot_chars":2437}
+{"seq":6,"ts":"2026-12-25T13:45:03.351Z","ctx":1,"cmd":"click","role":"button","name":"第二章 不点灯的夜","result":{"ok":true,"ms":417,"url":"/projects/01a2ad71-3045-7c90-843f-bbb35013a180","lines":53,"changed_lines":11}}
+{"seq":7,"ts":"2026-12-25T13:45:04.477Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":15,"url":"/projects/01a2ad71-3045-7c90-843f-bbb35013a180"},"snapshot_chars":2393}
+{"seq":8,"ts":"2026-12-25T13:45:04.619Z","ctx":1,"cmd":"shot","result":{"ok":true,"ms":55,"url":"/projects/01a2ad71-3045-7c90-843f-bbb35013a180","screenshot":"sessions/seedcheck-00/shots/0008-shot.png"}}
+{"seq":9,"ts":"2026-12-25T13:47:47.830Z","ctx":1,"cmd":"home","result":{"ok":true,"ms":419,"url":"/"},"snapshot_chars":959}
+{"seq":10,"ts":"2026-12-25T13:47:48.361Z","ctx":1,"cmd":"click","role":"button","name":"种子自测·北境","result":{"ok":true,"ms":437,"url":"/projects/01a2ad6f-a575-7bf3-8d3a-1489d001d86c"},"snapshot_chars":2916}
+{"seq":11,"ts":"2026-12-25T13:47:49.482Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":26,"url":"/projects/01a2ad6f-a575-7bf3-8d3a-1489d001d86c"},"snapshot_chars":2916}
+{"seq":12,"ts":"2026-12-25T13:47:52.442Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":true,"ms":390,"url":"/projects/01a2ad6f-a575-7bf3-8d3a-1489d001d86c","lines":72,"changed_lines":10}}
+{"seq":13,"ts":"2026-12-25T13:47:52.520Z","ctx":1,"cmd":"shot","result":{"ok":true,"ms":28,"url":"/projects/01a2ad6f-a575-7bf3-8d3a-1489d001d86c","screenshot":"sessions/seedcheck-00/shots/0013-shot.png"}}
+{"seq":14,"ts":"2026-12-25T13:47:59.095Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":true,"ms":404,"url":"/projects/01a2ad6f-a575-7bf3-8d3a-1489d001d86c","lines":59,"changed_lines":19}}
+{"seq":15,"ts":"2026-12-25T13:48:00.185Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":10,"url":"/projects/01a2ad6f-a575-7bf3-8d3a-1489d001d86c"},"snapshot_chars":2667}
+{"seq":16,"ts":"2026-12-25T13:54:41.183Z","ctx":1,"cmd":"home","result":{"ok":true,"ms":393,"url":"/"},"snapshot_chars":959}
+{"seq":17,"ts":"2026-12-25T13:54:41.656Z","ctx":1,"cmd":"click","role":"button","name":"种子自测·北境","result":{"ok":true,"ms":414,"url":"/projects/01a2ad7b-62cd-7092-8615-a8332f1eb7ba"},"snapshot_chars":2916}
+{"seq":18,"ts":"2026-12-25T13:54:42.714Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":7,"url":"/projects/01a2ad7b-62cd-7092-8615-a8332f1eb7ba"},"snapshot_chars":2916}
+{"seq":19,"ts":"2026-12-25T13:54:43.153Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":true,"ms":385,"url":"/projects/01a2ad7b-62cd-7092-8615-a8332f1eb7ba","lines":72,"changed_lines":10}}
+{"seq":20,"ts":"2026-12-25T13:54:43.603Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":true,"ms":399,"url":"/projects/01a2ad7b-62cd-7092-8615-a8332f1eb7ba","lines":63,"changed_lines":13}}
+{"seq":21,"ts":"2026-12-25T13:54:44.664Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":6,"url":"/projects/01a2ad7b-62cd-7092-8615-a8332f1eb7ba"},"snapshot_chars":2880}
+{"seq":22,"ts":"2026-12-25T13:55:12.071Z","ctx":1,"cmd":"reload","result":{"ok":true,"ms":404,"url":"/projects/01a2ad7b-62cd-7092-8615-a8332f1eb7ba"},"snapshot_chars":204}
+{"seq":23,"ts":"2026-12-25T13:55:21.138Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":false,"ms":8003,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":24,"ts":"2026-12-25T13:55:29.194Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":false,"ms":8000,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":25,"ts":"2026-12-25T13:55:38.268Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":false,"ms":8001,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":26,"ts":"2026-12-25T13:55:46.329Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":false,"ms":8001,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":27,"ts":"2026-12-25T13:55:55.388Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":false,"ms":8000,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":28,"ts":"2026-12-25T13:56:03.448Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":false,"ms":8001,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":29,"ts":"2026-12-25T13:56:12.511Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":false,"ms":8000,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":30,"ts":"2026-12-25T13:56:20.565Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":false,"ms":8000,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":31,"ts":"2026-12-25T13:56:29.631Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":false,"ms":8000,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":32,"ts":"2026-12-25T13:56:37.695Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":false,"ms":8000,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":33,"ts":"2026-12-25T13:56:46.749Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":false,"ms":8000,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":34,"ts":"2026-12-25T13:56:54.808Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":false,"ms":8001,"error":"locator.click: Timeout 8000ms exceeded."},"snapshot_chars":204}
+{"seq":35,"ts":"2026-12-25T13:56:55.890Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":3,"url":"/projects/01a2ad7b-62cd-7092-8615-a8332f1eb7ba"},"snapshot_chars":204}
+{"seq":36,"ts":"2026-12-25T13:57:01.174Z","ctx":1,"cmd":"home","result":{"ok":true,"ms":390,"url":"/"},"snapshot_chars":959}
+{"seq":37,"ts":"2026-12-25T13:57:01.616Z","ctx":1,"cmd":"click","role":"button","name":"种子自测·北境","result":{"ok":true,"ms":382,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd"},"snapshot_chars":2916}
+{"seq":38,"ts":"2026-12-25T13:57:03.046Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":true,"ms":377,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":72,"changed_lines":10}}
+{"seq":39,"ts":"2026-12-25T13:57:03.511Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":true,"ms":404,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":63,"changed_lines":13}}
+{"seq":40,"ts":"2026-12-25T13:57:04.964Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":true,"ms":392,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":71,"changed_lines":10}}
+{"seq":41,"ts":"2026-12-25T13:57:05.462Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":true,"ms":408,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":62,"changed_lines":13}}
+{"seq":42,"ts":"2026-12-25T13:57:06.894Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":true,"ms":381,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":70,"changed_lines":10}}
+{"seq":43,"ts":"2026-12-25T13:57:07.343Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":true,"ms":394,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":60,"changed_lines":16}}
+{"seq":44,"ts":"2026-12-25T13:57:08.779Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":true,"ms":383,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":68,"changed_lines":10}}
+{"seq":45,"ts":"2026-12-25T13:57:09.245Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":true,"ms":404,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":59,"changed_lines":15}}
+{"seq":46,"ts":"2026-12-25T13:57:10.678Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":true,"ms":378,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":67,"changed_lines":10}}
+{"seq":47,"ts":"2026-12-25T13:57:11.125Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":true,"ms":393,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":59,"changed_lines":22}}
+{"seq":48,"ts":"2026-12-25T13:57:12.559Z","ctx":1,"cmd":"click","role":"button","name":"更多","result":{"ok":true,"ms":376,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":67,"changed_lines":10}}
+{"seq":49,"ts":"2026-12-25T13:57:13.013Z","ctx":1,"cmd":"click","role":"menuitem","name":"撤销 ⌘Z","result":{"ok":true,"ms":393,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd","lines":56,"changed_lines":17}}
+{"seq":50,"ts":"2026-12-25T13:57:14.090Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":5,"url":"/projects/01a2ad7b-d2db-7f61-916c-68250dcfaffd"},"snapshot_chars":2505}
+{"seq":51,"ts":"2026-12-25T14:05:31.562Z","ctx":1,"cmd":"home","result":{"ok":true,"ms":410,"url":"/"},"snapshot_chars":823}
+{"seq":52,"ts":"2026-12-25T14:05:32.007Z","ctx":1,"cmd":"click","role":"button","name":"种子自测·长篇","result":{"ok":true,"ms":390,"url":"/projects/01a2ad7d-ee41-74f3-847e-cba3898198f8"},"snapshot_chars":12192}
+{"seq":53,"ts":"2026-12-25T14:05:34.081Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":17,"url":"/projects/01a2ad7d-ee41-74f3-847e-cba3898198f8"},"snapshot_chars":12192}
+{"seq":54,"ts":"2026-12-25T14:05:34.186Z","ctx":1,"cmd":"shot","result":{"ok":true,"ms":48,"url":"/projects/01a2ad7d-ee41-74f3-847e-cba3898198f8","screenshot":"sessions/seedcheck-00/shots/0054-shot.png"}}
+{"seq":55,"ts":"2026-12-25T14:05:47.616Z","cmd":"stop"}

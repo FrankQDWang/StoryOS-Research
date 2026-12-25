@@ -15,6 +15,8 @@ const studyRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..
 const [sessionId, userIndexText, mode = 'blind'] = process.argv.slice(2);
 const userIndex = Number(userIndexText);
 const origin = process.env.STUDY_ORIGIN ?? 'http://127.0.0.1:38100';
+// The default pause between two typed characters. The first value was 8 ms, which is much faster than a person types.
+const TYPE_DELAY_MS = Number(process.env.STUDY_TYPE_DELAY_MS ?? 45);
 const dir = path.join(studyRoot, 'sessions', sessionId);
 fs.mkdirSync(path.join(dir, 'shots'), { recursive: true });
 const eventsPath = path.join(dir, 'events.jsonl');
@@ -130,7 +132,7 @@ const commands = {
   async hover(a) { await target(a).hover({ timeout: 8000 }); },
   async fill(a) { await target(a).fill(a.value ?? '', { timeout: 8000 }); },
   async focus(a) { await target(a).focus({ timeout: 8000 }); },
-  async type(a) { await page.keyboard.type(a.value ?? '', { delay: a.delay ?? 8 }); },
+  async type(a) { await page.keyboard.type(a.value ?? '', { delay: a.delay ?? TYPE_DELAY_MS }); },
   async press(a) { for (let i = 0; i < (a.times ?? 1); i += 1) await page.keyboard.press(a.key, { delay: a.delay ?? 0 }); },
   async paste(a) {
     await page.evaluate((value) => navigator.clipboard.writeText(value), a.value ?? '');

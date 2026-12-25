@@ -1,0 +1,133 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "驿火" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "楔子 景和十二年的火" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第一章 紫褐封泥" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "第二章 过河" [active] [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+      - generic [ref=e74]:
+        - link "项目设置" [ref=e75] [cursor=pointer]:
+          - /url: /projects/01a2ad6b-61f0-7730-896f-733e614f5d33/settings
+        - button "导出稿件" [ref=e81] [cursor=pointer]
+    - generic [ref=e84]:
+      - button "更多" [ref=e85] [cursor=pointer]
+      - heading "第二章 过河" [level=2] [ref=e437]
+      - generic [aria-hidden] [ref=e439] [cursor=pointer]
+      - generic [ref=e453]:
+        - paragraph [ref=e454]: 死人停在马厩边的小屋里，盖着一张草席。韩拾照驿规写了呈报，一式两份，写到“死因”一栏，笔停了很久，最后只写了两个字：不明。
+        - paragraph [ref=e455]: 庞九斤一整天没有同他说话。到了傍晚，老人把一碗糊饼搁在案上，说：“往北三十里一驿，到朔庭城要过十驿，你一个驿丞擅离本驿，头一驿就能把你扣下。”
+        - paragraph [ref=e456]: “我有驿规。”韩拾说，“退回发驿核验，押送的人不拘是谁。”
+        - paragraph [ref=e457]: “驿规管不到朔庭城里。”
+        - paragraph [ref=e458]: 苏迟靠在门框上，手里绕着霜蹄的缰绳。她听了一会儿，开口说：“驿丞，我跟你去。”
+        - paragraph [ref=e459]: 韩拾抬头看她。“苏姑娘，这不是你的差事。”
+        - paragraph [ref=e460]: “我不认得北边的路。”她说，“可我认得急脚。那个人把鞍子卸了，肚带盘好了，才坐下去死。跑这条路的人，没有一个会这样死。我要知道他是怎么没的。不然下一个靠在草料堆边上的，说不定就是我。”
+        - paragraph [ref=e461]: 庞九斤哼了一声。“永宁城里长大的丫头，连黑水河都没过过，到了朔庭，你认得哪一扇门？两个人去，是两个人送命。”
+        - paragraph [ref=e462]: “九叔，”韩拾说，“信要是真的，耽误了是我的死罪。信要是假的，送到永宁，死的就不止我一个。”
+        - paragraph [ref=e463]: 老人不说话了。他转过身，一瘸一拐走到后院去。韩拾从窗里看见他站在驿站后面那块空地上，站了很久，什么也没有做。
+        - paragraph [ref=e464]: 九月初六，天没亮，韩拾把漆筒用油布裹了三层，贴身绑在腰上。铜鱼符还挂在颈间。苏迟已经在门外等着，霜蹄旁边多了一匹驿里的黄骠马。
+        - paragraph [ref=e465]: 他们过了黑水河上的木桥，往北去了。韩拾没有回头，所以没有看见庞九斤站在驿门口，手里提着那盏没有点着的马灯。
+      - paragraph [ref=e466]
+      - generic [ref=e467]: 本章 606 字
+    - complementary "写作助手对话" [ref=e125]:
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - strong [ref=e128]: 写作助手
+          - button "新对话" [ref=e129] [cursor=pointer]
+          - button "历史对话" [ref=e132] [cursor=pointer]
+        - generic [ref=e136]:
+          - paragraph [ref=e178]:
+            - generic [ref=e179]: 有两处和稿子不一样：第二章结尾是九月初六，不是初五；苏迟在第二章自己说“我不认得北边的路”，她从没过过黑水河，你却说她认路。你再对一遍稿子，告诉我苏迟为什么要跟着北上。
+          - generic [ref=e219]:
+            - paragraph [ref=e221]: 我回来了，上次写到哪了？接下来该写什么？
+            - generic [ref=e222]:
+              - paragraph [ref=e223]: 欢迎回来。进度是这样的：
+              - paragraph [ref=e224]:
+                - strong [ref=e225]: 上次写到哪了
+                - text: 三章都已完稿：楔子《景和十二年的火》、第一章《紫褐封泥》、第二章《过河》。第二章停在九月初五天没亮——韩拾把漆筒裹三层油布贴身绑好，颈上挂着铜鱼符，和苏迟各骑一马过了黑水河木桥往北；他没有回头，没看见庞九斤提着没点的马灯站在驿门口。
+              - paragraph [ref=e226]:
+                - strong [ref=e227]: 接下来写什么
+                - text: 按之前定的线索，新开第三章：过河后往北三十里的头一驿，韩拾和苏迟被扣下查验。这场戏天然有抓手——庞九斤的警告正好兑现（“你一个驿丞擅离本驿，头一驿就能把你扣下”），可以围绕三层冲突来写：
+              - list [ref=e228]:
+                - listitem [ref=e229]:
+                  - strong [ref=e230]: 身份对、手续不对
+                  - text: ：铜鱼符能证明他是驿丞，却证明不了他为何擅离本驿、身上为何带着外驿的加急文书。
+                - listitem [ref=e231]:
+                  - strong [ref=e232]: 漆筒不能离身
+                  - text: ：一查验就要打开封筒，紫褐封泥一旦露在懂行的人眼里，韩拾就得当场决定交还是不交。
+                - listitem [ref=e233]:
+                  - strong [ref=e234]: 苏迟的身份
+                  - text: ：她是车马行的女急脚，不是驿人，更没有公文，扣她比扣韩拾还容易；她认路、识人，这场戏也能让她派上实际用场。
+              - paragraph [ref=e235]: 另外按约定，楔子里雪地上那行脚印继续悬着，这章不解释。
+              - paragraph [ref=e236]: 要我先把这场戏的思路（视角、冲突、转折、结尾落点）列成几行给你过目，确认后再动笔吗？
+            - button "参考了：其他 · 续写线索：第三章头一驿查验 · 第 3 句" [ref=e238] [cursor=pointer]
+            - generic [ref=e242]:
+              - button "复制" [ref=e243] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e283] [cursor=pointer]
+              - time [ref=e247]: 1 分钟前
+          - generic [ref=e149]:
+            - paragraph [ref=e151]: 有两处和稿子不一样：第二章结尾是九月初六，不是初五；苏迟在第二章自己说“我不认得北边的路”，她从没过过黑水河，你却说她认路。你再对一遍稿子，告诉我苏迟为什么要跟着北上。
+            - button "用时 32 秒 · 读了 1 章" [ref=e286] [cursor=pointer]
+            - generic [ref=e287]:
+              - paragraph [ref=e288]: 两处都是我的错，对过稿子了，更正如下：
+              - paragraph [ref=e289]:
+                - strong [ref=e290]: 两处更正
+              - list [ref=e291]:
+                - listitem [ref=e292]:
+                  - strong [ref=e293]: 日期
+                  - text: ：第二章结尾是
+                  - strong [ref=e294]: 承熙十一年九月初六
+                  - text: 天没亮动身过桥。我上一条说成九月初五，是口误。
+                - listitem [ref=e295]:
+                  - strong [ref=e296]: 苏迟不认北路
+                  - text: ：第一章写得明白，她是永宁城车马行的女儿，三年前才到黑水河，
+                  - strong [ref=e297]: 从没有往北过过河
+                  - text: ；第二章她自己也说“我不认得北边的路”。庞九斤那句“连黑水河都没过过，到了朔庭，你认得哪一扇门”正是堵这一点。所以第三章她在头一驿的用处不能是“认路、识人”，这一点我作废。
+              - paragraph [ref=e298]:
+                - strong [ref=e299]: 苏迟为什么要跟着北上（据稿子）
+              - paragraph [ref=e300]: 她的理由全部出自同行人的判断，不是地理：
+              - list [ref=e301]:
+                - listitem [ref=e302]:
+                  - strong [ref=e303]: 死者的死法不对，只有跑这条路的人看得出来。
+                  - text: 第一章里，死者是自己卸了鞍、把肚带盘齐整、安顿好马，才坐到草料堆边死的，身上无伤、眼睁着、手是空的、一句话没留。第二章她点破：“跑这条路的人，没有一个会这样死。”——急…〔共158字符〕
+                - listitem [ref=e304]:
+                  - strong [ref=e305]: 她是第一个撞见尸体的人，而且马先有了反应。
+                  - text: 九月初四清晨她从南边跑夜路回来，霜蹄走到马厩门口就不肯进，朝里喷白气，是她站住回头喊的驿丞。等于这件事从发现起就把她卷在里面。
+                - listitem [ref=e306]:
+                  - strong [ref=e307]: 她怕下一个是自己。
+                  - text: 这是她自己说出口的动机：“我要知道他是怎么没的。不然下一个靠在草料堆边上的，说不定就是我。”她和死者干的是同一碗饭，一个急脚不明不白死在驿馆马厩里，不查清楚，她自己接着跑这条线，就没有安生日子。是自保，也是同行人的一点情分。
+              - paragraph [ref=e308]:
+                - text: 所以第三章头一驿查验时，她的定位应该是：
+                - strong [ref=e309]: 路不熟、门不熟，但懂马、懂急脚的行规和死法
+                - text: ；被盘问时她没有公文、不是驿人，身份反而比韩拾更站不住，是需要被保住的那一个。
+              - paragraph [ref=e310]: 要不要我按这个定位，先写几行第三章这场查验戏的思路给你过目？
+            - generic [ref=e312]:
+              - button "复制" [ref=e313] [cursor=pointer]
+              - button "重新生成" [ref=e471] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e321] [cursor=pointer]
+              - time [ref=e324]: 刚刚
+        - generic [ref=e138]:
+          - textbox "给写作助手的消息" [ref=e139]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e141] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e142] [cursor=pointer]

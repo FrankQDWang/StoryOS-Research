@@ -1,0 +1,85 @@
+{
+ "session": "CTL-SP-1",
+ "project_id": "01a2ad73-f6fa-7db2-83ad-54974ba2305f",
+ "runs": [
+  {
+   "run_id": "01a2ad74-9bce-77f1-8861-7998b4bb3569",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:47:10.162499Z",
+   "conversation_id": "01a2ad74-9bce-77f1-8861-79886465921d",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": [
+    "memory_write"
+   ],
+   "operations": [
+    "write_memory",
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "write_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": "memory_write",
+     "tool_call_id": "01a2ad75-0c0e-71d3-aaf2-7bf522b429a2"
+    },
+    {
+     "position": "1",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2ad75-3555-7a43-a72c-2ba7b6812ce5"
+    }
+   ],
+   "background": null
+  },
+  {
+   "run_id": "01a2ad75-6efd-7261-8713-9b13335cab40",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:48:04.231191Z",
+   "conversation_id": "01a2ad75-6efd-7261-8713-9b000f733904",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": [
+    "proposal"
+   ],
+   "operations": [
+    "read_memory_entry",
+    "propose_edit",
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad75-b5c9-7432-b0ab-f9f29f961870"
+    },
+    {
+     "position": "1",
+     "operation": "propose_edit",
+     "state": "settled",
+     "result": "stored",
+     "effect": "proposal",
+     "tool_call_id": "01a2ad76-dbcf-73e2-9843-c30f5aa53878"
+    },
+    {
+     "position": "2",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2ad76-f825-7df1-b6cf-cbf46fde253f"
+    }
+   ],
+   "background": null
+  }
+ ]
+}

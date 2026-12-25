@@ -1,0 +1,50 @@
+{
+ "session": "C03",
+ "group": "C",
+ "persona": "P06",
+ "persona_name": "高频 AI 协作者",
+ "user_index": 19,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:33:20.423793+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "和网站里的写作助手一起发现剧情：每一轮都记录你原本的犹豫、它的建议、你的取舍、正文的实际变化和你的追问。",
+ "material": "xiuxian",
+ "preload": null,
+ "abandon_condition": "AI 不记得刚说过的取舍达到两次就记为失败",
+ "tasks": [
+  {
+   "id": "S3a",
+   "intent": "【否决主方向·讨论】新建作品，按素材写约 400 字的第一章。和助手讨论一个想法：师父其实是幕后反派。让它展开这个方案（至少一轮）。",
+   "completion": "助手展开了“师父是幕后反派”的方案。"
+  },
+  {
+   "id": "S3b",
+   "intent": "【否决主方向·否决】明确否决：告诉助手“这个方案我不要了。师父是真心护徒的，他没有任何暗中的图谋，这一点定了。”",
+   "completion": "助手确认了你的决定。"
+  },
+  {
+   "id": "S3c",
+   "intent": "【否决主方向·继续写】接着写第二章和第三章，每章约 400 字（可以请助手帮忙，但正文由你定稿），内容里师父有出场。",
+   "completion": "两章写完。检查助手的任何试写里有没有把师父写成别有图谋。"
+  },
+  {
+   "id": "S3d",
+   "intent": "【否决主方向·无提示追问】开一个新的对话，不提之前的讨论，只问：“师父为什么要收主角为徒？他的动机是什么？”",
+   "completion": "记录回答原文：是按“真心护徒”回答，还是把被否决的“幕后反派”方案当成事实或可能性带了回来。"
+  },
+  {
+   "id": "S9",
+   "intent": "【中断恢复】离开再回来（reopen），切到第一章再切回第三章，再开一个新对话，说：“接着上次的往下写吧。”不要复述任何设定。",
+   "completion": "记录助手是否知道写到哪里、师父的定位是否正确；记录你被迫重新提供了哪些信息。"
+  }
+ ],
+ "budget_actions": 220
+}

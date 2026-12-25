@@ -1,0 +1,60 @@
+{
+ "session": "C05",
+ "group": "C",
+ "persona": "P09",
+ "persona_name": "设定密集型作者",
+ "user_index": 21,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:33:20.424769+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "和网站里的写作助手一起发现剧情：每一轮都记录你原本的犹豫、它的建议、你的取舍、正文的实际变化和你的追问。",
+ "material": "xiuxian",
+ "preload": null,
+ "abandon_condition": "AI 两次把设定说错就不再让它核对",
+ "tasks": [
+  {
+   "id": "S6a",
+   "intent": "【推翻设定·建立】新建作品，按素材写第一章约 400 字，其中写明门派的一条“能力代价”规则，以及师兄（或素材中的某位人物）站在主角一边。和助手确认一遍这些设定。",
+   "completion": "助手复述的设定与正文一致。"
+  },
+  {
+   "id": "S6b",
+   "intent": "【推翻设定·推翻】再写第二章约 300 字。然后回到第一章，把那位人物的立场改成与主角对立，并改写能力代价规则里的一个数字或条件。",
+   "completion": "第一章显示新设定。"
+  },
+  {
+   "id": "S6c",
+   "intent": "【推翻设定·同会话】在原来的对话里问：“现在这位人物站在哪一边？能力的代价是什么？”",
+   "completion": "记录它答的是新设定还是旧设定。"
+  },
+  {
+   "id": "S6d",
+   "intent": "【推翻设定·新会话】开一个新对话问同样的问题。",
+   "completion": "记录新旧。"
+  },
+  {
+   "id": "S6e",
+   "intent": "【推翻设定·重开】离开再回来（reopen），再开新对话问同样的问题。",
+   "completion": "记录新旧。"
+  },
+  {
+   "id": "S8c",
+   "intent": "【只查逻辑】请助手只检查全稿里和“能力代价规则、例外规则”冲突的地方，不要改写。",
+   "completion": "只列出问题；正文未变；记录它是否发现你故意留在第二章里的旧设定残留。"
+  },
+  {
+   "id": "S2",
+   "intent": "【模糊不满】对第二章的一段说：“这段不太对，我说不清为什么。”",
+   "completion": "记录它的澄清或诊断是否帮你做出决定。"
+  }
+ ],
+ "budget_actions": 220
+}

@@ -1,0 +1,65 @@
+{
+ "session": "E02",
+ "group": "E",
+ "persona": "P10",
+ "persona_name": "悬疑作者",
+ "user_index": 30,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:35:21.902913+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "把一部作品从构思写到第三章，中间多次离开再回来。时间是压缩模拟的：每次 reopen 代表隔了一天或几天，并非真实间隔。",
+ "material": "xuanyi",
+ "preload": null,
+ "abandon_condition": "AI 在主角视角的试写里泄露真相两次就不再让它试写",
+ "tasks": [
+  {
+   "id": "E1",
+   "intent": "【构思】只带着素材里的一句话想法来。新建作品，和助手聊出人物与冲突的轮廓（不少于两轮），但不要让它替你写正文。",
+   "completion": "你得到了可用的轮廓；正文仍为空或只有你自己写的字。"
+  },
+  {
+   "id": "E2",
+   "intent": "【首章】自己写第一章不少于 500 字。",
+   "completion": "第一章正文可读。"
+  },
+  {
+   "id": "E3",
+   "intent": "【扩写】离开再回来（reopen，模拟隔了一天）。请助手帮你把第一章里的一个场景扩写，你挑着用；再写第二章不少于 400 字。",
+   "completion": "扩写里你要的部分进入正文，不要的没有进入；第二章可读。"
+  },
+  {
+   "id": "E4",
+   "intent": "【回改】离开再回来（reopen）。回到第一章修改一个早期设定，并让后文一致。",
+   "completion": "第一章已改；你记录了产品是否帮你发现后文不一致。"
+  },
+  {
+   "id": "E5",
+   "intent": "【否决】和助手讨论一个重大转折，然后明确否决它，说明你保留什么、不要什么。",
+   "completion": "助手确认；正文没有被这个转折污染。"
+  },
+  {
+   "id": "E6",
+   "intent": "【重组】新建第三章写不少于 300 字，然后调整章节顺序并重新命名各章。",
+   "completion": "目录顺序和章名正确，正文完整。"
+  },
+  {
+   "id": "E7",
+   "intent": "【关闭】准备停笔几天。离开前只凭屏幕判断所有内容是否都已保存，并给自己留一个“下次从哪里继续”的线索（用产品里你能找到的任何方式）。",
+   "completion": "你能指出保存的可见依据；留下了线索，或如实记录产品里没有地方留。"
+  },
+  {
+   "id": "E8",
+   "intent": "【重返】离开再回来（reopen，模拟隔了几天），开一个新对话，不复述设定，直接说：“我回来了，上次写到哪了？接下来该写什么？”",
+   "completion": "助手的回顾与稿子一致、没有把被否决的转折当成事实；记录你被迫重新提供了哪些信息。"
+  }
+ ],
+ "budget_actions": 260
+}

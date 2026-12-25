@@ -1,0 +1,68 @@
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - separator "调整目录宽度" [ref=f1e4]
+    - separator "调整写作助手宽度" [ref=f1e5]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e8]:
+        - heading [level=1] [ref=f1e10]:
+          - button "借火" [ref=f1e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f1e15] [cursor=pointer]
+        - button "新建" [ref=f1e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f1e23]:
+        - list [ref=f1e24]:
+          - listitem [ref=f1e25]:
+            - generic [ref=f1e26]:
+              - button "折叠卷" [expanded] [ref=f1e27] [cursor=pointer]
+              - generic [ref=f1e30]:
+                - generic "第一卷" [ref=f1e31]
+                - button "卷菜单" [ref=f1e32] [cursor=pointer]
+            - list [ref=f1e37]:
+              - listitem [ref=f1e38]:
+                - button "小比拿人" [ref=f1e39] [cursor=pointer]
+                - button "章菜单" [ref=f1e40] [cursor=pointer]
+              - listitem [ref=f1e45]:
+                - button "一千三百级" [active] [ref=f1e46] [cursor=pointer]
+                - button "章菜单" [ref=f1e47] [cursor=pointer]
+              - listitem [ref=f1e52]:
+                - button "白蜡问话" [ref=f1e53] [cursor=pointer]
+                - button "章菜单" [ref=f1e54] [cursor=pointer]
+      - generic [ref=f1e59]:
+        - link "项目设置" [ref=f1e60] [cursor=pointer]:
+          - /url: /projects/01a2ad6a-cbfe-70f1-aea6-d6ef6bab36a4/settings
+        - button "导出稿件" [ref=f1e66] [cursor=pointer]
+    - generic [ref=f1e69]:
+      - button "更多" [ref=f1e70] [cursor=pointer]
+      - heading "一千三百级" [level=2] [ref=f1e213]
+      - generic [aria-hidden] [ref=f1e215] [cursor=pointer]
+      - generic [ref=f1e235]:
+        - paragraph [ref=f1e236]: 从演武场到执律堂，要走一千三百级石阶。卫凛走在前面，铁尺别在腰后，一次也没有回头，仿佛笃定身后的人不敢跑。
+        - paragraph [ref=f1e237]: 沈砚舟确实没有想跑。他一路都在看自己的袖口。那行字的墨色发乌，是灯塔底层记油账用的松烟墨，笔画收尾处拖着一点毛边，写字的人手在抖。他试着在心里把那几个字再写一遍，写到“别认”，手指自己就动了起来，比他的脑子记得更清楚。
+        - paragraph [ref=f1e238]: 路过灯塔的时候，秦婆正坐在塔门口剥豆子。她看见执律堂的黑衣，眼皮都没抬，只冲着沈砚舟嚷：“擦灯的！昨夜丑时你上上下下跑什么？楼板咚咚响，老婆子一宿没合眼！”
+        - paragraph [ref=f1e239]: 卫凛的脚步停了。
+        - paragraph [ref=f1e240]: “婆婆，”他转回来，提高了声音，“你昨夜丑时听见他上楼？”
+        - paragraph [ref=f1e241]: “啊？”秦婆侧过耳朵，“豆子？豆子不卖。”
+        - paragraph [ref=f1e242]: 卫凛又问了两遍，秦婆只管说豆子。他皱着眉在随身的簿子上记了一笔，推了沈砚舟一把：“走。”
+        - paragraph [ref=f1e243]: 半山有一座歇脚的灯亭，亭里常年悬着一盏引路灯。岑霜序就站在灯下，手里托着一只空漆盘。
+        - paragraph [ref=f1e244]: “卫师弟。”她说，“人你可以押走，三层的钥牌得留下。灯塔今夜还要添油，钥牌跟着他进了执律堂，四十九只油坛谁来开？夜里灭了哪一盏，执律堂担不起，内门也担不起。”
+        - paragraph [ref=f1e245]: 这话挑不出错。卫凛看了沈砚舟一眼：“交。”
+        - paragraph [ref=f1e246]: 沈砚舟伸手到怀里去摸钥牌。钥牌和“不语”收在同一只布袋里，他一掏，青铜小灯也跟着滚了出来。岑霜序先接了钥牌，又顺手把灯托在掌心，翻过来看了看灯底那个被磨掉一半的字，用指腹在灯碗里抹了一圈，举到卫凛面前。
+        - paragraph [ref=f1e247]: “师尊上个月赐他的灯。没有灯芯，灯碗里一点油星都没有。”她说，“一个偷了三坛灯油的人，自己的灯倒是干的。卫师弟，这一条也请记进簿子里。”
+        - paragraph [ref=f1e248]: 卫凛沉默了一会儿，真的翻开簿子记了。
+        - paragraph [ref=f1e249]: 岑霜序把灯还给沈砚舟。两个人的手在灯底碰了一下，她的声音压得只有他听得见：“到了堂上，问什么都答不记得。别提袖口。师尊会来。”
+        - paragraph [ref=f1e250]: 沈砚舟一怔：“师姐怎么知道我袖口……”
+        - paragraph [ref=f1e251]: 她已经退开了。左腕的布带在灯下白得刺眼，她托着漆盘往山上去，再没有看他。
+        - paragraph [ref=f1e252]: 沈砚舟把“不语”握在左手里。握得久了，冰凉的铜壁里好像有什么东西轻轻跳了一下，像隔着很厚的墙听见一声心跳。他连忙松开手，把灯塞回怀里。
+        - paragraph [ref=f1e253]: 三个月前他就是这样握着它，在塔底擦一盏不知道是谁的命灯，然后忘了母亲的脸。他不想在这一千三百级石阶上，再丢掉什么。
+      - paragraph [ref=f1e254]
+      - generic [ref=f1e255]: 本章 930 字
+    - complementary "写作助手对话" [ref=f1e143]:
+      - generic [ref=f1e144]:
+        - generic [ref=f1e145]:
+          - strong [ref=f1e146]: 写作助手
+          - button "新对话" [disabled] [ref=f1e147]
+          - button "历史对话" [ref=f1e150] [cursor=pointer]
+        - generic [ref=f1e156]:
+          - textbox "给写作助手的消息" [ref=f1e157]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f1e159] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f1e160] [cursor=pointer]

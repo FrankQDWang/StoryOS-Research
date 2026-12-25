@@ -1,0 +1,60 @@
+{
+ "session": "D01",
+ "group": "D",
+ "persona": "P04",
+ "persona_name": "文学作者",
+ "user_index": 23,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:35:21.900154+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "像平时一样编辑稿子，同时留意每一次操作后正文是否和你预期的逐字一致。在本地文件里维护一份“我预期的正文”，每个任务结束时和屏幕核对。",
+ "material": "dushi",
+ "preload": null,
+ "abandon_condition": "排版或标点被改动一次就不再信任对应操作",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "新建作品写约 500 字，其中刻意使用全角标点、破折号（——）、省略号（……）、书名号、引号嵌套和一个 emoji。",
+   "completion": "屏幕上的标点和符号与你输入的完全一致。"
+  },
+  {
+   "id": "T2",
+   "intent": "反复调整：把第二段拆成两段，再合并回去；在两段之间加一个空行再删掉；调换两句话的语序。",
+   "completion": "最终文字与你预期的逐字一致，没有多出或丢失的空段和空格。"
+  },
+  {
+   "id": "T3",
+   "intent": "连续做五处小改后，逐步撤销到最初状态，再逐步重做回来。",
+   "completion": "每一步撤销和重做后的文字都符合你的预期；记录任何一步不符合。"
+  },
+  {
+   "id": "T4",
+   "intent": "请助手对某一段提出修改；在它给出待确认的修改时，你先亲手改了同一段里的一个词，然后再决定接受或拒绝它的修改。",
+   "completion": "你亲手改的那个词没有被无声覆盖；若被覆盖，记录原文与结果。"
+  },
+  {
+   "id": "T5",
+   "intent": "拒绝助手的一处修改，然后撤销（Ctrl+Z）看看会发生什么，再继续写一句。",
+   "completion": "正文符合预期；记录撤销实际撤掉了什么。"
+  },
+  {
+   "id": "T6",
+   "intent": "写到一半立刻刷新页面（reload），看刚输入的最后一句还在不在。",
+   "completion": "最后一句还在；不在则记录丢了多少字。"
+  },
+  {
+   "id": "T7",
+   "intent": "离开再回来（reopen），核对全文。",
+   "completion": "全文与你的记录逐字一致。"
+  }
+ ],
+ "budget_actions": 230
+}

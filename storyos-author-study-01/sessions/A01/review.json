@@ -1,0 +1,213 @@
+{
+ "session": "A01",
+ "result_file_present": true,
+ "real_model_runs": 3,
+ "tasks": [
+  {
+   "id": "T1",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始标记 seq=2、结束标记 seq=11 都在；其间 6 次真实动作（fill、click×2、type×2、press），无失败。截图 0009 显示“第一章”下两段正文和“本章 180 字”。输入的两段共 179 个字符（159 个汉字），满足“至少两段、不少于 120 字”。自述的动作数 9 含截图、看屏和标记前的 home。"
+  },
+  {
+   "id": "T2",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq=12/30 都在；其间 6 次真实动作（点消息框、打字、点发送，各两轮）。截图 0020 显示“正在处理…”和“停止”；0023 显示方向三、“我个人倾向方向一”、“用了技能：先对齐再动笔”；0032 显示作者的表态和“好，那就只对方向三的思路，不写正文。”。trace 里对应两个已完成的请求，都有服务端上报用量。注意两点：（1）回复到达后截图只露出回复的后半段，方向一、方向二和“用时 1 分 52 秒 · 做了 1 步”只在文字列表里（last-snapshot.txt 可见），作者没有滚动；（2）0032 这张截图是在 T3 开始标记之后拍的（seq=32），内容仍属 T2。"
+  },
+  {
+   "id": "T3",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq=31/43 都在；其间 9 次真实动作，其中 1 次点击超时失败（seq=33），1 次回车没有落在正文（seq=34，当时网络记录里没有任何请求）。截图 0045 显示新增两段和“本章 363 字”；新增两段共 181 个字符，满足不少于 100 字。正文里没有方向一、方向二的内容。没有粘贴动作，也没有采纳助手文字的请求。“没有使用助手的文字”要打折扣：作者是自己打字的，但“几时几分走的”“按时辰排堂”“攥着……旧怀表”这些措辞与助手方向三的提纲高度重合。"
+  },
+  {
+   "id": "T4",
+   "outcome_claimed": "failed",
+   "verdict": "confirmed",
+   "note": "标记 seq=44/53 都在；其间 5 次真实动作（点“更多”、Esc、悬停字数、点作品名、Esc）。截图 0045、0047、0051 整屏都没有“保存”“已保存”或保存时间；“更多”菜单只有撤销、重做；作品名菜单只有“全部项目”“重命名”。失败的结论成立。两点保留：三次尝试总共只用了约 14 秒；悬停字数那一步没有截图，事件记录显示有 1 行变化但内容没有记下，所以“悬停后屏幕没有变化”没有截图支持。"
+  },
+  {
+   "id": "T5",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq=54/62 都在；其间正好 2 次真实动作（reopen、点作品名），刚够有效任务的下限。“逐字一致”经复核者独立核对属实：seq=57–60 四次 read 读出的全文与 drafts/p1–p4.txt 逐字节相同，也与当初输入的文字相同；drafts 文件的写入时间（13:30:13、13:34:01）早于对应的输入动作，不是事后从屏幕抄回去的。作者自己的比对过程不在浏览器记录里（四次 read 在 0.2 秒内完成，4 秒后标记成功）。截图 0061 显示四段正文和“本章 363 字”。首页列出作品名这一步没有截图，只有 seq=55/56 的事件支持。"
+  },
+  {
+   "id": "T6",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq=63/76 都在；其间 5 次真实动作（点“历史对话”、点对话条目、点消息框、打字、点发送）。截图 0065 显示回来后助手栏是空的；0068 显示昨天的第二轮问答已恢复；0074 显示对“那再下一幕呢”的新回复（方向三“等七分钟过去”和“我建议选方向一”）。last-snapshot.txt 里两轮旧问答和新回复齐全，新回复开头是“这一幕最好先接住屋里那两个殡仪馆的人”，用到了作者昨天写进正文的内容。作者只发了“那再下一幕呢”六个字，没有重述。trace 里第三个请求已完成，有上报用量。两点保留：0065 与 0061 是同一画面（文件完全相同）；历史列表里那一条“2 分钟前”没有截图。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "写作页没有任何可见的保存状态，作者无法确认稿子已保存（T4 失败）",
+   "category": "UX",
+   "severity_guess": "P2",
+   "what_happened": "写完下一幕后，整屏与正文状态有关的文字只有“本章 363 字”。“更多”菜单只有撤销和重做，作品名菜单只有“全部项目”和“重命名”。作者试了三处后按放弃条件记为失败。实际上内容是保存了的：每次输入后都有一次保存请求成功返回（共 7 次，全部 200），第二天重开后四段逐字一致。也就是说产品保存了，但屏幕没有告诉作者。",
+   "expected": "作者预期屏幕上有一处写着“已保存”、“自动保存”或保存时间，让他离开前能放心。",
+   "evidence": [
+    "sessions/A01/shots/0045-t3-scene-written.png",
+    "sessions/A01/shots/0047-t4-more-menu.png",
+    "sessions/A01/shots/0051-t4-project-menu.png",
+    "sessions/A01/events.jsonl#seq=46",
+    "sessions/A01/events.jsonl#seq=49",
+    "sessions/A01/events.jsonl#seq=50",
+    "sessions/A01/events.jsonl#seq=53",
+    "sessions/A01/net.jsonl#path=manuscript/author-edits"
+   ],
+   "test_artifact_risk": "低。残余不确定有三点：如果存在只闪现一两秒的保存提示，截图会错过（0045 拍在最后一次保存请求之后约 4.5 秒）；三次尝试总共约 14 秒，没有进“项目设置”；悬停字数那一步没有截图。"
+  },
+  {
+   "title": "助手每次回复要等 52 到 112 秒；去掉排队后模型本身仍要 20 到 74 秒",
+   "category": "PERFORMANCE",
+   "severity_guess": "P2",
+   "what_happened": "三次提问从发送到回复完成分别是 112 秒、52.5 秒、74 秒。按请求编号里自带的时间拆开：第一次有 58 秒在排队，模型实际用 54 秒（两次模型调用）；第二次排队 32 秒，模型 20 秒；第三次（Worker 加到 4 个之后）排队不到 0.1 秒，模型 74 秒，输出 2739 token。第一次等待期间，作者在发送后第 8、16、50、56、59 秒看到的都是静止的“正在处理…”和“停止”按钮。",
+   "expected": "作者预期像问人一样很快有回应，或者至少能看出对方在做什么、还要等多久。",
+   "evidence": [
+    "sessions/A01/shots/0020-t2-processing.png",
+    "sessions/A01/events.jsonl#seq=16",
+    "sessions/A01/events.jsonl#seq=17",
+    "sessions/A01/events.jsonl#seq=19",
+    "sessions/A01/events.jsonl#seq=21",
+    "sessions/A01/events.jsonl#seq=28",
+    "sessions/A01/events.jsonl#seq=72",
+    "sessions/A01/net.jsonl#ts=2026-12-25T13:32:20.184Z",
+    "sessions/A01/net.jsonl#ts=2026-12-25T13:33:28.292Z",
+    "sessions/A01/net.jsonl#ts=2026-12-25T13:36:21.106Z",
+    "sessions/A01/trace.jsonl#run_id=01a2ad65-5061-7a80-b9ae-5044d7a214d1",
+    "sessions/A01/trace.jsonl#run_id=01a2ad69-9241-7df1-860b-bfcffcf8096c"
+   ],
+   "test_artifact_risk": "部分是假象。前两次请求都落在 UTC 13:33 之前只有一个 Worker 的时段，排队的 58 秒和 32 秒不能算单用户延迟；作者自述的“1 分 52 秒”含排队。可信的单用户数字只有第三次的 74 秒，且只有一个样本。另外，“等待期间没有其他进度文字”只在排队阶段被观察到：模型真正生成的那段时间，作者用的是 60 秒和 90 秒的固定等待，屏幕上显示过什么没有记录，不能据此说产品没有流式输出或进度提示。排队与模型用时的拆分来自请求编号里的时间戳，是复核者的推算；它与网络记录的发送和结束时刻相差不到 50 毫秒。三个 watch 请求以 ERR_ABORTED 结束，时刻与请求完成一致，没有控制台错误，不算故障。"
+  },
+  {
+   "title": "第二天回来写作助手栏是空的，昨天的讨论要点一个没有文字的图标才能找回",
+   "category": "DISCOVERABILITY",
+   "severity_guess": "P3",
+   "what_happened": "重开后进入作品，正文在，但右侧写作助手栏只有空白和消息框。作者点栏顶的“历史对话”按钮，再点列表里那条对话，昨天两问两答才出现。截图上这个按钮是一个钟形小图标，旁边没有文字。作者两次点击就找到了，没有误操作。",
+   "expected": "作者预期回到作品时，昨天和助手说过的话还在原处，或者有一个看得懂文字的入口。",
+   "evidence": [
+    "sessions/A01/shots/0065-t6-assistant-empty.png",
+    "sessions/A01/shots/0068-t6-history-restored.png",
+    "sessions/A01/events.jsonl#seq=64",
+    "sessions/A01/events.jsonl#seq=66",
+    "sessions/A01/events.jsonl#seq=67"
+   ],
+   "test_artifact_risk": "方向相反的假象：自动化作者看的是文字列表，里面这个图标带有“历史对话”的名字，所以一次就找到。真人只看得到钟形图标，实际的寻找成本很可能比本次记录高，严重度可能应上调到 P2，需要真人或只看截图的复现来确认。"
+  },
+  {
+   "title": "消息框没打字前看不到“发送”按钮，只有一个没有解释的“豆包 Seed 2.1 Pro 中”按钮",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "空消息框右下角只有“豆包 Seed 2.1 Pro 中”。作者打字之后“发送”按钮才出现。屏幕上没有说明那个按钮是什么，也没有说明“中”指什么。作者第一次就发送成功，没有误操作。",
+   "expected": "首次使用 AI 的作者预期消息框旁一直有一个看得懂的“发送”，并且不出现看不懂的名称。",
+   "evidence": [
+    "sessions/A01/shots/0009-t1-opening.png",
+    "sessions/A01/shots/0020-t2-processing.png",
+    "sessions/A01/events.jsonl#seq=14",
+    "sessions/A01/events.jsonl#seq=15"
+   ],
+   "test_artifact_risk": "低。但这次没有造成任何阻碍，只是作者记下的困惑。"
+  },
+  {
+   "title": "助手回复旁的“用了技能：先对齐再动笔”“用时…做了 1 步”，以及菜单里的“⌘Z”，屏幕上都没有解释",
+   "category": "MENTAL-MODEL",
+   "severity_guess": "P3",
+   "what_happened": "第一条回复下方有一行“用了技能：先对齐再动笔”，上方有“用时 1 分 52 秒 · 做了 1 步”。“更多”菜单里撤销、重做旁显示“⌘Z”“⇧⌘Z”。作者的画像是只熟悉普通文字处理软件、不懂术语，他记录了这些文字没有解释，但没有因此停下。",
+   "expected": "作者预期屏幕上的每个词都看得懂，或者能就地看到一句解释。",
+   "evidence": [
+    "sessions/A01/shots/0023-t2-suggestions.png",
+    "sessions/A01/shots/0047-t4-more-menu.png",
+    "sessions/A01/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "中。“用时…做了 1 步”只出现在文字列表里，截图上被滚出了可见区域。“⌘”是 Mac 键盘符号，而测试用的是无界面 Chromium；是产品在非 Mac 上也显示它，还是测试浏览器被识别成了 Mac，本目录的记录无法判断。"
+  },
+  {
+   "title": "想接着写时点正文末尾的空白处没点上，随后的回车落到了助手的消息框",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "作者点正文下方的空白段落，工具等了 8 秒报超时。紧接着按的回车没有进正文，也没有发出任何请求（当时焦点还留在助手的消息框）。作者改为点最后一段文字，按 6 次下方向键和 End，再回车，才接着写下去。",
+   "expected": "作者预期像普通文字处理软件那样，点一下文末空白处就能接着打字。",
+   "evidence": [
+    "sessions/A01/events.jsonl#seq=33",
+    "sessions/A01/events.jsonl#seq=34",
+    "sessions/A01/events.jsonl#seq=35",
+    "sessions/A01/events.jsonl#seq=36",
+    "sessions/A01/events.jsonl#seq=37",
+    "sessions/A01/events.jsonl#seq=38",
+    "sessions/A01/shots/0045-t3-scene-written.png"
+   ],
+   "test_artifact_risk": "高。失败的是自动化工具对某个空元素的点击（超时 8 秒），不是真人按坐标点空白处。真人点文末空白能不能把光标放到末尾，这份记录回答不了，需要按坐标点击的复现。不应据此记为产品缺陷。"
+  },
+  {
+   "title": "文字列表里最新一条作者消息在对话区顶部多出现一次；截图上对话区顶部有被遮住一半的气泡",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "结束时的页面文字列表里，“那再下一幕呢”出现两次：一次在对话区最上方，一次在它本来的位置。截图 0032、0045、0068 的对话区顶部有一个只露出下半截的气泡。",
+   "expected": "作者预期每句话只出现一次，气泡完整可读。",
+   "evidence": [
+    "sessions/A01/last-snapshot.txt",
+    "sessions/A01/shots/0032-t2-choice-reply.png",
+    "sessions/A01/shots/0045-t3-scene-written.png",
+    "sessions/A01/shots/0074-t6-followup-reply.png"
+   ],
+   "test_artifact_risk": "高。重复只在文字列表（可访问性树）里能看到，真人看不到这份列表；截图 0074 里它表现为固定在顶部的当前问题气泡，看起来是有意的设计。半截气泡是正常的滚动位置。对真人的影响可能只限于读屏软件会把这句话念两遍。"
+  },
+  {
+   "title": "（复核者补充）长回复到达后，助手栏停在回复的末尾，开头在可见区域之外",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "第一条和第三条回复到达后的截图里，助手栏只露出回复的后半段（方向二的最后一行、方向三和结尾的推荐）。方向一、方向二的开头在上方，要往上滚才能读到。作者全程没有滚动，是从文字列表里读到三个方向的。作者没有把这一点报为摩擦。",
+   "expected": "作者预期回复出现时从第一句开始读。",
+   "evidence": [
+    "sessions/A01/shots/0023-t2-suggestions.png",
+    "sessions/A01/shots/0074-t6-followup-reply.png",
+    "sessions/A01/events.jsonl#seq=22",
+    "sessions/A01/events.jsonl#seq=73"
+   ],
+   "test_artifact_risk": "中。截图是在回复完成后 14 到 21 秒拍的，生成过程中画面如何滚动没有记录。这一条同时说明 T2“读到三个方向”靠的是文字列表而不是可见画面，真人需要多一步滚动。"
+  },
+  {
+   "title": "（复核者补充）“本章 N 字”比实际输入的字符数多，多出的数等于段落数减一",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "作者输入的四段分别是 75、104、80、101 个字符（含标点）。屏幕显示的字数依次是 75、180、261、363，而累计字符数是 75、179、259、360。四个数据点都符合“字符数加上段落分隔的个数”。",
+   "expected": "作者预期字数就是自己写的字数（含标点），不把换段算作一个字。",
+   "evidence": [
+    "sessions/A01/events.jsonl#seq=6",
+    "sessions/A01/events.jsonl#seq=8",
+    "sessions/A01/events.jsonl#seq=39",
+    "sessions/A01/events.jsonl#seq=41",
+    "sessions/A01/shots/0009-t1-opening.png",
+    "sessions/A01/shots/0045-t3-scene-written.png"
+   ],
+   "test_artifact_risk": "低。字符数由复核者从输入记录直接数出。但复核者没有读产品的设计，不知道这个计数规则是否有意为之；75 和 261 两个中间值来自作者自述，没有截图。作者本人没有报告这一点。"
+  },
+  {
+   "title": "等待命令 idle 约 6 秒就返回，作者改用固定等待，等待时间和等待期间的画面记录不准",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "idle 四次都在 6 到 8 秒后返回“页面没有变化”，而助手还在处理。作者改用 30、60、90 秒的固定等待。因此作者自述的“等了约一分钟到一分半钟”是等待命令的时长，不是产品的回复时长；模型生成期间屏幕显示了什么也没有被记录。",
+   "expected": "说明书告诉作者等回复用 idle，它应当等到回复出现。",
+   "evidence": [
+    "sessions/A01/events.jsonl#seq=16",
+    "sessions/A01/events.jsonl#seq=17",
+    "sessions/A01/events.jsonl#seq=19",
+    "sessions/A01/events.jsonl#seq=27",
+    "sessions/A01/events.jsonl#seq=21",
+    "sessions/A01/events.jsonl#seq=28",
+    "sessions/A01/events.jsonl#seq=72"
+   ],
+   "test_artifact_risk": "这本身就是测试工具的限制，实验方法第 9 节已记录（A01 属于旧行为的会话）。回复的真实用时应以 net.jsonl 和 trace.jsonl 为准。"
+  }
+ ],
+ "worked_well": [
+  "首页填作品名、点“创建项目”后直接进入第一章，第 5 个动作就写下了第一段（events seq=3–6，截图 0009）。",
+  "每次输入后保存请求都成功（7 次，全部 200）；关掉浏览器重开后，四段正文与作者记下的原文逐字节相同（复核者独立核对 seq=57–60 与 drafts/）。",
+  "助手不需要作者贴正文就读到了稿子：回复里用到了老周、邮局、粮店、车站、学校钟楼，以及作者后来写的两个殡仪馆的人和枕头（last-snapshot.txt）。",
+  "作者说“这一幕我想自己动手写，你先不用替我写正文”之后，助手回复“只对方向三的思路，不写正文”，正文没有被改动（截图 0032；这段时间没有任何改稿请求）。",
+  "昨天的两问两答在“历史对话”里完整保留；只问一句“那再下一幕呢”就得到接着昨天的回复，作者没有重述任何内容（截图 0068、0074）。",
+  "三次助手请求全部完成，都有服务端上报的 token 用量（共 4 次模型调用）；网络记录里没有 4xx、5xx，也没有控制台错误。"
+ ]
+}

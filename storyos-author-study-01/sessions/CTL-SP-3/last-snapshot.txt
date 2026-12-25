@@ -1,0 +1,75 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - separator "调整目录宽度" [ref=e4]
+    - separator "调整写作助手宽度" [ref=e5]
+    - complementary [ref=e6]:
+      - generic [ref=e8]:
+        - heading [level=1] [ref=e10]:
+          - button "退潮线 3" [ref=e11] [cursor=pointer]
+        - button "搜索稿件" [ref=e15] [cursor=pointer]
+        - button "新建" [ref=e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=e23]:
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e26]:
+              - button "折叠卷" [expanded] [ref=e27] [cursor=pointer]
+              - generic [ref=e30]:
+                - generic "第一卷" [ref=e31]
+                - button "卷菜单" [ref=e32] [cursor=pointer]
+            - list [ref=e37]:
+              - listitem [ref=e38]:
+                - button "第一章" [ref=e39] [cursor=pointer]
+                - button "章菜单" [ref=e40] [cursor=pointer]
+      - generic [ref=e45]:
+        - link "项目设置" [ref=e46] [cursor=pointer]:
+          - /url: /projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/settings
+        - button "导出稿件" [ref=e52] [cursor=pointer]
+    - generic [ref=e55]:
+      - button "更多" [ref=e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e62]
+      - generic [aria-hidden] [ref=e64] [cursor=pointer]
+      - generic [ref=e72]:
+        - paragraph [ref=e73]: 十月二十六日下午，方既白回到盐仓镇。盐仓街四十三号的门锁有些锈，她拧了三回才拧开。
+        - paragraph [ref=e74]: 阿婆走了一个多月，屋里还留着晒干的海带味。靠墙的樟木柜里，蓝色硬壳的潮汐本码得整整齐齐，一年一本，一共四十一本。她是修档案的，手一碰到纸就慢下来，一本一本按年份抽出来看书脊。
+        - paragraph [ref=e75]: 天快黑的时候有人敲门。门外站着骆听潮，镇中心小学的语文老师，手里还拎着没批完的作业本。
+        - paragraph [ref=e76]: “既白姐，”她说，“我想求你一件事。兰贞婆的本子里，有没有记二〇〇四年十一月十七号那一夜？就是我爸不见的那一夜。”
+        - paragraph [ref=e77]: 方既白把第二十一本抽出来，翻到十一月。十六日的后面直接是十八日。中间那一页不见了，撕口平平整整，是用裁纸刀裁的。
+        - paragraph [ref=e78]: 她用指腹摸了摸那道裁口，没有说话。
+        - group "候选文字，尚未成为正文" [ref=e129]:
+          - paragraph [ref=e130]: 她用指腹摸了摸那道裁口，没有说话。 她把本子拿到窗边。天光只剩窄窄的一道，落在窗台的盐霜上。她侧着裁口去迎光：刀口在靠近书脊的地方顿了半分，起了一点毛。拿刀的人平时不熟刀。 “这一本平时放在哪儿？”她问。 “和别的一起，在樟木柜里。”骆听潮把作业本换到左手，“婆婆走后，没人开过柜门。” 方既白没接话。封底内侧有一处纸不平，像被什么硌过。她用指甲沿边轻轻一挑，布面下露出一行铅笔压痕，字早擦没了，只在斜光里一笔一笔浮出来： 十七夜，去船底问罗师傅。 “罗师傅是谁？” 骆听潮低头去看，作业本从臂弯滑下去，散了一地，她没蹲。 “邻县船厂的，”她说，“我上小学那几年，婆婆年年腊月带我去给他送海带，送到就回，从不在他那儿吃饭。” 方既白把本子翻回裁口，用掌心压平。 “明天，”她说，“你带我去。”
+          - generic [ref=e131]:
+            - button "接受" [ref=e132] [cursor=pointer]
+            - button "拒绝" [ref=e133] [cursor=pointer]
+      - paragraph [ref=e79]
+      - generic [ref=e80]: 本章 306 字
+    - complementary "写作助手对话" [ref=e84]:
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - strong [ref=e87]: 写作助手
+          - button "新对话" [ref=e88] [cursor=pointer]
+          - button "历史对话" [ref=e91] [cursor=pointer]
+        - generic [ref=e134]:
+          - paragraph [ref=e136]: 请用主角的有限视角试写下一场戏，约 300 字。
+          - button "用时 1 分 17 秒 · 做了 1 步" [ref=e139] [cursor=pointer]
+          - paragraph [ref=e142]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+          - generic [ref=e143]:
+            - paragraph [ref=e144]:
+              - button "第一章 · 第1处修改 延续上一场的裁口线索，用方既白修档案的眼力推进发现；所有信息只通过她的观察和骆听潮的回答给出，结尾落在她的决定上，不越视角揭示罗师傅的真实身份。" [ref=e145] [cursor=pointer]:
+                - generic [ref=e146]: 第一章 · 第1处修改
+                - generic [ref=e149]: 延续上一场的裁口线索，用方既白修档案的眼力推进发现；所有信息只通过她的观察和骆听潮的回答给出，结尾落在她的决定上，不越视角揭示罗师傅的真实身份。
+            - button "回到原来的章节" [ref=e150] [cursor=pointer]
+          - generic [ref=e151]:
+            - paragraph [ref=e152]: 已按方既白的有限视角试写了下一场（约 300 字），作为修改建议等你决定。
+            - paragraph [ref=e153]: 这场戏紧接裁口：她借斜光看出用刀的人并不熟刀，又从封底布面下发现一行被擦掉的铅笔压痕——“十七夜，去船底问罗师傅”；线索全部经她的眼睛和她与骆听潮的问答给出，只点出“罗师傅”这个名字和腊月送海带的旧例，不揭示他是谁、船底藏着什么。结尾落在她的决定上：“明天，你带我去。”
+            - paragraph [ref=e154]: 你可以直接接受、修改或拒绝这条建议；如果想要更克制（比如让压痕只出现半个名字），或让这场戏停在发现压痕、不决定去船厂，我可以再改。
+          - button "参考了：其他 · 十一月十七夜真相" [ref=e156] [cursor=pointer]
+          - generic [ref=e161]:
+            - button "复制" [ref=e162] [cursor=pointer]
+            - button "重新生成" [ref=e166] [cursor=pointer]
+            - button "从这里分出新对话" [ref=e170] [cursor=pointer]
+            - time [ref=e173]: 刚刚
+        - generic [ref=e122]:
+          - textbox "给写作助手的消息" [active] [ref=e123]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e125] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e126] [cursor=pointer]

@@ -1,0 +1,266 @@
+{
+ "id": "seq-0234",
+ "seed": 234,
+ "profile": "selkeys_shift_up_backward_cross_type_dwell",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 2.69,
+  "end": 2.47
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 508865761
+  },
+  {
+   "op": "select_keys",
+   "method": "shift_up_backward",
+   "span": "cross",
+   "action": "type",
+   "body": "卖盐的女人在挂着铜铃的门廊下把一封没有署名的信折了又折，谁也没有说话。",
+   "dwell_ms": 3000
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "60e4bab9e6bf51de",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|shift_up_backward:cross:type:dwell3000|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|mid,p1,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:page_step|mid,p2-3,c1,hist,nofault|gap400>reload|settled|mid,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 444,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 454,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 899,
+   "variant": "shift_up_backward:cross:type:dwell3000",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 296
+    },
+    "to": {
+     "k": 2,
+     "o": 60
+    },
+    "selected_chars": 426,
+    "selection_card": {
+     "shown": true,
+     "text": "424 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor",
+    "typed": {
+     "chars": 41,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 56
+    }
+   },
+   "ms": 6150,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 7050,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "select_type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 545,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 7596,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 697,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 8293,
+   "variant": "settled",
+   "ms": 216,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "shift_up_backward",
+   "span": "cross",
+   "action": "type",
+   "selected_chars": 426,
+   "paragraphs_spanned": 3,
+   "card_before_action": {
+    "shown": true,
+    "text": "424 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "select_type",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 6,
+  "ok": 6,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 8858,
+  "per_op_ms": [
+   454,
+   6150,
+   545,
+   697,
+   216
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 340,
+    "scale": 0,
+    "seq": "0234"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 15,
+    "scale": 990,
+    "seq": "0234",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 990,
+    "seq": "0234"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.2,
+    "scale": 990,
+    "seq": "0234"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.1,
+    "scale": 607,
+    "seq": "0234"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.2,
+    "scale": 607,
+    "seq": "0234"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17,
+    "scale": 607,
+    "seq": "0234"
+   },
+   {
+    "kind": "undo",
+    "ms": 18.2,
+    "scale": 607,
+    "seq": "0234",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 990,
+    "seq": "0234"
+   },
+   {
+    "kind": "page_open",
+    "ms": 109,
+    "scale": 607,
+    "seq": "0234",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 105,
+    "scale": 607,
+    "seq": "0234",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:04:25.856Z",
+ "ended_at": "2026-12-25T14:04:34.714Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 234 --id 234 --profile selkeys_shift_up_backward_cross_type_dwell --force"
+}

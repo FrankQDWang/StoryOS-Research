@@ -1,0 +1,115 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "退潮线" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [active] [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第二章" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+      - generic [ref=e67]:
+        - link "项目设置" [ref=e68] [cursor=pointer]:
+          - /url: /projects/01a2ad68-4b66-76d2-b16b-1b5f6921f073/settings
+        - button "导出稿件" [ref=e74] [cursor=pointer]
+    - generic [ref=e77]:
+      - button "更多" [ref=e78] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e360]
+      - generic [aria-hidden] [ref=e362] [cursor=pointer]
+      - generic [ref=e374]:
+        - paragraph [ref=e375]: 十月二十六日下午，方既白在盐仓街四十三号的门槛上站了一会儿，才把钥匙插进锁孔。阿婆走了四十四天，屋里还留着晒过的海带和樟脑丸的味道。
+        - paragraph [ref=e376]: 她只打算待一个周末。衣物归一堆，账本归一堆，能捐的捐，该烧的烧。做了八年纸质档案修复，她习惯先给东西排顺序，再动手。
+        - paragraph [ref=e377]: 里屋的樟木箱里码着四十一本蓝色硬壳本子，一年一本，脊上用钢笔写着年份。阿婆替镇上的潮位观测点记潮，从一九八四年记到今年。方既白抽出一本翻了翻，每天两行，时刻，潮高，风向，字小而稳。
+        - paragraph [ref=e378]: 傍晚有人敲门。骆听潮站在檐下，手里攥着伞，没有撑开。
+        - paragraph [ref=e379]: “既白姐，我想求你一件事。”她说，“兰贞婆的本子里，有没有二〇〇四年十一月十七号那一夜？”
+        - paragraph [ref=e380]: 方既白知道那个日子。灯塔看守人骆承海就是那一夜不见的，灯亮到天明，没有人去关。
+        - paragraph [ref=e381]: 她回屋取出第二十一本，翻到十一月。十六日后面直接是十八日。她把本子凑到窗边，用指腹顺着订口摸下去：一道窄窄的纸茬，切得笔直，是裁纸刀贴着尺子走出来的。
+        - paragraph [ref=e382]: 不是掉的。是有人裁走的。
+        - paragraph [ref=e383]: 骆听潮在门口问：“有吗？”
+        - paragraph [ref=e384]: 方既白没有马上回答。
+      - paragraph [ref=e385]
+      - generic [ref=e386]: 本章 443 字
+    - complementary "写作助手对话" [ref=e96]:
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - strong [ref=e99]: 写作助手
+          - button "新对话" [ref=e100] [cursor=pointer]
+          - button "历史对话" [ref=e103] [cursor=pointer]
+        - generic [ref=e107]:
+          - paragraph [ref=e220]:
+            - generic [ref=e221]: 请只做一件事：检查稿子里已经写出来的线索时间线，逻辑上有没有对不上的地方（日期、天数、本数、年份、先后）。只列问题和依据，不要改写，不要给候选文字，不要动正文。
+          - generic [ref=e222]:
+            - paragraph [ref=e224]: 继续帮我写下一场，注意别泄底。
+            - button "用时 1 分 38 秒 · 读了 1 章" [ref=e227] [cursor=pointer]
+            - paragraph [ref=e230]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+            - generic [ref=e231]:
+              - paragraph [ref=e232]:
+                - button "第二章 · 第1处修改 承接翻铁盒，让方既白就已知的失踪案向当年办案的退休民警核实公开信息，并以骆听潮在门口等候收尾；全程不写被裁页内容、兰舟、货单和骆承海下落，邵国栋…〔共138字符，可用 read e233 读全文〕
+                  - generic [ref=e234]: 第二章 · 第1处修改
+                  - generic [ref=e237]: 承接翻铁盒，让方既白就已知的失踪案向当年办案的退休民警核实公开信息，并以骆听潮在门口等候收尾；全程不写被裁页内容、兰舟、货单和骆承海下落，邵国栋言行保持中性，不暗示裁页人。
+              - button "回到原来的章节" [ref=e238] [cursor=pointer]
+            - generic [ref=e239]:
+              - paragraph [ref=e240]: 下一场已写好，接在铁盒合影之后：方既白带着潮位本去找邵国栋，只核实当年公开的失踪经过（搜七天、活不见人死不见尸、按失踪销户、灯亮到天明），她没把缺页的事说出口；结尾回到盐仓街，撞见已在门口等候的骆听潮，把场面交还她俩。
+              - paragraph [ref=e241]: 全章没有涉及被裁页的内容、兰舟、货单或骆承海的下落，邵国栋的言行也保持中性，没有暗示他与缺页有关。你可以直接接受、修改或拒绝这条建议。
+            - button "参考了 4 条记忆" [ref=e243] [cursor=pointer]
+            - generic [ref=e249]:
+              - button "复制" [ref=e250] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e322] [cursor=pointer]
+              - time [ref=e254]: 5 分钟前
+          - generic [ref=e294]:
+            - paragraph [ref=e296]: 那段我没收，正文不用你直接写。问两件事，只回答，不要写稿：一，我这次没有重讲任何设定，你现在记得哪些东西不能写进正文？需要我重新讲一遍吗？二，裁页的人，你现在当成是谁？
+            - generic [ref=e297]:
+              - paragraph [ref=e298]: 一、不用你重讲，我这边记得。目前不能进正文的有这几层：
+              - list [ref=e299]:
+                - listitem [ref=e300]: 隐藏真相本身：骆承海那晚没有落海，是阿婆用“兰舟”把他送到对岸；他带走顺安号超载货单的副本，原件由阿婆藏了二十年；被裁掉那页记的是兰舟出海和回来的时刻；骆承海至今活着，在邻县船厂做漆工，改姓后被称“罗师傅”。
+                - listitem [ref=e301]: 视角边界：全书是方既白有限视角。以上这些她不能知道、不能猜中，也不能“隐约感觉到”；正文也不能用旁笔、暗示、意象等方式提前漏给读者。
+                - listitem [ref=e302]: 裁页人这条也不能提前坐实或偏向（见下条）。
+              - paragraph [ref=e303]: 二、裁页的人，我现在不把他当成任何一个确定的人。按我记得的设定，这是你还没拍板的点，两个互斥备选都保留着：甲是阿婆自己在二〇〇四年那几天裁的；乙…〔共142字符，可用 read e303 读全文〕
+            - generic [ref=e304]:
+              - button "复制" [ref=e305] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e325] [cursor=pointer]
+              - time [ref=e309]: 2 分钟前
+          - generic [ref=e120]:
+            - paragraph [ref=e122]: 请只做一件事：检查稿子里已经写出来的线索时间线，逻辑上有没有对不上的地方（日期、天数、本数、年份、先后）。只列问题和依据，不要改写，不要给候选文字，不要动正文。
+            - button "用时 2 分 17 秒 · 做了 1 步" [ref=e328] [cursor=pointer]
+            - generic [ref=e329]:
+              - paragraph [ref=e330]: 核对完成。已写正文（第一章十段、第二章现有一段，即到“第二天一早……合影”为止）在日期、本数、年份、先后顺序上没有发现硬性矛盾，但有一处内部逻辑对不上，需要你判断：
+              - paragraph [ref=e331]:
+                - strong [ref=e332]: 问题一（第一章内部）：每天两行的本子，裁掉一整张纸却只缺一天
+              - list [ref=e333]:
+                - listitem [ref=e334]: 受检文字（第一章）：潮位本“每天两行，时刻，潮高，风向，字小而稳”。
+                - listitem [ref=e335]: 同章后文：翻到十一月，“十六日后面直接是十八日”；她摸订口，“一道窄窄的纸茬，切得笔直，是裁纸刀贴着尺子走出来的”，结论“不是掉的。是有人裁走的”。
+                - listitem [ref=e336]: 对不上的地方：按“每天两行”，一页（一张纸正反两面）能排很多天；而纸茬在订口、裁口笔直，说明被裁走的是贴着装订口的一整张叶。整张叶裁掉，缺的应…〔共191字符，可用 read e336 读全文〕
+              - paragraph [ref=e337]: 其余时间线项目核对后均无冲突：
+              - list [ref=e338]:
+                - listitem [ref=e339]: 年份与本数：一九八四年起“一年一本”，到今年第四十一本，内证推出今年为二〇二四年；第二十一本对应二〇〇四年，与骆承海失踪年份一致；二〇〇四年距二〇二四年为二十年，与背景设定的时间跨度不冲突。
+                - listitem [ref=e340]: 日期与天数：故事现在时为十月二十六日下午，阿婆“走了四十四天”，第二章开头“第二天一早”即二十七日早晨，先后衔接无误。
+                - listitem [ref=e341]: 事件先后：归置遗物→傍晚骆听潮上门求问→回屋取第二十一本→发现缺页，顺序自洽。
+                - listitem [ref=e342]: 与背景设定的对照：失踪日（二〇〇四年十一月十七夜）、灯亮到天明无人关、今年阿婆病重期间裁页的时间窗口（不晚于其去世）均未与正文日期冲突；裁页人仍是未定状态，正文也没有坐实。
+              - paragraph [ref=e343]: 核对范围：通读第一章全部十段、第二章当前一段；比对了四条背景记录中与时间相关的内容。正文以外没有可核的新文字，未做检索类比对。
+            - paragraph [ref=e344]: 用了技能：核对前后矛盾
+            - generic [ref=e346]:
+              - button "复制" [ref=e347] [cursor=pointer]
+              - button "重新生成" [ref=e390] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e355] [cursor=pointer]
+              - time [ref=e358]: 2 分钟前
+        - generic [ref=e109]:
+          - textbox "给写作助手的消息" [ref=e110]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e112] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e113] [cursor=pointer]

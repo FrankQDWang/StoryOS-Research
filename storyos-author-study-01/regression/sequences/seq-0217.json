@@ -1,0 +1,247 @@
+{
+ "id": "seq-0217",
+ "seed": 217,
+ "profile": "selkeys_triple_click_cross_paste",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.68,
+  "end": 1.54
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 87387414
+  },
+  {
+   "op": "select_keys",
+   "method": "triple_click",
+   "span": "cross",
+   "action": "paste",
+   "body": "阿禾在漏雨的候船室里听见有人喊自己的小名，水面起了一层细纹。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "d0315f9ea9fa388a",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|triple_click:cross:paste|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|small,p2-3,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:page_step|mid,p2-3,c1,hist,nofault|gap400>reload|settled|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 443,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 465,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 909,
+   "variant": "triple_click:cross:paste",
+   "resolved": {
+    "from": {
+     "k": 1,
+     "o": 0
+    },
+    "to": {
+     "k": 2,
+     "o": 330
+    },
+    "selected_chars": 661,
+    "selection_card": {
+     "shown": true,
+     "text": "660 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor"
+   },
+   "ms": 1094,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 2004,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "select_paste",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 788,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 2792,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 693,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3486,
+   "variant": "settled",
+   "ms": 214,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "triple_click",
+   "span": "cross",
+   "action": "paste",
+   "selected_chars": 661,
+   "paragraphs_spanned": 2,
+   "card_before_action": {
+    "shown": true,
+    "text": "660 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "select_paste",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 4,
+  "ok": 4,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 4061,
+  "per_op_ms": [
+   465,
+   1094,
+   788,
+   693,
+   214
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 329,
+    "scale": 0,
+    "seq": "0217"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 21.7,
+    "scale": 990,
+    "seq": "0217",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 990,
+    "seq": "0217"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 366,
+    "seq": "0217"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 366,
+    "seq": "0217"
+   },
+   {
+    "kind": "undo",
+    "ms": 8.3,
+    "scale": 366,
+    "seq": "0217",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.2,
+    "scale": 990,
+    "seq": "0217"
+   },
+   {
+    "kind": "page_open",
+    "ms": 111,
+    "scale": 366,
+    "seq": "0217",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 125,
+    "scale": 366,
+    "seq": "0217",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:01:56.584Z",
+ "ended_at": "2026-12-25T14:02:00.645Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 217 --id 217 --profile selkeys_triple_click_cross_paste --force"
+}

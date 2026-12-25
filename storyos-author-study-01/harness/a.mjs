@@ -48,6 +48,21 @@ for (let i = 0; i < rest.length; i += 1) {
 }
 if (typeof args.value === 'string' && cmd !== 'paste') args.value = args.value.replace(/\n$/, '');
 
+// The browser of a session starts on the first command, with the user of the session metadata.
+function alive() {
+  try { process.kill(JSON.parse(fs.readFileSync(daemonFile, 'utf8')).pid, 0); return true; } catch { return false; }
+}
+if (!alive()) {
+  const meta = JSON.parse(fs.readFileSync(path.join(dir, 'metadata.json'), 'utf8'));
+  fs.rmSync(daemonFile, { force: true });
+  const mode = meta.mode === 'strict_blind' || !meta.mode ? 'blind' : meta.daemon_mode ?? 'blind';
+  const child = spawn(process.execPath, [path.join(here, 'authord.mjs'), session, String(meta.user_index), mode], {
+    detached: true, stdio: ['ignore', fs.openSync(path.join(dir, 'daemon.log'), 'a'), fs.openSync(path.join(dir, 'daemon.log'), 'a')],
+  });
+  child.unref();
+  for (let i = 0; i < 150 && !fs.existsSync(daemonFile); i += 1) await new Promise((resolve) => setTimeout(resolve, 100));
+  if (cmd === 'stop') process.exit(0);
+}
 const { port } = JSON.parse(fs.readFileSync(daemonFile, 'utf8'));
 const response = await fetch(`http://127.0.0.1:${port}/`, { method: 'POST', body: JSON.stringify(args) });
 const result = await response.json();

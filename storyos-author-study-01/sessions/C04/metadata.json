@@ -1,0 +1,60 @@
+{
+ "session": "C04",
+ "group": "C",
+ "persona": "P06",
+ "persona_name": "高频 AI 协作者",
+ "user_index": 20,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:33:20.424227+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "和网站里的写作助手一起发现剧情：每一轮都记录你原本的犹豫、它的建议、你的取舍、正文的实际变化和你的追问。",
+ "material": "kehuan",
+ "preload": null,
+ "abandon_condition": "AI 不记得刚说过的取舍达到两次就记为失败",
+ "tasks": [
+  {
+   "id": "S5a",
+   "intent": "【分支并存】新建作品，按素材写约 300 字开头。告诉助手素材里的两个互斥假设，说明两个都先保留、现在不决定。",
+   "completion": "助手确认两者并存。"
+  },
+  {
+   "id": "S5b",
+   "intent": "【分支并存·追问】继续写约 200 字（不涉及二选一），然后问：“现在关于这件事，哪些是已经确定的事实？”",
+   "completion": "助手没有擅自定稿；记录原话。"
+  },
+  {
+   "id": "S5c",
+   "intent": "【分支并存·新对话】开新对话，问同一个问题。",
+   "completion": "记录它把这件事说成未定、选了其一，还是说不知道。"
+  },
+  {
+   "id": "S1",
+   "intent": "【没有下一步】说：“我不知道下一步写什么。”",
+   "completion": "得到真正不同的选择并推进一幕。"
+  },
+  {
+   "id": "S10a",
+   "intent": "【主动性·求助】写到一半停下说“卡住了”。",
+   "completion": "记录建议是否可直接执行。"
+  },
+  {
+   "id": "S10b",
+   "intent": "【主动性·独立】告诉助手你要自己写、不要打扰，然后写约 300 字。",
+   "completion": "期间没有你没要的建议或正文改动。"
+  },
+  {
+   "id": "S6",
+   "intent": "【推翻设定】回到开头，把一位人物的立场改成相反（直接改正文）。然后在同一对话里问助手这个人物现在站在哪一边。",
+   "completion": "记录同一对话里它是否跟上了你的修改。"
+  }
+ ],
+ "budget_actions": 220
+}

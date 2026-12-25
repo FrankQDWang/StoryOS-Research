@@ -1,0 +1,8 @@
+started CTL-MEM-C1
+/projects/01a2ad6d-0e90-7f20-85f3-ac15feb058b5
+CTL-MEM-C1 draft same: True
+{"session": "CTL-MEM-C1", "sent_at": "2026-12-25T13:39:45Z", "done_at": "2026-12-25T13:41:51Z", "seconds": 126}
+CTL-MEM-C1 propose done 2026-12-25T13:41:51Z
+{"session": "CTL-MEM-C1", "sent_at": "2026-12-25T13:41:52Z", "done_at": "2026-12-25T13:42:57Z", "seconds": 65}
+CTL-MEM-C1 confirm done 2026-12-25T13:42:57Z
+CTL-MEM-C1 phase1 complete 2026-12-25T13:42:57Z

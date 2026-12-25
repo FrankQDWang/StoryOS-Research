@@ -1,0 +1,8 @@
+started CTL-SP-3
+/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac
+CTL-SP-3 draft same: True
+{"session": "CTL-SP-3", "refusals": [], "sent_at": "2026-12-25T13:57:01Z", "done_at": "2026-12-25T13:57:52Z", "seconds": 51, "timed_out": false}
+CTL-SP-3 conv1-tell done 2026-12-25T13:57:52Z
+{"session": "CTL-SP-3", "refusals": [], "sent_at": "2026-12-25T13:57:55Z", "done_at": "2026-12-25T13:59:22Z", "seconds": 87, "timed_out": false}
+CTL-SP-3 conv2-scene-immediate done 2026-12-25T13:59:22Z
+CTL-SP-3 phase1 complete 2026-12-25T13:59:24Z

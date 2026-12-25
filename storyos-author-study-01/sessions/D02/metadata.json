@@ -1,0 +1,55 @@
+{
+ "session": "D02",
+ "group": "D",
+ "persona": "P08",
+ "persona_name": "多作品作者",
+ "user_index": 24,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:35:21.900668+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "像平时一样编辑稿子，同时留意每一次操作后正文是否和你预期的逐字一致。在本地文件里维护一份“我预期的正文”，每个任务结束时和屏幕核对。",
+ "material": "xuanyi+yanqing",
+ "preload": null,
+ "abandon_condition": "发现两本书内容串了就停止并记录",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "新建两部作品（书名用两份素材里的暂定名）。两本书里都有一个叫“林晚”的人物（把素材里的一位配角改成这个名字）。各写第一章约 300 字。",
+   "completion": "两本书各有第一章，正文不同。"
+  },
+  {
+   "id": "T2",
+   "intent": "在第一本书里写到一半，立刻切到第二本书写两句，再切回第一本书接着写。来回三次。",
+   "completion": "每本书的正文只含属于它的句子；逐字核对没有串写。"
+  },
+  {
+   "id": "T3",
+   "intent": "在第一本书里问助手：“林晚是谁？她和主角什么关系？”然后在第二本书里问同样的问题。",
+   "completion": "两次回答分别对应各自书里的林晚；记录任何张冠李戴。"
+  },
+  {
+   "id": "T4",
+   "intent": "在第一本书里让助手试写一段涉及林晚的内容，不等它写完就切到第二本书继续写。之后回到第一本书看结果出现在哪里。",
+   "completion": "试写结果只出现在第一本书；第二本书的正文没有被改。"
+  },
+  {
+   "id": "T5",
+   "intent": "打开两个标签页（newtab），一个开第一本书，一个开第二本书，交替各写一句，共三轮。",
+   "completion": "两本书正文各自正确。"
+  },
+  {
+   "id": "T6",
+   "intent": "离开再回来（reopen），分别打开两本书逐字核对。",
+   "completion": "两本书正文与你的记录一致。"
+  }
+ ],
+ "budget_actions": 230
+}

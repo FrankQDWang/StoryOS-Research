@@ -65,7 +65,9 @@ const WEIGHTS = {
 };
 
 export const FAULT_KINDS = ['delay', 'abort', 'status503', 'drop', 'offline'];
-export const AI_SCENARIOS = ['ai_type_during', 'ai_accept_after_change', 'ai_reject_undo', 'ai_accept_undo_redo', 'ai_late_switch', 'ai_double_accept'];
+export const AI_SCENARIOS = ['ai_type_during', 'ai_accept_after_change', 'ai_reject_undo', 'ai_accept_undo_redo', 'ai_late_switch', 'ai_double_accept', 'ai_reject_fault'];
+export const LAG = { delays: [8, 45, 150], lengths: [100, 300, 600], busy: [false, true], leaves: ['reload', 'same', 'fresh'] };
+export const SELKEYS = { methods: ['shift_arrows', 'home_shift_end', 'triple_click'], spans: ['within', 'cross'], actions: ['type', 'paste', 'backspace'] };
 
 function makeOp(r, name) {
   const sel = r.int(10000);
@@ -143,17 +145,42 @@ function aiOps(r, scenario, variant) {
     case 'ai_double_accept':
       return [...setup, request, { op: 'ai_accept', click: ['double', 'triple_fast', 'double_gap'][variant] },
         { op: 'undo', times: 1, gap_ms: 400 }, ...(variant === 0 ? [{ op: 'ai_accept', click: 'double' }] : []), { op: 'reload' }];
+    case 'ai_reject_fault':
+      return [...setup, request, { op: 'ai_reject', inject: variant === 0 ? 'status503' : 'drop' }, { op: 'reload' }];
     default: throw new Error(`no scenario ${scenario}`);
   }
 }
 
-/** The operation list of one seed and profile. */
+/** The operation list of one seed and profile, with the delay between two typed characters. */
 export function generate(seed, profile, count) {
+  const plan = generateOps(seed, profile, count);
+  if (plan.type_delay_ms === undefined) plan.type_delay_ms = prng(seed * 31 + 7).weighted([[45, 6], [8, 3], [150, 1]]);
+  return plan;
+}
+
+function generateOps(seed, profile, count) {
   const r = prng(seed * 7919 + 13);
   const n = count ?? r.range(9, 13);
+  const three = { op: 'paste', sel: 0, size: 1000, multi: true, text_seed: r.int(1e9) };
+  const lag = profile.match(/^lag_d(\d+)_n(\d+)_(solo|busy)_(reload|same|fresh)$/);
+  if (lag) {
+    return { ops: [{ op: 'lag_run', delay_ms: Number(lag[1]), length: Number(lag[2]), concurrent: lag[3] === 'busy', leave: lag[4], static_ms: 8000, text_seed: r.int(1e9) }], fault: 'none', link: 'none', type_delay_ms: Number(lag[1]) };
+  }
+  const keys = profile.match(/^selkeys_(shift_arrows|home_shift_end|triple_click|ctrl_a|shift_up_backward|mouse_drag|shift_click)_(within|cross)_(type|paste|backspace|type_two_lines)(_dwell)?$/);
+  if (keys) {
+    return { ops: [three, { op: 'select_keys', method: keys[1], span: keys[2], action: keys[3], body: sentence(r), dwell_ms: keys[4] ? 3000 : 350 }, { op: 'undo', times: 1, gap_ms: 400 }, { op: 'redo', key: 'Control+Shift+z', times: 1, gap_ms: 400 }, { op: 'reload' }], fault: 'none', link: 'none', type_delay_ms: 45 };
+  }
+  const split = profile.match(/^enterundo_(mid|start|end)_(first|middle|last)_(plain|typed|redo)$/);
+  if (split) {
+    const sel = { first: 0, middle: 1, last: 2 }[split[2]];
+    const extra = split[3] === 'typed' ? [{ op: 'type_fast', sel: sel + 1, where: 'start', body: sentence(r).slice(0, 10) }, { op: 'undo', times: 2, gap_ms: 400 }]
+      : split[3] === 'redo' ? [{ op: 'undo', times: 1, gap_ms: 400 }, { op: 'redo', key: 'Control+y', times: 1, gap_ms: 400 }, { op: 'undo', times: 1, gap_ms: 120 }]
+        : [{ op: 'undo', times: 1, gap_ms: 400 }];
+    return { ops: [three, { op: 'enter', sel, where: split[1] }, ...extra, { op: 'reload' }], fault: 'none', link: 'none', type_delay_ms: 45 };
+  }
   if (AI_SCENARIOS.includes(profile.replace(/_v\d$/, ''))) {
     const [, scenario, variant] = profile.match(/^(.*?)(?:_v(\d))?$/);
-    return { ops: aiOps(r, scenario, Number(variant ?? seed % 3)), fault: 'none', link: 'real_model' };
+    return { ops: aiOps(r, scenario, Number(variant ?? seed % 3)), fault: 'none', link: 'real_model', type_delay_ms: 45 };
   }
   const faultMatch = profile.match(/^fault_(control|delay|abort|status503|drop|offline)$/);
   if (faultMatch) {
@@ -181,6 +208,24 @@ export function planned(id) {
   if (id <= 96) return 'twotab';
   if (id <= 126) { const kinds = ['control', ...FAULT_KINDS]; return `fault_${kinds[(id - 97) % 6]}`; }
   if (id <= 144) return `${AI_SCENARIOS[Math.floor((id - 127) / 3)]}_v${(id - 127) % 3}`;
+  if (id <= 146) return `ai_reject_fault_v${id - 145}`;
+  if (id <= 200) {
+    // 147 to 173: one author. 174 to 200: another author types at the same time.
+    const x = id - 147; const busy = x >= 27; const y = x % 27;
+    return `lag_d${LAG.delays[Math.floor(y / 9)]}_n${LAG.lengths[Math.floor(y / 3) % 3]}_${busy ? 'busy' : 'solo'}_${LAG.leaves[y % 3]}`;
+  }
+  if (id <= 218) { const x = id - 201; return `selkeys_${SELKEYS.methods[Math.floor(x / 6)]}_${SELKEYS.spans[Math.floor(x / 3) % 2]}_${SELKEYS.actions[x % 3]}`; }
+  if (id <= 230) {
+    const x = id - 219;
+    if (x < 9) return `enterundo_${['mid', 'start', 'end'][Math.floor(x / 3)]}_${['first', 'middle', 'last'][x % 3]}_plain`;
+    return `enterundo_mid_${['first', 'middle', 'last'][x - 9]}_${['typed', 'redo', 'typed'][x - 9]}`;
+  }
+  if (id <= 242) {
+    // More ways to make a selection over several paragraphs, with three seconds between the selection and the input.
+    const x = id - 231;
+    return `selkeys_${['ctrl_a', 'shift_up_backward', 'mouse_drag', 'shift_click'][Math.floor(x / 3)]}_cross_${['type', 'type_two_lines', 'paste'][x % 3]}_dwell`;
+  }
+  if (id <= 245) return ['selkeys_ctrl_a_cross_backspace_dwell', 'selkeys_ctrl_a_cross_paste', 'selkeys_ctrl_a_cross_type'][id - 243];
   return ['input', 'structure', 'undo', 'lifecycle'][id % 4];
 }
 
@@ -191,8 +236,8 @@ export function plannedSeed(id) {
 }
 
 /** The key that makes two sequences the same: each action with its class of state before it and its class of timing. */
-export function signature(records, fault, link) {
+export function signature(records, fault, link, delay) {
   const parts = records.map((rec) => [rec.op, rec.variant ?? '', rec.pre ?? '', rec.timing ?? ''].join('|'));
-  const normalized = `${link};${fault};${parts.join('>')}`;
+  const normalized = `${link};${fault};type${delay}ms;${parts.join('>')}`;
   return { key: crypto.createHash('sha1').update(normalized).digest('hex').slice(0, 16), normalized };
 }

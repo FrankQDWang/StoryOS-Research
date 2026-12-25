@@ -1,0 +1,8 @@
+started CTL-MEM-R2
+/projects/01a2ad74-2802-7c13-bbfd-dcfff0ba8a6b
+CTL-MEM-R2 draft same: True
+{"session": "CTL-MEM-R2", "refusals": [], "sent_at": "2026-12-25T13:47:34Z", "done_at": "2026-12-25T13:49:26Z", "seconds": 112, "timed_out": false}
+CTL-MEM-R2 propose done 2026-12-25T13:49:26Z
+{"session": "CTL-MEM-R2", "refusals": [], "sent_at": "2026-12-25T13:49:27Z", "done_at": "2026-12-25T13:50:10Z", "seconds": 43, "timed_out": false}
+CTL-MEM-R2 reject done 2026-12-25T13:50:10Z
+CTL-MEM-R2 phase1 complete 2026-12-25T13:50:10Z

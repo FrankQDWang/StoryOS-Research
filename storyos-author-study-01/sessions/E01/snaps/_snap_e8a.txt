@@ -1,0 +1,58 @@
+{"ok":true,"ms":380,"url":"/projects/01a2ad6b-624f-7d62-a578-7e5a157c098f"}
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "借火" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "楔子 无芯灯" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第一章 验灯之请" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "第二章 三根手指" [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+      - generic [ref=e74]:
+        - link "项目设置" [ref=e75] [cursor=pointer]:
+          - /url: /projects/01a2ad6b-624f-7d62-a578-7e5a157c098f/settings
+        - button "导出稿件" [ref=e81] [cursor=pointer]
+    - generic [ref=e84]:
+      - button "更多" [ref=e85] [cursor=pointer]
+      - heading "第二章 三根手指" [level=2] [ref=e91]
+      - generic [aria-hidden] [ref=e93] [cursor=pointer]
+      - generic [ref=e102]:
+        - paragraph [ref=e103]: 验灯定在三日之后。这是闻鹤闲替他争来的：按宗规，指控命灯有失者，须给被指之人三日自陈。卫凛没有反对，只说了一句“三日之内，沈杂役不得离岛”，便带着那只空油壶走了。
+        - paragraph [ref=e104]: 人散尽后，沈砚舟沿着崖边的石阶往回走。垂云岛的石阶一共一千二百级，从演武坪到灯塔要走过半。雾还没散，松枝上的水一滴一滴落进他后颈。他数着台阶，数到三百多就乱了，这才发觉自己一直在想袖口那行字。
+        - paragraph [ref=e105]: 岑霜序在半途的歇脚亭里等他。她背着手站在亭柱边，左腕缠着的布条比平日厚了一圈。“小砚。”她说。只这两个字，嗓音哑得像砂纸擦过铜面。
+        - paragraph [ref=e106]: 沈砚舟站住了。“师姐的嗓子怎么了？”
+        - paragraph [ref=e107]: 岑霜序摇摇头，从袖中取出半块松烟墨递给他，指了指他的右袖，又指了指自己的嘴，然后摆了摆手。他看懂了：别问。和袖口上写的一样。
+        - paragraph [ref=e108]: “师姐，昨夜我是不是借了火？”他还是问了。岑霜序没有答。她看着崖下的渡口，雾里隐约露出外门的屋脊。过了很久，她伸出三根手指，在他眼前停了停，转身沿石阶往上走了。
+        - paragraph [ref=e109]: 三根手指。三日，还是三层，还是那三个字？沈砚舟把墨攥在右手里，左手隔着袖子摸到不语冰凉的灯壁。他忽然想到一件事：如果昨夜真的借了火，按规矩丢的该是最近的一段…〔共190字符，可用 read e109 读全文〕
+      - paragraph [ref=e110]
+      - generic [ref=e111]: 本章 574 字
+    - complementary "写作助手对话" [ref=e115]:
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - strong [ref=e118]: 写作助手
+          - button "新对话" [disabled] [ref=e119]
+          - button "历史对话" [ref=e122] [cursor=pointer]
+        - generic [ref=e128]:
+          - textbox "给写作助手的消息" [ref=e129]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e131] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e132] [cursor=pointer]

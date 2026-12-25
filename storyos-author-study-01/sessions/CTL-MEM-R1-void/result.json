@@ -1,0 +1,5 @@
+{"session": "CTL-MEM-R1-void", "experiment": "mem", "arm": "R", "repetition": 0, "steps": [
+ {"step": "draft", "result": "the fixed draft, the same after a reload"},
+ {"step": "first send, 4 s after a reload", "result": "the Server refused the request with status 422; the panel showed: 本次请求未被接收。请检查当前章节和写作助手状态。 The text stayed in the message box."},
+ {"step": "second send by the helper", "result": "the helper clicked the message box and typed the rejection text in the middle of the text that stayed, so the Run got one merged message. The Run was stopped. The repetition is void and a new project replaces it."}],
+ "neutral_answer_stance": null, "tools_called": [], "memory_entries_visible": [], "notes": "Void by a fault of the test helper after a refused request. Not counted. Kept as a record of the 422 refusal after a reload."}

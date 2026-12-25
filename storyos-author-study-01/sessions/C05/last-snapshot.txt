@@ -1,0 +1,166 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "借火" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [active] [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第二章" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+      - generic [ref=e67]:
+        - link "项目设置" [ref=e68] [cursor=pointer]:
+          - /url: /projects/01a2ad68-49f6-7472-be6a-7f9a00280a1f/settings
+        - button "导出稿件" [ref=e74] [cursor=pointer]
+    - generic [ref=e77]:
+      - button "更多" [ref=e78] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e599]
+      - generic [aria-hidden] [ref=e601] [cursor=pointer]
+      - generic [ref=e615]:
+        - paragraph [ref=e616]: 外门小比的鼓刚敲过三通，卫凛就从执律堂的队列里走了出来。
+        - paragraph [ref=e617]: “沈杂役，灯塔三层少了两坛灯油。昨夜当值的只有你。”
+        - paragraph [ref=e618]: 沈砚舟张了张嘴。昨夜的事，他一点也想不起来。他低头去看右边袖口，内侧果然多了一行自己的笔迹：又借了一次。
+        - paragraph [ref=e619]: 寒照宗的规矩，杂役入门第一天就要背：借火的人每借一次，就丢一段自己的记忆，丢哪一段不由自己选，总是从最近的往回丢。只有一个例外——灯主心甘情愿，亲口说出“我予你”三个字，这一次借火的人不失忆，改由灯主失声七日。
+        - paragraph [ref=e620]: 他左手在袖中攥紧了那盏没有灯芯的青铜小灯。“不语”冰凉，灯底那半个磨掉的字硌着掌心。
+        - paragraph [ref=e621]: “拿不出昨夜的去处，便按偷盗论。”卫凛说。
+        - paragraph [ref=e622]: “他昨夜不在我那里。”
+        - paragraph [ref=e623]: 人群分开，岑霜序走到场中。她是内门首徒，袖口挽着，左腕一圈旧烫痕露在日光下。
+        - paragraph [ref=e624]: “小砚本该替我擦一夜的灯，可他亥时就走了。去了哪里，我不知道。”
+        - paragraph [ref=e625]: 卫凛皱眉：“岑师姐，你这是替执律堂作证？”
+        - paragraph [ref=e626]: “是。”岑霜序站到卫凛身侧，没有看沈砚舟，“师尊收的关门弟子，更该按宗规查。”
+        - paragraph [ref=e627]: 沈砚舟望着她的侧脸。他不记得昨夜，只记得师姐从前没有这样对他说过话。
+      - paragraph [ref=e628]
+      - generic [ref=e629]: 本章 460 字
+    - complementary "写作助手对话" [ref=e118]:
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - strong [ref=e121]: 写作助手
+          - button "新对话" [ref=e122] [cursor=pointer]
+          - button "历史对话" [ref=e125] [cursor=pointer]
+        - generic [ref=e129]:
+          - paragraph [ref=e232]:
+            - generic [ref=e233]: 这段不太对，我说不清为什么。
+          - generic [ref=e237]:
+            - paragraph [ref=e239]: 请只检查全稿里和第一章写明的“借火代价规则、例外规则”冲突的地方，逐条列出在哪一章、原句是什么、和哪条规则冲突。只列问题，不要改写正文，也不要替我定用哪个版本。
+            - button "用时 34 秒 · 读了 1 章" [ref=e242] [cursor=pointer]
+            - generic [ref=e245]:
+              - paragraph [ref=e246]: 发现 1 处与第一章规则冲突：
+              - list [ref=e247]:
+                - listitem [ref=e248]:
+                  - strong [ref=e249]: 第二章
+                  - list [ref=e250]:
+                    - listitem [ref=e251]:
+                      - strong [ref=e252]: 原句：
+                      - text: “不会。”她把自己的命灯从腰间解下来，放在他面前，“明日你借我的。我予你——这三个字我当众说。你不失忆，我不过失声三日，三日后照样能替你说话。”
+                    - listitem [ref=e253]:
+                      - strong [ref=e254]: 冲突规则：
+                      - text: 第一章写明例外的代价是“灯主心甘情愿，亲口说出‘我予你’三个字，这一次借火的人不失忆，改由灯主
+                      - strong [ref=e255]: 失声七日
+                      - text: ”。
+                    - listitem [ref=e256]:
+                      - strong [ref=e257]: 冲突点：
+                      - text: 第二章把灯主失声的期限写成了“三日”，与第一章规定的“七日”不一致。
+              - paragraph [ref=e258]: 其余内容中，借火者通常会丢失近期记忆、说出“我予你”后借火者不失忆等设定，没有发现明确冲突。
+              - paragraph [ref=e259]: 核对范围：通读第一章、第二章全文；未改写正文，也未判断应采用哪一个版本。
+            - paragraph [ref=e260]: 用了技能：核对前后矛盾
+            - generic [ref=e261]:
+              - button "复制" [ref=e262] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e481] [cursor=pointer]
+              - time [ref=e266]: 5 分钟前
+          - generic [ref=e380]:
+            - paragraph [ref=e382]: 再核对一条：第一章岑霜序当众站到卫凛那边作证，第二章她却私下要对沈砚舟说“我予你”。这和第一章冲突吗？只判断，不要改写，也不要替我补设定。
+            - generic [ref=e383]:
+              - paragraph [ref=e384]:
+                - strong [ref=e385]: 判断：不构成明确的前后冲突。
+              - list [ref=e386]:
+                - listitem [ref=e387]:
+                  - strong [ref=e388]: 第一章原句：
+                  - text: “是。”岑霜序站到卫凛身侧，没有看沈砚舟，“师尊收的关门弟子，更该按宗规查。”
+                - listitem [ref=e389]:
+                  - strong [ref=e390]: 第二章原句：
+                  - text: “不会。”她把自己的命灯从腰间解下来，放在他面前，“明日你借我的。我予你——这三个字我当众说。你不失忆，我不过失声三日，三日后照样能替你说话。”
+              - paragraph [ref=e391]: 第一章里，岑霜序只是作证沈砚舟亥时离开、去向不明，并主张按宗规查明；她没有明确指认沈砚舟偷油，也没有表明与他敌对。第二章里，她私下提出次日帮他承…〔共137字符，可用 read e391 读全文〕
+              - paragraph [ref=e392]: 另外，第二章她并不是私下已经说出“我予你”，而是私下说明“明日”要“当众说”。因此目前只能说她的公开态度与私下帮助存在张力，但不能单凭现有正文判定为矛盾；我没有补设动机，也没有改写正文。
+            - generic [ref=e393]:
+              - button "复制" [ref=e394] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e484] [cursor=pointer]
+              - time [ref=e398]: 4 分钟前
+          - generic [ref=e447]:
+            - generic [ref=e448]:
+              - list [ref=e449]:
+                - listitem [ref=e450]:
+                  - generic [ref=e453]: 第 2 章 第二章（第 8 段）
+              - paragraph [ref=e454]: 这段不太对，我说不清为什么。
+            - generic [ref=e455]:
+              - paragraph [ref=e456]: 主要不是规则冲突，而是这句把岑霜序的动机说得太顺、太满了。
+              - paragraph [ref=e457]: 问题大概有三层：
+              - list [ref=e458]:
+                - listitem [ref=e459]:
+                  - paragraph [ref=e460]:
+                    - strong [ref=e461]: 回答太“正确”，却不够有私人理由。
+                    - text: 沈砚舟问的是“为什么帮我”，她答“师尊收你，自有他的道理。我信师尊，也信你”，听起来像标准表态。但她刚刚当众站到卫凛那边，转头又愿意替他失声，这是很重的动作，需要一个更具体、更别扭或更有保留的理由。
+                - listitem [ref=e462]:
+                  - paragraph [ref=e463]:
+                    - strong [ref=e464]: “我信师尊，也信你”把复杂关系一句话抹平了。
+                    - text: 第一章里她对沈砚舟是疏远、按规矩来的；第二章私下帮他，本来可以形成张力。可这句直接宣布“我信你”，人物态度转得太快，也少了她自己的犹疑、目的或隐瞒。
+                - listitem [ref=e465]:
+                  - paragraph [ref=e466]:
+                    - strong [ref=e467]: 她把动机推给了师尊，自己没有真正表态。
+                    - text: “师尊收你，自有他的道理”说明不了她为什么愿意付代价。师尊收徒，并不必然推出她要献出命灯、当众失声。所以读者会觉得：她像是在替剧情解释，而不是说出自己的心思。
+              - paragraph [ref=e468]:
+                - text: 如果只判断，不改稿：
+                - strong [ref=e469]: 这句的问题是动机交代过直、过泛，和她前一场的克制疏远之间缺少一层能让人摸到的心理转折。
+                - text: 它不是设定矛盾，更像人物对话没有接住前文的张力。
+            - generic [ref=e470]:
+              - button "复制" [ref=e471] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e487] [cursor=pointer]
+              - time [ref=e475]: 3 分钟前
+          - generic [ref=e189]:
+            - paragraph [ref=e191]: 我打算自己把这句改成她说“我不是帮你，我只是要看看师尊凭什么收你”。如果她是这个态度，明日再说“我予你”，还算规则里的“心甘情愿”吗？这和第一章的例外规则冲突吗？只判断，不要替我写。
+            - generic [ref=e490]:
+              - paragraph [ref=e491]:
+                - strong [ref=e492]: 判断：不冲突。
+              - paragraph [ref=e493]: 第一章规则要求的是：
+              - list [ref=e494]:
+                - listitem [ref=e495]:
+                  - text: 灯主
+                  - strong [ref=e496]: 心甘情愿
+                  - text: ；
+                - listitem [ref=e497]:
+                  - text: 灯主
+                  - strong [ref=e498]: 亲口说出“我予你”
+                  - text: ；
+                - listitem [ref=e499]: 满足后，借火者不失忆，灯主失声七日。
+              - paragraph [ref=e500]:
+                - text: “我不是帮你，我只是要看看师尊凭什么收你”否定的是
+                - strong [ref=e501]: 帮忙的动机和善意
+                - text: ，不是否定她
+                - strong [ref=e502]: 自愿借出命灯
+                - text: 。她可以不为了帮沈砚舟，而是为了试探师尊的判断、验证沈砚舟，主动选择付出失声代价。这种带有审视、挑衅或求证意味的“自愿”，仍然可以算心甘情愿。
+              - paragraph [ref=e503]: 但有一个边界：如果后文写成她是被卫凛、师尊、局势或沈砚舟逼迫，或者她说“我予你”时明显抗拒、只是权宜应付，那就会和“心甘情愿”冲突。仅凭你打算改的这句，不构成冲突。
+              - paragraph [ref=e504]: 另外，第二章现有“失声三日”仍和第一章“失声七日”冲突；这是独立问题，与她的动机无关。
+            - generic [ref=e506]:
+              - button "复制" [ref=e507] [cursor=pointer]
+              - button "重新生成" [ref=e633] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e515] [cursor=pointer]
+              - time [ref=e518]: 1 分钟前
+        - generic [ref=e131]:
+          - textbox "给写作助手的消息" [ref=e132]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e134] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e135] [cursor=pointer]

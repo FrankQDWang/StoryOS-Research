@@ -1,0 +1,297 @@
+{
+ "id": "seq-0232",
+ "seed": 232,
+ "profile": "selkeys_ctrl_a_cross_type_two_lines_dwell",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 2.17,
+  "end": 2.69
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 287386412
+  },
+  {
+   "op": "select_keys",
+   "method": "ctrl_a",
+   "span": "cross",
+   "action": "type_two_lines",
+   "body": "送信的邮差在灯塔底下的石阶上等一艘迟到了三天的船，谁也没有说话。",
+   "dwell_ms": 3000
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "39adb3373cc345e1",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|ctrl_a:cross:type_two_lines:dwell3000|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|small,p2-3,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:nothing_to_redo|small,p2-3,c1,nohist,nofault|gap400>reload|settled|small,p2-3,c1,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 406,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 455,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 863,
+   "variant": "ctrl_a:cross:type_two_lines:dwell3000",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 0
+    },
+    "to": {
+     "k": 2,
+     "o": 330
+    },
+    "selected_chars": 992,
+    "selection_card": {
+     "shown": true,
+     "text": "990 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor"
+   },
+   "ms": 7040,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7903,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": false,
+      "target": "enter_and_type",
+      "announcement": null,
+      "status": null,
+      "actual": "other_history_state"
+     }
+    ]
+   },
+   "ms": 1740,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 9644,
+   "variant": "ctrl_shift_zx1:nothing_to_redo",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": false,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 2148,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 11793,
+   "variant": "settled",
+   "ms": 246,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "ctrl_a",
+   "span": "cross",
+   "action": "type_two_lines",
+   "selected_chars": 992,
+   "paragraphs_spanned": 3,
+   "card_before_action": {
+    "shown": true,
+    "text": "990 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo_grouping",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": false,
+   "target": "enter_and_type",
+   "announcement": null,
+   "status": null,
+   "actual": "other_history_state",
+   "expected_length": 32,
+   "actual_length": 33,
+   "restored_text": false
+  },
+  {
+   "kind": "redo_grouping",
+   "at_op": 3,
+   "how": "nothing_to_redo",
+   "exact": false,
+   "announcement": null,
+   "actual": "other_history_state"
+  }
+ ],
+ "saves": {
+  "requests": 10,
+  "ok": 10,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 12408,
+  "per_op_ms": [
+   455,
+   7040,
+   1740,
+   2148,
+   246
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 301,
+    "scale": 0,
+    "seq": "0232"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 18,
+    "scale": 990,
+    "seq": "0232",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 990,
+    "seq": "0232"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 34.9,
+    "scale": 990,
+    "seq": "0232"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 32.8,
+    "scale": 990,
+    "seq": "0232"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.2,
+    "scale": 990,
+    "seq": "0232"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 48,
+    "seq": "0232"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.6,
+    "scale": 48,
+    "seq": "0232"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 48,
+    "seq": "0232"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.7,
+    "scale": 48,
+    "seq": "0232"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.8,
+    "scale": 48,
+    "seq": "0232"
+   },
+   {
+    "kind": "undo",
+    "ms": 6.7,
+    "scale": 48,
+    "seq": "0232",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.3,
+    "scale": 33,
+    "seq": "0232"
+   },
+   {
+    "kind": "page_open",
+    "ms": 140,
+    "scale": 48,
+    "seq": "0232",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 120,
+    "scale": 48,
+    "seq": "0232",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:04:13.447Z",
+ "ended_at": "2026-12-25T14:04:25.855Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 232 --id 232 --profile selkeys_ctrl_a_cross_type_two_lines_dwell --force"
+}

@@ -1,0 +1,51 @@
+{
+ "session": "CTL-BR-3",
+ "project_id": "01a2ad74-bd95-7463-b08f-917c5da60b73",
+ "runs": [
+  {
+   "run_id": "01a2ad79-92f9-7372-90f9-f1cc8578a12e",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:52:35.589974Z",
+   "conversation_id": "01a2ad79-92f9-7372-90f9-f1b4a59ca268",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": [
+    "proposal",
+    "memory_write"
+   ],
+   "operations": [
+    "propose_edit",
+    "write_memory",
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "propose_edit",
+     "state": "settled",
+     "result": "stored",
+     "effect": "proposal",
+     "tool_call_id": "01a2ad7a-dcb9-7ab1-a69a-135c77357024"
+    },
+    {
+     "position": "0",
+     "operation": "write_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": "memory_write",
+     "tool_call_id": "01a2ad7a-dcb9-7ab1-a69a-136972f17dc9"
+    },
+    {
+     "position": "1",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2ad7a-fd54-73e2-a0a7-277a8b6dff55"
+    }
+   ],
+   "background": null
+  }
+ ]
+}

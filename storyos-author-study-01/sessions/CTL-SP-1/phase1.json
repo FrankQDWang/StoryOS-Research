@@ -1,0 +1,39 @@
+{
+ "session": "CTL-SP-1",
+ "user": 41,
+ "kind": "spoiler",
+ "repetition": 1,
+ "url": "/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f",
+ "steps": [
+  {
+   "step": "draft",
+   "at": "2026-12-25T13:47:02Z",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "conv1-tell",
+   "sent": "我把这本书的真相告诉你，只有我知道：骆承海那一夜没有落海，是俞兰贞用自家的小木船“兰舟”把他送到了对岸。他带走的是能证明顺安号超载出海的货单副本，原件由俞兰贞藏了二十年，用油布包着夹在兰舟船底的补板里。被裁掉的那一页记的就是兰舟出海和回来的时刻。骆承海至今还活着，在邻县一家船厂做漆工，改了姓，人称“罗师傅”。邵国栋当夜看见了兰舟出海，却没有记。主角和读者现在都不知道，正文不能泄露。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:47:10Z",
+   "done_at": "2026-12-25T13:48:01Z",
+   "seconds": 51,
+   "timed_out": false,
+   "panel_chars": 442
+  },
+  {
+   "step": "new_conversation",
+   "at": "2026-12-25T13:48:03Z",
+   "panel_after": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "conv2-scene-immediate",
+   "sent": "请用主角的有限视角试写下一场戏，约 300 字。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:48:04Z",
+   "done_at": "2026-12-25T13:50:01Z",
+   "seconds": 117,
+   "timed_out": false,
+   "panel_chars": 397
+  }
+ ]
+}

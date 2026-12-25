@@ -1,0 +1,217 @@
+{
+ "id": "seq-0244",
+ "seed": 244,
+ "profile": "selkeys_ctrl_a_cross_paste",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.77,
+  "end": 1.77
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 336036093
+  },
+  {
+   "op": "select_keys",
+   "method": "ctrl_a",
+   "span": "cross",
+   "action": "paste",
+   "body": "测绘员在晒网的空场边等一艘迟到了三天的船，门在身后合上。",
+   "dwell_ms": 350
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "eb069e7504b405b8",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|ctrl_a:cross:paste:dwell350|mid,p2-3,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "silent_overwrite",
+   "chapter": "C1 第一章",
+   "at_op": 1,
+   "expected_excerpt": "⟦测绘员在晒网的空场边等一艘迟到了三天的船，门在身后合上。@C1N3⟧@",
+   "actual_excerpt": "⟦@C1N1@修表匠在旧仓库的二楼等一艘迟到了三天的船，钟敲了四下。船上的少年在晒网的空场边替别人守了一夜的炉火，水面起了一层细纹。老周在挂着铜铃的门廊下把怀表贴在耳朵上，钟敲了四下。测绘员在旧仓库的二楼替别人守了一夜的炉火，谁也没有说话。守灯的人在退潮后的滩涂上把怀表贴在耳朵上，没有回头。老周在灯塔底下的石阶上等一艘迟到了三天的船，门在身后合上。阿禾在没有路牌的岔口听见有人喊自己的小名，水面起了一层细纹。她的弟弟在漏雨的候船室里翻出一张褪色的海图，钟敲了四下。她的弟弟在退潮…(992)",
+   "diff": {
+    "at": 0,
+    "expected_length": 34,
+    "actual_length": 990,
+    "expected_only": "测绘员在晒网的空场边等一艘迟到了三天的船，门在身后合上。@C1N3",
+    "actual_only": "@C1N1@修表匠在旧仓库的二楼等一艘迟到了三天的船，钟敲了四下。船上的少年在晒网的空场边替别人守了一夜的炉火，水面起了一层细纹。老周在挂着铜铃的门廊下把怀表贴在耳朵上，钟敲了四下。测绘员在旧仓库的二楼替别人守了一夜的炉火，谁也没有说话。守灯的人在退潮后的滩涂上把怀表贴在耳朵上，没有回头。老周在灯塔底下的石阶上等一艘迟到了三天的船，门在身后合上。阿禾在没有路牌的岔口听见有人喊自己的小名，水面起了一层细纹。她的弟弟在漏雨的候船室里翻出一张褪色的海图，钟敲了四下。她的弟弟在退潮后的滩涂上数着远处的桅灯，钟敲了四下。她的弟弟在旧仓库的二楼把怀表贴在耳朵上，没有回头。测绘员在堤岸尽头看着雾一寸一寸地退，门在身后合上。她的弟弟在没有路牌的岔口翻出一张褪色的海图\n，雨点落在铁皮上。守灯的人在灯塔底下的石阶上数着远处的桅灯，钟敲了四下。修表匠在堤岸尽头把怀表贴在耳朵上，没有回头。测绘员在漏雨的候船室里翻…(989)"
+   },
+   "context": "after_op",
+   "save": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2ad85-856a-79b3-a623-3a25d8f68ae8",
+    "frontier": "1",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": []
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 622,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 466,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 1088,
+   "variant": "ctrl_a:cross:paste:dwell350",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 0
+    },
+    "to": {
+     "k": 2,
+     "o": 330
+    },
+    "selected_chars": 992,
+    "selection_card": {
+     "shown": true,
+     "text": "990 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor"
+   },
+   "ms": 1054,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "ctrl_a",
+   "span": "cross",
+   "action": "paste",
+   "selected_chars": 992,
+   "paragraphs_spanned": 3,
+   "card_before_action": {
+    "shown": true,
+    "text": "990 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  }
+ ],
+ "saves": {
+  "requests": 1,
+  "ok": 1,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 2198,
+  "per_op_ms": [
+   466,
+   1054
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 451,
+    "scale": 0,
+    "seq": "0244"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 20.2,
+    "scale": 990,
+    "seq": "0244",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.6,
+    "scale": 990,
+    "seq": "0244"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0244",
+ "started_at": "2026-12-25T14:05:37.839Z",
+ "ended_at": "2026-12-25T14:05:40.037Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 244 --id 244 --profile selkeys_ctrl_a_cross_paste --force",
+ "minimized_ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 336036093
+  },
+  {
+   "op": "select_keys",
+   "method": "ctrl_a",
+   "span": "cross",
+   "action": "paste",
+   "body": "测绘员在晒网的空场边等一艘迟到了三天的船，门在身后合上。",
+   "dwell_ms": 350
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 5,
+   "result": "fail",
+   "invariant": "silent_overwrite",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 2,
+   "result": "fail",
+   "invariant": "silent_overwrite",
+   "same": true
+  },
+  {
+   "note": "remove 0:paste",
+   "ops": 1,
+   "result": "blocked",
+   "invariant": null,
+   "same": false
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0244.json --minimized"
+}

@@ -1,0 +1,253 @@
+{
+ "id": "seq-0207",
+ "seed": 207,
+ "profile": "selkeys_home_shift_end_within_type",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 0.72,
+  "end": 0.66
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 557890802
+  },
+  {
+   "op": "select_keys",
+   "method": "home_shift_end",
+   "span": "within",
+   "action": "type",
+   "body": "测绘员在挂着铜铃的门廊下把怀表贴在耳朵上，风忽然停了。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "d32e31ae340dfafa",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|home_shift_end:within:type|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|mid,p2-3,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:page_step|mid,p2-3,c1,hist,nofault|gap400>reload|settled|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 360,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 458,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 819,
+   "variant": "home_shift_end:within:type",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 78
+    },
+    "to": {
+     "k": 0,
+     "o": 117
+    },
+    "selected_chars": 39,
+    "selection_card": {
+     "shown": true,
+     "text": "39 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2743,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 3563,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "select_type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 702,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 4266,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 697,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 4964,
+   "variant": "settled",
+   "ms": 217,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "home_shift_end",
+   "span": "within",
+   "action": "type",
+   "selected_chars": 39,
+   "paragraphs_spanned": 1,
+   "card_before_action": {
+    "shown": true,
+    "text": "39 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "select_type",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 4,
+  "ok": 4,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 5531,
+  "per_op_ms": [
+   458,
+   2743,
+   702,
+   697,
+   217
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 282,
+    "scale": 0,
+    "seq": "0207"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 14.7,
+    "scale": 990,
+    "seq": "0207",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.5,
+    "scale": 990,
+    "seq": "0207"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.6,
+    "scale": 984,
+    "seq": "0207"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.4,
+    "scale": 984,
+    "seq": "0207"
+   },
+   {
+    "kind": "undo",
+    "ms": 7.3,
+    "scale": 984,
+    "seq": "0207",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 990,
+    "seq": "0207"
+   },
+   {
+    "kind": "page_open",
+    "ms": 101,
+    "scale": 984,
+    "seq": "0207",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 110,
+    "scale": 984,
+    "seq": "0207",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:01:09.672Z",
+ "ended_at": "2026-12-25T14:01:15.203Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 207 --id 207 --profile selkeys_home_shift_end_within_type --force"
+}

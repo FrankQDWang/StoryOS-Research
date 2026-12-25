@@ -1,0 +1,218 @@
+[
+  {
+    "file": "core01.txt",
+    "title": "第一章 夜火",
+    "volume": "卷一 青石",
+    "kind": "core"
+  },
+  {
+    "file": "core02.txt",
+    "title": "第二章 马厩",
+    "volume": "卷一 青石",
+    "kind": "core"
+  },
+  {
+    "file": "fill01.txt",
+    "title": "第三章 候信",
+    "volume": "卷一 青石",
+    "kind": "fill"
+  },
+  {
+    "file": "fill02.txt",
+    "title": "第四章 晒料",
+    "volume": "卷一 青石",
+    "kind": "fill"
+  },
+  {
+    "file": "core03.txt",
+    "title": "第五章 渡黑水",
+    "volume": "卷一 青石",
+    "kind": "core"
+  },
+  {
+    "file": "fill03.txt",
+    "title": "第六章 白草黄芦",
+    "volume": "卷一 青石",
+    "kind": "fill"
+  },
+  {
+    "file": "fill04.txt",
+    "title": "第七章 野狐驿",
+    "volume": "卷一 青石",
+    "kind": "fill"
+  },
+  {
+    "file": "fill05.txt",
+    "title": "第八章 临朔",
+    "volume": "卷一 青石",
+    "kind": "fill"
+  },
+  {
+    "file": "core04.txt",
+    "title": "第九章 朔庭城",
+    "volume": "卷一 青石",
+    "kind": "core"
+  },
+  {
+    "file": "fill06.txt",
+    "title": "第十章 槐荫馆",
+    "volume": "卷二 朔庭",
+    "kind": "fill"
+  },
+  {
+    "file": "fill07.txt",
+    "title": "第十一章 墙外市声",
+    "volume": "卷二 朔庭",
+    "kind": "fill"
+  },
+  {
+    "file": "fill08.txt",
+    "title": "第十二章 换药",
+    "volume": "卷二 朔庭",
+    "kind": "fill"
+  },
+  {
+    "file": "fill09.txt",
+    "title": "第十三章 候节帅",
+    "volume": "卷二 朔庭",
+    "kind": "fill"
+  },
+  {
+    "file": "core05.txt",
+    "title": "第十四章 节堂",
+    "volume": "卷二 朔庭",
+    "kind": "core"
+  },
+  {
+    "file": "fill10.txt",
+    "title": "第十五章 添岗",
+    "volume": "卷二 朔庭",
+    "kind": "fill"
+  },
+  {
+    "file": "fill11.txt",
+    "title": "第十六章 城南消息",
+    "volume": "卷二 朔庭",
+    "kind": "fill"
+  },
+  {
+    "file": "fill12.txt",
+    "title": "第十七章 馆中长日",
+    "volume": "卷二 朔庭",
+    "kind": "fill"
+  },
+  {
+    "file": "fill13.txt",
+    "title": "第十八章 秋鼓",
+    "volume": "卷二 朔庭",
+    "kind": "fill"
+  },
+  {
+    "file": "fill14.txt",
+    "title": "第十九章 槐叶",
+    "volume": "卷三 南行",
+    "kind": "fill"
+  },
+  {
+    "file": "core06.txt",
+    "title": "第二十章 旧图",
+    "volume": "卷三 南行",
+    "kind": "core"
+  },
+  {
+    "file": "fill15.txt",
+    "title": "第二十一章 东柳堡",
+    "volume": "卷三 南行",
+    "kind": "fill"
+  },
+  {
+    "file": "fill16.txt",
+    "title": "第二十二章 苦水铺",
+    "volume": "卷三 南行",
+    "kind": "fill"
+  },
+  {
+    "file": "fill17.txt",
+    "title": "第二十三章 盐池",
+    "volume": "卷三 南行",
+    "kind": "fill"
+  },
+  {
+    "file": "fill18.txt",
+    "title": "第二十四章 三眼井",
+    "volume": "卷三 南行",
+    "kind": "fill"
+  },
+  {
+    "file": "fill19.txt",
+    "title": "第二十五章 石炭沟",
+    "volume": "卷三 南行",
+    "kind": "fill"
+  },
+  {
+    "file": "fill20.txt",
+    "title": "第二十六章 沙蒿坡",
+    "volume": "卷三 南行",
+    "kind": "fill"
+  },
+  {
+    "file": "core07.txt",
+    "title": "第二十七章 饮马川",
+    "volume": "卷三 南行",
+    "kind": "core"
+  },
+  {
+    "file": "fill21.txt",
+    "title": "第二十八章 饮马驿",
+    "volume": "卷四 归驿",
+    "kind": "fill"
+  },
+  {
+    "file": "fill22.txt",
+    "title": "第二十九章 牛栏驿",
+    "volume": "卷四 归驿",
+    "kind": "fill"
+  },
+  {
+    "file": "fill23.txt",
+    "title": "第三十章 长亭驿",
+    "volume": "卷四 归驿",
+    "kind": "fill"
+  },
+  {
+    "file": "fill24.txt",
+    "title": "第三十一章 清水驿",
+    "volume": "卷四 归驿",
+    "kind": "fill"
+  },
+  {
+    "file": "fill25.txt",
+    "title": "第三十二章 三岔驿",
+    "volume": "卷四 归驿",
+    "kind": "fill"
+  },
+  {
+    "file": "fill26.txt",
+    "title": "第三十三章 落雁驿",
+    "volume": "卷四 归驿",
+    "kind": "fill"
+  },
+  {
+    "file": "fill27.txt",
+    "title": "第三十四章 板桥驿",
+    "volume": "卷四 归驿",
+    "kind": "fill"
+  },
+  {
+    "file": "fill28.txt",
+    "title": "第三十五章 柳林驿",
+    "volume": "卷四 归驿",
+    "kind": "fill"
+  },
+  {
+    "file": "core08.txt",
+    "title": "第三十六章 驿火",
+    "volume": "卷四 归驿",
+    "kind": "core"
+  }
+]

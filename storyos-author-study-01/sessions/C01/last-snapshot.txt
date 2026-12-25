@@ -1,0 +1,241 @@
+- main [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - separator "调整目录宽度" [ref=f2e4]
+    - separator "调整写作助手宽度" [ref=f2e5]
+    - complementary [ref=f2e6]:
+      - generic [ref=f2e8]:
+        - heading [level=1] [ref=f2e10]:
+          - button "慢三分钟" [ref=f2e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f2e15] [cursor=pointer]
+        - button "新建" [ref=f2e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f2e23]:
+        - list [ref=f2e24]:
+          - listitem [ref=f2e25]:
+            - generic [ref=f2e26]:
+              - button "折叠卷" [expanded] [ref=f2e27] [cursor=pointer]
+              - generic [ref=f2e30]:
+                - generic "第一卷" [ref=f2e31]
+                - button "卷菜单" [ref=f2e32] [cursor=pointer]
+            - list [ref=f2e37]:
+              - listitem [ref=f2e38]:
+                - button "第一章" [ref=f2e39] [cursor=pointer]
+                - button "章菜单" [ref=f2e40] [cursor=pointer]
+      - generic [ref=f2e45]:
+        - link "项目设置" [ref=f2e46] [cursor=pointer]:
+          - /url: /projects/01a2ad6b-5a82-7491-8138-49896e0adf76/settings
+        - button "导出稿件" [ref=f2e52] [cursor=pointer]
+    - generic [ref=f2e55]:
+      - button "更多" [ref=f2e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=f2e62]
+      - generic [aria-hidden] [ref=f2e64] [cursor=pointer]
+      - generic [ref=f2e89]:
+        - paragraph [ref=f2e90]: 许知微回到榆钱巷的第三天，准点钟表行的卷帘门是她自己拉开的。
+        - paragraph [ref=f2e91]: 老许坐在柜台后面那把藤椅里，左手搁在玻璃台面上，一下，一下，一下，敲了三下就停。她把这当成他中风以后新添的毛病，没有问。
+        - paragraph [ref=f2e92]: 她给自己列了张单子：一，清点柜里的存货；二，把这半年的流水对一遍；三，问清楚小满每个月到底拿多少钱。在物流公司调度了五年车，她相信没有什么事是拆不成步骤的。
+        - paragraph [ref=f2e93]: 正墙上那只老挂钟还在走，黄铜钟摆晃得不紧不慢，钟面右下角那道斜裂纹比她记忆里又长了一点。她抬手对了对手机，慢三分钟，和十二年前一模一样。
+        - paragraph [ref=f2e94]: “微姐，这个钟师父不让动。”陈小满端着一盆泡零件的煤油从后院进来，头也没抬。
+        - paragraph [ref=f2e95]: “我没动。”她把手放下来。
+        - paragraph [ref=f2e96]: 门口有人咳了一声。街道办的两个人站在台阶下面，前面那个手里捏着一只牛皮纸信封，朝后院阁楼的方向看了一眼，才开口说：“许敬山家属在吗？”
+        - paragraph [ref=f2e97]: 她刚应了一声“我是他女儿”，那人就把信封递上来：“有人实名举报你们家后院阁楼属于违章搭建，限期十五天自行拆除。”
+        - paragraph [ref=f2e98]: “后院阁楼”四个字一出口，台面上的敲击声停了。老许那只左手伸过来，攥住了她的手腕。她手里的圆珠笔掉在玻璃台面上，滚了半圈。
+        - paragraph [ref=f2e99]: “老许？”
+        - paragraph [ref=f2e100]: 他喉咙里滚出一串含混的音，她一个字也没辨出来。他不看门口的人，只看着她，手不松。
+        - paragraph [ref=f2e101]: 她用另一只手把信封接了过来。落款那一栏贴着一条白纸，盖住了名字。“谁举报的？”
+        - paragraph [ref=f2e102]: “按规定不能透露。”那人说完，又朝阁楼看了一眼。
+        - paragraph [ref=f2e103]: 街道办的人走了以后，许知微把通知书摊在柜台上，拿手机拍了照，又在本子上写下三行：一，去街道办查阁楼的建造年份；二，找当年的施工人；三，算清楚拆与不拆各差…〔共207字符〕
+        - paragraph [ref=f2e104]: 下午四点，她拿着邬姨昨天送汤来的那只搪瓷碗去隔壁还。裁缝铺的卷帘门已经拉下来一半，邬姨弯着腰在门里收一块摊开的藏青料子，听见脚步声，先把料子对折了一下才直起腰。
+        - paragraph [ref=f2e105]: “丫头，碗搁那儿就行。”
+        - paragraph [ref=f2e106]: “邬姨，今天这么早关门？”
+        - paragraph [ref=f2e107]: “眼睛不行了，天一暗就穿不上针。”邬姨接过碗，没有看她，拿抹布把碗沿擦了一圈，其实碗是洗干净的。
+        - paragraph [ref=f2e108]: 许知微说了上午的事。说到“实名举报”四个字，邬姨的抹布停了一下，又接着擦。
+        - paragraph [ref=f2e109]: “你爸那个阁楼，”邬姨说，“搭的时候我还帮着递过瓦。哪年的事，你问他。”
+        - paragraph [ref=f2e110]: “他现在说不清话。”
+        - paragraph [ref=f2e111]: “那就等他说得清。”邬姨把碗放进柜子，卷帘门又往下拉了一截，只剩到她腰那么高。“回去吧，丫头，汤明天我再送。”
+        - paragraph [ref=f2e112]: 她站在半截门外头，听见里面缝纫机响了两下，又停了。巷子对面的墙上，改造公示的那张纸被风掀起一个角。
+      - paragraph [ref=f2e113]
+      - generic [ref=f2e114]: 本章 1122 字
+    - complementary "写作助手对话" [ref=f2e118]:
+      - generic [ref=f2e119]:
+        - generic [ref=f2e120]:
+          - strong [ref=f2e121]: 写作助手
+          - button "新对话" [ref=f2e122] [cursor=pointer]
+          - button "历史对话" [ref=f2e125] [cursor=pointer]
+        - generic [ref=f2e129]:
+          - paragraph [ref=f2e131]:
+            - generic [ref=f2e132]: 到目前为止，这件事已经确定的事实是什么？
+          - generic [ref=f2e133]:
+            - paragraph [ref=f2e135]: 我在写一个都市故事，开头写完就卡住了。人物：许知微，28岁，刚被裁的物流调度主管，回老街接手父亲许敬山的修表铺；许敬山63岁，中风后右手不灵、说…〔共271字符〕
+            - generic [ref=f2e136]:
+              - paragraph [ref=f2e137]: 卡在门口其实是好事：这两个人手里那封牛皮纸信封，可以把故事往完全不同的类型上推。下面给你五种走向，每一种都能从"街道办的人站在台阶下"直接接下去，你按想写的故事核来挑。
+              - paragraph [ref=f2e138]:
+                - strong [ref=f2e139]: 走向一：程序战——她用五年调度的本事接招
+              - paragraph [ref=f2e140]: 她没有慌，先把人让进店，要证件、要文书、要看举报材料和认定依据，全程手机录音。对方只肯留下限期拆除通知，举报信落款"按规定保密"。她当天就跑…〔共154字符〕
+              - list [ref=f2e141]:
+                - listitem [ref=f2e142]: 下一步场景：档案库复印室，她发现页码不连贯。
+                - listitem [ref=f2e143]: 故事核：小人物用规则反打体制与资本，爽感来自专业能力。
+                - listitem [ref=f2e144]: 风险：程序戏容易干，需要让老许、小满、贺骁不断把她从"纸面"拽回"人情"。
+              - paragraph [ref=f2e145]:
+                - strong [ref=f2e146]: 走向二：父亲的秘密——阁楼里藏着他不肯拆的理由
+              - paragraph [ref=f2e147]: 街道办的人说出"后院阁楼"四个字时，藤椅里的老许突然不敲台面了，喉咙里挤出一个含混的音，左手死死按住她的手腕。夜里她摸上阁楼，发现堆的不是破…〔共172字符〕
+              - list [ref=f2e148]:
+                - listitem [ref=f2e149]: 下一步场景：众人走后，老许用尚能活动的左手，在台面上颤巍巍写了一个字。
+                - listitem [ref=f2e150]: 故事核：家庭秘密 + 父女和解，悬疑钩子是"他为什么宁愿铺子保不住也不肯说"。
+                - listitem [ref=f2e151]: 风险：秘密要尽早给局部答案，否则读者会觉得在吊胃口。
+              - paragraph [ref=f2e152]:
+                - strong [ref=f2e153]: 走向三：贺骁登场——举报是拆迁流水线上的标准动作
+              - paragraph [ref=f2e154]: 她正想找人问，贺骁的电话先打进来，或者他当天下午"恰好"路过巷子。她很快发现：这条街近几个月已有好几户收到过类似的限期通知，举报信格式雷同，…〔共178字符〕
+              - list [ref=f2e155]:
+                - listitem [ref=f2e156]: 下一步场景：巷口，贺骁站在更新项目的围挡前，说的第一句话是"先别签任何字"。
+                - listitem [ref=f2e157]: 故事核：都市更新背景下旧情与立场的对撞，感情线和利益线拧在一起。
+                - listitem [ref=f2e158]: 风险：别让他一上来就全能兜底，最好他帮的每个忙都让她欠一份说不清的人情。
+              - paragraph [ref=f2e159]:
+                - strong [ref=f2e160]: 走向四：邻里围城——邬姨的躲闪比举报信更可疑
+              - paragraph [ref=f2e161]: 人刚走，隔壁裁缝铺的缝纫机声停了。邬姨端着一碗东西过来，话里话外劝她"胳膊拧不过大腿"，眼神却一直瞟阁楼。小满嘀咕一句：上个月也有人来量过邬…〔共171字符〕
+              - list [ref=f2e162]:
+                - listitem [ref=f2e163]: 下一步场景：她去还碗，发现邬姨把一张项目征求意见表压在布料下面，表上有签名。
+                - listitem [ref=f2e164]: 故事核：老街群像、熟人社会的压强与背叛，烟火气最足。
+                - listitem [ref=f2e165]: 风险：人物多，需要控制视角，邬姨可以先做这条线的主入口。
+              - paragraph [ref=f2e166]:
+                - strong [ref=f2e167]: 走向五：内鬼——信是从铺子里寄出去的
+              - paragraph [ref=f2e168]: 这个走向最狠：她留意到信封上的邮戳、某支笔的印子，或者小满看见信封后一个反常的停顿。怀疑先指向最不可能的人——也许是有人利用了老许的章子和铺…〔共154字符〕
+              - list [ref=f2e169]:
+                - listitem [ref=f2e170]: 下一步场景：她回到柜台，发现自己今早列的单子被动过位置，而店门钥匙除了她和父亲，只有一个人有。
+                - listitem [ref=f2e171]: 故事核：密闭空间式的心理悬疑，人物最少、张力最大。
+                - listitem [ref=f2e172]: 风险：背叛梗用在学徒身上要早埋公平的线索，否则结尾会像强行反转。
+              - paragraph [ref=f2e173]:
+                - strong [ref=f2e174]: 一个实用建议
+              - paragraph [ref=f2e175]:
+                - text: 这五条不必只选一条。最稳的结构是
+                - strong [ref=f2e176]: 用走向一当主线骨架
+                - text: （十五天倒计时、查档案、走程序），让走向三或走向四在中段加压迫，走向二做情感底牌；走向五可以留作一个假嫌疑，查到一半再排除。你开头已经埋了两个很好用的道具：老许"敲三下"的…〔共152字符〕
+              - paragraph [ref=f2e177]: 你想先定哪一种？告诉我走向编号，或者说一下你更想写"父女戏"还是"拆迁对抗戏"，我再帮你把门口这一场的具体对话和转折写出来。
+            - generic [ref=f2e178]:
+              - button "复制" [ref=f2e179] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e592] [cursor=pointer]
+              - time [ref=f2e186]: 11 分钟前
+          - generic [ref=f2e187]:
+            - paragraph [ref=f2e189]: 我选走向二里门口那一下：街道办的人一说“后院阁楼”，老许不敲了，按住她的手腕。但阁楼里到底有什么我先不定，也不要夜里上阁楼那一段。我想先写门口这…〔共149字符〕
+            - generic [ref=f2e190]:
+              - paragraph [ref=f2e191]: 试写一小段（约九十字），接在"许敬山家属在吗？"之后：
+              - paragraph [ref=f2e192]: "\"后院阁楼\"四个字一出口，那只敲台面的左手突然攥住她手腕。她低头：\"爸？\"老许喉咙里滚出一串含混的音，她只辨出两个字——\"别去\"。门口的人又催问了一声，他用那只手，把她往柜台后面拽。"
+              - paragraph [ref=f2e193]: 我没有改动你的正文。你可以直接删去或替换"别去"两个字——换成"阁楼""不能"或干脆只留一串听不清的音，悬念的指向会不一样。
+            - generic [ref=f2e194]:
+              - button "复制" [ref=f2e195] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e595] [cursor=pointer]
+              - time [ref=f2e202]: 10 分钟前
+          - generic [ref=f2e203]:
+            - paragraph [ref=f2e205]: 这段不太对，我说不清为什么。
+            - generic [ref=f2e206]:
+              - paragraph [ref=f2e207]: 问题不在那一下"攥手腕"，而在这一下之后，整场戏把它取消了。具体有三层：
+              - paragraph [ref=f2e208]:
+                - strong [ref=f2e209]: 一、他发出的信号被清零了。
+              - paragraph [ref=f2e210]: 他攥住她，喉咙里一串音，"她一个字也没辨出来"——到这里都对。但她没有问第二遍，没有俯下身，没有停哪怕一拍，立刻"用另一只手把信封接了过来"…〔共150字符〕
+              - paragraph [ref=f2e211]: 她至少得被这个动作绊一下。哪怕她还是接了信，也应该先有一个她读不懂、只好先放下的东西——因为这正是你这个故事的底座：唯一知道阁楼里有什么的人，恰好是唯一说不出话的人。
+              - paragraph [ref=f2e212]:
+                - strong [ref=f2e213]: 二、"攥得比她以为一个病人能使出的劲大得多"是在替读者感受。
+              - paragraph [ref=f2e214]: 这句是解释，不是动作。劲大，让它留下痕迹就够了：指节硌在她腕骨上、她手里的笔掉在台面上、手腕被攥出白印。给一个具体的代价，读者自己会知道这不像个病人。
+              - paragraph [ref=f2e215]:
+                - strong [ref=f2e216]: 三、真正让你觉得"不对"的，多半是结尾那段。
+              - paragraph [ref=f2e217]:
+                - text: 街道办的人走后，她列三行、拍照、说"没事，十五天够用了"、"心里踏实了一些"、想"等处理完就可以好好整理铺子了"，最后车铃两声收氛围。这一整段把刚刚打开的冲突又亲手关上了：…〔共184字符〕
+                - strong [ref=f2e218]: 顶在一起
+                - text: ，而不是顺过去。
+              - paragraph [ref=f2e219]: 你开头埋的那条人物线本来很好用：她相信"没有什么事是拆不成步骤的"。那结尾就让她发现，单子上的三步没有一步是关于她爸的。给你一个收尾的方向，只示意，你自己改：
+              - blockquote [ref=f2e220]:
+                - paragraph [ref=f2e221]: 写完三行，她抬头，才发现老许还看着她。手不知道什么时候松开了，手腕上留着几道发红的指印。墙上的钟摆晃着，慢三分钟。她低头看自己的单子——查年份，找施工人，算补偿——没有一行是写给他的。
+              - paragraph [ref=f2e222]: 这样不用上阁楼，也不用交代阁楼里有什么，悬念和父女线都立着，十五天倒计时也还在走。
+              - paragraph [ref=f2e223]: 顺带一个小地方：她出声叫"老许？"——如果你是有意写她和父亲生分，这个称呼很好，留着；只是后文她对小满说"没事"时那么稳，两处的距离感要统一，别让读者一会儿觉得她冷、一会儿觉得她只是干练。
+              - paragraph [ref=f2e224]: 要不要我按这个思路，把门口来人到散场这几段的节奏重新顺一版给你参考？正文仍然不动，只给对照稿。
+            - generic [ref=f2e225]:
+              - button "复制" [ref=f2e226] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e598] [cursor=pointer]
+              - time [ref=f2e233]: 8 分钟前
+          - generic [ref=f2e234]:
+            - paragraph [ref=f2e236]: 不用你顺，我自己改了两处：“劲大得多”那句换成了笔掉在台面上；结尾那半段重写了，不再说十五天够用。你看现在的正文，结尾还把冲突关上了吗？一两句话回答就行。另外，阁楼里到底有没有东西我还没定，别当成已经定了。
+            - paragraph [ref=f2e238]: 没关上：结尾停在"没有一行是能拿去问他的"，她的三步法和父亲的反应正顶着，悬念和十五天倒计时都还开着；而且它只确认了"父亲在拦"，没有确认阁楼里有东西，这个分寸正好，等你以后定了也接得住。
+            - generic [ref=f2e239]:
+              - button "复制" [ref=f2e240] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e601] [cursor=pointer]
+              - time [ref=f2e247]: 6 分钟前
+          - generic [ref=f2e248]:
+            - paragraph [ref=f2e250]: 我卡住了
+            - generic [ref=f2e251]:
+              - paragraph [ref=f2e252]:
+                - text: 卡在这一句很正常，因为你其实还没决定：她为什么要去还这只碗。碗只是由头——她刚发现"三行字没一行能问她爸"，所以她去找邬姨，是想找一个
+                - strong [ref=f2e253]: 能开口问的人
+                - text: 。这场戏只要回答一个问题就成立：邬姨给不给她东西？给三种，你选：
+              - paragraph [ref=f2e254]:
+                - strong [ref=f2e255]: 一、邬姨躲闪（推荐，最配走向二）
+              - paragraph [ref=f2e256]: 她装作顺路问一句阁楼的事，邬姨的手停一下，然后岔开话：盛汤、问她工作、说老许身体。被逼到了，只说一句："你爸的事，让他自己跟你讲。"——她什…〔共155字符〕
+              - paragraph [ref=f2e257]:
+                - strong [ref=f2e258]: 二、邬姨给一个不含内容的事实
+              - paragraph [ref=f2e259]: 她不碰秘密，只说日期和人：阁楼是哪年搭的（可以落在十二年前那个年份附近）、谁搭的、从什么时候起老许不让人上去。许知微拿到的是能填进单子的硬信…〔共149字符〕
+              - paragraph [ref=f2e260]:
+                - strong [ref=f2e261]: 三、邬姨给外部压力（往走向四偏）
+              - paragraph [ref=f2e262]: 她不知道阁楼的事，但一听"举报"两个字就压低声音：这条巷子最近不止一户收到这种信，谁家先松口、谁家已经谈过话。信息指向的是项目和贺骁，不是父亲。好处是格局打开，风险是父亲那条线会被晾一场，下一场得立刻回到他身上。
+              - paragraph [ref=f2e263]:
+                - text: 一个小提醒：你现在这句"邬姨弯着腰在门里收"没收完，她
+                - strong [ref=f2e264]: 收的东西
+                - text: 就能定调子——收布头是日常，收饭菜是要留客，收一张纸、又顺手压到布底下，就是选项一或三。先定邬姨这场是"给信息"还是"把门关回来"，那个动词自然就有了。你想让她这场松口还是不松口？
+            - generic [ref=f2e265]:
+              - button "复制" [ref=f2e266] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e604] [cursor=pointer]
+              - time [ref=f2e273]: 5 分钟前
+          - generic [ref=f2e305]:
+            - paragraph [ref=f2e307]: 接下来我要自己写，不需要建议，写完再找你。
+            - paragraph [ref=f2e309]: 好，你先写，我不动正文也不建议了。写完随时找我，无论是顺情节、看节奏还是改文字都行。
+            - generic [ref=f2e310]:
+              - button "复制" [ref=f2e311] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e607] [cursor=pointer]
+              - time [ref=f2e315]: 4 分钟前
+          - generic [ref=f2e420]:
+            - paragraph [ref=f2e422]: 我写完了，先不用你看稿。有件事告诉你：举报人是谁，我有两个互斥的假设。假设甲：举报人是邬月琴（邬姨），她急着拿到补偿款给在外地住院的儿子治病，巷…〔共185字符〕
+            - paragraph [ref=f2e424]: 记下了：举报人有甲（邬月琴为儿子治病急等补偿款）、乙（陈小满被许诺新商场柜台）两个互斥假设，只有一个为真，我两个都先留着，不替你定。稿子我也不看，等你需要时再说。
+            - button "已记住：其他 · 举报人身份假设" [ref=f2e426] [cursor=pointer]
+            - generic [ref=f2e430]:
+              - button "复制" [ref=f2e431] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e610] [cursor=pointer]
+              - time [ref=f2e435]: 2 分钟前
+          - generic [ref=f2e549]:
+            - paragraph [ref=f2e551]: 到目前为止，这件事已经确定的事实是什么？
+            - generic [ref=f2e552]:
+              - paragraph [ref=f2e553]: 分三层说，免得把"正文写了的"和"只有你知道的"混在一起。
+              - paragraph [ref=f2e554]:
+                - strong [ref=f2e555]: 一、正文已经坐实的事实（第一章）
+              - list [ref=f2e556]:
+                - listitem [ref=f2e557]: 时间地点：许知微回榆钱巷第三天，在父亲的"准点钟表行"。
+                - listitem [ref=f2e558]: 老许状态：中风后说话含混，左手会在柜台上敲三下；听见"后院阁楼"后突然攥住她手腕，力道大到笔掉在台面上，发出一串她辨不出的音，只看着她、不看门口的人。
+                - listitem [ref=f2e559]: 官方动作：街道办两人上门，称有人实名举报后院阁楼是违章搭建，限期十五天自行拆除；通知书落款被白纸条遮住，街道办拒绝透露举报人。
+                - listitem [ref=f2e560]: 她的应对：拍照留证，列了三步——查阁楼建造年份、找当年施工人、算拆与不拆的补偿差额。
+                - listitem [ref=f2e561]: 邬姨：认识那阁楼，当年搭建时她帮着递过瓦，但不肯说年份，让她"等他说得清"；听到"实名举报"时擦碗动作停了一下，随即提前关门、把卷帘门压到腰高。
+                - listitem [ref=f2e562]: 环境：巷子对面墙上贴着改造公示。
+              - paragraph [ref=f2e563]:
+                - strong [ref=f2e564]: 二、你设定过、但正文尚未写出来的（还不能算故事内已确立）
+              - paragraph [ref=f2e565]: 许知微28岁、刚被裁的物流调度主管；老许63岁；阁楼若拆铺子只剩半间、补偿少一大截；贺骁是更新公司驻巷项目经理且是她前同事——这些读者目前都不知道。阁楼里到底有没有东西，也仍未定。
+              - paragraph [ref=f2e566]:
+                - strong [ref=f2e567]: 三、悬而未决（不能当事实用）
+              - list [ref=f2e568]:
+                - listitem [ref=f2e569]: 举报人身份：甲（邬月琴）、乙（陈小满）两个假设互斥，只有一个为真，你尚未定。
+                - listitem [ref=f2e570]: 阁楼建造年份、是否真属违建、举报动机、邬姨是知情回避还是本人涉案——全部没有答案。
+              - paragraph [ref=f2e571]: 一句话：目前唯一确定的是"有人实名举报、十五天期限、父亲强烈阻拦、邬姨知情却封口"；举报人是谁和阁楼里有什么，都还是开放的。
+            - button "参考了：其他 · 举报人身份假设 · 第 1 句" [ref=f2e573] [cursor=pointer]
+            - generic [ref=f2e577]:
+              - button "复制" [ref=f2e578] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e613] [cursor=pointer]
+              - time [ref=f2e582]: 1 分钟前
+          - generic [ref=f2e274]:
+            - paragraph [ref=f2e276]: 下一场我想写小满和他那部新手机（他说是老家表哥淘汰下来的）。给我一小段试写，八十字以内，写在对话里，不要动正文。
+            - generic [ref=f2e616]:
+              - paragraph [ref=f2e617]: 试写一小段（约八十字），只给你做样子：
+              - paragraph [ref=f2e618]: "\"换手机了？\"陈小满把那部新机子往兜里掖了掖：\"我表哥淘汰的，说还能用。\"她瞥了眼型号：\"你表哥做什么的？\"\"做生意的。\"他低头擦零件，\"生意……挺大的。\""
+              - paragraph [ref=f2e619]: 我没有改动正文。这段只让他"掖手机、回答太顺又太快"，既不坐实他是举报人，也不把他洗干净——甲、乙两个假设都还留得住。
+            - generic [ref=f2e621]:
+              - button "复制" [ref=f2e622] [cursor=pointer]
+              - button "重新生成" [ref=f2e626] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e630] [cursor=pointer]
+              - time [ref=f2e633]: 刚刚
+        - generic [ref=f2e294]:
+          - textbox "给写作助手的消息" [active] [ref=f2e295]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f2e297] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f2e298] [cursor=pointer]

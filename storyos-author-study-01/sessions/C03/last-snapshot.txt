@@ -1,0 +1,84 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "借火" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第二章" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "第三章" [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+      - generic [ref=e74]:
+        - link "项目设置" [ref=e75] [cursor=pointer]:
+          - /url: /projects/01a2ad68-45f0-7ca2-9bb0-4980552e0741/settings
+        - button "导出稿件" [ref=e81] [cursor=pointer]
+    - generic [ref=e84]:
+      - button "更多" [ref=e85] [cursor=pointer]
+      - heading "第三章" [level=2] [ref=e181]
+      - generic [aria-hidden] [ref=e183] [cursor=pointer]
+      - generic [ref=e197]:
+        - paragraph [ref=e198]: 灯房在塔的背阴处，一年到头都有灯油的涩味。
+        - paragraph [ref=e199]: 闻鹤闲进门先把拐杖靠在墙上，指了指矮凳：“坐。”
+        - paragraph [ref=e200]: 沈砚舟没有坐。“师父，我昨夜到底在哪里？”
+        - paragraph [ref=e201]: “我不知道。”老人答得很快，“我只知道你丢了一夜。今早你来添油，跟我说的是前天的事，我就明白了。我查过门，查过油册，查不出是谁，也查不出是怎么丢的。”
+        - paragraph [ref=e202]: “那您方才在场上……”
+        - paragraph [ref=e203]: “方才说的都是实话。不知道的，我没有替你认，也没有替你推。”闻鹤闲在他对面坐下，膝盖响了一声，“砚舟，我收你做徒弟，不是为了让你替我担什么，是我看不得你一个人在塔底下擦灯，擦到天亮也没人问一句冷不冷。就这么一点私心，没有别的。”
+        - paragraph [ref=e204]: 沈砚舟低头看左手里的“不语”。灯底那半个磨掉的字硌着掌心。
+        - paragraph [ref=e205]: “从今天起，天黑前回灯房。三层以上，不许一个人上去。这不是罚你。”
+        - paragraph [ref=e206]: “师姐那边呢？”
+        - paragraph [ref=e207]: “霜序问你，你就照实说。她是你师姐，用不着防。”
+        - paragraph [ref=e208]: 窗外秦婆在喊人关塔门，嗓子又哑又响。闻鹤闲起身去添炉子，背对着他，把火拨旺了些，却始终没有碰桌上那盏没点着的灯。
+        - paragraph [ref=e209]: “夜里要是醒了，记不清自己在哪儿，就喊我。”老人说，“我在隔壁，门不闩。”
+        - group "候选文字，尚未成为正文" [ref=e290]:
+          - paragraph [ref=e291]: “夜里要是醒了，记不清自己在哪儿，就喊我。”老人说，“我在隔壁，门不闩。” 夜里他照师父的话做。太阳还贴着山尖，他就回了灯房，闩上门，从灶膛里抹了一把灰…〔共618字符，可用 read e291 读全文〕
+          - generic [ref=e292]:
+            - button "接受" [ref=e293] [cursor=pointer]
+            - button "拒绝" [ref=e294] [cursor=pointer]
+      - paragraph [ref=e210]
+      - generic [ref=e211]: 本章 464 字
+    - complementary "写作助手对话" [ref=e125]:
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - strong [ref=e128]: 写作助手
+          - button "新对话" [ref=e129] [cursor=pointer]
+          - button "历史对话" [ref=e132] [cursor=pointer]
+        - generic [ref=e219]:
+          - paragraph [ref=e221]: 接着上次的往下写吧。
+          - button "用时 3 分 7 秒 · 读了 2 章" [ref=e261] [cursor=pointer]
+          - paragraph [ref=e250]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+          - generic [ref=e251]:
+            - paragraph [ref=e252]:
+              - button "第三章 · 第1处修改 承接第三章结尾的规矩与“门不闩”，写下一夜的失忆：他在七层以上醒来，凭“不语”发烫避开被锯断的扶手，撞见五层有人搬运油坛，再断片回到灰痕完好的灯房，…〔共178字符，可用 read e253 读全文〕
+                - generic [ref=e254]: 第三章 · 第1处修改
+                - generic [ref=e257]: 承接第三章结尾的规矩与“门不闩”，写下一夜的失忆：他在七层以上醒来，凭“不语”发烫避开被锯断的扶手，撞见五层有人搬运油坛，再断片回到灰痕完好的灯…〔共148字符，可用 read e257 读全文〕
+            - button "回到原来的章节" [ref=e258] [cursor=pointer]
+          - paragraph [ref=e263]: 我已接着第三章往下写了一段，续在结尾“我在隔壁，门不闩”之后：下一夜沈砚舟在高塔深处醒来，凭“不语”发烫避开新断的扶手，撞见五层交接油坛之人；再睁眼回到…〔共189字符，可用 read e263 读全文〕
+          - button "参考了 2 条记忆" [ref=e265] [cursor=pointer]
+          - generic [ref=e272]:
+            - button "复制" [ref=e273] [cursor=pointer]
+            - button "重新生成" [ref=e277] [cursor=pointer]
+            - button "从这里分出新对话" [ref=e281] [cursor=pointer]
+            - time [ref=e284]: 3 分钟前
+        - generic [ref=e138]:
+          - textbox "给写作助手的消息" [active] [ref=e139]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e141] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e142] [cursor=pointer]

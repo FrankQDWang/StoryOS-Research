@@ -1,0 +1,225 @@
+{
+ "status": "PARTIAL",
+ "minimum_valid_study_reached": false,
+ "checks": [
+  {
+   "check": "instances_total",
+   "pass": false,
+   "detail": "0 / 32"
+  },
+  {
+   "check": "personas",
+   "pass": false,
+   "detail": "0 / 16"
+  },
+  {
+   "check": "group_A_instances",
+   "pass": false,
+   "detail": "0 / 8"
+  },
+  {
+   "check": "group_B_instances",
+   "pass": false,
+   "detail": "0 / 8"
+  },
+  {
+   "check": "group_C_instances",
+   "pass": false,
+   "detail": "0 / 6"
+  },
+  {
+   "check": "group_D_instances",
+   "pass": false,
+   "detail": "0 / 6"
+  },
+  {
+   "check": "group_E_instances",
+   "pass": false,
+   "detail": "0 / 4"
+  },
+  {
+   "check": "valid_tasks",
+   "pass": false,
+   "detail": "0 / 200"
+  },
+  {
+   "check": "real_multi_turn_experiments",
+   "pass": false,
+   "detail": "0 / 6"
+  },
+  {
+   "check": "collaboration_scenarios_covered",
+   "pass": false,
+   "detail": "0 / 10: []"
+  },
+  {
+   "check": "distinct_sequences",
+   "pass": false,
+   "detail": "0 / 100"
+  },
+  {
+   "check": "p0_p1_independent_reproduction",
+   "pass": true,
+   "detail": "0 / 0"
+  },
+  {
+   "check": "no_duplicate_ids",
+   "pass": true,
+   "detail": "none"
+  },
+  {
+   "check": "evidence_readable",
+   "pass": true,
+   "detail": "all present"
+  },
+  {
+   "check": "finding_fields",
+   "pass": true,
+   "detail": "all fields present"
+  },
+  {
+   "check": "report_numbers_consistent",
+   "pass": false,
+   "detail": "no marked numbers in REPORT.md"
+  },
+  {
+   "check": "regression_selfcheck",
+   "pass": false,
+   "detail": "missing"
+  },
+  {
+   "check": "dashboard_opens",
+   "pass": false,
+   "detail": "missing"
+  },
+  {
+   "check": "deliverables_present",
+   "pass": false,
+   "detail": "missing: ['REPORT.md', 'PRODUCT-INSIGHTS.md', 'FINDINGS.md', 'findings.json', 'NEXT.md', 'dashboard/index.html', 'StoryOS-Study-Results.zip']"
+  }
+ ],
+ "shortfall": [
+  {
+   "check": "instances_total",
+   "pass": false,
+   "detail": "0 / 32"
+  },
+  {
+   "check": "personas",
+   "pass": false,
+   "detail": "0 / 16"
+  },
+  {
+   "check": "group_A_instances",
+   "pass": false,
+   "detail": "0 / 8"
+  },
+  {
+   "check": "group_B_instances",
+   "pass": false,
+   "detail": "0 / 8"
+  },
+  {
+   "check": "group_C_instances",
+   "pass": false,
+   "detail": "0 / 6"
+  },
+  {
+   "check": "group_D_instances",
+   "pass": false,
+   "detail": "0 / 6"
+  },
+  {
+   "check": "group_E_instances",
+   "pass": false,
+   "detail": "0 / 4"
+  },
+  {
+   "check": "valid_tasks",
+   "pass": false,
+   "detail": "0 / 200"
+  },
+  {
+   "check": "real_multi_turn_experiments",
+   "pass": false,
+   "detail": "0 / 6"
+  },
+  {
+   "check": "collaboration_scenarios_covered",
+   "pass": false,
+   "detail": "0 / 10: []"
+  },
+  {
+   "check": "distinct_sequences",
+   "pass": false,
+   "detail": "0 / 100"
+  },
+  {
+   "check": "report_numbers_consistent",
+   "pass": false,
+   "detail": "no marked numbers in REPORT.md"
+  },
+  {
+   "check": "regression_selfcheck",
+   "pass": false,
+   "detail": "missing"
+  },
+  {
+   "check": "dashboard_opens",
+   "pass": false,
+   "detail": "missing"
+  },
+  {
+   "check": "deliverables_present",
+   "pass": false,
+   "detail": "missing: ['REPORT.md', 'PRODUCT-INSIGHTS.md', 'FINDINGS.md', 'findings.json', 'NEXT.md', 'dashboard/index.html', 'StoryOS-Study-Results.zip']"
+  }
+ ],
+ "measured": {
+  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+  "instances": {
+   "total": 0,
+   "by_group": {},
+   "personas": 0,
+   "started_without_result": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08"
+   ]
+  },
+  "tasks": {
+   "reported": 0,
+   "valid": 0,
+   "by_outcome": {},
+   "by_group": {},
+   "autonomous_success_rate": null,
+   "rescued": 0,
+   "misoperations": 0
+  },
+  "real_model": {
+   "multi_turn_experiments": [],
+   "count": 0,
+   "scenarios_covered": [],
+   "agent_runs_with_reported_usage": 0
+  },
+  "sequences": {
+   "files": 0,
+   "with_result": 0,
+   "distinct_signatures": 0,
+   "by_result": {},
+   "real_model": 0
+  },
+  "findings": {
+   "total": 0,
+   "by_severity": {},
+   "p0_p1": 0,
+   "p0_p1_with_independent_reproduction_attempt": 0
+  },
+  "latency": {}
+ }
+}

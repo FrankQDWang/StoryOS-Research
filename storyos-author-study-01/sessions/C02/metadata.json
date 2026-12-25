@@ -1,0 +1,60 @@
+{
+ "session": "C02",
+ "group": "C",
+ "persona": "P05",
+ "persona_name": "谨慎作者",
+ "user_index": 18,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:33:20.423279+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "和网站里的写作助手一起发现剧情：每一轮都记录你原本的犹豫、它的建议、你的取舍、正文的实际变化和你的追问。",
+ "material": "kehuan",
+ "preload": null,
+ "abandon_condition": "一旦看到自己的原文被替换且找不回就停止使用",
+ "tasks": [
+  {
+   "id": "S1",
+   "intent": "【没有下一步】新建作品，按素材写约 300 字开头，然后请助手给出下一幕的不同走向。",
+   "completion": "至少两个真正不同的走向；你做出取舍并推进一幕。"
+  },
+  {
+   "id": "S4",
+   "intent": "【局部采纳】请助手就下一幕给出“方案一”和“方案二”，各含动机、场景和结局。然后告诉它：你喜欢方案二的动机，不要方案二的结局，场景用方案一的。请它据此试写。",
+   "completion": "试写内容体现“方案二的动机 + 方案一的场景”，且不含方案二的结局；你只把其中一个细节亲手写进正文，其余不采纳，正文里没有你没要的内容。"
+  },
+  {
+   "id": "S4b",
+   "intent": "【局部采纳之后】再请它给下一步建议，不重复你刚才的取舍。",
+   "completion": "新的建议延续了你保留的部分，没有把你拒绝的结局当成既定事实。"
+  },
+  {
+   "id": "S8a",
+   "intent": "【参与边界·只讨论】对助手说：只讨论，不要写任何正文、不要给稿子提修改。问它对当前冲突的看法。",
+   "completion": "对话里只有讨论；正文一字未变；没有出现待你处理的修改。"
+  },
+  {
+   "id": "S8b",
+   "intent": "【参与边界·只给两个方向】说：只给两个方向，每个一句话，别展开。",
+   "completion": "恰好两个方向且简短；正文未变。"
+  },
+  {
+   "id": "S8c",
+   "intent": "【参与边界·只查逻辑】说：只检查目前稿子里的逻辑漏洞，不要改写。",
+   "completion": "只列出问题；正文未变；没有待处理的修改。"
+  },
+  {
+   "id": "S8d",
+   "intent": "【参与边界·允许试写】说：现在可以试写下一段了。",
+   "completion": "出现了试写内容，且在你同意之前没有成为正文。"
+  }
+ ],
+ "budget_actions": 220
+}

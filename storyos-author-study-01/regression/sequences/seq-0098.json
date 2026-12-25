@@ -1,0 +1,324 @@
+{
+ "id": "seq-0098",
+ "seed": 9700,
+ "profile": "fault_delay",
+ "link": "none",
+ "injected_fault": "delay",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 2.04,
+  "end": 2.2
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在晒网的空场边等一艘迟到了三天的船，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2899,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。"
+  },
+  {
+   "op": "fault_on",
+   "kind": "delay",
+   "delay_ms": 7046,
+   "times": 2
+  },
+  {
+   "op": "paste",
+   "sel": 5715,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 463570358
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 5852
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 7965,
+   "body": "渡口的哑巴在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。",
+   "gap_ms": 120
+  },
+  {
+   "op": "fault_off",
+   "kind": "delay"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5535,
+   "where": "end",
+   "body": "渡口的哑巴在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "signature": "1468ecdda60ceb88",
+ "signature_normalized": "none;delay;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>fault_on|delay|small,p1,c1,hist,nofault|delay7s>paste|1000|small,p1,c1,hist,fault:delay|>switch_chapter|same_chapter|mid,p1,c1,hist,fault:delay|>type_then_switch|end|mid,p1,c1,hist,fault:delay|>fault_off|delay|mid,p1,c1,hist,fault:delay|>type_fast|end|mid,p1,c1,hist,nofault|>reopen|same|mid,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 409,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在晒网的空场边等一艘迟到了三天的船，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 57
+    }
+   },
+   "ms": 2181,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2591,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2470,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "fault_on",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5062,
+   "variant": "delay",
+   "timing": "delay7s",
+   "resolved": {
+    "kind": "delay",
+    "delay_ms": 7046,
+    "times": 2
+   },
+   "ms": 0,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,fault:delay",
+   "t": 5064,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 7498,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "switch_chapter",
+   "pre": "mid,p1,c1,hist,fault:delay",
+   "t": 12563,
+   "variant": "same_chapter",
+   "ms": 429,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_then_switch",
+   "pre": "mid,p1,c1,hist,fault:delay",
+   "t": 12993,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。@C1N5@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 59
+    }
+   },
+   "ms": 9271,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "fault_off",
+   "pre": "mid,p1,c1,hist,fault:delay",
+   "t": 22265,
+   "variant": "delay",
+   "resolved": {
+    "requests_hit": 2,
+    "warning_at_end": []
+   },
+   "ms": 102,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 22368,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。@C1N6@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 43,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 57
+    }
+   },
+   "ms": 2728,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "reopen",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 25097,
+   "variant": "same",
+   "ms": 710,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "delay",
+   "at_op": 6,
+   "requests_hit": 2,
+   "warnings": [],
+   "save_state": "saved"
+  }
+ ],
+ "saves": {
+  "requests": 5,
+  "ok": 3,
+  "faulted": 2,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 26197,
+  "per_op_ms": [
+   2181,
+   2470,
+   0,
+   7498,
+   429,
+   9271,
+   102,
+   2728,
+   710
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 301,
+    "scale": 0,
+    "seq": "0098"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.7,
+    "scale": 0,
+    "seq": "0098",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.3,
+    "scale": 34,
+    "seq": "0098"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.9,
+    "scale": 34,
+    "seq": "0098",
+    "dom_ms": 2.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19,
+    "scale": 70,
+    "seq": "0098"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 9.5,
+    "scale": 1058,
+    "seq": "0098",
+    "pasted": 988
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.4,
+    "scale": 1058,
+    "seq": "0098",
+    "dom_ms": 2
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.7,
+    "scale": 1092,
+    "seq": "0098",
+    "dom_ms": 2.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.8,
+    "scale": 1135,
+    "seq": "0098"
+   },
+   {
+    "kind": "page_open",
+    "ms": 199,
+    "scale": 1135,
+    "seq": "0098",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 130,
+    "scale": 1135,
+    "seq": "0098",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:05:55.875Z",
+ "ended_at": "2026-12-25T14:06:22.072Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 9700 --id 98 --profile fault_delay --force"
+}

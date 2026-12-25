@@ -1,0 +1,8 @@
+started CTL-MEM-C2
+/projects/01a2ad71-6769-74a0-ba94-d6886a04abcd
+CTL-MEM-C2 draft same: True
+{"session": "CTL-MEM-C2", "refusals": [], "sent_at": "2026-12-25T13:44:32Z", "done_at": "2026-12-25T13:46:25Z", "seconds": 113, "timed_out": false}
+CTL-MEM-C2 propose done 2026-12-25T13:46:25Z
+{"session": "CTL-MEM-C2", "refusals": [], "sent_at": "2026-12-25T13:46:25Z", "done_at": "2026-12-25T13:47:16Z", "seconds": 51, "timed_out": false}
+CTL-MEM-C2 confirm done 2026-12-25T13:47:16Z
+CTL-MEM-C2 phase1 complete 2026-12-25T13:47:17Z

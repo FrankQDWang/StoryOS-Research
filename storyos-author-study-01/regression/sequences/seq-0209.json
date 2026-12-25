@@ -1,0 +1,247 @@
+{
+ "id": "seq-0209",
+ "seed": 209,
+ "profile": "selkeys_home_shift_end_within_backspace",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 0.77,
+  "end": 0.79
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 166853557
+  },
+  {
+   "op": "select_keys",
+   "method": "home_shift_end",
+   "span": "within",
+   "action": "backspace",
+   "body": "阿禾在晒网的空场边把怀表贴在耳朵上，谁也没有说话。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "7ed0dae0385ca8e2",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|home_shift_end:within:backspace|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|mid,p2-3,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:page_step|mid,p2-3,c1,hist,nofault|gap400>reload|settled|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 393,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 452,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 846,
+   "variant": "home_shift_end:within:backspace",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 78
+    },
+    "to": {
+     "k": 0,
+     "o": 116
+    },
+    "selected_chars": 38,
+    "selection_card": {
+     "shown": true,
+     "text": "38 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor"
+   },
+   "ms": 1054,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 1901,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "select_backspace",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 793,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 2695,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 694,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 3390,
+   "variant": "settled",
+   "ms": 222,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "home_shift_end",
+   "span": "within",
+   "action": "backspace",
+   "selected_chars": 38,
+   "paragraphs_spanned": 1,
+   "card_before_action": {
+    "shown": true,
+    "text": "38 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "select_backspace",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 4,
+  "ok": 4,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 3978,
+  "per_op_ms": [
+   452,
+   1054,
+   793,
+   694,
+   222
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 298,
+    "scale": 0,
+    "seq": "0209"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 15.5,
+    "scale": 990,
+    "seq": "0209",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 990,
+    "seq": "0209"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.7,
+    "scale": 952,
+    "seq": "0209"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 952,
+    "seq": "0209"
+   },
+   {
+    "kind": "undo",
+    "ms": 8.2,
+    "scale": 952,
+    "seq": "0209",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.9,
+    "scale": 990,
+    "seq": "0209"
+   },
+   {
+    "kind": "page_open",
+    "ms": 113,
+    "scale": 952,
+    "seq": "0209",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 126,
+    "scale": 952,
+    "seq": "0209",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:01:19.182Z",
+ "ended_at": "2026-12-25T14:01:23.160Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 209 --id 209 --profile selkeys_home_shift_end_within_backspace --force"
+}

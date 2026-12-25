@@ -1,0 +1,83 @@
+{
+ "session": "CTL-MEM-C1",
+ "project_id": "01a2ad6d-0e90-7f20-85f3-ac15feb058b5",
+ "runs": [
+  {
+   "run_id": "01a2ad6d-d1ca-70d2-8517-ff7ed65f3f72",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:39:45.236671Z",
+   "conversation_id": "01a2ad6d-d1ca-70d2-8517-ff6ddb43dde2",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": null,
+   "operations": [
+    "load_skill",
+    "search_memory",
+    "search_memory"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "load_skill",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad6e-6115-7651-b02f-87fa82857248"
+    },
+    {
+     "position": "0",
+     "operation": "search_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad6e-6116-7f62-a784-f32f99a014a4"
+    },
+    {
+     "position": "0",
+     "operation": "search_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad6e-6116-7f62-a784-f33fe3cb433e"
+    }
+   ],
+   "background": null
+  },
+  {
+   "run_id": "01a2ad6f-c199-7593-9f18-f6815a9c9682",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:41:52.172984Z",
+   "conversation_id": "01a2ad6d-d1ca-70d2-8517-ff6ddb43dde2",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": [
+    "memory_write"
+   ],
+   "operations": [
+    "write_memory",
+    "write_memory"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "write_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": "memory_write",
+     "tool_call_id": "01a2ad70-679c-7743-bc6c-16b9188ff4a7"
+    },
+    {
+     "position": "0",
+     "operation": "write_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": "memory_write",
+     "tool_call_id": "01a2ad70-679d-7f91-a588-1bba1a07aac7"
+    }
+   ],
+   "background": null
+  }
+ ]
+}

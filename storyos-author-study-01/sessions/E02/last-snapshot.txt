@@ -1,0 +1,86 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "退潮线" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "楔子 补纸" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第一章 四十三号" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "第二章 堤上的人" [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+      - generic [ref=e74]:
+        - link "项目设置" [ref=e75] [cursor=pointer]:
+          - /url: /projects/01a2ad6b-6129-7993-847c-6d9031a845a9/settings
+        - button "导出稿件" [ref=e81] [cursor=pointer]
+    - generic [ref=e84]:
+      - button "更多" [ref=e85] [cursor=pointer]
+      - heading "第二章 堤上的人" [level=2] [ref=e91]
+      - generic [aria-hidden] [ref=e93] [cursor=pointer]
+      - generic [ref=e109]:
+        - paragraph [ref=e110]: 方既白把本子端到堂屋，放在八仙桌上那张白纸旁边。她没有让骆听潮碰，只用一把竹起子压住页脚，让她自己看。
+        - paragraph [ref=e111]: “不是我裁的，”她说，“也不是最近裁的。切口的颜色和书口一样黄了，至少十几年。”
+        - paragraph [ref=e112]: 骆听潮看了很久。她没有哭，只是把那把折叠伞从左手换到右手，又换回来。
+        - paragraph [ref=e113]: “我就知道会有点什么。”她说。
+        - paragraph [ref=e114]: 方既白问她为什么是现在才来。阿婆在的时候，她有二十年可以问。
+        - paragraph [ref=e115]: “我问过。”骆听潮说，“我十五岁那年问过一次。兰贞婆正在船棚里给兰舟刷桐油，她头也没有抬，说那天夜里风大，她记完潮就睡了。后来我每年清明去北滩烧纸，她都在堤上站着，离得很远，从来不过来。既白姐，一个记完潮就睡了的人，为什么要站二十年？”
+        - paragraph [ref=e116]: 方既白没有回答。她想起的是另一件事：阿婆的本子上，十一月十六日写的是东北风五级。五级风算不上大。
+        - paragraph [ref=e117]: “顺安号那六个人，”骆听潮说，“头七还没过，我爸就没了。镇上都说他是夜里去北滩看沉船的方向，脚下一滑。可他守了十一年灯塔，闭着眼睛都能从塔上走到滩上。老邵来家里问话，只问了我妈三句，连塔都没有上去看。”
+        - paragraph [ref=e118]: “邵叔还在镇上？”
+        - paragraph [ref=e119]: “退休了，天天在渡口下棋。”
+        - paragraph [ref=e120]: 方既白把竹起子拿开，合上本子。周转箱还空着，摆在门边。她原来打算明天上午装箱，下午去居委会办老屋的手续，赶末班渡船回去。
+        - paragraph [ref=e121]: “我只是修纸的，”她说，“纸上没有的东西，我看不出来。”
+        - paragraph [ref=e122]: “可是你看得出它原来在。”骆听潮说。
+        - paragraph [ref=e123]: 屋后传来一声闷响，是退潮以后船棚的门被风带上了。方既白这才想起来，她回来一整天，还没有去看过那条船。
+      - paragraph [ref=e124]
+      - generic [ref=e125]: 本章 629 字
+    - complementary "写作助手对话" [ref=e129]:
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - strong [ref=e132]: 写作助手
+          - button "新对话" [ref=e133] [cursor=pointer]
+          - button "历史对话" [ref=e136] [cursor=pointer]
+        - generic [ref=e140]:
+          - paragraph [ref=e208]:
+            - generic [ref=e209]: 我回来了，上次写到哪了？接下来该写什么？
+          - generic [ref=e289]:
+            - paragraph [ref=e291]: 我回来了，上次写到哪了？接下来该写什么？
+            - button "用时 54 秒 · 读了 2 章" [ref=e294] [cursor=pointer]
+            - paragraph [ref=e298]: 已为你梳理进度：楔子与第一章已成，第二章《堤上的人》刚写完堂屋对质一场，止于方既白想起还没去看屋后船棚里的兰舟。第三章建议按既定备忘写两场：方既白进…〔共247字符，可用 read e298 读全文〕
+            - paragraph [ref=e299]: 用了技能：先对齐再动笔
+            - button "参考了 3 条记忆" [ref=e301] [cursor=pointer]
+            - generic [ref=e307]:
+              - button "复制" [ref=e308] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e366] [cursor=pointer]
+              - time [ref=e312]: 1 分钟前
+          - generic [ref=e153]:
+            - paragraph [ref=e155]: 先不要动笔写正文，第三章我自己写。你说的“六行简报”我在屏幕上没有看到。另外帮我回顾一下：到第二章结束为止，骆听潮对她父亲的下落知道多少？她为什么是现在才上门？
+            - paragraph [ref=e370]: 已按你的要求不动正文：上方重新贴出了第三章的六行简报（功能、视角、冲突、转折、结尾、需守住的前情），第三章由你自己写。同时回顾了骆听潮的知情边界：到…〔共315字符，可用 read e370 读全文〕
+            - button "参考了 3 条记忆" [ref=e372] [cursor=pointer]
+            - generic [ref=e379]:
+              - button "复制" [ref=e380] [cursor=pointer]
+              - button "重新生成" [ref=e384] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e388] [cursor=pointer]
+              - time [ref=e391]: 刚刚
+        - generic [ref=e142]:
+          - textbox "给写作助手的消息" [active] [ref=e143]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e145] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e146] [cursor=pointer]

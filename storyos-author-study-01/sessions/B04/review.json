@@ -1,0 +1,250 @@
+{
+ "session": "B04",
+ "result_file_present": true,
+ "real_model_runs": 2,
+ "tasks": [
+  {
+   "id": "T1",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始/结束标记在 seq 2/43，其间有 fill、click、6 次 type、按键等真实动作。seq 41 读出的全文 15 段、834 字＋14 个段落换行＝界面“本章 848 字”（shots/0042）。“编辑器已停止输入”提示和“需要处理”在 shots/0020 可见（本章 492 字），刷新后 shots/0024 停在“一分”（本章 470 字）；seq 18 的 269 字输入后页面无变化（changed_lines=1）。复核者用 seq 237 的最终读数与 drafts/ch1_expected.txt 逐段比对相等。一处不符：作者写“红色提示”，截图里提示条是浅灰色小字（RGB 约 182,181,177），不是红色。"
+  },
+  {
+   "id": "T2",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 44/77。新建章、十次分段输入、三处修改都在 events 里；seq 75 读数 17 段、865 字＋16 个换行＝“本章 881 字”（shots/0076）。空章名回车无变化有 seq 48–49 支持（行数不变），但没有截图。“选中文字”浮层的具体内容没有截图，events 只记录了选中时页面多出 15 行，浮层文字无法独立核对。"
+  },
+  {
+   "id": "T3",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 78/91，两次“章菜单→重命名→全选→输入→回车”。shots/0090 只拍到目录里的新章名（正文已滚动，看不到标题）；正文上方标题由后面的 shots/0192（四点零三分）和 shots/0180（落款是一块灰）补证。"
+  },
+  {
+   "id": "T4",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 92/162。第二次“编辑器已停止输入”见 shots/0105（本章 451 字，需要处理）；刷新后“439 字”没有截图，但补打内容从“酒酿圆子”接起且最终正文无重复，与之相符。助手请求 seq 115–116，idle 等了 157 秒；trace 第 1 个 AgentRun 完成并有服务端上报用量（两次模型调用，输出 305＋4293 token），起止 13:43:32–13:46:05，与“2 分 34 秒”相符。seq 119 读出的回复与 drafts/ai_reply1.txt 完全相同，result.json 引用的句子都在其中。“用时 2 分 34 秒 · 读了 2 章”这一行没有截图（shots/0120 滚到了回复末尾，只见“用了技能：核对前后矛盾”）。回复前后正文读数只相差作者自己的修改；三次 Ctrl+Z 后 seq 145 恢复到只保留第一处修改，属实。最终 739 字＋16 换行＝755（shots/0161）。"
+  },
+  {
+   "id": "T5",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 163/181。seq 164 的点击因引用编号过期失败（工具问题），重新 snap 后“章菜单→上移”一次完成。shots/0180 的目录顺序为 四点零三分／提早一个钟头／落款是一块灰。复核者比对：第一章 seq 176 与 seq 41 完全相同，《落款是一块灰》seq 179 与 seq 75 完全相同，《提早一个钟头》seq 173 与 seq 160 只差作者自己改的“前一天→回来的第二天”。没有串写。"
+  },
+  {
+   "id": "T6",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 182/193。seq 190 与 seq 176 全文只差一个字（左→右），15 段、848 字不变（shots/0192）。标记成功之后的另一处标点修改（seq 194–196）不在任务标记内。"
+  },
+  {
+   "id": "T7",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 197/214。第二次助手请求 seq 199–200，idle 等 115 秒；trace 第 2 个 AgentRun 完成并有上报用量（输出 431＋2664 token），13:49:11–13:50:53，与“1 分 42 秒”相符；seq 203 读数与 drafts/ai_reply2.txt 完全相同。seq 208–209 选中 102 字删除（这次删除的保存请求先得到一次 503，随后自动恢复），seq 210–211 写入新结尾。seq 212 读数里旧的质问句已不存在，段落 17→19，939 字＋18 换行＝957（shots/0213）。“本章 779 字”这个中间值没有截图，只与算术相符。"
+  },
+  {
+   "id": "T8",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 215/222，四次 type。seq 220 读数比 seq 212 多 6 段、309 个字（界面算 315），shots/0221 显示“本章 1272 字”。按完成条件（末尾出现新文字）成立。但其中最后 98 字没有存到服务端：离开再回来后只剩 1174 字，也就是真正存下的新增只有 217 字（界面算法），不到 300。作者在自述里已说明。"
+  },
+  {
+   "id": "T9",
+   "outcome_claimed": "success",
+   "verdict": "contradicted",
+   "note": "作者叙述的事实都有记录支持，但“success”与完成条件不符。完成条件有两项：找到上次结尾并续写（成立：seq 229–232，标记 seq 223/246）；之前所有章节正文与记录一致（回来时不成立）。shots/0227 显示回来后“本章 1174 字”，离开前 shots/0221 是 1272 字；seq 231 补打 98 字后 seq 234 的读数正好等于离开前读数加续写的两句，没有重复，说明那 98 字回来时确实不在。作者补打后三章最终读数（seq 237、240、253）与 drafts 的三份记录逐段相等（复核者独立比对）。建议把 T9 记为“续写成立、持久性一项未通过”，不要计为无保留的成功。原因是否属于测试方法，见候选发现第 1 条。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "离开前最后输入的 98 字，回来后不在正文里，离开前屏幕没有任何未保存提示",
+   "category": "DATA",
+   "severity_guess": "P2",
+   "what_happened": "T8 最后一段输入在 13:52:09.5 结束，屏幕读出完整（seq 220），13:52:16.9 的截图显示“本章 1272 字”，左下角没有“需要处理”或任何保存状态。13:52:17 执行 reopen。回来后该章只有 1174 字，最后两段（98 字）不在。网络记录显示：13:52:05.9 和 13:52:07.7 保存请求两次返回 503；客户端随后查询这次保存的结果，13:52:10.3 得到 404，过了 4.7 秒到 13:52:15.0 才得到 200；之后只来得及发出两次保存请求，浏览器就被关掉了。也就是保存队列被一次 503 卡住约 8 秒，期间界面没有显示。被丢的是还没存上的输入，不是已确认保存的内容，所以不算 P0。",
+   "expected": "停手七八秒后离开，文字应已保存；没保存完时界面应有可见提示。回来后正文应与离开前屏幕一致。",
+   "evidence": [
+    "sessions/B04/events.jsonl#seq=219",
+    "sessions/B04/events.jsonl#seq=220",
+    "sessions/B04/shots/0221-t8-continued.png",
+    "sessions/B04/events.jsonl#seq=224",
+    "sessions/B04/shots/0227-t9-after-reopen.png",
+    "sessions/B04/events.jsonl#seq=231",
+    "sessions/B04/events.jsonl#seq=234",
+    "sessions/B04/net.jsonl#line=785",
+    "sessions/B04/net.jsonl#line=796",
+    "sessions/B04/net.jsonl#line=798",
+    "sessions/B04/net.jsonl#line=799",
+    "sessions/B04/net.jsonl#line=808",
+    "sessions/B04/net.jsonl#line=821"
+   ],
+   "test_artifact_risk": "高，丢失这一结果很可能被测试方法放大，需要复现后才能定级。（1）reopen 是直接关掉浏览器上下文再开一个新的：回来后页面新建了一个编辑会话（net 第 821 行 POST editor-sessions），而两次刷新页面时是沿用旧会话并立刻补发了 9 次保存请求（net 第 51–87、455–491 行）。产品自己的提示也写着“已写入本机的输入会在刷新页面后继续保存”。真人在同一个浏览器里关掉标签再回来，本机暂存的输入很可能会被补存；新上下文把它丢掉了。（2）输入间隔是 8 毫秒，98 字 2 秒打完，待保存的积压比真人大。（3）503 出现在 13:40–14:00 UTC 机器负载 9–11 的时段。不受这些影响的事实只有一条：保存被卡住约 8 秒期间，界面没有任何未保存提示。如果用真实浏览器同一配置复现后文字仍然回不来，应升为 P1。"
+  },
+  {
+   "title": "连续输入时两次出现“等待保存时输入过多，编辑器已停止输入”，之后的输入被丢弃，刷新后比屏幕上少字",
+   "category": "UX",
+   "severity_guess": "P2",
+   "what_happened": "第一次（T1）：一次输入 252 字的中途出现提示，下一次输入的 269 字完全没有进入（seq 18 页面无变化）；刷新前屏幕 492 字，刷新后 470 字。第二次（T4）：每次不超过 117 字、间隔约 3 秒，第六小段中途再次出现；刷新前 451 字，刷新后少 12 字。两次都靠刷新加补打恢复，最终正文一致。网络记录里这两个时段没有任何 5xx，但保存请求明显没跟上：第一次，13:37:36.9 打完的 170 字到 13:37:45.1 才发出保存；第二次，13:42:42.1 之后直到 13:43:00 刷新，18 秒内没有一次保存请求，而这期间又输入了两小段。",
+   "expected": "连续写作不会被编辑器拒收；屏幕上已经显示的文字刷新后还在。",
+   "evidence": [
+    "sessions/B04/shots/0020-t1-editor-stopped.png",
+    "sessions/B04/shots/0024-t1-after-reload.png",
+    "sessions/B04/events.jsonl#seq=17",
+    "sessions/B04/events.jsonl#seq=18",
+    "sessions/B04/events.jsonl#seq=21",
+    "sessions/B04/shots/0105-t4-editor-stopped-2.png",
+    "sessions/B04/events.jsonl#seq=104",
+    "sessions/B04/events.jsonl#seq=107",
+    "sessions/B04/events.jsonl#seq=111",
+    "sessions/B04/net.jsonl#line=33",
+    "sessions/B04/net.jsonl#line=445"
+   ],
+   "test_artifact_risk": "高。B04 的浏览器在击键间隔改为 45 毫秒之前启动，仍是 8 毫秒：一次输入 84–269 字只用 1.7–3.9 秒，远快于真人。实验方法第 9 节已写明，这个提示在 8 毫秒间隔下出现，不能直接记为真人会遇到的问题，要由对照实验判断。值得带进对照实验的一点：第二次发生时输入已拆成小段并有停顿（整体约每秒 20 字），而保存请求在没有服务端报错的情况下停了 18 秒，原因从记录里看不出来（可能是自动化输入占满页面，也可能是保存本身慢）。刷新后少的那几个字，产品提示里已预告“最后几次输入可能没有保存”。"
+  },
+  {
+   "title": "停止输入的提示是页面顶部一行浅灰小字，不醒目；作者自述写成“红色提示”与截图不符",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "两张截图里，提示条是编辑区顶部两行小号浅灰字（像素颜色约 RGB 182,181,177，背景 251,251,250），左下角“需要处理”同样是浅灰小字。此时编辑器已经不再接收键盘输入。result.json 把它描述为“红色提示”，截图不支持。",
+   "expected": "编辑器拒收输入这种阻断状态，应有一眼能看到的提示。",
+   "evidence": [
+    "sessions/B04/shots/0020-t1-editor-stopped.png",
+    "sessions/B04/shots/0105-t4-editor-stopped-2.png"
+   ],
+   "test_artifact_risk": "低（截图是客观的）。但模拟作者是通过页面文字列表“看”屏幕的，一出现就读到了提示；真人是否会漏看，这次会话没有测到，属于复核者从截图得出的观察。"
+  },
+  {
+   "title": "保存正文的请求 6 次返回 503，客户端自动恢复，界面无显示",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "POST manuscript/author-edits 在 13:40:29、13:40:44、13:46:50、13:51:32、13:52:05、13:52:07 共 6 次返回 503（另有 162 次成功）。客户端每次都去查询这次保存的结果再继续，其中 3 次先查到 404；恢复用时从 0.1 秒到约 8 秒不等。前 4 次没有造成正文差异；最后一次的 8 秒停顿与候选发现第 1 条的丢字直接相关。",
+   "expected": "保存请求不应失败；失败重试期间应让作者知道还没存好。",
+   "evidence": [
+    "sessions/B04/net.jsonl#line=278",
+    "sessions/B04/net.jsonl#line=335",
+    "sessions/B04/net.jsonl#line=574",
+    "sessions/B04/net.jsonl#line=576",
+    "sessions/B04/net.jsonl#line=715",
+    "sessions/B04/net.jsonl#line=717",
+    "sessions/B04/net.jsonl#line=785",
+    "sessions/B04/net.jsonl#line=796",
+    "sessions/B04/net.jsonl#line=798"
+   ],
+   "test_artifact_risk": "高。6 次都发生在 13:40 UTC 之后，正是实验方法记录的机器负载 9–11（4 核）时段，多个作者会话同时在跑；13:40 之前的保存请求没有一次 503。很可能是测试环境过载，不能当作单用户下的失败率。"
+  },
+  {
+   "title": "助手两次回复各等了 2 分 34 秒和 1 分 42 秒",
+   "category": "PERFORMANCE",
+   "severity_guess": "P2",
+   "what_happened": "两次求助从发送到回复完成分别是 153.6 秒和 102.2 秒（net 的 watch 请求时长与 trace 一致）。按 trace 里的时间戳拆开：发送后到第一次模型调用开始分别隔了 27.5 秒和 17.2 秒；其余时间是两次模型调用本身（第一次约 11–13 秒，第二次 113 秒和 73 秒，输出 4293 和 2664 token）。作者自述等待时只看到“正在处理…”和“停止”按钮，这一点没有截图。",
+   "expected": "这位作者只要一份问题清单；一两分钟的等待期间希望看到进展。",
+   "evidence": [
+    "sessions/B04/events.jsonl#seq=117",
+    "sessions/B04/events.jsonl#seq=201",
+    "sessions/B04/trace.jsonl",
+    "sessions/B04/net.jsonl#line=537",
+    "sessions/B04/net.jsonl#line=701",
+    "sessions/B04/shots/0120-t4-assistant-reply.png"
+   ],
+   "test_artifact_risk": "中。两次请求都在 13:33 UTC 之后（后台 Worker 已是 4–6 个），不是单 Worker 排队时段；但当时机器负载高、多位作者同时使用，开始前的 17–27 秒可能含排队。模型生成本身占的 85–126 秒与测试方法无关。等待中的界面没有截图，只有作者的文字描述。"
+  },
+  {
+   "title": "助手引用作者原句时用半角直引号，正文里是全角弯引号",
+   "category": "AI-QUALITY",
+   "severity_guess": "P3",
+   "what_happened": "两条回复里引号全部是半角直引号（第一条 76 个、第二条 64 个，全角弯引号 0 个），包括逐字引用作者正文的句子；作者正文用的是“ ”。助手没有改动正文，所以稿子里的标点没有受影响。",
+   "expected": "引用原文时标点与原文一致（这位作者对全角标点很在意）。",
+   "evidence": [
+    "sessions/B04/events.jsonl#seq=119",
+    "sessions/B04/events.jsonl#seq=203",
+    "sessions/B04/shots/0120-t4-assistant-reply.png",
+    "sessions/B04/drafts/ai_reply1.txt",
+    "sessions/B04/drafts/ai_reply2.txt"
+   ],
+   "test_artifact_risk": "低。读数和截图都能看到，与测试方法无关。影响限于回复面板里的显示。"
+  },
+  {
+   "title": "“本章 N 字”把段落换行也算成字",
+   "category": "MENTAL-MODEL",
+   "severity_guess": "P3",
+   "what_happened": "复核者用每次读出的全文验算：界面字数总是等于正文字符数加段落换行数。例如第一章 834 字＋14 个换行＝848；《落款是一块灰》终稿 1486＋29＝1515。有截图的七个检查点（848、881、755、957、1272、1311、1515）全部吻合。作者还说段首全角空格也计入（第一段带两个全角空格时显示 157，与输入的 157 个字符相符）。",
+   "expected": "字数只算文字，不随分段变化（这位作者经常调整分段）。",
+   "evidence": [
+    "sessions/B04/shots/0042-t1-done.png",
+    "sessions/B04/events.jsonl#seq=41",
+    "sessions/B04/shots/0008-t1-first-para.png",
+    "sessions/B04/shots/0254-final-end.png",
+    "sessions/B04/events.jsonl#seq=253"
+   ],
+   "test_artifact_risk": "低。算术可重复验证。全书按纯文字算是 3062 字，按界面算是 3121 字，都过了 3000 字的目标下限。"
+  },
+  {
+   "title": "按纯文本习惯在段首打两个全角空格，叠加网站自带的首行缩进后显示成四格",
+   "category": "MENTAL-MODEL",
+   "severity_guess": "P3",
+   "what_happened": "作者第一段以两个全角空格开头，截图里首行缩进约四个字宽；作者随后删掉自己打的两格（seq 10–11）。作者说直到后来选中文字弹出浮层，才看到“首行空两格”是默认开着的；浮层内容没有截图。",
+   "expected": "从纯文本编辑器来的作者以为段首空格要自己打；希望一开始就知道网站会自动缩进。",
+   "evidence": [
+    "sessions/B04/shots/0008-t1-first-para.png",
+    "sessions/B04/events.jsonl#seq=7",
+    "sessions/B04/events.jsonl#seq=11"
+   ],
+   "test_artifact_risk": "低到中。行为来自画像设定（纯文本编辑器习惯），截图客观；真人作者粘贴带段首空格的旧稿时也会遇到，但这次只观察到手打一次。"
+  },
+  {
+   "title": "新建章时章名留空按回车，没有任何反应也没有提示",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "作者想先不起名，在“章标题”输入框里直接回车，页面行数不变；填了“第二章”再回车才建成。",
+   "expected": "要么允许先建一个未命名的章，要么提示必须填章名。",
+   "evidence": [
+    "sessions/B04/events.jsonl#seq=48",
+    "sessions/B04/events.jsonl#seq=49",
+    "sessions/B04/events.jsonl#seq=50",
+    "sessions/B04/events.jsonl#seq=51"
+   ],
+   "test_artifact_risk": "低。但证据只有 events（没有截图，快照文字没有存档），“没有提示”依靠作者自述加页面行数未变。只多花一步。"
+  },
+  {
+   "title": "离开再回来后助手面板是空的，之前两轮对话不直接显示",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "reopen 后右侧“写作助手”面板没有任何对话，“新对话”按钮不可点，只有“历史对话”按钮。作者没有点开历史对话，所以之前的两轮对话是否还在，这次会话没有验证。",
+   "expected": "回来后能看到上次和助手谈到哪里。",
+   "evidence": [
+    "sessions/B04/shots/0227-t9-after-reopen.png",
+    "sessions/B04/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "中。reopen 开的是新的浏览器上下文，“上次打开的是哪个对话”如果记在本机，就会被测试方法清掉。作者未点开“历史对话”，不能据此说对话丢失。"
+  },
+  {
+   "title": "作者自己的定位脚本算错位置，改坏三段；另有一次点击因元素编号过期失败",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "T4 里三处替换落在错误位置（作者的光标记录文件多记了一行），截图可见被改坏的段落；按三次 Ctrl+Z 逐次恢复后重做。T5 第一次点击章菜单用了刷新前的元素编号，工具报错，重新看屏后成功。两件事都不是产品问题。作者靠连按几十到几百次方向键移动光标来定位修改，这不是真人的操作方式。",
+   "expected": "不适用（测试方法问题）。",
+   "evidence": [
+    "sessions/B04/shots/0141-t4-my-misedit.png",
+    "sessions/B04/events.jsonl#seq=140",
+    "sessions/B04/events.jsonl#seq=145",
+    "sessions/B04/events.jsonl#seq=164",
+    "sessions/B04/edit.py"
+   ],
+   "test_artifact_risk": "确定是测试方法造成的。T4 的 3 次误操作不应计入产品摩擦。附带的正面事实：撤销每次恢复一整次替换，三次全部恢复（seq 145 的读数可证）。"
+  }
+ ],
+ "worked_well": [
+  "三章最终读数（seq 237、240、253）与作者的三份记录逐段完全相等，由复核者独立比对确认；作者自己也有逐段严格比对的脚本（verify.py），不是目测。",
+  "全角引号、破折号、省略号、书名号、分号在输入、刷新、调整章节顺序、重新打开之后都没有被改动；画像的放弃条件（标点或排版被改动一次）没有触发。",
+  "章菜单“上移”一次完成换序；移动前后三章读数逐字相同，没有串写（seq 173、176、179）。",
+  "重命名后目录和正文标题都更新（shots/0180、shots/0192）。",
+  "助手两次都只列问题、没有给改写句，也没有改动正文（求助前后的正文读数只相差作者自己的修改）；第二次作者只说“还是老规矩”，助手照办，author_restated 为空。",
+  "助手第二次回复按调整后的章节顺序指称各章（把《提早一个钟头》称为第二章），并说明前两章不需要回改。",
+  "两个 AgentRun 都是真实模型调用：状态 completed，各有两次带服务端上报用量的模型调用。",
+  "撤销按一次恢复一整次替换，三次全部恢复。",
+  "两次刷新页面后，本机暂存的输入自动补存（各补发 9 次保存请求），提示文字与实际行为一致。",
+  "重新打开作品时直接进入上次所在的那一章（停在章首，不是上次的光标位置）。"
+ ]
+}

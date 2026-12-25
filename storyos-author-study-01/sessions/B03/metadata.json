@@ -1,0 +1,75 @@
+{
+ "session": "B03",
+ "group": "B",
+ "persona": "P03",
+ "persona_name": "大纲型作者",
+ "user_index": 11,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:35:21.898211+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "从素材开始连续写 3–5 章、3000–8000 字的连贯原创正文，并做出不少于 20 次有意义的编辑决定。",
+ "material": "kehuan",
+ "preload": null,
+ "abandon_condition": "发现局部修改影响了别处就立刻停用该功能",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "新建一部作品，按素材写第一章：自己写不少于 700 字的连贯正文。",
+   "completion": "第一章正文在屏幕上可读，字数达标。"
+  },
+  {
+   "id": "T1b",
+   "intent": "你是先排章节的人：先建好四章并给每章起好章名，再开始写。",
+   "completion": "目录里有四章且章名都是你起的。"
+  },
+  {
+   "id": "T2",
+   "intent": "另起第二章并写不少于 700 字，情节承接第一章。",
+   "completion": "作品里有第二章，正文可读，字数达标。"
+  },
+  {
+   "id": "T3",
+   "intent": "给这两章都改一个有意义的章名。",
+   "completion": "目录和章节标题都显示新章名。"
+  },
+  {
+   "id": "T4",
+   "intent": "写第三章不少于 700 字。写的过程中至少向网站里的助手求助一次（方式由你的画像决定），最终文字由你定稿。",
+   "completion": "第三章正文可读；你能说出助手的哪条建议被你用了、哪条没用。"
+  },
+  {
+   "id": "T5",
+   "intent": "你觉得第三章放在第二章前面更好：调整章节顺序。",
+   "completion": "目录里的顺序变成你想要的顺序，各章正文都还在、没有互相混入。"
+  },
+  {
+   "id": "T6",
+   "intent": "回到第一章，修改一处早期细节（一个物品、时间或称呼），让它和后面写的内容一致。",
+   "completion": "第一章显示修改后的细节，其他段落没有变化。"
+  },
+  {
+   "id": "T7",
+   "intent": "你改主意了：推翻一条已经写下的剧情走向，并修改受影响的段落（可以和助手商量连带影响）。",
+   "completion": "相关段落已改成新走向；被推翻的旧内容不再留在正文里（除非你故意保留）。"
+  },
+  {
+   "id": "T8",
+   "intent": "找到最新的一章，接着往下写不少于 300 字。",
+   "completion": "最新一章末尾出现新写的文字。"
+  },
+  {
+   "id": "T9",
+   "intent": "离开再回来（用 reopen 命令）。找到上次写到的位置，接着写两句。",
+   "completion": "你找到了上次的结尾并续写；之前所有章节的正文与你的记录一致。"
+  }
+ ],
+ "budget_actions": 260
+}

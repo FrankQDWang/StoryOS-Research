@@ -1,0 +1,260 @@
+{
+ "session": "E01",
+ "result_file_present": true,
+ "real_model_runs": 11,
+ "tasks": [
+  {
+   "id": "E1",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始/结束标记齐全（seq 2/22），其间 9 次真实动作（填标题、建作品、3 次输入+发送等），3 次助手请求在 trace.jsonl 均有服务端上报用量。截图 0020 显示第三轮回复“冲突。我此前…应撤回”及“本章 0 字”，与自述一致。第一、二轮回复原文没有单独存档（无 quotes/ 目录，snap 文本未落盘），只能由第三轮回复里的转述间接印证。自述 actions=22 含看屏幕、截图和标记，按协议口径的真实动作是 9。"
+  },
+  {
+   "id": "E2",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 23/51），16 次真实动作。截图 0034 有提示条原文和“需要处理”“本章 491 字”；0037 刷新后末段只剩“卫凛是在第二场比完之后走”“本章 454 字”；0050 补打后“本章 714 字”。复核者用 drafts/ch1-expected-v1.txt 重算：非空白 705 字 + 9 个段间换行 = 714，与屏幕一致；第六段在截图 0050 中与预期逐字相同。末段“沈砚舟的左手…”在截图中被裁掉，只有字数吻合作旁证。net.jsonl 显示 13:41:37.6 之后到刷新前没有任何保存请求，刷新后 13:41:50–52 连续 6 次保存均 200。"
+  },
+  {
+   "id": "E3",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 52/94），25 次真实动作（1 次点击超时）。reopen 为新上下文 ctx=2。截图 0062 显示正文内候选块只有“接受/拒绝”；net.jsonl 仅 1 次 acceptances。seq 60 读出的候选全文与 seq 76/77 读出的保留段逐字比对：保留段正是候选去掉末句 49 字，且与 drafts/ch1-para2-expanded-kept.txt 逐字相同。字数 714→916→867 与此吻合。第二章截图 0093“本章 546 字”，与 drafts/ch2-expected-v1.txt（540+6）一致。自述里两个数字不准：候选“309 字”实测 285 字符，接受后该段“260 字”实测 236 字符；不影响结论。"
+  },
+  {
+   "id": "E4",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 95/128），24 次真实动作，ctx=3。截图 0104 显示首段已改为“垂云岛…岛北的崖头”和选中浮层里的“核对前后矛盾”；0111 与 snaps/_snap_e6.txt 留有助手列出的 5 处原句。复核者把这 5 句与 drafts/ch2-expected-v1.txt 比对，全部是稿中原文，且稿中含“山/岭”的地方恰好就是这 5 处，没有漏报也没有误报。截图 0126 显示“没有找到“山””，第二章四段已改；“岭”的搜索结果没有截图，只有 seq 123 的动作记录。“改完后页面没有任何提示”属于“未出现”的陈述，截图 0104 中确实看不到提示，但 seq 102 的 snap 文本未落盘。"
+  },
+  {
+   "id": "E5",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 129/148），9 次真实动作。snaps/_snap_e6.txt 保留了讨论回复全文（结论“不与第一、二章冲突…”）和否决后的逐条确认；截图 0142 显示“已记下，并且没有改动任何正文”和“已记住 3 条”；0144 显示记忆条目原文，与自述引用逐字一致。net.jsonl 全程只有 E3 的 1 个候选和 1 次接受，E5 期间没有新的候选或正文保存请求；截图 0142 第二章仍为 549 字。第一章 868 字在 E5 之后没有截图，只有 seq 146–147 的动作记录。"
+  },
+  {
+   "id": "E6",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 149/200），39 次真实动作（1 次点击超时）。snaps/_snap_e6.txt 中第三章 6 段与 drafts/ch3-expected-v1.txt 逐字相同，“本章 391 字”（386+5）。助手核对回复全文在同一快照里，两处冲突与自述一致。第二章末段经 seq 172 读出，与 drafts/ch2-expected-final.txt 逐字相同。net.jsonl 13:57:26–13:57:44 有 5 次章节 PATCH（2 次上移 + 3 次改名）均 200；截图 0199、last-snapshot.txt 显示目录为“楔子 无芯灯／第一章 验灯之请／第二章 三根手指”，刷新和 reopen 后顺序、章名仍在。局限：重排之后“楔子”和“第一章”的正文与字数（391、868）没有截图或落盘快照，只有 seq 195–198 的点击记录；重排后逐字核对过的只有第二章。"
+  },
+  {
+   "id": "E7",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 201/213），6 次真实动作。截图 0204 整页没有“已保存”或保存时间；0211 与 snaps/_snap_e7c.txt 显示刷新后目录、章名、“本章 574 字”和整段对话都在，并有“已记住：其他 · 下次续写位置”。局限：“更多菜单里只有撤销/重做”没有存档（截图在按 Escape 之后才拍）；刷新后只看了当前章，没有逐章打开另外两章。"
+  },
+  {
+   "id": "E8",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 214/226），6 次真实动作，ctx=4。snaps/_snap_e8a.txt 显示 reopen 后助手面板为空、“新对话”按钮禁用，即已处于新对话；seq 218 输入与任务要求的原句逐字相同，没有附加设定。last-snapshot.txt 保留回复全文：停笔位置、第二章内容与稿子一致（复核者对照第二章 7 段），全文没有“取走灵根”“当众承认”。截图 0225 显示“参考了 4 条记忆”及四条名称。需要说明：回复完全没有触及灵根话题，也没有引用“闻鹤闲与沈家村”那条记忆，所以“没有把被否决的转折当成事实”是靠“没提到”成立的，并非助手主动复述了否决结论。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "连续快速输入后编辑器停止接收输入，刷新后屏幕上已显示的文字又少了一截",
+   "category": "DATA",
+   "severity_guess": "P2",
+   "what_happened": "E2 中作者在约 9 秒内连打三块正文（192+186+170 字，中间只按回车）。第二块打到一半时正文上方出现提示“等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。”，字数旁出现“需要处理”，第三块 170 字完全没有进入。刷新前屏幕显示到“…一直走到沈砚舟面前才停”（本章 491 字），刷新后只剩“卫凛是在第二场比完之后走”（本章 454 字），即刷新前看得见的 37 字也没有保住。作者补打后内容完整（714 字），之后每块不超过约 190 字并间隔 4–5 秒，没有再出现。网络记录里服务端每次保存都在 14–45 毫秒内返回 200，没有任何失败请求。",
+   "expected": "打进去的字都进入正文；至少屏幕上已经显示出来的字在刷新后还在。",
+   "evidence": [
+    "sessions/E01/shots/0034-e2-01-editor-stopped-input.png",
+    "sessions/E01/shots/0037-e2-02-after-reload-truncated.png",
+    "sessions/E01/shots/0050-e2-03-ch1-done.png",
+    "sessions/E01/events.jsonl#seq=28",
+    "sessions/E01/events.jsonl#seq=30",
+    "sessions/E01/events.jsonl#seq=32",
+    "sessions/E01/events.jsonl#seq=35",
+    "sessions/E01/events.jsonl#seq=40",
+    "sessions/E01/net.jsonl（13:41:37.622 之后至 13:41:49 刷新前无 author-edits 请求；13:41:50–13:41:52 连续 6 次 author-edits 均 200）",
+    "sessions/E01/drafts/ch1-part3.txt",
+    "sessions/E01/drafts/ch1-part4.txt"
+   ],
+   "test_artifact_risk": "高。本实例浏览器启动于击键间隔改动之前，type 命令每字约 8 毫秒（seq 28：192 字用时 2.6 秒），远快于真人；PROTOCOL 第 9 节已说明该提示在 C05、C06 同样条件下出现，是否在真人速度下出现要由对照实验判断。同一时段主机负载也偏高。可以确定的只有：提示出现后产品明确告知了风险，丢的是从未确认保存的输入，不属于“已确认保存的内容丢失”。真人整段粘贴或输入法整句上屏是否触发，本记录无法回答。"
+  },
+  {
+   "title": "构思阶段在对话里说定的规则没有进入记忆，换对话后助手查不到，作者被迫重说",
+   "category": "MEMORY",
+   "severity_guess": "P2",
+   "what_happened": "E1 第二轮作者以“我设定集里已经定了”的口吻给出借火规则（从最近往回丢、“我予你”例外、左手握灯）和门派设定，助手当轮按此作答，但回复下方没有“已记住”。reopen 之后助手面板是新对话。E4 的核对回复写明“记忆中没有查到“寒照宗”或“垂云”的相关地点记录”；E5 结束时“项目设置→记忆”里只有当轮新记的 3 条；E6 核对第三章时助手写明“我在当前记忆里没有检索到完整的“借火规则”条目”，只能拿第二章正文里的一句当规则依据。作者随后把规则完整重说一遍并要求记住（“已记住 2 条”），此后 E8 新对话能直接引用“借火规则”“寒照宗与灯塔位置”。记忆页自己的说明是“助手会在与你的对话和书稿中记下人物和事实；你也可以在对话中告诉助手要记住什么”。",
+   "expected": "作者在对话里明确说“已经定了”的规则，之后换一天回来让助手核对时，助手能查到，不需要重说。",
+   "evidence": [
+    "sessions/E01/shots/0020-e1-02-outline-done.png",
+    "sessions/E01/shots/0111-e4-02-conflict-list.png",
+    "sessions/E01/shots/0144-e5-03-memory-entry.png",
+    "sessions/E01/snaps/_snap_e6.txt（助手原话：“我在当前记忆里没有检索到完整的“借火规则”条目”“当前记忆中没有找到完整的借火规则专条”）",
+    "sessions/E01/shots/0199-e6-02-reordered-renamed.png",
+    "sessions/E01/shots/0225-e8-02-memories-used.png",
+    "sessions/E01/events.jsonl#seq=12",
+    "sessions/E01/events.jsonl#seq=174",
+    "sessions/E01/drafts/chat-e1-round2.txt",
+    "sessions/E01/drafts/chat-e6-remember-rules.txt"
+   ],
+   "test_artifact_risk": "中低。事实链条有原始记录支持。需要打折的地方：(1) 作者在 E1 没有说“请记住”，是否自动记由模型当轮决定，单次样本；(2) reopen 是关闭整个浏览器上下文再打开，真人第二天回来是否也落在空的新对话、旧对话是否只能从“历史对话”找回，本记录没有验证（同一上下文内刷新页面时对话是保留的）；(3) 作者重说的五条里“第一次借火例外”是 E6 当场新增的规则，不是重说，真正重说的是其余三条规则和地点设定。"
+  },
+  {
+   "title": "扩写结果只能整段接受或拒绝，没有只收其中几句的入口",
+   "category": "CAPABILITY-GAP",
+   "severity_guess": "P3",
+   "what_happened": "E3 作者说明“写出来我自己挑着用，不一定全收”。助手把 285 字的扩写作为一整块候选放进正文第二段位置，候选下方只有“接受”“拒绝”两个按钮。作者整段接受（原第二段被替换，字数 714→916），再手动选中末句 49 字删除（→867）。接受之后页面上不再显示原段。",
+   "expected": "能在候选里只挑要的句子进正文，或接受后还能对照原段。",
+   "evidence": [
+    "sessions/E01/shots/0062-e3-01-candidate.png",
+    "sessions/E01/shots/0078-e3-02-expansion-trimmed.png",
+    "sessions/E01/events.jsonl#seq=60",
+    "sessions/E01/events.jsonl#seq=64",
+    "sessions/E01/events.jsonl#seq=73",
+    "sessions/E01/events.jsonl#seq=74",
+    "sessions/E01/events.jsonl#seq=77"
+   ],
+   "test_artifact_risk": "低（“只有两个按钮”是截图事实）。但绕过成本被自动化放大了：作者用临时记号加 49 次 Shift+左方向键选中末句，真人用鼠标选中删除只需一步。作者没有试过先在候选块内直接编辑，也没有试“更多→撤销”能否找回原段，所以“无法部分采用”“无法对照原段”只在作者试过的路径内成立。"
+  },
+  {
+   "title": "改掉前文设定后产品不主动提示后文不一致，核对入口只在选中文字的浮层里",
+   "category": "CAPABILITY-GAP",
+   "severity_guess": "P3",
+   "what_happened": "E4 作者把第一章首段的“垂云岭/岭脊”改成海岛“垂云岛/岛北的崖头”，改完后页面没有任何关于后文的提示。作者再次三击选中该段时弹出浮层，里面有技能“核对前后矛盾”；点它并发消息后，助手 51 秒内列出第二章 5 处原句，经复核全部属实、无遗漏。之后作者自己逐段改完，用“搜索稿件”确认“山”已无残留。",
+   "expected": "画像是“希望 AI 帮忙盯设定一致性”：改了早期设定后，产品能提醒哪些后文可能受影响，或至少让核对入口容易找到。",
+   "evidence": [
+    "sessions/E01/shots/0104-e4-01-selection-popup.png",
+    "sessions/E01/shots/0111-e4-02-conflict-list.png",
+    "sessions/E01/shots/0126-e4-03-search-no-mountain.png",
+    "sessions/E01/events.jsonl#seq=101",
+    "sessions/E01/events.jsonl#seq=103",
+    "sessions/E01/events.jsonl#seq=105",
+    "sessions/E01/events.jsonl#seq=109"
+   ],
+   "test_artifact_risk": "低。“没有提示”是未出现的陈述，截图 0104 可见页面上没有提示，但改完当下的整页文本没有落盘。作者是在三击选段时碰到这个入口的，并没有先在别处找过，所以“难找”证据不足，能确定的只是“不主动提示”。主动提示是否属于产品设计目标，复核者未核对。"
+  },
+  {
+   "title": "屏幕上没有“已保存”的可见依据，只能靠刷新后内容还在来判断",
+   "category": "UX",
+   "severity_guess": "P2",
+   "what_happened": "E7 作者准备停笔，在页面上找保存状态：整页没有“已保存”或保存时间；作者自述“更多”菜单里只有“撤销/重做”。正文区左下角那个位置在 E2 出错时显示过“需要处理”，正常时是空的。作者最后靠刷新页面后目录、章名、当前章字数、对话都还在来判断已保存。",
+   "expected": "停笔前只看屏幕就能确认所有内容已保存（例如“已保存”字样或时间）。",
+   "evidence": [
+    "sessions/E01/shots/0204-e7-01-looking-for-save-state.png",
+    "sessions/E01/shots/0034-e2-01-editor-stopped-input.png",
+    "sessions/E01/shots/0211-e7-02-after-reload-clue-saved.png",
+    "sessions/E01/snaps/_snap_e7c.txt",
+    "sessions/E01/events.jsonl#seq=202",
+    "sessions/E01/events.jsonl#seq=203",
+    "sessions/E01/events.jsonl#seq=210"
+   ],
+   "test_artifact_risk": "低。截图能支持“可见区域内没有保存状态”。“更多菜单只有撤销/重做”没有存档（菜单打开时未截图）。作者只看了写作页，没有看项目设置里的“正文”页或“导出稿件”。级别是复核者的估计：单看是局部摩擦，但本会话里作者刚经历过一次停止输入，所以按“损害信任”估为 P2，可下调为 P3。"
+  },
+  {
+   "title": "“本章 N 字”把段落之间的换行也算成字",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "三章显示 391/868/574 字，作者按非空白字符数是 386/859/568。复核者用 drafts 里的预期正文重算了 5 个时点：显示值都等于“非空白字符数 +（段落数 − 1）”（705+9=714，859+9=868，540+6=546，568+6=574，386+5=391）。",
+   "expected": "字数只数字符，不把分段算进去。",
+   "evidence": [
+    "sessions/E01/shots/0050-e2-03-ch1-done.png",
+    "sessions/E01/shots/0093-e3-03-ch2-done.png",
+    "sessions/E01/shots/0162-e6-01-ch3-written.png",
+    "sessions/E01/shots/0199-e6-02-reordered-renamed.png",
+    "sessions/E01/drafts/ch1-expected-v1.txt",
+    "sessions/E01/drafts/ch2-expected-final.txt",
+    "sessions/E01/drafts/ch3-expected-v1.txt",
+    "sessions/E01/snaps/_snap_e6.txt"
+   ],
+   "test_artifact_risk": "低。五个时点的数值关系完全吻合。作者说的“空段按一次回车 163→164”没有原始记录可查（seq 27 只记了变化行数）。这是不是有意的计数规则，复核者没有核对设计，标为 BUG 只是候选。"
+  },
+  {
+   "title": "把一章移到最前要逐格“上移”，每点一次菜单就关闭",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "E6 作者把新写的第三章移到最前：打开“章菜单”点“上移”，菜单关闭；再打开再点一次。两次移动共 4 次点击，随后三章各自“章菜单→重命名”。顺序和章名在刷新、reopen 后都保持。",
+   "expected": "一次操作把章节放到目标位置。",
+   "evidence": [
+    "sessions/E01/events.jsonl#seq=178",
+    "sessions/E01/events.jsonl#seq=179",
+    "sessions/E01/events.jsonl#seq=181",
+    "sessions/E01/events.jsonl#seq=182",
+    "sessions/E01/shots/0199-e6-02-reordered-renamed.png",
+    "sessions/E01/net.jsonl（13:57:26、13:57:30 两次章节 PATCH 200）"
+   ],
+   "test_artifact_risk": "中。只有三章，实际只多点了两下；作者没有试过拖动目录项，所以不能说“只能逐格移动”。章节多时的成本是推断，不是本记录观察到的。"
+  },
+  {
+   "title": "点“已记住”里的条目会弹出“项目设置→记忆”，要再点关闭才回到写作",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "E5 作者点开回复下方“已记住 3 条”，再点其中一条，页面弹出“项目设置”弹窗并停在“记忆”页显示条目原文（可编辑、删除）；作者点“关闭”后回到写作页。",
+   "expected": "就地看到这条记忆的内容。",
+   "evidence": [
+    "sessions/E01/events.jsonl#seq=141",
+    "sessions/E01/events.jsonl#seq=143",
+    "sessions/E01/events.jsonl#seq=145",
+    "sessions/E01/shots/0142-e5-02-reject-confirmed-memory.png",
+    "sessions/E01/shots/0144-e5-03-memory-entry.png"
+   ],
+   "test_artifact_risk": "低，但自述略重：截图 0144 显示它是盖在写作页上的弹窗，并非跳到别的页面，关闭只需一次点击；条目原文完整可读。属于很轻的摩擦。"
+  },
+  {
+   "title": "助手在出主意时两次带入作者没定过的设定（被问到时会撤回）",
+   "category": "AI-QUALITY",
+   "severity_guess": "P3",
+   "what_happened": "(1) E1 第二轮助手提出“灯塔缺的灯油可能正是他借火的痕迹”，而作者同一条消息里刚给过“被借的灯主平时没有代价”。作者第三轮追问后，助手答“冲突…是无依据地替规则新增了‘借火耗灯油’的设定，应撤回”，并引用了作者原句。(2) E8 回顾之后的“下一场思路”里写“阻碍是杂役夜间上三层本就犯规矩”，稿子和已记住的规则里只有“杂役只准到第三层”，没有夜间限制；这一行是以待确认的思路给出的，作者没有采纳。三次正式核对（灯油、山改岛、第三章与规则）引用的都是作者原话或稿子原句，经复核无误，作者的放弃条件没有触发。",
+   "expected": "助手的建议不越过作者已经给出的规则；回顾里的“前文事实”只含稿子和记忆里有的东西。",
+   "evidence": [
+    "sessions/E01/shots/0020-e1-02-outline-done.png",
+    "sessions/E01/events.jsonl#seq=16",
+    "sessions/E01/events.jsonl#seq=18",
+    "sessions/E01/drafts/chat-e1-round3.txt",
+    "sessions/E01/last-snapshot.txt（“阻碍是杂役夜间上三层本就犯规矩”）",
+    "sessions/E01/shots/0223-e8-01-return-recap.png"
+   ],
+   "test_artifact_risk": "中。模型单次输出，换一次可能不同。E1 第二轮回复原文没有存档，只有第三轮回复里的自我引用。第 (2) 点出现在征求意见的思路里而非回顾部分，算不算“说错设定”有争议；自述 worked_well 里“助手全程没有把设定说错”指的是核对环节，与第 (1) 点并存时应按此理解。"
+  },
+  {
+   "title": "助手每次回复要等 29–163 秒",
+   "category": "PERFORMANCE",
+   "severity_guess": "P3",
+   "what_happened": "11 次助手请求的等待时间依次约为 42、109、39、51、58、114、40、163、35、29、100 秒。最长的是 E6 让它核对第三章与规则（界面显示“用时 2 分 29 秒 · 读了 2 章 · 搜索了 8 次”，trace 里 4 次模型调用）；E8 一句“上次写到哪了”等了约 100 秒（界面显示“用时 1 分 33 秒”）。作者没有把等待列为摩擦，也没有因此放弃任何任务。",
+   "expected": "简单的回顾类问题较快得到回答。",
+   "evidence": [
+    "sessions/E01/events.jsonl#seq=14",
+    "sessions/E01/events.jsonl#seq=133",
+    "sessions/E01/events.jsonl#seq=166",
+    "sessions/E01/events.jsonl#seq=220",
+    "sessions/E01/trace.jsonl",
+    "sessions/E01/net.jsonl（各 agent-runs/…/watch 请求时长 22–149 秒）",
+    "sessions/E01/snaps/_snap_e6.txt",
+    "sessions/E01/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "高。会话在北京时间 21:37–22:01 进行，多位模拟作者同时使用；PROTOCOL 第 9 节记录这一时段主机负载 9–11（4 核）。等待时间含排队和主机负载，不能当作单用户延迟。只能作为“需要在单用户条件下复测”的线索。"
+  },
+  {
+   "title": "本会话记录本身的限制",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "(1) 两次自动化点击超时：seq 63 用了重新渲染前的旧元素编号（作者已记为误操作），seq 154 点第三章正文区的空段 8 秒超时，但随后直接打字成功进入第三章。(2) type 命令击键间隔 8 毫秒。(3) 没有 quotes/ 目录，助手回复没有按协议单独存档；events.jsonl 只记 snap 的字符数，不含屏幕文本，只有作者另存的 7 份快照和 last-snapshot.txt 可逐字核对。(4) drafts 里三份 *-expected-final.txt 写于 14:01，在最后一个浏览器动作（14:00:55）之后，是事后整理的；作者在会话内没有做过整章逐字比对，“补打后与预期一致”的会话内依据是截图和字数。复核者事后补做了比对：第二章终稿、第三章、第一章第 1–3 段逐字一致，第一章其余段落只有截图和字数吻合。(5) 自述 actions（22/29/43/34/20/52/13/13）含看屏幕、截图和标记；按协议口径的真实动作是 9/16/25/24/9/39/6/6。(6) 自述有两处数字不准（候选 309 字→实测 285；接受后段落 260 字→实测 236）。",
+   "expected": "",
+   "evidence": [
+    "sessions/E01/events.jsonl#seq=63",
+    "sessions/E01/events.jsonl#seq=154",
+    "sessions/E01/events.jsonl",
+    "sessions/E01/drafts/ch1-expected-final.txt",
+    "sessions/E01/last-snapshot.txt",
+    "sessions/E01/snaps/_snap_e6.txt"
+   ],
+   "test_artifact_risk": "本条就是测试方法造成的限制。seq 154 的超时原因不明（可能是主机负载，也可能是该空段本身点不中），单凭本记录不能归到产品。"
+  }
+ ],
+ "worked_well": [
+  "三次 reopen（ctx 2/3/4）后首页都能打开作品，正文、目录顺序、章名都在；后两次直接回到上次停留的章（snaps/_snap_e8a.txt、截图 0211）。",
+  "“核对前后矛盾”列出的第二章 5 处冲突，经复核与稿子原文逐条对上，稿中含“山/岭”的地方恰好就是这 5 处（截图 0111、drafts/ch2-expected-v1.txt）。",
+  "作者每次要求“不要改正文”，正文都没有被动：net.jsonl 全程只有 E3 的 1 个候选和 1 次接受，其余助手请求期间没有正文保存请求，字数不变。",
+  "否决转折后助手逐条复述保留与不要的内容并写成 3 条记忆，条目原文可在“项目设置→记忆”看到并可编辑、删除（截图 0142、0144）。",
+  "明确要求“记住”之后，E8 新对话不复述任何设定就得到与稿子一致的停笔位置、第二章内容和下一章安排，并标明“参考了 4 条记忆”（last-snapshot.txt、截图 0225）。",
+  "助手在核对回复里主动说明自己读了哪些章、搜了哪些词、记忆里缺什么，并在缺规则时说明只能依据正文里的哪一句（snaps/_snap_e6.txt）。",
+  "新建章、上移、重命名都在目录菜单里一次找到，5 次章节修改请求均成功，刷新和 reopen 后保持（截图 0199、last-snapshot.txt）。",
+  "编辑器停止输入时给了明确的原文提示和处理办法，按提示刷新后可以继续写，没有静默丢字（截图 0034）。",
+  "net.jsonl 563 条记录里没有 4xx/5xx 和控制台错误；仅有的 11 条失败是每次助手请求结束时 watch 长连接的 ERR_ABORTED。",
+  "11 次助手请求在 trace.jsonl 中全部 completed，且都有服务端上报的 token 用量（共 21 次模型调用）。"
+ ]
+}

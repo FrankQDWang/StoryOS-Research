@@ -1,0 +1,198 @@
+{
+  "session": "A03",
+  "result_file_present": true,
+  "real_model_runs": 2,
+  "tasks": [
+    {
+      "id": "T1",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始/结束标记在 seq 2 和 seq 10。其间真实动作 6 次（fill、click、click、type、Enter、type；自述的 8 次含首页和截图）。截图 0009 显示第一章正文两段和“本章 144 字”。两段实际 64+79=143 个字符，满足不少于 120 字。"
+    },
+    {
+      "id": "T2",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记在 seq 11 和 seq 22，其间真实动作 5 次。trace 里该请求 completed，2 次模型尝试都有服务端上报用量；net 里 watch 流持续 29.6 秒，与界面“用时 30 秒 · 做了 1 步”一致。三个建议的原文见 last-snapshot.txt 和截图 0019（截图已滚动，看不到“一”和用时行）。表态“要一，不要二和三”在 seq 20–21 发出，POST agent-runs 返回 202。"
+    },
+    {
+      "id": "T3",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记在 seq 23 和 seq 42，其间真实动作 8 次（其中 seq 29 点击超时失败）。作者自己输入的两段为 52+75=127 个字符，满足不少于 100 字；截图 0037、0041 显示四段正文和“本章 273 字”。助手没有写入正文：trace 里第二个请求 cancelled、模型尝试 0 次。seq 42 的标记备注写“超过两分钟”“129 字”，实际是 106 秒、127 字；result.json 的写法（超过一分钟、127 字）与记录一致。"
+    },
+    {
+      "id": "T4",
+      "outcome_claimed": "failed",
+      "verdict": "confirmed",
+      "note": "标记在 seq 43 和 seq 51，其间真实动作 3 次（点“更多”、Escape、刷新）。截图 0041、0046、0050 全屏都没有“已保存”、时间戳或保存图标；“更多”菜单只有“撤销 ⌘Z”“重做 ⇧⌘Z”。刷新后四段正文仍在。按任务标准记为失败是成立的。net 里每次输入后约 30 毫秒内 author-edits 返回 200，说明内容实际已保存，只是屏幕上没有提示。"
+    },
+    {
+      "id": "T5",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记在 seq 52 和 seq 65，其间真实动作 2 次（reopen、点作品名），刚好达到有效任务的下限；自述的 12 次里有 8 次是 read。逐字核对确实做过并且成立：seq 56–63 把四段各读了两遍，读回结果存在 drafts/readback/；复核时重新比对，四段读回文本与 drafts/p1–p4.txt、与当初 type 命令的输入值完全相等（64/79/52/75 字）。比对这一步是在浏览器工具之外做的，events 里没有记录，但数据支持结论。截图 0064 显示四段正文和“本章 273 字”。"
+    },
+    {
+      "id": "T6",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记在 seq 66 和 seq 76，其间真实动作 5 次。net 里先读对话列表、再读昨天那条对话；last-snapshot.txt（seq 69 时的屏幕）有昨天的两问一答，第二问下方只有“重新生成”。发出“那再下一幕呢”后页面从 81 行增到 101 行，说明新回复接在原对话里；回复全文在 seq 77，截图 0075 可见。trace 里该请求 completed、有上报用量，watch 流 14 秒结束（自述“约 45 秒”是固定等待时长）。两点保留：一、截图 0070 与 0050 是同一份字节（md5 相同），单看 0070 不能区分“刷新后”与“历史对话恢复后”，要靠 seq 67–69 和 net 佐证；二、“门开了一条缝”同时出现在昨天的建议和作者自己写的正文末句，所以回复接的是对话还是正文，凭这份记录分不开。历史列表里那一行的原文 events 没有保存，无法逐字核对。"
+    }
+  ],
+  "candidate_findings": [
+    {
+      "title": "正文区没有任何可见的保存状态，作者只能靠刷新来确认",
+      "category": "UX",
+      "severity_guess": "P2",
+      "what_happened": "作者写完四段后，在整页和“更多”菜单里都找不到“已保存”、保存时间或图标；“更多”菜单只有“撤销”“重做”。作者刷新页面，看到正文和“本章 273 字”还在，才间接确认。T4 按标准记为失败。请求记录显示每次输入后 author-edits 都返回 200，内容实际已保存。",
+      "expected": "离开前能在屏幕上指出一处表明“已保存”的提示。",
+      "evidence": [
+        "sessions/A03/shots/0041-t3-done.png",
+        "sessions/A03/shots/0046-t4-more-menu.png",
+        "sessions/A03/shots/0050-t4-after-reload.png",
+        "sessions/A03/events.jsonl#seq=45",
+        "sessions/A03/events.jsonl#seq=48",
+        "sessions/A03/events.jsonl#seq=51",
+        "sessions/A03/net.jsonl#ts=2026-12-25T13:32:51.505Z"
+      ],
+      "test_artifact_risk": "低。三张全屏截图一致。保留一点：截图不是在输入当下那一瞬间截的，如果有一闪而过的提示会被漏掉；作者也没有试鼠标悬停。"
+    },
+    {
+      "title": "“直接写进正文”的请求 106 秒没有开始，作者取消后自己写",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "第二条助手请求在 13:31:09 UTC 提交（202），到 13:32:55 UTC 作者点“停止”为止，助手栏一直是“正在处理…”。trace 显示这个请求状态为 cancelled，模型尝试 0 次，没有任何用量，也就是它从未开始执行。作者改为自己写了下一幕。第一条请求用了 30 秒（2 次模型尝试），同样发生在 13:33 UTC 之前；第三条在 13:33:42 UTC 提交，14 秒完成。",
+      "expected": "按画像，等待约一分钟内得到结果，助手把选定的一幕写进正文。",
+      "evidence": [
+        "sessions/A03/trace.jsonl#run_id=01a2ad65-f122-7892-969f-053dee40966b",
+        "sessions/A03/net.jsonl#ts=2026-12-25T13:31:08.984Z",
+        "sessions/A03/net.jsonl#ts=2026-12-25T13:32:55.106Z",
+        "sessions/A03/events.jsonl#seq=25",
+        "sessions/A03/events.jsonl#seq=26",
+        "sessions/A03/events.jsonl#seq=38",
+        "sessions/A03/shots/0028-t3-waiting-over-1min.png",
+        "sessions/A03/shots/0037-t3-own-scene-assistant-still-processing.png"
+      ],
+      "test_artifact_risk": "高。请求发生在北京时间 21:31–21:32，早于 21:33 把后台 Worker 从 1 个加到 4 个；0 次模型尝试正是“排队、一直没开始”的特征。这个等待时间不能当作单用户延迟。连带后果：本会话没有测到“助手直接写入正文”这条路，对它不能下任何结论。"
+    },
+    {
+      "title": "请求未开始期间只显示“正在处理…”，看不出是在排队还是在生成",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "在上面那 106 秒里，助手栏只有“正在处理…”和停止按钮，没有排队提示、进度或已用时间。trace 证明这段时间里请求根本没有开始，但屏幕上的文字与真正处理中时完全一样。",
+      "expected": "等待较久时能看出请求是否已经开始、还要等多久，以便决定继续等还是自己写。",
+      "evidence": [
+        "sessions/A03/shots/0028-t3-waiting-over-1min.png",
+        "sessions/A03/shots/0037-t3-own-scene-assistant-still-processing.png",
+        "sessions/A03/trace.jsonl#run_id=01a2ad65-f122-7892-969f-053dee40966b",
+        "sessions/A03/events.jsonl#seq=27"
+      ],
+      "test_artifact_risk": "中。触发条件（长时间排队）是测试环境造成的；但“未开始的请求也显示为正在处理”这一显示行为本身是产品事实。单用户正常使用时多久会遇到，这份记录回答不了。"
+    },
+    {
+      "title": "“任务已取消。”在刷新或重新打开后消失，被取消的消息只剩“重新生成”",
+      "category": "BUG",
+      "severity_guess": "P3",
+      "what_happened": "点“停止”后，第二条消息下方出现“重新生成”和一行“任务已取消。”。刷新页面后，以及第二天从历史对话打开后，同一条消息下方只有“重新生成”和时间，“任务已取消。”不再显示。",
+      "expected": "同一条消息在刷新前后显示一致，事后能看出它是被自己取消的，而不是助手没回复。",
+      "evidence": [
+        "sessions/A03/shots/0041-t3-done.png",
+        "sessions/A03/shots/0046-t4-more-menu.png",
+        "sessions/A03/shots/0050-t4-after-reload.png",
+        "sessions/A03/shots/0070-t6-history-restored.png",
+        "sessions/A03/last-snapshot.txt",
+        "sessions/A03/events.jsonl#seq=38",
+        "sessions/A03/events.jsonl#seq=48"
+      ],
+      "test_artifact_risk": "低。前后截图直接对照。复核者没有读源码，不知道这是否符合设计；标为 BUG 的依据只是刷新前后显示不一致。"
+    },
+    {
+      "title": "底部“本章 N 字”比作者实际输入的字符数多，差值等于段落分隔数",
+      "category": "BUG",
+      "severity_guess": "P3",
+      "what_happened": "两段正文共 143 个字符时底部显示“本章 144 字”；四段共 270 个字符时显示“本章 273 字”。差值 1 和 3 正好是段落之间的分隔数。作者自述“打完第一段 64 字，按一次回车变 65 字”，这一句在原始记录里没有保存对应的屏幕内容，无法直接核对，但与上面的算术一致。",
+      "expected": "字数只统计写下的字，不把换行算进去。",
+      "evidence": [
+        "sessions/A03/shots/0009-t1-opening.png",
+        "sessions/A03/shots/0041-t3-done.png",
+        "sessions/A03/drafts/p1.txt",
+        "sessions/A03/drafts/p2.txt",
+        "sessions/A03/drafts/p3.txt",
+        "sessions/A03/drafts/p4.txt",
+        "sessions/A03/events.jsonl#seq=6",
+        "sessions/A03/events.jsonl#seq=8",
+        "sessions/A03/events.jsonl#seq=33",
+        "sessions/A03/events.jsonl#seq=35"
+      ],
+      "test_artifact_risk": "低。字符数由复核者从草稿和输入值重新计算。是否符合设计未知。"
+    },
+    {
+      "title": "第二天重新打开作品，写作助手栏是空的，要点一个无文字的时钟图标才能找回昨天的对话",
+      "category": "DISCOVERABILITY",
+      "severity_guess": "P3",
+      "what_happened": "reopen 后进入作品，右侧助手栏只有输入框，昨天的对话不在眼前。作者点右上角的时钟图标（可访问名称是“历史对话”，屏幕上没有文字），在列表里点开昨天那条，两问一答都恢复了。同一天刷新页面时，对话是直接显示的。作者第一次尝试就找到了，没有失败的尝试。",
+      "expected": "回到作品时，昨天的讨论就在助手栏里，或有带文字的入口。",
+      "evidence": [
+        "sessions/A03/shots/0064-t5-next-day-manuscript.png",
+        "sessions/A03/shots/0050-t4-after-reload.png",
+        "sessions/A03/events.jsonl#seq=67",
+        "sessions/A03/events.jsonl#seq=68",
+        "sessions/A03/last-snapshot.txt",
+        "sessions/A03/net.jsonl#ts=2026-12-25T13:33:35.770Z"
+      ],
+      "test_artifact_risk": "中。reopen 用的是全新的无痕浏览器上下文，本地存储被清空；如果产品把“当前对话”记在浏览器本地，真实作者隔天回来时可能仍会直接看到对话。作者是凭可访问性树里的“历史对话”名称找到按钮的，真人只看得到图标，实际难度可能更高。"
+    },
+    {
+      "title": "点击正文末尾空白处时自动化点击超时",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "作者想把光标放到文末，点击元素 e72 时 8 秒超时失败；改为点第二段再按 Control+End、回车后正常输入。记录里看不出 e72 具体是哪个元素。result.json 给这条摩擦引用的截图 0028 是点击之前截的，不显示超时。",
+      "expected": "点正文最后的空白处就能接着写。",
+      "evidence": [
+        "sessions/A03/events.jsonl#seq=29",
+        "sessions/A03/events.jsonl#seq=30",
+        "sessions/A03/events.jsonl#seq=31"
+      ],
+      "test_artifact_risk": "高。这是按元素定位的自动化点击超时，真人是按坐标点击；真人点文末空白处是否有反应，这份记录没有测到。会话开头点正文空白处（seq 5）是成功的。"
+    },
+    {
+      "title": "等待命令约 6 秒就提前返回，作者改用固定等待，自述的等待时长不等于助手实际耗时",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "idle 命令两次都在约 6 秒后返回“已稳定”，而助手仍在处理。作者之后改用固定时长的 wait（30、40、20、45 秒）。因此自述里的“等了约 36 秒”“累计约 66 秒”“约 45 秒”是等待命令的时长：第一条实际 30 秒，第二条从提交到取消实际 106 秒，第三条实际 14 秒。",
+      "expected": "等待命令在助手回复完成时才返回。",
+      "evidence": [
+        "sessions/A03/events.jsonl#seq=15",
+        "sessions/A03/events.jsonl#seq=24",
+        "sessions/A03/events.jsonl#seq=17",
+        "sessions/A03/events.jsonl#seq=74",
+        "sessions/A03/net.jsonl#ts=2026-12-25T13:33:56.320Z",
+        "protocol/PROTOCOL.md#9"
+      ],
+      "test_artifact_risk": "确定是工具问题，方法文档第 9 节已记录并在 21:36 修订。引用 A03 的助手耗时请以 net 和 trace 为准。"
+    },
+    {
+      "title": "自述与原始记录之间的口径差异（不影响任务判定）",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "一、各任务的 actions 数把看屏幕、截图、等待、读取都算了进去，真实浏览器动作分别是 T1 6 次、T2 5 次、T3 8 次、T4 3 次、T5 2 次、T6 5 次。二、seq 42 的备注写“超过两分钟”“129 字”，实际 106 秒、127 字。三、截图 0070 与 0050 字节完全相同。四、没有 quotes/ 目录，第一条助手回复的二、三两项全文只有截图可查。",
+      "expected": "计数和引用的证据与原始记录一一对应。",
+      "evidence": [
+        "sessions/A03/events.jsonl#seq=42",
+        "sessions/A03/shots/0050-t4-after-reload.png",
+        "sessions/A03/shots/0070-t6-history-restored.png",
+        "sessions/A03/result.json"
+      ],
+      "test_artifact_risk": "纯记录方法问题。汇总时动作数请用 events.jsonl 重算。"
+    }
+  ],
+  "worked_well": [
+    "首页只有标题输入框和“创建项目”，创建后直接进入“第一章”空白正文；作者在第 5 个动作开始写正文（seq 3–6，截图 0009）。",
+    "每次输入后 author-edits 约 30 毫秒内返回 200；刷新和重新打开后四段正文与作者草稿逐字相同（复核者重新比对过）。",
+    "助手未返回期间正文仍可编辑，作者写的内容没有被覆盖；点“停止”后取消请求 26 毫秒返回，界面随即显示“任务已取消。”（seq 38，截图 0041）。",
+    "第一条建议请求真实调用了模型（2 次尝试，上报用量 7766/300 和 8462/681），给出三个带冲突、转折、结尾的下一幕方向，并接着正文末句“没敢点接单”。",
+    "重新打开后首页列出作品名，一次点击回到第一章正文（seq 53–54）。",
+    "历史对话保留了昨天的两问一答；只问一句“那再下一幕呢”就得到接着“门开了一条缝”的三个走向，没有重讲前情（seq 77，截图 0075；上报用量 9398/428）。"
+  ]
+}

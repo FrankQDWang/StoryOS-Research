@@ -1,0 +1,247 @@
+{
+ "id": "seq-0202",
+ "seed": 202,
+ "profile": "selkeys_shift_arrows_within_paste",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1,
+  "end": 0.92
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 192768827
+  },
+  {
+   "op": "select_keys",
+   "method": "shift_arrows",
+   "span": "within",
+   "action": "paste",
+   "body": "测绘员在挂着铜铃的门廊下替别人守了一夜的炉火，没有回头。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "c7b65a4cf5b4a841",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|shift_arrows:within:paste|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|mid,p2-3,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:page_step|mid,p2-3,c1,hist,nofault|gap400>reload|settled|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 410,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 455,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 866,
+   "variant": "shift_arrows:within:paste",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 20
+    },
+    "to": {
+     "k": 0,
+     "o": 142
+    },
+    "selected_chars": 122,
+    "selection_card": {
+     "shown": true,
+     "text": "122 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor"
+   },
+   "ms": 1063,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 1930,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "select_paste",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 789,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 2720,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 696,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 3417,
+   "variant": "settled",
+   "ms": 213,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "shift_arrows",
+   "span": "within",
+   "action": "paste",
+   "selected_chars": 122,
+   "paragraphs_spanned": 1,
+   "card_before_action": {
+    "shown": true,
+    "text": "122 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "select_paste",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 4,
+  "ok": 4,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 3973,
+  "per_op_ms": [
+   455,
+   1063,
+   789,
+   696,
+   213
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 304,
+    "scale": 0,
+    "seq": "0202"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 14.7,
+    "scale": 990,
+    "seq": "0202",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.2,
+    "scale": 990,
+    "seq": "0202"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 902,
+    "seq": "0202"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.5,
+    "scale": 902,
+    "seq": "0202"
+   },
+   {
+    "kind": "undo",
+    "ms": 7.8,
+    "scale": 902,
+    "seq": "0202",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.7,
+    "scale": 990,
+    "seq": "0202"
+   },
+   {
+    "kind": "page_open",
+    "ms": 106,
+    "scale": 902,
+    "seq": "0202",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 100,
+    "scale": 902,
+    "seq": "0202",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:00:47.945Z",
+ "ended_at": "2026-12-25T14:00:51.918Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 202 --id 202 --profile selkeys_shift_arrows_within_paste --force"
+}

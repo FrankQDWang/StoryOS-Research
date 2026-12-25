@@ -1,0 +1,256 @@
+{
+ "id": "seq-0240",
+ "seed": 240,
+ "profile": "selkeys_shift_click_cross_type_dwell",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 2.25,
+  "end": 2.15
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 548267623
+  },
+  {
+   "op": "select_keys",
+   "method": "shift_click",
+   "span": "cross",
+   "action": "type",
+   "body": "卖盐的女人在漏雨的候船室里等一艘迟到了三天的船，没有回头。",
+   "dwell_ms": 3000
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "0dbc7288ec5d3823",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|shift_click:cross:type:dwell3000|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|small,p1,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:page_step|mid,p2-3,c1,hist,nofault|gap400>reload|settled|small,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 414,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 456,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 871,
+   "variant": "shift_click:cross:type:dwell3000",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 40
+    },
+    "to": {
+     "k": 2,
+     "o": 330
+    },
+    "selected_chars": 952,
+    "selection_card": {
+     "shown": false
+    },
+    "focus_before_action": "editor",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 5390,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6262,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "select_type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 789,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 7051,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 696,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7748,
+   "variant": "settled",
+   "ms": 201,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "shift_click",
+   "span": "cross",
+   "action": "type",
+   "selected_chars": 952,
+   "paragraphs_spanned": 3,
+   "card_before_action": {
+    "shown": false
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "select_type",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 8296,
+  "per_op_ms": [
+   456,
+   5390,
+   789,
+   696,
+   201
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 341,
+    "scale": 0,
+    "seq": "0240"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 17.2,
+    "scale": 990,
+    "seq": "0240",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.4,
+    "scale": 990,
+    "seq": "0240"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.2,
+    "scale": 990,
+    "seq": "0240"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 75,
+    "seq": "0240"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.5,
+    "scale": 75,
+    "seq": "0240"
+   },
+   {
+    "kind": "undo",
+    "ms": 9.5,
+    "scale": 75,
+    "seq": "0240",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 990,
+    "seq": "0240"
+   },
+   {
+    "kind": "page_open",
+    "ms": 98,
+    "scale": 75,
+    "seq": "0240",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 92,
+    "scale": 75,
+    "seq": "0240",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:04:56.814Z",
+ "ended_at": "2026-12-25T14:05:05.110Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 240 --id 240 --profile selkeys_shift_click_cross_type_dwell --force"
+}

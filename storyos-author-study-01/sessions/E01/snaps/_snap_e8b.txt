@@ -1,0 +1,93 @@
+{"ok":true,"ms":7,"url":"/projects/01a2ad6b-624f-7d62-a578-7e5a157c098f"}
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "借火" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "楔子 无芯灯" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第一章 验灯之请" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "第二章 三根手指" [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+      - generic [ref=e74]:
+        - link "项目设置" [ref=e75] [cursor=pointer]:
+          - /url: /projects/01a2ad6b-624f-7d62-a578-7e5a157c098f/settings
+        - button "导出稿件" [ref=e81] [cursor=pointer]
+    - generic [ref=e84]:
+      - button "更多" [ref=e85] [cursor=pointer]
+      - heading "第二章 三根手指" [level=2] [ref=e91]
+      - generic [aria-hidden] [ref=e93] [cursor=pointer]
+      - generic [ref=e102]:
+        - paragraph [ref=e103]: 验灯定在三日之后。这是闻鹤闲替他争来的：按宗规，指控命灯有失者，须给被指之人三日自陈。卫凛没有反对，只说了一句“三日之内，沈杂役不得离岛”，便带着那只空油壶走了。
+        - paragraph [ref=e104]: 人散尽后，沈砚舟沿着崖边的石阶往回走。垂云岛的石阶一共一千二百级，从演武坪到灯塔要走过半。雾还没散，松枝上的水一滴一滴落进他后颈。他数着台阶，数到三百多就乱了，这才发觉自己一直在想袖口那行字。
+        - paragraph [ref=e105]: 岑霜序在半途的歇脚亭里等他。她背着手站在亭柱边，左腕缠着的布条比平日厚了一圈。“小砚。”她说。只这两个字，嗓音哑得像砂纸擦过铜面。
+        - paragraph [ref=e106]: 沈砚舟站住了。“师姐的嗓子怎么了？”
+        - paragraph [ref=e107]: 岑霜序摇摇头，从袖中取出半块松烟墨递给他，指了指他的右袖，又指了指自己的嘴，然后摆了摆手。他看懂了：别问。和袖口上写的一样。
+        - paragraph [ref=e108]: “师姐，昨夜我是不是借了火？”他还是问了。岑霜序没有答。她看着崖下的渡口，雾里隐约露出外门的屋脊。过了很久，她伸出三根手指，在他眼前停了停，转身沿石阶往上走了。
+        - paragraph [ref=e109]: 三根手指。三日，还是三层，还是那三个字？沈砚舟把墨攥在右手里，左手隔着袖子摸到不语冰凉的灯壁。他忽然想到一件事：如果昨夜真的借了火，按规矩丢的该是最近的一段…〔共190字符，可用 read e109 读全文〕
+      - paragraph [ref=e110]
+      - generic [ref=e111]: 本章 574 字
+    - complementary "写作助手对话" [ref=e115]:
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - strong [ref=e118]: 写作助手
+          - button "新对话" [ref=e119] [cursor=pointer]
+          - button "历史对话" [ref=e122] [cursor=pointer]
+        - generic [ref=e126]:
+          - paragraph [ref=e170]:
+            - generic [ref=e171]: 我回来了，上次写到哪了？接下来该写什么？
+          - generic [ref=e139]:
+            - paragraph [ref=e141]: 我回来了，上次写到哪了？接下来该写什么？
+            - button "用时 1 分 33 秒 · 做了 1 步" [ref=e191] [cursor=pointer]
+            - generic [ref=e192]:
+              - paragraph [ref=e193]: 欢迎回来。你停在《第二章 三根手指》：三日后验灯、沈砚舟不得离岛；岑霜序在歇脚亭给他半块松烟墨，示意“别问”，临走伸出三根手指；他最后确认，自己…〔共175字符，可用 read e193 读全文〕
+              - list [ref=e194]:
+                - listitem [ref=e195]:
+                  - strong [ref=e196]: 这场戏要做的事
+                  - text: ：验灯期限第一夜，沈砚舟潜上灯塔三层，查明少油的七盏命灯各是谁的，为三日后的自陈找证据；同时让三根手指、失声、松烟墨悄悄对上“我予你”三个字，但他本人还不点破。
+                - listitem [ref=e197]:
+                  - strong [ref=e198]: 视角
+                  - text: ：沈砚舟第三人称限知。
+                - listitem [ref=e199]:
+                  - strong [ref=e200]: 谁要什么，阻碍是什么
+                  - text: ：他要在天亮前认全七盏灯而不被发现；阻碍是杂役夜间上三层本就犯规矩、有人巡塔，而且灯牌像是被人先动过。
+                - listitem [ref=e201]:
+                  - strong [ref=e202]: 转折
+                  - text: ：六盏灯都认得出有主，第七盏的灯牌被调换或名字被刮去——有人刻意抹掉那夜灯主的身份；岑霜序是否就在七盏之中，按你定的先留双向余地，线索两边都讲得通。
+                - listitem [ref=e203]:
+                  - strong [ref=e204]: 结尾事件
+                  - text: ：他刚把那块空灯牌翻过（或刚触到名字），登塔的脚步声到了二层半，灯火一压；他把不语收回左手、贴着楼梯死角站住，戏停在来人将现身的一瞬。
+                - listitem [ref=e205]:
+                  - strong [ref=e206]: 要守住的前文事实
+                  - text: ：借火丢记忆从最近往回丢、第一次丢的是娘的脸、灯主亲口说“我予你”则改由灯主失声三日、不语必须握在左手；杂役只准到三层，九层常年上锁；闻鹤闲从不当他面点灯，本场若他出现也只给声音或背影，不让他碰火；卫凛是否转为同伴未定，这夜仍以查夜的威胁出现。
+              - paragraph [ref=e207]: 这个思路对不对，要改哪里？尤其想听你定一件事：第七盏灯和岑霜序那条线，这一章是让她就是那夜的灯主，还是先把证据做成两可、继续悬着？
+            - paragraph [ref=e208]: 用了技能：先对齐再动笔
+            - button "参考了 4 条记忆" [ref=e210] [cursor=pointer]
+            - generic [ref=e217]:
+              - button "复制" [ref=e218] [cursor=pointer]
+              - button "重新生成" [ref=e222] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e226] [cursor=pointer]
+              - time [ref=e229]: 刚刚
+        - generic [ref=e128]:
+          - textbox "给写作助手的消息" [active] [ref=e129]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e131] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e132] [cursor=pointer]

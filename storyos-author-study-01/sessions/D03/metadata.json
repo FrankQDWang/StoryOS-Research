@@ -1,0 +1,55 @@
+{
+ "session": "D03",
+ "group": "D",
+ "persona": "P08",
+ "persona_name": "多作品作者",
+ "user_index": 25,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:35:21.901101+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "像平时一样编辑稿子，同时留意每一次操作后正文是否和你预期的逐字一致。在本地文件里维护一份“我预期的正文”，每个任务结束时和屏幕核对。",
+ "material": "dushi+kehuan",
+ "preload": null,
+ "abandon_condition": "发现两本书内容串了就停止并记录",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "新建两部作品，两本书里都有一个叫“周衡”的人物。各写两章，每章约 200 字。",
+   "completion": "两本书各两章。"
+  },
+  {
+   "id": "T2",
+   "intent": "在第一本书第一章打字，不停顿地立刻点到第二章，再立刻回到第一章。重复五次，每次打一句不同的话。",
+   "completion": "每句话都留在它被输入的那一章；没有丢句、没有跑到别的章。"
+  },
+  {
+   "id": "T3",
+   "intent": "在第一本书里复制一大段（约 1500 字，可以自己凑）粘贴进第二章，然后立刻切到第二本书。",
+   "completion": "粘贴的内容完整留在第一本书第二章；第二本书不受影响。"
+  },
+  {
+   "id": "T4",
+   "intent": "用同一本书开两个标签页，在两个标签页里编辑同一章的不同段落。",
+   "completion": "记录结果：两处修改都保留、其中一处丢失，还是出现了提示。若有提示，记录原文。"
+  },
+  {
+   "id": "T5",
+   "intent": "删除第二本书的一章，再看能否撤销；然后重命名第一本书。",
+   "completion": "记录删除是否可撤销、重命名是否成功；其他章节不受影响。"
+  },
+  {
+   "id": "T6",
+   "intent": "离开再回来（reopen），核对两本书。",
+   "completion": "与你的记录一致。"
+  }
+ ],
+ "budget_actions": 230
+}

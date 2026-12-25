@@ -1,0 +1,175 @@
+{
+  "session": "A08",
+  "result_file_present": true,
+  "real_model_runs": 3,
+  "tasks": [
+    {
+      "id": "T1",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始标记 seq=2，结束标记 seq=10，其间 6 个真实动作（fill、click×2、type×2、Enter）。seq=6 和 seq=8 打入两段共 213 字（98+115）。截图 0009 显示两段都在“第一章”下，右下角“本章 214 字”。net.jsonl 在每次输入后都有 author-edits POST 200。自述的动作数 8 与记录的 6 个真实动作不一致，不影响结果。"
+    },
+    {
+      "id": "T2",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=11，结束 seq=30。seq=13–14 发出提问；seq=21–23 的 read 读出三个点子的全文，与自述的三个标题一致；截图 0024 显示点子三、“我个人倾向先从点子一入”和“用了技能：先对齐再动笔”；seq=26–27 发出取舍表态（要点子二，不要一和三）。trace.jsonl 中对应 run 为 completed，2 次 Model Attempt 都有服务端上报用量。两处细节只有间接支持：“用时 58 秒 · 做了 1 步”不在 0024 截图里（已滚出），但在 last-snapshot.txt 里，且与 net.jsonl 中 watch 流持续 57.8 秒吻合；中途那句“我先加载…的方法”没有任何原文记录，只有 seq=16 的 idle 在那一刻报告 7 行变化。标记内的最后两个动作（seq=28–29）实际属于 T3。"
+    },
+    {
+      "id": "T3",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=31，结束 seq=37，其间 4 个真实动作（Enter、type、Enter、type）。seq=33 和 seq=35 打入 70+92=162 字，都是作者自己输入的文字。截图 0036 显示第一章四段、“本章 378 字”。seq=52 读出的第一章全文只含作者输入的四段，没有点子一、点子三的内容，也没有助手的文字。"
+    },
+    {
+      "id": "T3b",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=38，结束 seq=53，7 个真实动作。net.jsonl 13:34:48 有创建章的 POST 200；seq=45 打入 108 字，0.5 秒后 seq=46 就切回第一章，net.jsonl 13:34:57.014 的 author-edits POST 为 200。seq=52 读出的第一章全文，我用程序与 drafts/ch1_p1–p4 逐字节比对，完全一致。截图 0051 显示目录里有“第二章”、第一章“本章 378 字”。一处自述在本任务内没有记录：“第二章显示本章 108 字”在切走之前没有截图也没有 read，它由重开后的 seq=70 和截图 0071 补证。seq=47–50 四次 read 各超时 8 秒，属于工具问题。"
+    },
+    {
+      "id": "T4",
+      "outcome_claimed": "failed",
+      "verdict": "confirmed",
+      "note": "开始 seq=54，结束 seq=62（failed），5 个真实动作（Ctrl+S、点“更多”、Esc、点“章菜单”、Esc）。截图 0055 和 0060 的整屏都没有任何保存状态文字或图标，与正文有关的状态只有“本章 378 字”；0060 显示章菜单只有创建、重命名、上移、下移、删除，与自述一致。需要说明的缺口：0055 与 0051 是逐字节相同的图（md5 相同），拍摄于按 Ctrl+S 之前；按 Ctrl+S 之后没有单独截图，“更多”菜单打开时也没有截图，events 不保存屏幕文字，所以“更多只有 撤销 ⌘Z / 重做 ⇧⌘Z”和“快捷键写成 ⌘”这两句只有作者自述，seq=57 仅显示菜单打开后多出 8 行。Ctrl+S 之后 8 秒拍的 0060 仍无保存提示，net.jsonl 在 Ctrl+S 时刻没有任何请求。作者没有打开作品名下拉和“项目设置”，按画像的放弃条件停下是合规的。"
+    },
+    {
+      "id": "T5",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=63，结束 seq=72，3 个真实动作（reopen、点作品、点第二章）。seq=64 的 reopen 换到新的浏览器上下文（ctx=2）。seq=67 读出的第一章全文与 drafts/ch1_p1–p4 逐字节一致，seq=70 读出的第二章与 drafts/ch2_p1 逐字节一致（我独立用程序比对）。五个草稿文件的修改时间都早于对应的输入动作，不是事后从屏幕抄回的。截图 0068 显示第一章四段和“本章 378 字”，0071 显示第二章和“本章 108 字”。作者自己用什么方法比对没有记录，但结论与我的独立比对相符。“第二天”是关闭再打开浏览器的模拟，间隔约 1 秒。"
+    },
+    {
+      "id": "T6",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=73，结束 seq=83，5 个真实动作。seq=74 点“历史对话”，seq=75 点开那条记录，net.jsonl 有 conversations 列表和详情的 GET 200。截图 0076 显示昨天第二轮问答（作者的取舍和助手的骨架）；昨天第一轮（三个点子）不在这张截图里，但 last-snapshot.txt 中有两轮问答的完整结构。seq=78 只输入了“那再下一幕呢”，没有重述前情。截图 0082 的新回复写“当场盘问＋符纸起变化”，内容接上了写着自己名字的符、内门弟子盘问和藏住的那只手。trace.jsonl 中第三个 run 为 completed，有上报用量（输入 10705 token）。自述里历史列表那一行的原文（“…2 分钟前”）没有截图。另：复核期间 events.jsonl 末尾多了一条 seq=84 的 stop 记录（13:41:28，浏览器守护进程停止时写入），trace.jsonl 也在 13:41 被重新生成，内容相同；两者都不是复核者改动的，也不影响判定。"
+    }
+  ],
+  "candidate_findings": [
+    {
+      "title": "写作界面没有任何可见的保存状态，按 Ctrl+S 也没有反馈",
+      "category": "UX",
+      "severity_guess": "P2",
+      "what_happened": "作者写完两章后想在离开前确认是否已保存。整屏没有“已保存”“保存中”或保存时间之类的文字和图标；按 Ctrl+S 后屏幕无保存提示，网络上也没有任何请求；章菜单里只有创建、重命名、移动、删除。作者按画像试了两次又换了一个办法后记为失败。实际上内容是自动保存的：net.jsonl 里每次输入后 0.1–0.6 秒内都有 author-edits POST 200（共 8 次），重开浏览器后两章与草稿逐字一致。问题是作者看不到这件事，不是内容丢失。",
+      "expected": "作者习惯用快捷键保存，预期屏幕上有一处能确认“已保存”，或 Ctrl+S 之后出现提示。",
+      "evidence": [
+        "sessions/A08/shots/0055-t4_look_for_saved.png",
+        "sessions/A08/shots/0060-t4_chapter_menu_no_save.png",
+        "sessions/A08/events.jsonl#seq=56",
+        "sessions/A08/events.jsonl#seq=57",
+        "sessions/A08/events.jsonl#seq=59",
+        "sessions/A08/events.jsonl#seq=62",
+        "sessions/A08/net.jsonl#ts=2026-12-25T13:34:57.014Z"
+      ],
+      "test_artifact_risk": "低。两张截图和重开后的比对都支持。保留三点：一、按 Ctrl+S 之后没有立刻截图，0060 是 8 秒后拍的，不能排除有不到几秒就消失的提示，但 seq=56 之后 0.4 秒与 seq=58 之后的页面行数相同（121 行），不像出现过提示；二、无头 Chromium 里 Ctrl+S 的浏览器默认行为与真实浏览器不同（真实浏览器可能弹出“保存网页”）；三、作者没有打开作品名下拉和“项目设置”。自述里“更多菜单只有撤销/重做、快捷键写成 ⌘Z”没有截图或文字记录，未计入本条，需要复现后再定。"
+    },
+    {
+      "title": "第二天回来助手面板是空的，昨天的讨论要经“历史对话”点两次才出现",
+      "category": "DISCOVERABILITY",
+      "severity_guess": "P3",
+      "what_happened": "重开浏览器后进入作品，右侧写作助手面板只有输入框，昨天的两轮讨论不显示（截图 0068、0071）。作者点面板右上角的“历史对话”，再点列表里那条记录，昨天的问答才全部出现，之后追问得到了接续的回复。",
+      "expected": "作者预期回到作品时能直接看到昨天和助手说过的话，或有明显的入口提示。",
+      "evidence": [
+        "sessions/A08/shots/0068-t5_ch1_next_day.png",
+        "sessions/A08/shots/0076-t6_history_restored.png",
+        "sessions/A08/events.jsonl#seq=74",
+        "sessions/A08/events.jsonl#seq=75",
+        "sessions/A08/net.jsonl#ts=2026-12-25T13:36:31.580Z"
+      ],
+      "test_artifact_risk": "中，方向是低估难度。截图里这个入口只是一个时钟图标，没有文字；自动化作者是从可访问性树里读到“历史对话”这个名字的，所以进入任务 0.5 秒后就点中了。真人要靠认图标或悬停提示，这次会话没有测到。"
+    },
+    {
+      "title": "助手每条回复要等 27–58 秒，等待期间只有“正在处理…”",
+      "category": "PERFORMANCE",
+      "severity_guess": "P3",
+      "what_happened": "三次请求从发送到回复结束分别约 57.8 秒、30.8 秒、27.5 秒（net.jsonl 中 watch 流的持续时间；第一次与界面上的“用时 58 秒 · 做了 1 步”一致）。第一次请求有 2 次 Model Attempt（输出 215 和 1283 token），后两次各 1 次（942、755 token）。作者在等第一条时用了四次等待命令，第二条没有等，直接去写正文。",
+      "expected": "作者把助手当提速工具，只要“两三个点子”，预期很快就能看到。",
+      "evidence": [
+        "sessions/A08/net.jsonl#ts=2026-12-25T13:34:07.663Z",
+        "sessions/A08/net.jsonl#ts=2026-12-25T13:34:57.442Z",
+        "sessions/A08/net.jsonl#ts=2026-12-25T13:37:05.983Z",
+        "sessions/A08/events.jsonl#seq=15",
+        "sessions/A08/events.jsonl#seq=19",
+        "sessions/A08/events.jsonl#seq=80",
+        "sessions/A08/trace.jsonl",
+        "sessions/A08/last-snapshot.txt"
+      ],
+      "test_artifact_risk": "部分。第一次请求发于 UTC 13:33:09，正是后台 Worker 从 1 个加到 4 个的时刻。按 trace.jsonl 里各 ID 自带的时间戳推算（这是我的推算，不是服务端上报的耗时），第一次 Model Attempt 在请求创建后约 10.7 秒才开始，后两次请求都在 0.1 秒内开始，所以第一次的 58 秒里约 10 秒可能是多位作者同时使用造成的排队。其余约 47 秒，以及后两次的 31 秒和 27 秒，是模型自身的生成时间，不是排队。"
+    },
+    {
+      "title": "“本章 N 字”把段落分隔也算成字，比实际字数多",
+      "category": "BUG",
+      "severity_guess": "P3",
+      "what_happened": "第一章两段共 213 字时界面显示“本章 214 字”，四段共 375 字时显示“本章 378 字”，只有一段的第二章 108 字显示“本章 108 字”。差值正好等于段落数减一。作者还报告按回车新起空段时字数从 98 变 99、从 214 变 215，这两个中间值没有截图。",
+      "expected": "日更作者按字数交稿，预期字数只算文字，不算换段。",
+      "evidence": [
+        "sessions/A08/shots/0009-t1_prose.png",
+        "sessions/A08/shots/0036-t3_next_scene.png",
+        "sessions/A08/shots/0071-t5_ch2_next_day.png",
+        "sessions/A08/events.jsonl#seq=6",
+        "sessions/A08/events.jsonl#seq=8",
+        "sessions/A08/events.jsonl#seq=33",
+        "sessions/A08/events.jsonl#seq=35",
+        "sessions/A08/drafts/"
+      ],
+      "test_artifact_risk": "低。草稿字数是我用程序数的（98、115、70、92、108），三张截图的数字都符合“字数加段落分隔数”。是否属于产品有意的计数口径，这次没有读源码，不能确定；若是有意为之，应归为概念不一致而不是缺陷。"
+    },
+    {
+      "title": "作者只要点子并说了“正文我自己写”，助手仍给出长篇骨架并连续反问",
+      "category": "AI-QUALITY",
+      "severity_guess": "P3",
+      "what_happened": "作者第一句是“给我两三个点子就行，别替我写正文”。助手给了三个各约 170 字的点子，另加总结、自己的推荐（点子一，作者没选）和一句反问。作者回“要点子二…正文我自己写，你不用动稿子”后，助手又回了六节的骨架（任务、视角、关键信息、冲突、转折、结尾事件）并再问一个问题。第三次追问的回复同样以反问结尾。助手三次都没有写正文，也没有改动稿子。",
+      "expected": "作者不想被打断，预期表态之后助手简短确认即可。",
+      "evidence": [
+        "sessions/A08/events.jsonl#seq=13",
+        "sessions/A08/events.jsonl#seq=26",
+        "sessions/A08/shots/0024-t2_suggestions.png",
+        "sessions/A08/shots/0051-t3b_back_ch1.png",
+        "sessions/A08/shots/0082-t6_followup_reply.png",
+        "sessions/A08/last-snapshot.txt"
+      ],
+      "test_artifact_risk": "中。助手第一条回复末尾写了“告诉我，我再帮你把那一场的细节对齐”，作者的表态可以被理解为接受这个提议，所以长骨架未必违背指令，“多余”是按画像作出的判断。自述里“回复出现时我已在写正文和建新章”是自动化造成的：作者在 3 秒内打完 162 字，而回复用了 31 秒；真人写这两段要几分钟，回复会先到。"
+    },
+    {
+      "title": "工具的等待命令提前返回，旧元素编号的读取四次超时",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "等第一条回复时，idle 命令三次在约 6 秒后就返回“已稳定”（seq=15、18、20），当时助手仍在处理，作者改用固定等待 25 秒和 45 秒。切回第一章后，作者用四个已失效的元素编号读正文，每次超时 8 秒，共 32 秒，换新编号后读取成功。",
+      "expected": "等待命令应等到助手回复结束；读取应一次成功。",
+      "evidence": [
+        "sessions/A08/events.jsonl#seq=15",
+        "sessions/A08/events.jsonl#seq=18",
+        "sessions/A08/events.jsonl#seq=19",
+        "sessions/A08/events.jsonl#seq=47",
+        "sessions/A08/events.jsonl#seq=50",
+        "sessions/A08/events.jsonl#seq=52"
+      ],
+      "test_artifact_risk": "是测试方法本身的问题，不是产品问题。idle 的旧行为已记在实验方法第 9 节。它只影响本会话的耗时数字（T2 和 T3b 的任务时长不能当作作者真实耗时），不影响各任务的结果判定。"
+    },
+    {
+      "title": "自动化作者靠可访问名认出纯图标按钮，入口发现的成功可能高估",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "新建章、历史对话、更多、章菜单在截图里都是没有文字的图标（加号、时钟、三个点）。自动化作者从页面的文字列表里直接读到它们的名字，新建第二章和找回历史对话都是一次点中。",
+      "expected": "真人作者只能看到图标，需要猜测或悬停。",
+      "evidence": [
+        "sessions/A08/shots/0051-t3b_back_ch1.png",
+        "sessions/A08/shots/0076-t6_history_restored.png",
+        "sessions/A08/last-snapshot.txt",
+        "sessions/A08/events.jsonl#seq=39",
+        "sessions/A08/events.jsonl#seq=74"
+      ],
+      "test_artifact_risk": "是测试方法的限制。这次会话里 T3b 和 T6 的“一次找到入口”不能直接当作真人也能找到的证据，需要真人或只看截图的作者复核。"
+    }
+  ],
+  "worked_well": [
+    "创建项目后直接进入第一章的空白正文，第 5 个动作就开始打字（events.jsonl seq=1–6）。",
+    "每次输入后 0.1–0.6 秒内都有保存请求且全部成功；net.jsonl 共 124 条，没有 4xx、5xx 和控制台错误，只有 3 条 watch 流的 ERR_ABORTED，时刻与三次回复结束一致，属于流正常关闭。",
+    "写完第二章 0.5 秒后就切回第一章，第一章四段与草稿逐字节一致，第二章的 108 字也保存成功（seq=45–46、seq=52、seq=70）。",
+    "关闭浏览器再打开后，首页列出作品，两章正文与草稿逐字节一致（seq=67、seq=70，独立比对）。",
+    "助手三次都只给建议，没有写正文也没有改动稿子；正文里只有作者自己输入的文字。",
+    "历史对话保留了昨天两轮问答；只问“那再下一幕呢”就得到接着昨天选择、并接上第二章已写内容的回复，作者没有重述任何信息（截图 0076、0082）。",
+    "三次助手请求都是真实模型调用：trace.jsonl 中 3 个 run 均为 completed，共 4 次 Model Attempt，全部带服务端上报用量。"
+  ]
+}

@@ -1,0 +1,197 @@
+- main [ref=f5e2]:
+  - generic [ref=f5e42]:
+    - separator "调整目录宽度" [ref=f5e43]
+    - separator "调整写作助手宽度" [ref=f5e44]
+    - complementary [ref=f5e45]:
+      - generic [ref=f5e47]:
+        - heading [level=1] [ref=f5e49]:
+          - button "种子自测·长篇" [ref=f5e50] [cursor=pointer]
+        - button "搜索稿件" [ref=f5e54] [cursor=pointer]
+        - button "新建" [ref=f5e59] [cursor=pointer]
+      - navigation "稿件目录" [ref=f5e62]:
+        - list [ref=f5e63]:
+          - listitem [ref=f5e64]:
+            - generic [ref=f5e65]:
+              - button "折叠卷" [expanded] [ref=f5e66] [cursor=pointer]
+              - generic [ref=f5e69]:
+                - generic "第一卷" [ref=f5e70]
+                - button "卷菜单" [ref=f5e71] [cursor=pointer]
+            - list [ref=f5e76]:
+              - listitem [ref=f5e77]:
+                - button "第1章 测试章节01" [ref=f5e78] [cursor=pointer]
+                - button "章菜单" [ref=f5e79] [cursor=pointer]
+              - listitem [ref=f5e84]:
+                - button "第2章 测试章节02" [ref=f5e85] [cursor=pointer]
+                - button "章菜单" [ref=f5e86] [cursor=pointer]
+              - listitem [ref=f5e91]:
+                - button "第3章 测试章节03" [ref=f5e92] [cursor=pointer]
+                - button "章菜单" [ref=f5e93] [cursor=pointer]
+              - listitem [ref=f5e98]:
+                - button "第4章 测试章节04" [ref=f5e99] [cursor=pointer]
+                - button "章菜单" [ref=f5e100] [cursor=pointer]
+              - listitem [ref=f5e105]:
+                - button "第5章 测试章节05" [ref=f5e106] [cursor=pointer]
+                - button "章菜单" [ref=f5e107] [cursor=pointer]
+              - listitem [ref=f5e112]:
+                - button "第6章 测试章节06" [ref=f5e113] [cursor=pointer]
+                - button "章菜单" [ref=f5e114] [cursor=pointer]
+              - listitem [ref=f5e119]:
+                - button "第7章 测试章节07" [ref=f5e120] [cursor=pointer]
+                - button "章菜单" [ref=f5e121] [cursor=pointer]
+              - listitem [ref=f5e126]:
+                - button "第8章 测试章节08" [ref=f5e127] [cursor=pointer]
+                - button "章菜单" [ref=f5e128] [cursor=pointer]
+              - listitem [ref=f5e133]:
+                - button "第9章 测试章节09" [ref=f5e134] [cursor=pointer]
+                - button "章菜单" [ref=f5e135] [cursor=pointer]
+              - listitem [ref=f5e140]:
+                - button "第10章 测试章节10" [ref=f5e141] [cursor=pointer]
+                - button "章菜单" [ref=f5e142] [cursor=pointer]
+              - listitem [ref=f5e147]:
+                - button "第11章 测试章节11" [ref=f5e148] [cursor=pointer]
+                - button "章菜单" [ref=f5e149] [cursor=pointer]
+              - listitem [ref=f5e154]:
+                - button "第12章 测试章节12" [ref=f5e155] [cursor=pointer]
+                - button "章菜单" [ref=f5e156] [cursor=pointer]
+          - listitem [ref=f5e161]:
+            - generic [ref=f5e162]:
+              - button "折叠卷" [expanded] [ref=f5e163] [cursor=pointer]
+              - generic [ref=f5e166]:
+                - generic "第二卷" [ref=f5e167]
+                - button "卷菜单" [ref=f5e168] [cursor=pointer]
+            - list [ref=f5e173]:
+              - listitem [ref=f5e174]:
+                - button "第13章 测试章节13" [ref=f5e175] [cursor=pointer]
+                - button "章菜单" [ref=f5e176] [cursor=pointer]
+              - listitem [ref=f5e181]:
+                - button "第14章 测试章节14" [ref=f5e182] [cursor=pointer]
+                - button "章菜单" [ref=f5e183] [cursor=pointer]
+              - listitem [ref=f5e188]:
+                - button "第15章 测试章节15" [ref=f5e189] [cursor=pointer]
+                - button "章菜单" [ref=f5e190] [cursor=pointer]
+              - listitem [ref=f5e195]:
+                - button "第16章 测试章节16" [ref=f5e196] [cursor=pointer]
+                - button "章菜单" [ref=f5e197] [cursor=pointer]
+              - listitem [ref=f5e202]:
+                - button "第17章 测试章节17" [ref=f5e203] [cursor=pointer]
+                - button "章菜单" [ref=f5e204] [cursor=pointer]
+              - listitem [ref=f5e209]:
+                - button "第18章 测试章节18" [ref=f5e210] [cursor=pointer]
+                - button "章菜单" [ref=f5e211] [cursor=pointer]
+              - listitem [ref=f5e216]:
+                - button "第19章 测试章节19" [ref=f5e217] [cursor=pointer]
+                - button "章菜单" [ref=f5e218] [cursor=pointer]
+              - listitem [ref=f5e223]:
+                - button "第20章 测试章节20" [ref=f5e224] [cursor=pointer]
+                - button "章菜单" [ref=f5e225] [cursor=pointer]
+              - listitem [ref=f5e230]:
+                - button "第21章 测试章节21" [ref=f5e231] [cursor=pointer]
+                - button "章菜单" [ref=f5e232] [cursor=pointer]
+              - listitem [ref=f5e237]:
+                - button "第22章 测试章节22" [ref=f5e238] [cursor=pointer]
+                - button "章菜单" [ref=f5e239] [cursor=pointer]
+              - listitem [ref=f5e244]:
+                - button "第23章 测试章节23" [ref=f5e245] [cursor=pointer]
+                - button "章菜单" [ref=f5e246] [cursor=pointer]
+              - listitem [ref=f5e251]:
+                - button "第24章 测试章节24" [ref=f5e252] [cursor=pointer]
+                - button "章菜单" [ref=f5e253] [cursor=pointer]
+          - listitem [ref=f5e258]:
+            - generic [ref=f5e259]:
+              - button "折叠卷" [expanded] [ref=f5e260] [cursor=pointer]
+              - generic [ref=f5e263]:
+                - generic "第三卷" [ref=f5e264]
+                - button "卷菜单" [ref=f5e265] [cursor=pointer]
+            - list [ref=f5e270]:
+              - listitem [ref=f5e271]:
+                - button "第25章 测试章节25" [ref=f5e272] [cursor=pointer]
+                - button "章菜单" [ref=f5e273] [cursor=pointer]
+              - listitem [ref=f5e278]:
+                - button "第26章 测试章节26" [ref=f5e279] [cursor=pointer]
+                - button "章菜单" [ref=f5e280] [cursor=pointer]
+              - listitem [ref=f5e285]:
+                - button "第27章 测试章节27" [ref=f5e286] [cursor=pointer]
+                - button "章菜单" [ref=f5e287] [cursor=pointer]
+              - listitem [ref=f5e292]:
+                - button "第28章 测试章节28" [ref=f5e293] [cursor=pointer]
+                - button "章菜单" [ref=f5e294] [cursor=pointer]
+              - listitem [ref=f5e299]:
+                - button "第29章 测试章节29" [ref=f5e300] [cursor=pointer]
+                - button "章菜单" [ref=f5e301] [cursor=pointer]
+              - listitem [ref=f5e306]:
+                - button "第30章 测试章节30" [ref=f5e307] [cursor=pointer]
+                - button "章菜单" [ref=f5e308] [cursor=pointer]
+              - listitem [ref=f5e313]:
+                - button "第31章 测试章节31" [ref=f5e314] [cursor=pointer]
+                - button "章菜单" [ref=f5e315] [cursor=pointer]
+              - listitem [ref=f5e320]:
+                - button "第32章 测试章节32" [ref=f5e321] [cursor=pointer]
+                - button "章菜单" [ref=f5e322] [cursor=pointer]
+              - listitem [ref=f5e327]:
+                - button "第33章 测试章节33" [ref=f5e328] [cursor=pointer]
+                - button "章菜单" [ref=f5e329] [cursor=pointer]
+              - listitem [ref=f5e334]:
+                - button "第34章 测试章节34" [ref=f5e335] [cursor=pointer]
+                - button "章菜单" [ref=f5e336] [cursor=pointer]
+              - listitem [ref=f5e341]:
+                - button "第35章 测试章节35" [ref=f5e342] [cursor=pointer]
+                - button "章菜单" [ref=f5e343] [cursor=pointer]
+              - listitem [ref=f5e348]:
+                - button "第36章 测试章节36" [ref=f5e349] [cursor=pointer]
+                - button "章菜单" [ref=f5e350] [cursor=pointer]
+      - generic [ref=f5e355]:
+        - link "项目设置" [ref=f5e356] [cursor=pointer]:
+          - /url: /projects/01a2ad7d-ee41-74f3-847e-cba3898198f8/settings
+        - button "导出稿件" [ref=f5e362] [cursor=pointer]
+    - generic [ref=f5e365]:
+      - button "更多" [ref=f5e366] [cursor=pointer]
+      - heading "第36章 测试章节36" [level=2] [ref=f5e372]
+      - generic [aria-hidden] [ref=f5e374] [cursor=pointer]
+      - generic [ref=f5e400]:
+        - paragraph [ref=f5e401]: 北来的使者藏起了河对岸的灯火，风从关外吹进来，带着铁锈的味道。渡口的船娘烧掉了雪地里的蹄印，风从关外吹进来，带着铁锈的味道。
+        - paragraph [ref=f5e402]: 守城的老卒烧掉了雪地里的蹄印，风从关外吹进来，带着铁锈的味道。卖炭翁擦着河对岸的灯火，远处的更鼓敲过了三遍。渡口的船娘望着案上的半盏冷茶，没有人说话，只有炭火噼啪响了一声。守城的老卒推开了城头倒挂的旗，远处的更鼓敲过了三遍。
+        - paragraph [ref=f5e403]: 瞎眼的琴师烧掉了三年前的那封信，没有人说话，只有炭火噼啪响了一声。驿丞听见了案上的半盏冷茶，天色暗得很快，像有人吹灭了一盏灯。
+        - paragraph [ref=f5e404]: 瞎眼的琴师推开了钟楼里的第十三声，她笑了一下，把话咽了回去。守夜人望着钟楼里的第十三声，“这不是今年的雪。”他低声说。守城的老卒藏起了三年前的那封信，“…〔共150字符〕
+        - paragraph [ref=f5e405]: 守夜人听见了那扇结霜的门，没有人说话，只有炭火噼啪响了一声。
+        - paragraph [ref=f5e406]: 渡口的船娘数着那扇结霜的门，远处的更鼓敲过了三遍。守城的老卒烧掉了钟楼里的第十三声，“这不是今年的雪。”他低声说。渡口的船娘听见了城头倒挂的旗，“这不是今年的雪。”他低声说。
+        - paragraph [ref=f5e407]: 守城的老卒擦着河对岸的灯火，天色暗得很快，像有人吹灭了一盏灯。驿丞藏起了城头倒挂的旗，她笑了一下，把话咽了回去。瞎眼的琴师烧掉了那扇结霜的门，远处的更鼓敲过了三遍。卖炭翁想起了案上的半盏冷茶，风从关外吹进来，带着铁锈的味道。
+        - paragraph [ref=f5e408]: 守夜人烧掉了钟楼里的第十三声，风从关外吹进来，带着铁锈的味道。守城的老卒数着那扇结霜的门，“这不是今年的雪。”他低声说。卖炭翁数着钟楼里的第十三声，没有…〔共149字符〕
+        - paragraph [ref=f5e409]: 守城的老卒推开了雪地里的蹄印，风从关外吹进来，带着铁锈的味道。卖炭翁烧掉了城头倒挂的旗，没有人说话，只有炭火噼啪响了一声。卖炭翁推开了三年前的那封信，远处的更鼓敲过了三遍。
+        - paragraph [ref=f5e410]: 守城的老卒望着案上的半盏冷茶，天色暗得很快，像有人吹灭了一盏灯。抄经的少年听见了雪地里的蹄印，没有人说话，只有炭火噼啪响了一声。渡口的船娘推开了一柄没有鞘的刀，远处的更鼓敲过了三遍。
+        - paragraph [ref=f5e411]: 瞎眼的琴师烧掉了钟楼里的第十三声，她笑了一下，把话咽了回去。抄经的少年数着雪地里的蹄印，远处的更鼓敲过了三遍。守城的老卒望着钟楼里的第十三声，她笑了一下，把话咽了回去。守夜人烧掉了一柄没有鞘的刀，远处的更鼓敲过了三遍。
+        - paragraph [ref=f5e412]: 瞎眼的琴师数着河对岸的灯火，“这不是今年的雪。”他低声说。驿丞推开了那扇结霜的门，天色暗得很快，像有人吹灭了一盏灯。渡口的船娘想起了钟楼里的第十三声，“…〔共147字符〕
+        - paragraph [ref=f5e413]: 抄经的少年数着河对岸的灯火，风从关外吹进来，带着铁锈的味道。守夜人听见了一柄没有鞘的刀，远处的更鼓敲过了三遍。渡口的船娘烧掉了雪地里的蹄印，“这不是今年的雪。”他低声说。驿丞擦着三年前的那封信，天色暗得很快，像有人吹灭了一盏灯。
+        - paragraph [ref=f5e414]: 瞎眼的琴师擦着一柄没有鞘的刀，风从关外吹进来，带着铁锈的味道。瞎眼的琴师数着城头倒挂的旗，她笑了一下，把话咽了回去。守夜人想起了钟楼里的第十三声，风从关…〔共145字符〕
+        - paragraph [ref=f5e415]: 守夜人擦着一柄没有鞘的刀，风从关外吹进来，带着铁锈的味道。守城的老卒数着那扇结霜的门，她笑了一下，把话咽了回去。守夜人藏起了河对岸的灯火，远处的更鼓敲过了三遍。瞎眼的琴师听见了河对岸的灯火，“这不是今年的雪。”他低声说。
+        - paragraph [ref=f5e416]: 守夜人想起了雪地里的蹄印，远处的更鼓敲过了三遍。驿丞烧掉了雪地里的蹄印，没有人说话，只有炭火噼啪响了一声。守夜人推开了三年前的那封信，她笑了一下，把话咽了回去。
+        - paragraph [ref=f5e417]: 瞎眼的琴师想起了河对岸的灯火，天色暗得很快，像有人吹灭了一盏灯。驿丞数着雪地里的蹄印，远处的更鼓敲过了三遍。抄经的少年望着那扇结霜的门，她笑了一下，把话咽了回去。
+        - paragraph [ref=f5e418]: 卖炭翁烧掉了三年前的那封信，远处的更鼓敲过了三遍。
+        - paragraph [ref=f5e419]: 驿丞擦着三年前的那封信，天色暗得很快，像有人吹灭了一盏灯。
+        - paragraph [ref=f5e420]: 北来的使者望着那扇结霜的门，风从关外吹进来，带着铁锈的味道。卖炭翁听见了一柄没有鞘的刀，“这不是今年的雪。”他低声说。北来的使者烧掉了雪地里的蹄印，她笑了一下，把话咽了回去。
+        - paragraph [ref=f5e421]: 北来的使者擦着河对岸的灯火，她笑了一下，把话咽了回去。抄经的少年数着那扇结霜的门，风从关外吹进来，带着铁锈的味道。卖炭翁擦着一柄没有鞘的刀，风从关外吹进…〔共143字符〕
+        - paragraph [ref=f5e422]: 驿丞藏起了雪地里的蹄印，远处的更鼓敲过了三遍。瞎眼的琴师想起了雪地里的蹄印，没有人说话，只有炭火噼啪响了一声。
+        - paragraph [ref=f5e423]: 抄经的少年数着雪地里的蹄印，天色暗得很快，像有人吹灭了一盏灯。
+        - paragraph [ref=f5e424]: 卖炭翁烧掉了案上的半盏冷茶，没有人说话，只有炭火噼啪响了一声。渡口的船娘烧掉了雪地里的蹄印，风从关外吹进来，带着铁锈的味道。渡口的船娘擦着钟楼里的第十三…〔共150字符〕
+        - paragraph [ref=f5e425]: 卖炭翁数着那扇结霜的门，她笑了一下，把话咽了回去。北来的使者藏起了案上的半盏冷茶，天色暗得很快，像有人吹灭了一盏灯。守城的老卒推开了那扇结霜的门，没有人…〔共146字符〕
+        - paragraph [ref=f5e426]: 驿丞烧掉了城头倒挂的旗，天色暗得很快，像有人吹灭了一盏灯。守城的老卒推开了三年前的那封信，“这不是今年的雪。”他低声说。守城的老卒望着三年前的那封信，没…〔共149字符〕
+        - paragraph [ref=f5e427]: 卖炭翁听见了城头倒挂的旗，她笑了一下，把话咽了回去。
+        - paragraph [ref=f5e428]: 瞎眼的琴师数着案上的半盏冷茶，风从关外吹进来，带着铁锈的味道。瞎眼的琴师推开了钟楼里的第十三声，天色暗得很快，像有人吹灭了一盏灯。
+        - paragraph [ref=f5e429]: 瞎眼的琴师推开了一柄没有鞘的刀，远处的更鼓敲过了三遍。瞎眼的琴师想起了城头倒挂的旗，她笑了一下，把话咽了回去。瞎眼的琴师望着案上的半盏冷茶，没有人说话，只有炭火噼啪响了一声。
+        - paragraph [ref=f5e430]: 瞎眼的琴师烧掉了那扇结霜的门，远处的更鼓敲过了三遍。守夜人想起了三年前的那封信，远处的更鼓敲过了三遍。
+        - paragraph [ref=f5e431]: 守夜人推开了城头倒挂的旗，风从关外吹进来，带着铁锈的味道。卖炭翁擦着城头倒挂的旗，“这不是今年的雪。”他低声说。
+        - paragraph [ref=f5e432]: 瞎眼的琴师数着三年前的那封信，她笑了一下，把话咽了回去。守城的老卒藏起了案上的半盏冷茶，远处的更鼓敲过了三遍。守城的老卒推开了钟楼里的第十三声，她笑了一下，把话咽了回去。
+        - paragraph [ref=f5e433]: 北来的使者数着钟楼里的第十三声，风从关外吹进来，带着铁锈的味道。渡口的船娘烧掉了三年前的那封信，天色暗得很快，像有人吹灭了一盏灯。
+        - paragraph [ref=f5e434]: 抄经的少年藏起了钟楼里的第十三声，风从关外吹进来，带着铁锈的味道。抄经的少年藏起了钟楼里的第十三声，她笑了一下，把话咽了回去。
+      - paragraph [ref=f5e435]
+      - generic [ref=f5e436]: 本章 2866 字
+    - complementary "写作助手对话" [ref=f5e440]:
+      - generic [ref=f5e441]:
+        - generic [ref=f5e442]:
+          - strong [ref=f5e443]: 写作助手
+          - button "新对话" [disabled] [ref=f5e444]
+          - button "历史对话" [ref=f5e447] [cursor=pointer]
+        - generic [ref=f5e453]:
+          - textbox "给写作助手的消息" [ref=f5e454]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f5e456] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f5e457] [cursor=pointer]

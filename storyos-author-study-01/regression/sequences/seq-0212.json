@@ -1,0 +1,247 @@
+{
+ "id": "seq-0212",
+ "seed": 212,
+ "profile": "selkeys_home_shift_end_cross_backspace",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.27,
+  "end": 1.17
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 583712448
+  },
+  {
+   "op": "select_keys",
+   "method": "home_shift_end",
+   "span": "cross",
+   "action": "backspace",
+   "body": "修表匠在灯塔底下的石阶上把半截蜡烛按灭在碗里，风忽然停了。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "cc96e73c238ab12a",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|home_shift_end:cross:backspace|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|mid,p2-3,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:page_step|mid,p2-3,c1,hist,nofault|gap400>reload|settled|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 356,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 463,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 820,
+   "variant": "home_shift_end:cross:backspace",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 78
+    },
+    "to": {
+     "k": 1,
+     "o": 114
+    },
+    "selected_chars": 367,
+    "selection_card": {
+     "shown": true,
+     "text": "366 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor"
+   },
+   "ms": 1071,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 1892,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "select_backspace",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 789,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 2682,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 705,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 3389,
+   "variant": "settled",
+   "ms": 212,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "home_shift_end",
+   "span": "cross",
+   "action": "backspace",
+   "selected_chars": 367,
+   "paragraphs_spanned": 2,
+   "card_before_action": {
+    "shown": true,
+    "text": "366 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "select_backspace",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 4,
+  "ok": 4,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 3937,
+  "per_op_ms": [
+   463,
+   1071,
+   789,
+   705,
+   212
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 274,
+    "scale": 0,
+    "seq": "0212"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 17.4,
+    "scale": 990,
+    "seq": "0212",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.4,
+    "scale": 990,
+    "seq": "0212"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15,
+    "scale": 624,
+    "seq": "0212"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.3,
+    "scale": 624,
+    "seq": "0212"
+   },
+   {
+    "kind": "undo",
+    "ms": 9.7,
+    "scale": 624,
+    "seq": "0212",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.3,
+    "scale": 990,
+    "seq": "0212"
+   },
+   {
+    "kind": "page_open",
+    "ms": 103,
+    "scale": 624,
+    "seq": "0212",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 100,
+    "scale": 624,
+    "seq": "0212",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:01:32.892Z",
+ "ended_at": "2026-12-25T14:01:36.829Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 212 --id 212 --profile selkeys_home_shift_end_cross_backspace --force"
+}

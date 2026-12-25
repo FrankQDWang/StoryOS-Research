@@ -16,6 +16,7 @@ export const SHA = 'b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a';
 const SCRATCH = process.env.SEQ_SCRATCH ?? path.join(os.tmpdir(), 'storyos-seq-profiles');
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+export const hostLoad = () => { try { return Number(fs.readFileSync('/proc/loadavg', 'utf8').split(' ')[0]); } catch { return null; } };
 const MARK = /@C(\d+)N(\d+)@/g;
 const WARN = /未保存|需要处理|保存中|没有保存|无法|恢复|失败|离线|重试|没有收到|请刷新|已停止/;
 
@@ -81,8 +82,8 @@ const READY = (title) => {
 };
 
 export class Run {
-  constructor({ id, seed, userIndex, link, verbose, noLatency }) {
-    Object.assign(this, { id, seed, userIndex, link, verbose });
+  constructor({ id, seed, userIndex, link, verbose, noLatency, typeDelay = 45 }) {
+    Object.assign(this, { id, seed, userIndex, link, verbose, typeDelay });
     this.noLatency = !!noLatency;
     this.label = String(id).padStart(4, '0');
     this.handle = Object.keys(JSON.parse(fs.readFileSync(path.join(STUDY, 'run', 'sessions.json'), 'utf8')))[userIndex - 1];
@@ -145,7 +146,6 @@ export class Run {
       started.set(request, entry);
       if (pathName.endsWith('/manuscript/author-edits')) {
         entry.save = true;
-        entry.fault = request.__fault ?? null;
         this.inflight += 1;
         this.saves.push(entry);
       } else this.net.push(entry);
@@ -160,7 +160,6 @@ export class Run {
       entry.failure = failure;
       if (entry.save) {
         this.inflight -= 1;
-        entry.fault = this.faultLog.find((f) => f.url_seq === entry.seq_tag)?.kind ?? entry.fault;
         const faulted = this.saveFaulted.has(request);
         entry.faulted = faulted;
         if (!faulted && entry.status >= 200 && entry.status < 300) {
@@ -203,7 +202,7 @@ export class Run {
   }
 
   async api(chapter) {
-    const response = await this.context.request.get(`${ORIGIN}/api/v1/projects/${this.projectId}/chapters/${chapter.id}`, { timeout: 8000 });
+    const response = await this.context.request.get(`${ORIGIN}/api/v1/projects/${this.projectId}/chapters/${chapter.id}`, { timeout: 8000, headers: { origin: ORIGIN } });
     if (!response.ok()) return { status: response.status(), paras: null };
     const json = await response.json();
     const blocks = json.chapter.current_revision.blocks.map((b) => b.text);
@@ -211,7 +210,7 @@ export class Run {
   }
 
   async apiTree() {
-    const response = await this.context.request.get(`${ORIGIN}/api/v1/projects/${this.projectId}/manuscript/tree`, { timeout: 8000 });
+    const response = await this.context.request.get(`${ORIGIN}/api/v1/projects/${this.projectId}/manuscript/tree`, { timeout: 8000, headers: { origin: ORIGIN } });
     if (!response.ok()) return null;
     const found = [];
     const walk = (node) => {
@@ -268,7 +267,6 @@ export class Run {
   }
   act(type, data) {
     this.timeline.push({ kind: 'act', type, epoch: this.epoch, ...data });
-    for (const key of this.redo.keys()) this.redo.set(key, this.redo.get(key));
   }
   newEpoch() { this.epoch += 1; this.redo = new Map(); }
 
@@ -320,11 +318,11 @@ export class Run {
     if (state.heading !== chapter.title) this.fail('wrong_chapter_shown', chapter, chapter.title, state.heading ?? '');
     if (visible !== expected) this.fail('silent_overwrite', chapter, expected, visible, { context, save: state.save, warnings: (await this.warnings()).texts });
     this.crossCheck(chapter, visible, 'visible');
-    for (const cand of state.cands) for (const text of cand.texts) if (false && visible.includes(text)) this.observe('candidate_text_in_body', {});
     const saidSaved = settled.settled && !state.save.text;
     if (saidSaved && !skipApi && !this.offline) {
-      const got = await this.api(chapter).catch(() => null);
-      if (got?.paras) {
+      const got = await this.api(chapter).catch((error) => ({ status: String(error.message ?? error).split('\n')[0].slice(0, 80), paras: null }));
+      if (!got.paras) throw new Stop('blocked', `公开读取接口读章失败：${got.status}`);
+      {
         const body = joined(got.paras);
         if (body !== expected) this.fail('false_saved_indication', chapter, expected, body, { context, note: '页面状态为已保存且无提示，但公开读取接口返回的正文不同' });
         chapter.confirmed = [...chapter.paras];
@@ -333,7 +331,30 @@ export class Run {
     } else if (!settled.settled) {
       this.observe('not_settled', { context, save: state.save, fault: this.fault?.kind ?? null, waited_ms: settled.ms });
     }
+    // Stop condition: with no fault active, three checks in a row with open saves mean that the page does not catch up.
+    this.unsettledStreak = settled.settled ? 0 : (this.fault ? 0 : (this.unsettledStreak ?? 0) + 1);
+    if (this.unsettledStreak >= 3 && context !== 'final') await this.failUnsaved(context);
     return { settled, state };
+  }
+
+  /** The page did not finish its saves. The verdict has what the Server holds, and what the page showed about it. */
+  async failUnsaved(context) {
+    const chapter = this.current;
+    const state = await this.read();
+    const warned = await this.warnings();
+    const got = await this.api(chapter).catch(() => null);
+    const body = got?.paras ? joined(got.paras) : '';
+    const expected = this.chapterText(chapter);
+    const last = this.saves[this.saves.length - 1];
+    this.fail('save_stuck', chapter, expected, body, {
+      context, note: '页面一直没有把输入保存完；“实际”是公开读取接口返回的服务端正文',
+      server_equals_expected: body === expected, chars_only_in_this_browser: expected.length - body.length,
+      save_state: state.save, warnings: warned.texts, editor_shows_expected: joined(state.paras ?? []) === expected,
+      save_requests: this.saves.length, save_statuses_tail: this.saves.slice(-8).map((x) => (x.faulted ? `fault:${x.status ?? x.failure}` : x.status ?? x.failure)),
+      natural_503: this.saves.filter((x) => !x.faulted && x.status === 503).length,
+      seconds_since_last_save_request: last ? Math.round((Date.now() - last.t0) / 1000) : null,
+      injected_fault_earlier: this.faultLog.length > 0 ? this.faultLog[0].kind : null,
+    });
   }
 
   /** The check after a reload or a new start of the browser. It sorts a loss into confirmed and not confirmed. */
@@ -384,8 +405,13 @@ export class Run {
 
   /** The last checks of a sequence: each Chapter at the Server, the tree, and a reload. */
   async finalCheck() {
-    const { settled } = await this.checkpoint({ context: 'final' });
-    if (!settled.settled) this.observe('final_not_settled', { state: settled.state, warnings: (await this.warnings()).texts });
+    let { settled } = await this.checkpoint({ context: 'final' });
+    if (!settled.settled) {
+      // One more wait, so that a slow retry of the page can finish.
+      settled = await this.settle({ timeout: 25000 });
+      if (!settled.settled) await this.failUnsaved('final');
+      ({ settled } = await this.checkpoint({ context: 'final' }));
+    }
     if (settled.settled) {
       for (const chapter of this.liveChapters()) {
         const got = await this.api(chapter);
@@ -480,15 +506,32 @@ export class Run {
     return page.evaluate(() => window.__echo).catch(() => null);
   }
 
-  /** Types text at the caret. The first character is timed. */
-  async type(text, { delay = 4, page = this.page, timed = true } = {}) {
+  /**
+   * Types text at the caret, one character at a time, with the delay of the sequence between two characters.
+   * The first character is timed. `lastType` keeps the real interval, and the longest gap between two characters:
+   * a gap of more than 450 ms on a loaded host can end a run of typing (ADR 0151, rule 1).
+   */
+  async type(text, { delay = this.typeDelay, page = this.page, timed = true } = {}) {
     const chars = [...text];
-    if (timed && chars.length > 1) {
-      const got = await this.echo(() => page.keyboard.type(chars[0]), page);
-      if (got) this.sample('input_echo', got.frame, { dom_ms: Math.round(got.dom * 10) / 10 });
-      await page.keyboard.type(chars.slice(1).join(''), { delay });
-    } else await page.keyboard.type(text, { delay });
+    const started = Date.now();
+    let last = started;
+    let maxGap = 0;
+    for (let i = 0; i < chars.length; i += 1) {
+      if (i === 0 && timed && chars.length > 1) {
+        const got = await this.echo(() => page.keyboard.type(chars[0]), page);
+        if (got) this.sample('input_echo', got.frame, { dom_ms: Math.round(got.dom * 10) / 10 });
+        last = Date.now();
+      } else {
+        await page.keyboard.type(chars[i]);
+        const now = Date.now();
+        if (i > 0 && now - last > maxGap) maxGap = now - last;
+        last = now;
+      }
+      if (delay > 0 && i < chars.length - 1) await sleep(delay);
+    }
     this.lastInputAt = Date.now();
+    this.lastType = { chars: chars.length, delay_ms: delay, real_ms_per_char: chars.length > 1 ? Math.round((this.lastInputAt - started) / (chars.length - 1)) : null, max_gap_ms: maxGap };
+    return this.lastType;
   }
 
   preClass() {

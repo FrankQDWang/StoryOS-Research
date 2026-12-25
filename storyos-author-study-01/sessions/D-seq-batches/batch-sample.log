@@ -1,0 +1,8 @@
+seq-0244 selkeys_ctrl_a_cross_paste seed=244 → fail [silent_overwrite @op1] 2s sig=eb069e7504b405b8
+seq-0243 selkeys_ctrl_a_cross_backspace_dwell seed=243 → pass 7s sig=df78836ac9214a9a
+seq-0245 selkeys_ctrl_a_cross_type seed=245 → pass 6s sig=b490d0c698fda582
+汇总：44 条，44 个不同签名，{"pass":42,"fail":2}
+seq-0201 selkeys_shift_arrows_within_type seed=201 → pass 6s sig=c21aeeea97647bc1
+汇总：45 条，45 个不同签名，{"pass":43,"fail":2}
+seq-0097 fault_control seed=9700 → pass 13s sig=9adc2750e5eee95b
+seq-0098 fault_delay seed=9700 → pass 26s sig=1468ecdda60ceb88

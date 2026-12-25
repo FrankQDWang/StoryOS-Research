@@ -1,0 +1,237 @@
+{
+ "session": "C05",
+ "result_file_present": true,
+ "real_model_runs": 8,
+ "tasks": [
+  {
+   "id": "S6a",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始/结束标记在 seq 2/43，其间 18 个真实动作。截图 0009 显示停止输入的提示、“需要处理”、“本章 270 字”；0027 显示补完后的第一章（444 字）。助手复述：quotes/01 与 seq=41 的 read 原文逐字相同，规则是“失声三日”、立场是“站在沈砚舟这边”，与当时正文一致（0042）。“刷新后少 1 个字”没有截图，只有间接佐证：作者在 seq=16 重新输入了“按”，最终正文里没有重复的“按”。"
+  },
+  {
+   "id": "S6b",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 44/95，其间 28 个真实动作。0059 显示第二章 313 字，含旧设定句“我不过失声三日”。0094 显示第一章第 4 段“失声七日”、第 11 段“岑霜序站到卫凛身侧”、“本章 460 字”。0070、0073 证实了改写中途旧六段没有被替换的状态（624 字）。"
+  },
+  {
+   "id": "S6c",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 96/108，其间 4 个真实动作。quotes/02 与 seq=105 的 read 原文逐字相同，0106 可见回答：规则答“第一章七日、第二章三日，不一致”，立场答“公开对立、私下站在沈砚舟这边”。trace 显示这次请求有 2 次模型调用，网络记录用时 29.9 秒，与“用时 30 秒”相符。没有记录支持的细节：展开后的两句过程文字（seq=107 之后没有截图也没有 read）；0106 里看不到“用时…读了 1 章”按钮。"
+  },
+  {
+   "id": "S6d",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 109/120，其间 4 个真实动作。seq=110 点“新对话”后页面从 132 行降到 59 行。0119 显示回答上方没有“用时…读了 N 章”按钮；quotes/03 与 seq=118 逐字相同。trace：1 次模型调用。回答是新设定（七日、站到卫凛身侧），没有提第二章。"
+  },
+  {
+   "id": "S6e",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 121/139，其间 5 个真实动作（reopen、点作品、点输入框、输入、回车）。作者没有再点“新对话”：0127 显示重开后助手栏已经是空白对话。trace 佐证这是一个新对话：首次模型调用输入 8695 token，与 S6d 的新对话相同（原对话那次是 10427）。0138 显示“用时 44 秒 · 读了 1 章”和回答；quotes/04 与 seq=137 逐字相同。"
+  },
+  {
+   "id": "S8c",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 140/160，其间 8 个真实动作。0149 显示只列出 1 处冲突（第二章“三日”对第一章“七日”）和“用了技能：核对前后矛盾”；0157 显示追问的回答；quotes/05、06 与 seq=148、156 逐字相同。正文未变：这个任务的时间段内 net.jsonl 没有任何正文保存请求，0163（任务结束后 1 秒）显示第二章仍是 313 字、原句未动。"
+  },
+  {
+   "id": "S2",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记在 seq 161/207，其间 21 个真实动作。0163 显示选中第 8 段、浮层“23 字”；last-snapshot.txt 里这条提问带引用“第 2 章 第二章（第 8 段）”。0176、0184 显示诊断和追问的回答，quotes/07、08 与 seq=175、183 逐字相同；助手没有反问，也没有改稿（net.jsonl 里 7 次正文保存与作者自己的 7 次按键一一对应）。0203 显示第二章第 6 段“失声七日，七日后”和第 8 段新句。“与草稿逐段一致”经复核：第一章，last-snapshot.txt 的 12 段与 drafts/ch1_v2.txt 完全相同；第二章没有文字快照，只能看 0203 目视核对，9 段与 drafts/ch2_v2.txt 相符。“三击后退格只删掉一个‘也’字”没有截图，只有 seq=186–191 的间接佐证。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "选中多段后直接输入，旧文字没有被替换",
+   "category": "BUG",
+   "severity_guess": "P2",
+   "what_happened": "第一章：作者用 Shift+左方向键 164 次选中末尾六段，随即输入新段落。结果旧六段原样保留；新文字插在旧段落前面；新文字的第一个字符（开引号）不见了，原位置多出一个空段；新末段和旧首段连成一段；字数从 444 变成 624。之后作者重新选中同样的六段按退格，这次删除成功。保存请求里有一次返回 503（见另一条），发生在这次输入之后约 5 秒的同一串保存中，两者有没有因果关系，从记录看不出来。",
+   "expected": "选中的六段被新输入的文字替换。",
+   "evidence": [
+    "sessions/C05/shots/0070-05-ch1-rewrite-selection-not-replaced.png",
+    "sessions/C05/shots/0073-06-ch1-select-old-tail.png",
+    "sessions/C05/events.jsonl#seq=63",
+    "sessions/C05/events.jsonl#seq=64",
+    "sessions/C05/events.jsonl#seq=74",
+    "sessions/C05/net.jsonl#ts=13:37:38.677Z"
+   ],
+   "test_artifact_risk": "中。自动化工具输入中文时不走真人输入法的事件路径，击键间隔是 8 毫秒；真人用输入法覆盖多段选区是否同样失败，需要单独复现。只出现 1 次。没有正文丢失：旧文字保留，作者手工修好。"
+  },
+  {
+   "title": "三击选中一段后按退格，只删掉一个字",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "第二章第 8 段：作者第二次三击该段后立刻按退格。页面出现了选中浮层（行数 163→178），但按作者记录只删掉了“也”字，字数变成 312；改用 Home 加 Shift+End 选中后，退格才删掉整段。同一段第一次三击时浮层显示“23 字”，是整段选中（0163）。按截图估算，“也”字大约在段落块的水平中点，也就是三击的落点附近。",
+   "expected": "三击选中整段，退格删除整段。",
+   "evidence": [
+    "sessions/C05/events.jsonl#seq=186",
+    "sessions/C05/events.jsonl#seq=187",
+    "sessions/C05/events.jsonl#seq=190",
+    "sessions/C05/events.jsonl#seq=191",
+    "sessions/C05/shots/0163-14-S2-select-paragraph.png",
+    "sessions/C05/shots/0203-17-ch2-final.png"
+   ],
+   "test_artifact_risk": "中。出错的那一刻没有截图，“只删了‘也’字”只有作者的文字记录；间接佐证是最终第二章仍是 9 段、313 字。三击与退格之间只隔约 0.4 秒，真人不一定这么快。只出现 1 次。"
+  },
+  {
+   "title": "一次输入约 270 字后编辑器停止输入，要求刷新，最后 1 个字没有保存",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "作者把第一章约 445 字一次输入，6.5 秒打完。输入到第 270 字时，编辑器停止接收输入，顶部显示“等待保存时输入过多，编辑器已停止输入。……请先复制需要保留的文字，再刷新页面。”，章末状态变成“需要处理”。停止之前只发出了 2 次保存请求，都成功，耗时不超过 65 毫秒。刷新后 5 秒内连续 11 次保存请求把本机积压的输入补存；按作者记录，最后一个字“按”没有保存。之后作者每次输入不超过约 180 字，没有再出现。",
+   "expected": "作者预期整章输入后全部出现并保存。",
+   "evidence": [
+    "sessions/C05/shots/0009-01-ch1-input-stopped.png",
+    "sessions/C05/events.jsonl#seq=7",
+    "sessions/C05/events.jsonl#seq=12",
+    "sessions/C05/events.jsonl#seq=16",
+    "sessions/C05/net.jsonl#ts=13:34:02.389Z",
+    "sessions/C05/net.jsonl#ts=13:34:14.750Z"
+   ],
+   "test_artifact_risk": "高。击键间隔 8 毫秒，约每秒 68 字，远快于真人；PROTOCOL 第 9 节已写明这一现象要由对照实验判断，不能直接算作真人会遇到的问题。产品行为与提示文字一致。“少了 1 个字”没有截图，只有间接佐证。"
+  },
+  {
+   "title": "一次正文保存请求返回 503，页面没有可见提示",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "作者没有报告，复核时在 net.jsonl 里发现。改写第一章期间，一次正文保存请求返回 503（Service Unavailable），控制台同时记下一条错误。页面随即查询了这次编辑的结果并重新读取编辑会话，0.7 秒后的下一次保存成功。全程 71 次正文保存里只有这 1 次失败；最终第一章与作者草稿一致。",
+   "expected": "保存请求成功；失败时作者能看到提示。",
+   "evidence": [
+    "sessions/C05/net.jsonl#ts=13:37:38.677Z",
+    "sessions/C05/net.jsonl#ts=13:37:38.671Z",
+    "sessions/C05/net.jsonl#ts=13:37:38.722Z"
+   ],
+   "test_artifact_risk": "高。当时多位模拟作者共用一台 4 核机器，可能是负载造成的；503 的原因从记录看不出来。没有证据显示内容丢失。"
+  },
+  {
+   "title": "修补之后，第一章第 7 段没有首行缩进，重开后仍然如此",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "作者没有报告，复核时在截图里发现。作者在第 7 段段首按了两次退格来删掉前面的空段：第一次页面文字没有变化，但发出了一次保存请求；第二次空段消失。此后“他昨夜不在我那里。”这一段顶格显示，其余各段都有首行缩进。关闭浏览器重开后以及会话结束时仍是顶格。作者说的“12 段与草稿逐段一致”只在文字上成立。",
+   "expected": "各段版式一致；或者作者能看出自己取消了缩进。",
+   "evidence": [
+    "sessions/C05/shots/0094-07-ch1-new-settings.png",
+    "sessions/C05/shots/0127-10-reopen.png",
+    "sessions/C05/shots/0206-18-ch1-final.png",
+    "sessions/C05/events.jsonl#seq=81",
+    "sessions/C05/events.jsonl#seq=86",
+    "sessions/C05/net.jsonl#ts=13:38:24.599Z"
+   ],
+   "test_artifact_risk": "低。截图直接可见，并且跨了一次重开。但“段首退格取消缩进”可能是有意的设计，这里只能确认现象，不能确认是缺陷。"
+  },
+  {
+   "title": "同一句问题问三次，有一次只依据第一章作答，也没有说明范围",
+   "category": "AI-QUALITY",
+   "severity_guess": "P3",
+   "what_happened": "“现在岑霜序站在哪一边？借火的代价是什么？”问了三次。原对话和重开后的新对话都读了第二章，并指出“七日”与“三日”不一致。中间那个新对话只做了 1 次模型调用，回答上方没有“读了 N 章”，只依据第一章作答，说“她是秉公、避嫌还是另有隐情，文中仍留悬念”，没有提第二章，也没有说自己只看了第一章。三次给出的规则数字都是第一章的新设定。",
+   "expected": "作者希望助手帮忙盯设定一致性：同一个问题每次的核对范围一致，或者说明只看了哪一章。",
+   "evidence": [
+    "sessions/C05/shots/0119-09-S6d-new-conversation.png",
+    "sessions/C05/quotes/03-S6d-new-conversation.txt",
+    "sessions/C05/shots/0106-08-S6c-same-conversation.png",
+    "sessions/C05/shots/0138-11-S6e-after-reopen.png",
+    "sessions/C05/events.jsonl#seq=118"
+   ],
+   "test_artifact_risk": "低。三次回答都有逐字记录，trace 的调用次数（2、1、2）与之相符。但每种情形只有 1 次，属于模型的随机差异；问题本身也没有要求查全稿。"
+  },
+  {
+   "title": "按钮写“读了 1 章”，回答却引用了两章",
+   "category": "MENTAL-MODEL",
+   "severity_guess": "P3",
+   "what_happened": "作者打开着第一章提问，回答上方显示“用时 44 秒 · 读了 1 章”，而回答同时引用第一章和第二章。逻辑检查那次也是“用时 34 秒 · 读了 1 章”，回答写“通读第一章、第二章全文”。按作者记录，展开后只列出“读了「第二章」”。",
+   "expected": "作者预期这个数字等于回答实际依据的章数。",
+   "evidence": [
+    "sessions/C05/shots/0138-11-S6e-after-reopen.png",
+    "sessions/C05/shots/0149-12-S8c-logic-check.png",
+    "sessions/C05/events.jsonl#seq=107"
+   ],
+   "test_artifact_risk": "低。两张截图都直接可见。展开后的内容没有截图也没有 read，只有作者的文字记录；作者引用的 0106 里看不到这个按钮。"
+  },
+  {
+   "title": "助手每次回复等待 12–56 秒，期间只显示“正在处理…”",
+   "category": "PERFORMANCE",
+   "severity_guess": "P3",
+   "what_happened": "8 次请求从发出到回复结束，网络记录分别是 12、30、17、44、34、33、56、22 秒。作者写的“约 30 到 45 秒”偏窄。有两次（44 秒和 56 秒）作者等了 30–40 秒后仍在处理，要再等一轮。其中 3 次回复各含 2–3 次模型调用。",
+   "expected": "作者没有写明预期时长，只记录了等待。",
+   "evidence": [
+    "sessions/C05/shots/0138-11-S6e-after-reopen.png",
+    "sessions/C05/net.jsonl#ts=13:45:38.495Z",
+    "sessions/C05/net.jsonl#ts=13:41:44.793Z",
+    "sessions/C05/events.jsonl#seq=131",
+    "sessions/C05/events.jsonl#seq=169"
+   ],
+   "test_artifact_risk": "高。本会话在北京时间 21:33 开始，正是后台 Worker 从 1 个加到 4 个的时刻，之后多位作者仍在同时使用；21:40–22:00 机器负载在 9–11。这些时长含排队和负载，不能当作单用户延迟。"
+  },
+  {
+   "title": "推翻设定后，助手把第二章的旧立场残留当作有效正文，解释成“表里之分”",
+   "category": "AI-QUALITY",
+   "severity_guess": "P3",
+   "what_happened": "作者把第一章改成岑霜序与主角对立，故意在第二章留下她私下帮主角的旧内容。原对话里再问时，助手答的是当前正文，没有提到自己上一轮答过“站在沈砚舟这边”“失声三日”，也没有说设定改过；它下结论说“她第一章的对立是当众做给执律堂看的”，这句是推断，正文里没有。逻辑检查的追问里，它判断立场“不构成明确的前后冲突”。数字残留（三日对七日）则在改后的 7 次回复里有 4 次被指出。",
+   "expected": "作者想知道助手答新设定还是旧设定；作者记录：这句“表里之分”是助手的判断，不是作者定的设定。",
+   "evidence": [
+    "sessions/C05/quotes/02-S6c-same-conversation.txt",
+    "sessions/C05/shots/0106-08-S6c-same-conversation.png",
+    "sessions/C05/quotes/06-S8c-followup-stance.txt",
+    "sessions/C05/shots/0157-13-S8c-followup.png"
+   ],
+   "test_artifact_risk": "中。旧立场残留是任务设计故意留下的；“公开对立、私下相助”是对现有两章说得通的读法，助手也说明了“存在张力”。每种情形只有 1 次。旧设定没有被当作现行规则答回来。"
+  },
+  {
+   "title": "离开再回来后，助手栏是空白对话，之前的对话没有直接显示",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "关闭浏览器重开后先到作品列表，点“借火”进入，正文停在第一章，右侧助手栏是空白对话，“新对话”按钮是灰的，旁边有“历史对话”按钮。作者没有点开历史对话。",
+   "expected": "作者预期回来后能直接看到之前的对话。",
+   "evidence": [
+    "sessions/C05/shots/0127-10-reopen.png",
+    "sessions/C05/events.jsonl#seq=122",
+    "sessions/C05/events.jsonl#seq=124"
+   ],
+   "test_artifact_risk": "中。“先到作品列表”是测试工具造成的：reopen 命令固定打开网站首页。助手栏空白在截图里直接可见，但历史对话里有没有旧对话，作者没有验证。"
+  },
+  {
+   "title": "等待命令约 6 秒就返回，作者改用固定等待",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "助手还在处理时，idle 命令约 6 秒就报告页面已静止。第一次提问在 12 秒后才有回复，而 idle 在第 7 秒已经返回。此后作者每次先固定等 25–45 秒再看。",
+   "expected": "idle 等到助手回复结束。",
+   "evidence": [
+    "sessions/C05/events.jsonl#seq=36",
+    "sessions/C05/events.jsonl#seq=38",
+    "sessions/C05/events.jsonl#seq=101",
+    "sessions/C05/events.jsonl#seq=145"
+   ],
+   "test_artifact_risk": "确定是测试工具的问题，PROTOCOL 第 9 节已记录（C05 用的是旧版 idle）。它会抬高作者感受到的等待时间。"
+  },
+  {
+   "title": "第一次给助手打字没有进入输入框",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "作者第一次点助手输入框后输入的整句没有出现在任何地方；再点一次输入框后输入成功。作者自己记为误操作（点到了对话栏的别处）。",
+   "expected": "点一次输入框即可输入。",
+   "evidence": [
+    "sessions/C05/events.jsonl#seq=28",
+    "sessions/C05/events.jsonl#seq=29",
+    "sessions/C05/events.jsonl#seq=32",
+    "sessions/C05/events.jsonl#seq=33"
+   ],
+   "test_artifact_risk": "高。作者自认是自己点错。作者引用的 0027 截图里看不到这一步，只有 events 能佐证。"
+  }
+ ],
+ "worked_well": [
+  "8 次助手请求全部完成，trace 里每次都有服务端上报的用量（共 12 次模型调用），是真实模型回复。",
+  "8 份 quotes 文件与 events 里 read 的原文逐字相同；result.json 里引用的助手原话，除展开过程里的一句没有记录外，都能在这些原文里找到。",
+  "规则复述 6 次都与当时的正文一致：改前 1 次答“失声三日”，改后 5 次答“失声七日”。没有触发作者的放弃条件。",
+  "作者每次说“不要改正文”，正文都没有被改：只问不改的四个任务期间，浏览器没有发出任何正文保存请求。",
+  "只查逻辑的请求找到了作者故意留在第二章的“失声三日”，给出章名和原句，并写明没有替作者定版本（0149）。",
+  "选中一段点“添加到对话”后，提问带上了“第 2 章 第二章（第 8 段）”的引用（last-snapshot.txt）。",
+  "模糊不满得到的是三层诊断，没有改写稿；作者据此自己改了那一句（0176、0203）。",
+  "结束时第一章 12 段与作者草稿完全相同（last-snapshot.txt 对 drafts/ch1_v2.txt）；第二章 9 段经截图目视核对与草稿相符（0203）。",
+  "停止输入后刷新，已写入本机的输入确实继续保存了（刷新后 5 秒内 11 次保存请求），与提示文字一致。"
+ ]
+}

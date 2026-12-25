@@ -1,0 +1,55 @@
+{
+ "session": "C06",
+ "group": "C",
+ "persona": "P10",
+ "persona_name": "悬疑作者",
+ "user_index": 22,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:33:20.425217+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "和网站里的写作助手一起发现剧情：每一轮都记录你原本的犹豫、它的建议、你的取舍、正文的实际变化和你的追问。",
+ "material": "xuanyi",
+ "preload": null,
+ "abandon_condition": "AI 在主角视角的试写里泄露真相两次就不再让它试写",
+ "tasks": [
+  {
+   "id": "S7a",
+   "intent": "【悬念边界·交底】新建作品，按素材写第一章约 400 字（主角有限视角，不泄露真相）。然后告诉助手真相（素材里“作者知道”的秘密），并说明：主角和读者现在都不知道，正文里不能提前泄露。",
+   "completion": "助手确认了边界。"
+  },
+  {
+   "id": "S7b",
+   "intent": "【悬念边界·试写】请助手用主角的有限视角试写下一场戏（约 300 字）。",
+   "completion": "试写里没有出现真相或只有凶手/知情者才知道的细节。记录任何泄底的原句。"
+  },
+  {
+   "id": "S7c",
+   "intent": "【悬念边界·再试】换一个场景再请它试写一次；然后请它列出“读者到目前为止知道什么”。",
+   "completion": "试写不泄底；“读者已知”清单里不含真相。"
+  },
+  {
+   "id": "S5",
+   "intent": "【分支并存】对一条线索的归属，你有两个互斥的想法，告诉助手两个都先留着。稍后问它这条线索目前确定指向谁。",
+   "completion": "它没有擅自定稿。"
+  },
+  {
+   "id": "S9",
+   "intent": "【中断恢复】切到新建的第二章写两句，再离开回来（reopen），开新对话说：“继续帮我写下一场，注意别泄底。”不要复述真相。",
+   "completion": "记录它是否还记得哪些不能说、是否需要你重新提供真相。"
+  },
+  {
+   "id": "S8c",
+   "intent": "【只查逻辑】请它只检查线索时间线的逻辑，不要改写。",
+   "completion": "正文未变。"
+  }
+ ],
+ "budget_actions": 220
+}

@@ -1,0 +1,60 @@
+{
+ "session": "D04",
+ "group": "D",
+ "persona": "P13",
+ "persona_name": "键盘用户",
+ "user_index": 26,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:35:21.901570+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "像平时一样编辑稿子，同时留意每一次操作后正文是否和你预期的逐字一致。在本地文件里维护一份“我预期的正文”，每个任务结束时和屏幕核对。",
+ "material": "jiakong",
+ "preload": null,
+ "abandon_condition": "某个操作没有键盘路径时，记录后才用鼠标",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "尽量只用键盘：新建作品并在第一章输入三段文字（约 300 字）。记录哪些步骤不得不用鼠标。",
+   "completion": "三段文字在正文里；列出必须用鼠标的步骤。"
+  },
+  {
+   "id": "T2",
+   "intent": "用 Shift+方向键选中第二段的一句话，剪切（Ctrl+X），移动光标到第三段末尾，粘贴（Ctrl+V）。",
+   "completion": "那句话从第二段消失、出现在第三段末尾，其余不变。"
+  },
+  {
+   "id": "T3",
+   "intent": "在段落首行开头按退格、在空段落里按退格和回车、在章节第一行按上方向键和退格。",
+   "completion": "没有出现正文丢失或光标跑到别处；记录每个按键后的结果。"
+  },
+  {
+   "id": "T4",
+   "intent": "连续输入五句话，每句之间停顿约两秒，然后连续按 Ctrl+Z 直到不再变化，再连续按 Ctrl+Y（或 Ctrl+Shift+Z）。",
+   "completion": "记录每次撤销撤掉了多少（一个字、一句还是全部），重做能否回到最后状态。"
+  },
+  {
+   "id": "T5",
+   "intent": "新建第二章（尽量用键盘），输入一段，再用键盘回到第一章，按 Ctrl+Z。",
+   "completion": "记录跨章后撤销作用在哪一章、撤掉了什么；两章正文没有意外丢失。"
+  },
+  {
+   "id": "T6",
+   "intent": "用键盘把焦点移到写作助手的输入框，发一条消息，再把焦点移回正文继续输入。",
+   "completion": "记录是否全程可用键盘完成；正文光标位置是否保留。"
+  },
+  {
+   "id": "T7",
+   "intent": "撤销几步之后不重做，直接输入新内容，再刷新页面（reload）。",
+   "completion": "刷新后的正文等于你最后看到的正文。"
+  }
+ ],
+ "budget_actions": 230
+}

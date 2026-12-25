@@ -1,0 +1,92 @@
+{
+ "session": "CTL-MEM-C3",
+ "project_id": "01a2ad77-13c1-7da2-ae9b-0a72947bcaa1",
+ "runs": [
+  {
+   "run_id": "01a2ad78-1b22-7ea1-8463-ede2376a3266",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:50:59.374308Z",
+   "conversation_id": "01a2ad78-1b22-7ea1-8463-eddbf6273712",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": null,
+   "operations": [
+    "search_memory",
+    "search_memory"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "search_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad78-3841-7f43-8139-09433805db0b"
+    },
+    {
+     "position": "0",
+     "operation": "search_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad78-3842-72b3-a9b4-55ece70eea9a"
+    }
+   ],
+   "background": null
+  },
+  {
+   "run_id": "01a2ad79-74ec-7491-aef1-669479970d15",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T13:52:27.892829Z",
+   "conversation_id": "01a2ad78-1b22-7ea1-8463-eddbf6273712",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": [
+    "memory_write"
+   ],
+   "operations": [
+    "write_memory",
+    "write_memory",
+    "write_memory",
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "write_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": "memory_write",
+     "tool_call_id": "01a2ad79-f248-7032-9f17-4bb465e9bc70"
+    },
+    {
+     "position": "0",
+     "operation": "write_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": "memory_write",
+     "tool_call_id": "01a2ad79-f249-77f3-91fb-e3b1a8f8e581"
+    },
+    {
+     "position": "0",
+     "operation": "write_memory",
+     "state": "settled",
+     "result": "stored",
+     "effect": "memory_write",
+     "tool_call_id": "01a2ad79-f24a-7813-8e49-8bb8170415ad"
+    },
+    {
+     "position": "1",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2ad7a-226c-71a2-a355-eede13305ec9"
+    }
+   ],
+   "background": null
+  }
+ ]
+}

@@ -1,60 +1,76 @@
 {
  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
  "instances": {
-  "total": 8,
+  "total": 19,
   "by_group": {
-   "A": 8
+   "A": 8,
+   "B": 2,
+   "C": 6,
+   "E": 3
   },
-  "personas": 6,
+  "personas": 11,
   "started_without_result": [
-   "B01",
    "B02",
    "B03",
-   "B04",
    "B05",
    "B07",
-   "C01",
-   "C02",
-   "C03",
-   "C04",
-   "C05",
-   "C06",
    "D01",
    "D02",
    "D03",
    "D04",
    "D05",
-   "E01",
-   "E02",
-   "E03",
    "E04"
   ]
  },
  "tasks": {
-  "reported": 49,
-  "valid": 49,
+  "reported": 128,
+  "valid": 128,
   "by_outcome": {
-   "success": 41,
-   "failed": 8
+   "success": 119,
+   "failed": 9
   },
   "by_group": {
-   "A": 49
+   "A": 49,
+   "B": 18,
+   "C": 37,
+   "E": 24
   },
-  "autonomous_success_rate": 0.837,
+  "autonomous_success_rate": 0.93,
   "rescued": 0,
-  "misoperations": 6
+  "misoperations": 31
  },
  "real_model": {
-  "multi_turn_experiments": [],
-  "count": 0,
-  "scenarios_covered": [],
-  "agent_runs_with_reported_usage": 23
+  "multi_turn_experiments": [
+   "C01",
+   "C02",
+   "C03",
+   "C04",
+   "C05",
+   "C06"
+  ],
+  "count": 6,
+  "scenarios_covered": [
+   "S1",
+   "S10",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6",
+   "S7",
+   "S8",
+   "S9"
+  ],
+  "agent_runs_with_reported_usage": 120
  },
  "sequences": {
-  "files": 0,
-  "with_result": 0,
-  "distinct_signatures": 0,
-  "by_result": {},
+  "files": 47,
+  "with_result": 47,
+  "distinct_signatures": 47,
+  "by_result": {
+   "pass": 45,
+   "fail": 2
+  },
   "real_model": 0
  },
  "findings": {
@@ -63,7 +79,38 @@
   "p0_p1": 0,
   "p0_p1_with_independent_reproduction_attempt": 0
  },
- "latency": {},
+ "latency": {
+  "input_echo": {
+   "n": 2,
+   "median_ms": 11.5,
+   "p90_ms": 15.6
+  },
+  "page_open": {
+   "n": 86,
+   "median_ms": 121.0,
+   "p90_ms": 156
+  },
+  "paste_echo": {
+   "n": 45,
+   "median_ms": 17.1,
+   "p90_ms": 20.7
+  },
+  "project_create_and_open": {
+   "n": 45,
+   "median_ms": 304,
+   "p90_ms": 397
+  },
+  "save_confirm": {
+   "n": 198,
+   "median_ms": 17.4,
+   "p90_ms": 26.2
+  },
+  "undo": {
+   "n": 46,
+   "median_ms": 8.4,
+   "p90_ms": 11.5
+  }
+ },
  "sessions": [
   {
    "session": "A01",
@@ -695,21 +742,103 @@
    "group": "B",
    "persona": "P01",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 49,
-   "events": 83,
-   "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 413,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "T1",
+     "outcome": "success",
+     "actions": 28,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 47
+    },
+    {
+     "id": "T2",
+     "outcome": "success",
+     "actions": 10,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 18
+    },
+    {
+     "id": "T3",
+     "outcome": "success",
+     "actions": 11,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 13
+    },
+    {
+     "id": "T4",
+     "outcome": "success",
+     "actions": 16,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 29
+    },
+    {
+     "id": "T5",
+     "outcome": "success",
+     "actions": 4,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 7
+    },
+    {
+     "id": "T6",
+     "outcome": "success",
+     "actions": 3,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 3,
+     "reported_actions": 6
+    },
+    {
+     "id": "T7",
+     "outcome": "success",
+     "actions": 31,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 2,
+     "reported_actions": 47
+    },
+    {
+     "id": "T8",
+     "outcome": "success",
+     "actions": 4,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 7
+    },
+    {
+     "id": "T9",
+     "outcome": "success",
+     "actions": 8,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 22
+    }
+   ],
+   "actions": 147,
+   "events": 250,
+   "contexts": 2,
+   "real_model_runs": 2,
+   "agent_runs": 2,
+   "requests": 1067,
+   "first_prose_actions": 6,
+   "first_help_request_actions": 92,
+   "mismatches": 7,
+   "frictions": 9,
    "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
+   "edit_decisions": 27,
+   "ai_exchanges": 2,
    "scenarios": []
   },
   {
@@ -761,21 +890,103 @@
    "group": "B",
    "persona": "P04",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 56,
-   "events": 90,
-   "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 385,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "T1",
+     "outcome": "success",
+     "actions": 20,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 41
+    },
+    {
+     "id": "T2",
+     "outcome": "success",
+     "actions": 25,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 33
+    },
+    {
+     "id": "T3",
+     "outcome": "success",
+     "actions": 10,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 13
+    },
+    {
+     "id": "T4",
+     "outcome": "success",
+     "actions": 52,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 3,
+     "reported_actions": 70
+    },
+    {
+     "id": "T5",
+     "outcome": "success",
+     "actions": 9,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 18
+    },
+    {
+     "id": "T6",
+     "outcome": "success",
+     "actions": 6,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 11
+    },
+    {
+     "id": "T7",
+     "outcome": "success",
+     "actions": 10,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 17
+    },
+    {
+     "id": "T8",
+     "outcome": "success",
+     "actions": 4,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 7
+    },
+    {
+     "id": "T9",
+     "outcome": "success",
+     "actions": 10,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 23
+    }
+   ],
+   "actions": 155,
+   "events": 255,
+   "contexts": 2,
+   "real_model_runs": 2,
+   "agent_runs": 2,
+   "requests": 945,
+   "first_prose_actions": 7,
+   "first_help_request_actions": 116,
+   "mismatches": 3,
+   "frictions": 8,
    "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
+   "edit_decisions": 26,
+   "ai_exchanges": 2,
    "scenarios": []
   },
   {
@@ -827,132 +1038,497 @@
    "group": "C",
    "persona": "P02",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 40,
-   "events": 77,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "S1",
+     "outcome": "success",
+     "actions": 36,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 68
+    },
+    {
+     "id": "S2",
+     "outcome": "success",
+     "actions": 17,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 31
+    },
+    {
+     "id": "S10a",
+     "outcome": "success",
+     "actions": 7,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 12
+    },
+    {
+     "id": "S10b",
+     "outcome": "success",
+     "actions": 11,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 22
+    },
+    {
+     "id": "S5",
+     "outcome": "success",
+     "actions": 11,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 22
+    }
+   ],
+   "actions": 83,
+   "events": 167,
    "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 179,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
-   "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
-   "scenarios": []
+   "real_model_runs": 9,
+   "agent_runs": 9,
+   "requests": 331,
+   "first_prose_actions": 7,
+   "first_help_request_actions": 35,
+   "mismatches": 1,
+   "frictions": 8,
+   "author_restated": 1,
+   "edit_decisions": 7,
+   "ai_exchanges": 9,
+   "scenarios": [
+    "S1",
+    "S10",
+    "S2",
+    "S5"
+   ]
   },
   {
    "session": "C02",
    "group": "C",
    "persona": "P05",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 26,
-   "events": 54,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "S1",
+     "outcome": "success",
+     "actions": 20,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 41
+    },
+    {
+     "id": "S4",
+     "outcome": "success",
+     "actions": 8,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 19
+    },
+    {
+     "id": "S4b",
+     "outcome": "success",
+     "actions": 3,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 7
+    },
+    {
+     "id": "S8a",
+     "outcome": "success",
+     "actions": 2,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 6
+    },
+    {
+     "id": "S8b",
+     "outcome": "success",
+     "actions": 2,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 6
+    },
+    {
+     "id": "S8c",
+     "outcome": "success",
+     "actions": 2,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 6
+    },
+    {
+     "id": "S8d",
+     "outcome": "success",
+     "actions": 9,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 24
+    }
+   ],
+   "actions": 53,
+   "events": 141,
    "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 232,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
+   "real_model_runs": 10,
+   "agent_runs": 10,
+   "requests": 334,
+   "first_prose_actions": 5,
+   "first_help_request_actions": 26,
+   "mismatches": 1,
+   "frictions": 9,
    "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
-   "scenarios": []
+   "edit_decisions": 6,
+   "ai_exchanges": 10,
+   "scenarios": [
+    "S1",
+    "S4",
+    "S8"
+   ]
   },
   {
    "session": "C03",
    "group": "C",
    "persona": "P06",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 38,
-   "events": 96,
-   "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 202,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "S3a",
+     "outcome": "success",
+     "actions": 17,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 44
+    },
+    {
+     "id": "S3b",
+     "outcome": "success",
+     "actions": 6,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 13
+    },
+    {
+     "id": "S3c",
+     "outcome": "success",
+     "actions": 41,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 98
+    },
+    {
+     "id": "S3d",
+     "outcome": "success",
+     "actions": 4,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 12
+    },
+    {
+     "id": "S9",
+     "outcome": "success",
+     "actions": 8,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 2,
+     "reported_actions": 38
+    }
+   ],
+   "actions": 79,
+   "events": 216,
+   "contexts": 2,
+   "real_model_runs": 9,
+   "agent_runs": 9,
+   "requests": 461,
+   "first_prose_actions": 6,
+   "first_help_request_actions": 24,
+   "mismatches": 3,
+   "frictions": 8,
    "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
-   "scenarios": []
+   "edit_decisions": 5,
+   "ai_exchanges": 9,
+   "scenarios": [
+    "S3",
+    "S9"
+   ]
   },
   {
    "session": "C04",
    "group": "C",
    "persona": "P06",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 34,
-   "events": 72,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "S5a",
+     "outcome": "success",
+     "actions": 17,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 36
+    },
+    {
+     "id": "S5b",
+     "outcome": "success",
+     "actions": 9,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 15
+    },
+    {
+     "id": "S5c",
+     "outcome": "success",
+     "actions": 7,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 19
+    },
+    {
+     "id": "S1",
+     "outcome": "success",
+     "actions": 13,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 34
+    },
+    {
+     "id": "S10a",
+     "outcome": "success",
+     "actions": 7,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 12
+    },
+    {
+     "id": "S10b",
+     "outcome": "success",
+     "actions": 9,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 15
+    },
+    {
+     "id": "S6",
+     "outcome": "success",
+     "actions": 11,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 18
+    }
+   ],
+   "actions": 77,
+   "events": 173,
    "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 229,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
-   "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
-   "scenarios": []
+   "real_model_runs": 13,
+   "agent_runs": 13,
+   "requests": 472,
+   "first_prose_actions": 8,
+   "first_help_request_actions": 34,
+   "mismatches": 1,
+   "frictions": 5,
+   "author_restated": 1,
+   "edit_decisions": 6,
+   "ai_exchanges": 13,
+   "scenarios": [
+    "S1",
+    "S10",
+    "S5",
+    "S6"
+   ]
   },
   {
    "session": "C05",
    "group": "C",
    "persona": "P09",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 60,
-   "events": 133,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "S6a",
+     "outcome": "success",
+     "actions": 18,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 2,
+     "reported_actions": 41
+    },
+    {
+     "id": "S6b",
+     "outcome": "success",
+     "actions": 28,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 50
+    },
+    {
+     "id": "S6c",
+     "outcome": "success",
+     "actions": 4,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 11
+    },
+    {
+     "id": "S6d",
+     "outcome": "success",
+     "actions": 4,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 10
+    },
+    {
+     "id": "S6e",
+     "outcome": "success",
+     "actions": 5,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 17
+    },
+    {
+     "id": "S8c",
+     "outcome": "success",
+     "actions": 8,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 19
+    },
+    {
+     "id": "S2",
+     "outcome": "success",
+     "actions": 21,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 45
+    }
+   ],
+   "actions": 89,
+   "events": 208,
    "contexts": 2,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 361,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
+   "real_model_runs": 8,
+   "agent_runs": 8,
+   "requests": 441,
+   "first_prose_actions": 6,
+   "first_help_request_actions": 34,
+   "mismatches": 3,
+   "frictions": 7,
    "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
-   "scenarios": []
+   "edit_decisions": 5,
+   "ai_exchanges": 8,
+   "scenarios": [
+    "S2",
+    "S6",
+    "S8"
+   ]
   },
   {
    "session": "C06",
    "group": "C",
    "persona": "P10",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 33,
-   "events": 108,
-   "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 158,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "S7a",
+     "outcome": "success",
+     "actions": 14,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 14
+    },
+    {
+     "id": "S7b",
+     "outcome": "failed",
+     "actions": 6,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 6
+    },
+    {
+     "id": "S7c",
+     "outcome": "success",
+     "actions": 6,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 6
+    },
+    {
+     "id": "S5",
+     "outcome": "success",
+     "actions": 9,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 9
+    },
+    {
+     "id": "S9",
+     "outcome": "success",
+     "actions": 17,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 17
+    },
+    {
+     "id": "S8c",
+     "outcome": "success",
+     "actions": 4,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 4
+    }
+   ],
+   "actions": 57,
+   "events": 217,
+   "contexts": 2,
+   "real_model_runs": 11,
+   "agent_runs": 11,
+   "requests": 246,
+   "first_prose_actions": 5,
+   "first_help_request_actions": 13,
+   "mismatches": 1,
+   "frictions": 9,
    "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
-   "scenarios": []
+   "edit_decisions": 6,
+   "ai_exchanges": 11,
+   "scenarios": [
+    "S5",
+    "S7",
+    "S8",
+    "S9"
+   ]
   },
   {
    "session": "D01",
@@ -1069,21 +1645,94 @@
    "group": "E",
    "persona": "P09",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 19,
-   "events": 36,
-   "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 91,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
-   "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "E1",
+     "outcome": "success",
+     "actions": 9,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 22
+    },
+    {
+     "id": "E2",
+     "outcome": "success",
+     "actions": 16,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 29
+    },
+    {
+     "id": "E3",
+     "outcome": "success",
+     "actions": 25,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 43
+    },
+    {
+     "id": "E4",
+     "outcome": "success",
+     "actions": 24,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 34
+    },
+    {
+     "id": "E5",
+     "outcome": "success",
+     "actions": 9,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 20
+    },
+    {
+     "id": "E6",
+     "outcome": "success",
+     "actions": 39,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 52
+    },
+    {
+     "id": "E7",
+     "outcome": "success",
+     "actions": 6,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 13
+    },
+    {
+     "id": "E8",
+     "outcome": "success",
+     "actions": 6,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 13
+    }
+   ],
+   "actions": 135,
+   "events": 227,
+   "contexts": 4,
+   "real_model_runs": 11,
+   "agent_runs": 11,
+   "requests": 563,
+   "first_prose_actions": 25,
+   "first_help_request_actions": 9,
+   "mismatches": 1,
+   "frictions": 9,
+   "author_restated": 3,
+   "edit_decisions": 6,
+   "ai_exchanges": 11,
    "scenarios": []
   },
   {
@@ -1091,21 +1740,94 @@
    "group": "E",
    "persona": "P10",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 8,
-   "events": 10,
-   "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 25,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
-   "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "E1",
+     "outcome": "success",
+     "actions": 11,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 25
+    },
+    {
+     "id": "E2",
+     "outcome": "success",
+     "actions": 14,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 25
+    },
+    {
+     "id": "E3",
+     "outcome": "success",
+     "actions": 19,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 35
+    },
+    {
+     "id": "E4",
+     "outcome": "success",
+     "actions": 26,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 2,
+     "reported_actions": 46
+    },
+    {
+     "id": "E5",
+     "outcome": "success",
+     "actions": 4,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 12
+    },
+    {
+     "id": "E6",
+     "outcome": "success",
+     "actions": 31,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 40
+    },
+    {
+     "id": "E7",
+     "outcome": "success",
+     "actions": 5,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 10
+    },
+    {
+     "id": "E8",
+     "outcome": "success",
+     "actions": 11,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 20
+    }
+   ],
+   "actions": 122,
+   "events": 230,
+   "contexts": 4,
+   "real_model_runs": 11,
+   "agent_runs": 11,
+   "requests": 554,
+   "first_prose_actions": 27,
+   "first_help_request_actions": 6,
+   "mismatches": 4,
+   "frictions": 12,
+   "author_restated": 2,
+   "edit_decisions": 8,
+   "ai_exchanges": 9,
    "scenarios": []
   },
   {
@@ -1113,21 +1835,94 @@
    "group": "E",
    "persona": "P12",
    "mode": "strict_blind",
-   "has_result": false,
-   "tasks": [],
-   "actions": 10,
-   "events": 17,
-   "contexts": 1,
-   "real_model_runs": 0,
-   "agent_runs": 0,
-   "requests": 30,
-   "first_prose_actions": null,
-   "first_help_request_actions": null,
-   "mismatches": 0,
-   "frictions": 0,
-   "author_restated": 0,
-   "edit_decisions": 0,
-   "ai_exchanges": 0,
+   "has_result": true,
+   "tasks": [
+    {
+     "id": "E1",
+     "outcome": "success",
+     "actions": 10,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 21
+    },
+    {
+     "id": "E2",
+     "outcome": "success",
+     "actions": 18,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 2,
+     "reported_actions": 30
+    },
+    {
+     "id": "E3",
+     "outcome": "success",
+     "actions": 25,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 44
+    },
+    {
+     "id": "E4",
+     "outcome": "success",
+     "actions": 25,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 1,
+     "reported_actions": 46
+    },
+    {
+     "id": "E5",
+     "outcome": "success",
+     "actions": 8,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 14
+    },
+    {
+     "id": "E6",
+     "outcome": "success",
+     "actions": 32,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 40
+    },
+    {
+     "id": "E7",
+     "outcome": "success",
+     "actions": 11,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 20
+    },
+    {
+     "id": "E8",
+     "outcome": "success",
+     "actions": 7,
+     "valid": true,
+     "rescued": false,
+     "misoperations": 0,
+     "reported_actions": 28
+    }
+   ],
+   "actions": 141,
+   "events": 260,
+   "contexts": 4,
+   "real_model_runs": 11,
+   "agent_runs": 11,
+   "requests": 631,
+   "first_prose_actions": 23,
+   "first_help_request_actions": 8,
+   "mismatches": 3,
+   "frictions": 10,
+   "author_restated": 3,
+   "edit_decisions": 7,
+   "ai_exchanges": 11,
    "scenarios": []
   },
   {

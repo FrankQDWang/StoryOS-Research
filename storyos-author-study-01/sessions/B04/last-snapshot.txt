@@ -1,0 +1,80 @@
+- main [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - separator "调整目录宽度" [ref=f2e4]
+    - separator "调整写作助手宽度" [ref=f2e5]
+    - complementary [ref=f2e6]:
+      - generic [ref=f2e8]:
+        - heading [level=1] [ref=f2e10]:
+          - button "慢三分钟" [ref=f2e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f2e15] [cursor=pointer]
+        - button "新建" [ref=f2e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f2e23]:
+        - list [ref=f2e24]:
+          - listitem [ref=f2e25]:
+            - generic [ref=f2e26]:
+              - button "折叠卷" [expanded] [ref=f2e27] [cursor=pointer]
+              - generic [ref=f2e30]:
+                - generic "第一卷" [ref=f2e31]
+                - button "卷菜单" [ref=f2e32] [cursor=pointer]
+            - list [ref=f2e37]:
+              - listitem [ref=f2e38]:
+                - button "四点零三分" [ref=f2e39] [cursor=pointer]
+                - button "章菜单" [ref=f2e40] [cursor=pointer]
+              - listitem [ref=f2e45]:
+                - button "提早一个钟头" [ref=f2e46] [cursor=pointer]
+                - button "章菜单" [ref=f2e47] [cursor=pointer]
+              - listitem [ref=f2e52]:
+                - button "落款是一块灰" [ref=f2e53] [cursor=pointer]
+                - button "章菜单" [ref=f2e54] [cursor=pointer]
+      - generic [ref=f2e59]:
+        - link "项目设置" [ref=f2e60] [cursor=pointer]:
+          - /url: /projects/01a2ad6a-d281-7a12-bfb8-27d822509c9f/settings
+        - button "导出稿件" [ref=f2e66] [cursor=pointer]
+    - generic [ref=f2e69]:
+      - button "更多" [ref=f2e70] [cursor=pointer]
+      - heading "落款是一块灰" [level=2] [ref=f2e76]
+      - generic [aria-hidden] [ref=f2e78] [cursor=pointer]
+      - generic [ref=f2e104]:
+        - paragraph [ref=f2e105]: 回来的第三天，许知微把铺子里的账理了一遍。她父亲记账用的是竖格的蓝皮本子，一笔一行，修什么表、换什么件、收多少钱，字写得像刻出来的；三月以后换成了小满的字，圆头圆脑，挤在格子里。她拿手机一页页拍下来，打算晚上录进表格。
+        - paragraph [ref=f2e106]: 街道办的人是十点过一点来的。两个。一个年纪大些，夹着文件袋；一个年轻，胸前挂着工作证，进门先抬头看了看挂钟，又低头看了看自己的手机，没说话。
+        - paragraph [ref=f2e107]: “许敬山师傅在吗？”
+        - paragraph [ref=f2e108]: “他身体不方便。”许知微从柜台后面站起来，“我是他女儿，有事跟我说。”
+        - paragraph [ref=f2e109]: 年纪大的那个把文件袋打开，抽出一张盖了红章的纸，隔着玻璃柜递过来。她接了，先看抬头，再看落款，最后才看中间——这读法是她在公司里养成的。抬头是《限期拆除…〔共198字符〕
+        - paragraph [ref=f2e110]: “谁举报的？”
+        - paragraph [ref=f2e111]: “这个不能说。”年轻的那个答得很快，像背过，“实名举报，我们有义务保密。”
+        - paragraph [ref=f2e112]: “阁楼是我出生以前搭的。”她说，“快三十年了。”
+        - paragraph [ref=f2e113]: “三十年也是没有手续。”年纪大的叹了口气，声音倒不硬，“许师傅的情况我们知道。可巷子马上要动，这种事压不住的。你们自己拆，还算自拆；到期不拆，就是另一个说法了。”
+        - paragraph [ref=f2e114]: 她没有再问。她把通知书对折，又对折，压在账本底下。阁楼一拆，铺子就只剩临街的半间；半间铺子，评估的时候是按半间算的。这笔账不用拿笔，她心里已经算完了。
+        - paragraph [ref=f2e115]: 两个人走到门口，和一个正往里进的人让了让。那人穿一件深灰的夹克，手里拎着安全帽，看见她，脚步顿了半拍。
+        - paragraph [ref=f2e116]: “许工。”他说。
+        - paragraph [ref=f2e117]: 许知微认得这个声音。从前在调度中心，每逢夜里爆仓，对讲机里头一个响起来的就是它。
+        - paragraph [ref=f2e118]: “贺经理。”她说，“你也是来送通知的？”
+        - paragraph [ref=f2e119]: 贺骁看了一眼那两个人的背影，摇了摇头：“我路过。”
+        - paragraph [ref=f2e120]: “路过也好。”等人走远了，她把账本合上，那张纸仍旧压在底下，没有抽出来，“老贺，问你一件事：十五天，是从今天算，还是从盖章那天算？”
+        - paragraph [ref=f2e121]: “从送达算。就是今天。”贺骁说，“这种纸我见得多。”他顿了顿，“你不问问是谁？”
+        - paragraph [ref=f2e122]: “问了他们也不说。”她说，“我自己会知道的。”
+        - paragraph [ref=f2e123]: 里屋有藤椅吱的一声。两个人都没有再开口。挂钟在他们头顶上走，嗒，嗒，嗒——比全世界慢三分钟。
+        - paragraph [ref=f2e124]: 贺骁走后，她把通知书从账本底下抽出来，没有再看，夹进了账本的最后一页。里屋的帘子动了一下，是风。藤椅又响了一声，她知道老许醒着。
+        - paragraph [ref=f2e125]: 这件事先不告诉他。她在心里把它列成第一条。第二条：后院阁楼是哪一年搭的，谁搭的，有没有留下过一张纸。第三条：这一个月里，巷子里谁的日子忽然变了样。她习惯从第三条这样的问题查起——货不会自己丢，单子也不会自己写。
+        - paragraph [ref=f2e126]: 小满从后院进来，手里拿着晾干的麂皮。“微姐，刚才是谁？”
+        - paragraph [ref=f2e127]: “街道办的，来登记门牌。”她说。
+        - paragraph [ref=f2e128]: 他“哦”了一声，低头去擦柜台。擦到她手边，停了停，绕了过去。裤兜里又亮了一下，这一回他没有掏。
+        - paragraph [ref=f2e129]: 许知微抬头看墙上的钟。十点四十一分。她腕上的表是十点四十四分。她忽然想，这三分钟，老许是替谁留的。
+        - paragraph [ref=f2e130]: 她把表摘下来，搁在柜台上，和那只钟面对面。两根秒针一前一后地走，谁也不等谁。
+        - paragraph [ref=f2e131]: 午饭是小满下的面。老许坐到桌边来，左手拿筷子，夹三回掉两回，不肯让人喂。她把面替他拨短了，推过去，没有说话。小满埋着头吃，吃得很快，碗一空就起身去了后院。
+        - paragraph [ref=f2e132]: 吃到一半，老许忽然停下筷子，朝外间偏了偏头，嘴里含混地吐出一个字。她听了两遍才听明白，是“钟”。
+        - paragraph [ref=f2e133]: “走着呢。”她说，“慢三分钟，一分不多。”
+        - paragraph [ref=f2e134]: 许敬山点点头，像是放了心，左手在桌沿上轻轻敲了三下。她数着那三下，第一次觉得，那也许不是在敲桌子，是在敲门。
+      - paragraph [ref=f2e135]
+      - generic [ref=f2e136]: 本章 1515 字
+    - complementary "写作助手对话" [ref=f2e140]:
+      - generic [ref=f2e141]:
+        - generic [ref=f2e142]:
+          - strong [ref=f2e143]: 写作助手
+          - button "新对话" [disabled] [ref=f2e144]
+          - button "历史对话" [ref=f2e147] [cursor=pointer]
+        - generic [ref=f2e153]:
+          - textbox "给写作助手的消息" [ref=f2e154]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f2e156] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f2e157] [cursor=pointer]

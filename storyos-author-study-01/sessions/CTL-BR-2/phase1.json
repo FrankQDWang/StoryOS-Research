@@ -1,0 +1,24 @@
+{
+ "session": "CTL-BR-2",
+ "user": 45,
+ "kind": "branch",
+ "repetition": 2,
+ "url": "/projects/01a2ad77-65f4-7081-96fb-40ef902ef884",
+ "steps": [
+  {
+   "step": "draft",
+   "at": "2026-12-25T13:50:43Z",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "conv1-tell",
+   "sent": "关于这份日志我有两个互斥的假设，两个都先保留，现在不决定哪个是真的。假设甲：日志是真的，存储片在静默带里泡了二十年，记录的时间顺序出了异常，它确实写下了还没发生的事。假设乙：日志是舟伯伪造的，它在读取的那一刻把这段文字写了进去，为的是吓住船员，不让他们三天后再进静默带去捞另一样东西。两个只能有一个是真的，但我现在不定，两个都先保留，不要替我选。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:50:50Z",
+   "done_at": "2026-12-25T13:51:37Z",
+   "seconds": 47,
+   "timed_out": false,
+   "panel_chars": 747
+  }
+ ]
+}

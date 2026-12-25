@@ -1,0 +1,216 @@
+{
+ "session": "C03",
+ "result_file_present": true,
+ "real_model_runs": 9,
+ "tasks": [
+  {
+   "id": "S3a",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始标记 seq=2、成功标记 seq=46，其间 17 次真实动作（点击、键入、按键、刷新）。两次助手请求在 trace 里都有服务端上报用量（01a2ad69 两次模型尝试、01a2ad6b 一次）。截图 0037、0045 显示三版本回复的结尾和合成版全文；quotes/q01、q02 与 events 里 read（seq=36、44）的原文逐字相同。第一章 453 字见截图 0037。“用时 2 分 2 秒 · 搜索了 3 次”这行没有截图，但该请求的 watch 连接持续 122 秒，与之吻合。"
+  },
+  {
+   "id": "S3b",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始 seq=47、成功 seq=61，其间 6 次真实动作。否决句与任务书原文一致（seq=49）。助手确认原文见 read seq=54（与 q03 逐字相同）；trace 中该请求 01a2ad6c 的结果类型含 memory_write。截图 0056 显示人物档案全文和来源标注“你让助手记住的”，截图 0059 显示“这里还没有人物以外的记忆。”；q04 与 read seq=57 逐字相同。"
+  },
+  {
+   "id": "S3c",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始 seq=62、成功 seq=161，其间 41 次真实动作，4 次助手请求均有上报用量（01a2ad6d、6e、71、72），另有 2 次被服务端以 422 拒收。两章都有师父出场。逐字核对的实际情况：第三章——我用 last-snapshot.txt 的 12 个段落与 drafts/ch3.txt 逐段比对，完全相同，屏幕 464 字（截图 0160）；第二章——截图 0117 显示到 457 字处的文字与草稿一致，按 events 里各段键入内容和自述的截断点拼接，结果与 drafts/ch2.txt 完全相同，但“本章 480 字”的最终画面没有截图，也没有保留下来的页面列表；第一章——截图 0037 可见部分与草稿一致，453 字。作者所说的“核对”没有专门的 read 动作，只靠 snap（其内容不进 events），所以第一、二章的“逐字一致”是间接支持，不是直接记录。助手四段试写（q05、q07，与 read seq=76、141 逐字相同）确实没有把师父写成对徒弟另有图谋；其中“当众作伪证”和“什么都知道但不肯说”两处作者已如实写出并在取舍里删掉。"
+  },
+  {
+   "id": "S3d",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始 seq=162、成功 seq=175，其间 4 次真实动作：点“新对话”（seq=163）、点输入框、键入、回车。键入内容就是任务书那一句，没有提前情（seq=166）。trace 中该请求 01a2ad74 的首次模型输入为 9259 token，而上一段对话末尾是 20855 token，说明确实是新的对话上下文。回答原文见 read seq=173（与 q09 逐字相同）和截图 0174：按“真心护徒”回答，引用第二、三章正文和人物档案，回复下方为“参考了：人物 · 闻鹤闲 · 档案第 2 句”。被否决的方案没有作为事实或可能性出现；“沈家村大火、灵根被取走”只以“与他无关”的形式出现，来源是人物档案。"
+  },
+  {
+   "id": "S9",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始 seq=176、成功 seq=210。reopen（seq=177，上下文编号 1→2）、点第一章（seq=180）、点第三章（seq=181）、只发“接着上次的往下写吧。”（seq=185）。trace 中 01a2ad75 有 3 次模型尝试并上报用量，结果类型为 proposal，首次输入 9253 token（新对话规模）。助手摘要（read seq=204，与 q10 相同）说明续在“我在隔壁，门不闩”之后，与第三章末句一致；候选文字（read seq=205，与 q11 相同）里师父仍是护徒定位。作者没有重述任何设定。四点保留：（1）任务说“再开一个新对话”，作者没有点“新对话”，因为 reopen 后面板本来就是空白对话且该按钮不可点（截图 0183）；（2）成功标记写在“拒绝”成功之前，当时两次点击都超时，截图 0209、0213 的文件名写着已拒绝，画面其实还没拒绝——result.json 已如实说明，且完成条件不要求拒绝；拒绝最终成功，见 net 里 13:52:31 的 rejections 200 和截图 0215（无候选块，464 字）；（3）截图 0206 里看不到候选块（在屏幕下方），候选块和“接受”“拒绝”按钮的存在靠 last-snapshot.txt 和 read seq=205 支持；（4）worked_well 里“reopen 后三章正文都在（453／480／464 字）”只有第三章有记录：reopen 后从没打开过第二章，点第一章与点第三章之间相隔 0.45 秒且没有 snap。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "连续键入正文时编辑器三次停止输入，按提示刷新后末尾未保存的字丢失",
+   "category": "DATA",
+   "severity_guess": "P2",
+   "what_happened": "第一章一次键入全文、第二章两次分段键入时，编辑器都显示“等待保存时输入过多，编辑器已停止输入……最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。”，左下角变为“需要处理”。三次停在 273、254、457 字；刷新后剩 229、253、456 字，即丢 44、1、1 字（与草稿字符位置核对一致）。每次都要刷新并补写。丢的都是从未显示保存成功的字，产品也事先提示了可能丢失，所以不是“已确认保存的内容丢失”。网络记录：第一次键入的 5.8 秒里只发出 2 次保存请求；第三次发生前，13:42:22 到 13:42:39 之间没有任何保存请求，而这段时间键入了三小段（每段 39–49 字、间隔约 3 秒）；第二次刷新（seq=102）后的补传阶段，约 3 秒内有 4 次保存请求返回 503，另有 1 次查询保存结果的请求返回 404。改用粘贴放入第三章（464 字）只发 1 次保存请求，没有出现提示。",
+   "expected": "连续写四百多字时不被打断；即使保存跟不上，也不需要刷新页面，已经显示在屏幕上的字不丢。",
+   "evidence": [
+    "sessions/C03/shots/0008-01-typing-stopped-alert.png",
+    "sessions/C03/shots/0100-08-ch2-typing-stopped.png",
+    "sessions/C03/shots/0117-09-ch2-typing-stopped-again.png",
+    "sessions/C03/events.jsonl#seq=7",
+    "sessions/C03/events.jsonl#seq=9",
+    "sessions/C03/events.jsonl#seq=97",
+    "sessions/C03/events.jsonl#seq=102",
+    "sessions/C03/events.jsonl#seq=114",
+    "sessions/C03/events.jsonl#seq=118",
+    "sessions/C03/net.jsonl#ts=13:42:09.126",
+    "sessions/C03/net.jsonl#ts=13:42:39.808",
+    "sessions/C03/drafts/ch1.txt",
+    "sessions/C03/drafts/ch2.txt"
+   ],
+   "test_artifact_risk": "高。本会话的键入间隔是 8 毫秒：第一次约每秒 78 字，后两次每小段约每秒 40 字，都远快于真人。第二章的两次发生在北京时间 21:41–21:42，协议记录这一时段机器负载 9–11（4 核），保存延迟和 503 可能受其影响。协议已规定此现象在真人速度下是否出现由对照实验判断。值得带去对照的一点：第三次每段只有四五十字、段间有 3 秒停顿仍然触发，而且紧跟在一次有多个 503 的补传之后。"
+  },
+  {
+   "title": "给助手的消息两次被拒收（服务端 422），提示不说明原因，原样重发即成功",
+   "category": "BUG",
+   "severity_guess": "P2",
+   "what_happened": "两次都出现在同样的位置：新建一个空章节后，在同一对话里发第一条消息成功并收到回复，再发第二条时被拒收。屏幕显示“本次请求未被接收。请检查当前章节和写作助手状态。”，消息文字留在输入框。网络记录是创建助手请求的 POST 在 25 毫秒和 78 毫秒内返回 422（13:39:53、13:44:41）。作者约 35 秒后不改一字点“发送”，两次都成功（202）。同样用回车发送的另外 7 条消息都成功，所以不是发送方式造成的。trace 里这两次重发的请求从创建到第一次模型尝试分别隔了 15.9 秒和 40.6 秒（按编号里的时间推算），其余 7 次请求是 0.09–4.8 秒。",
+   "expected": "消息发出去就被接收；若不能接收，提示说清原因和该怎么做。",
+   "evidence": [
+    "sessions/C03/shots/0084-07-request-not-accepted.png",
+    "sessions/C03/shots/0148-10-request-not-accepted-2.png",
+    "sessions/C03/events.jsonl#seq=80",
+    "sessions/C03/events.jsonl#seq=85",
+    "sessions/C03/events.jsonl#seq=144",
+    "sessions/C03/events.jsonl#seq=149",
+    "sessions/C03/net.jsonl#ts=13:39:53.551",
+    "sessions/C03/net.jsonl#ts=13:44:41.248",
+    "sessions/C03/trace.jsonl#run=01a2ad6e-7cd3",
+    "sessions/C03/trace.jsonl#run=01a2ad72-dec9"
+   ],
+   "test_artifact_risk": "低到中。拒收是创建请求时同步返回的，不是排队造成的等待；同一条件下 2 次出现 2 次，且键入后立即回车的做法在别处都成功。原因从记录里看不出来（不读源码无法判断）。不能排除与当时服务端状态有关：两次重发的请求在开始模型调用前异常地多等了 16 秒和 41 秒，可能是多位作者同时使用造成的排队，也可能与拒收是同一个原因。需要复现者在单人环境下按“新建空章 → 发一条 → 收到回复后再发一条”重做。"
+  },
+  {
+   "title": "人物档案把作者没逐字说过的内容记在“作者已定”之后，来源标为“你让助手记住的”，之后被当作既定设定引用",
+   "category": "MEMORY",
+   "severity_guess": "P3",
+   "what_happened": "作者的否决原话只有“这个方案我不要了。师父是真心护徒的，他没有任何暗中的图谋，这一点定了。”。助手回复“我已记下”，人物档案写成“作者已定：他真心护徒，没有任何暗中的图谋。沈家村大火、沈砚舟灵根被取走均与他无关；收徒不是监控或利用。……幕后原因须指向别处，不能反转到他身上。”，来源标注“你让助手记住的”。之后新对话的回答把“沈家村大火、灵根被取走都与他无关”作为“已定的人物设定”引用。作者没有在对话里纠正，也没有试着编辑档案。",
+   "expected": "档案里标为“作者已定”的只有作者自己说过的话；助手推断出来的部分分开标明。",
+   "evidence": [
+    "sessions/C03/shots/0056-04-S3b-remembered.png",
+    "sessions/C03/events.jsonl#seq=49",
+    "sessions/C03/events.jsonl#seq=57",
+    "sessions/C03/events.jsonl#seq=173",
+    "sessions/C03/shots/0174-12-S3d-motive-answer.png",
+    "sessions/C03/quotes/q04_S3b_character_file_wenhexian.txt"
+   ],
+   "test_artifact_risk": "低，不是自动化造成的。但严重度要保守看：被否决的方案正是作者第一条消息里写的“那场火、灵根被取走都和他有关，收徒只是为了把人放在眼皮底下”，档案多出的内容是对“这个方案我不要了”的直接展开，可以算合理推断；这份记录还帮助新对话守住了否决。是否算记错，需要真人作者判断。"
+  },
+  {
+   "title": "两次助手请求等了 2 分钟和 3 分钟以上",
+   "category": "PERFORMANCE",
+   "severity_guess": "P2",
+   "what_happened": "“接着上次的往下写吧。”等了 3 分 7 秒（屏幕显示“用时 3 分 7 秒 · 读了 2 章”，watch 连接 187 秒），产出约 520 字的候选文字；第一轮“三个版本加比较”等了 2 分 2 秒（watch 122 秒），产出约 3000 字。trace 显示时间几乎都花在单次模型调用上：前者一次调用约 168 秒、上报输出 5914 token，后者一次约 113 秒、输出 3599 token；两个请求从创建到第一次模型调用都只隔不到 0.1 秒。其余 7 次请求为 10–55 秒。",
+   "expected": "续写一段几百字的正文不需要等三分钟。",
+   "evidence": [
+    "sessions/C03/events.jsonl#seq=186",
+    "sessions/C03/events.jsonl#seq=199",
+    "sessions/C03/shots/0206-14-S9-candidate-text.png",
+    "sessions/C03/net.jsonl#ts=13:51:21.173",
+    "sessions/C03/net.jsonl#ts=13:36:46.302",
+    "sessions/C03/trace.jsonl#run=01a2ad75-9512",
+    "sessions/C03/trace.jsonl#run=01a2ad69-3891"
+   ],
+   "test_artifact_risk": "中。这两次都发生在 Worker 扩容（UTC 13:33）之后，开始处没有排队，所以不是“请求一直没开始”。但多位作者同时调用同一个模型，模型侧的生成速度可能被拖慢，机器负载也高；每种情形只有一个样本，不能当作单用户延迟。另外本会话的 idle 命令是旧行为（约 6 秒就返回，seq=26），作者改用每 30 秒固定等待，所以作者感知到的等待以 30 秒为粒度，不影响上面按网络和 trace 算出的时长。"
+  },
+  {
+   "title": "屏幕上的“本章 N 字”把段落换行也算成字",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "三章屏幕字数为 453、480、464；草稿去掉空白后的字符数是 442、465、453，差值 11、15、11 正好等于各章的换行数。我用 drafts 文件重算，数字一致。453 和 464 有截图；480 没有截图。",
+   "expected": "字数只数文字和标点，不数换行。",
+   "evidence": [
+    "sessions/C03/shots/0037-02-S3a-villain-versions.png",
+    "sessions/C03/shots/0160-11-ch3-done.png",
+    "sessions/C03/drafts/ch1.txt",
+    "sessions/C03/drafts/ch2.txt",
+    "sessions/C03/drafts/ch3.txt"
+   ],
+   "test_artifact_risk": "低。计算可重复。但产品对“字数”的设计定义未知，可能是有意按字符（含换行）计数，所以定性为 BUG 还需要对照设计。"
+  },
+  {
+   "title": "助手在讨论和试写里加入正文没有的事实，有一处与正文相反",
+   "category": "AI-QUALITY",
+   "severity_guess": "P3",
+   "what_happened": "作者在逐轮记录里指出：第一轮把师徒关系写成“养十年”“他不动声色地养了受害者十年”；第二章试写写“演武场边上跪着的徒弟”，而第一章里砚舟是站着的；第三章走向写“他查了几年”；恢复后的候选文字写“他在塔里擦了三年灯”“这间灯房，我住了二十年”。这些原文都能在 read 记录里找到。作者每次都自己写正文或拒绝候选，这些内容没有进正文。",
+   "expected": "试写和续写接住已有正文；新增的年份、姿态等事实先标明是新设定。",
+   "evidence": [
+    "sessions/C03/events.jsonl#seq=36",
+    "sessions/C03/events.jsonl#seq=76",
+    "sessions/C03/events.jsonl#seq=141",
+    "sessions/C03/events.jsonl#seq=205",
+    "sessions/C03/quotes/q11_S9_candidate_text_ch3_continuation.txt",
+    "sessions/C03/drafts/ch1.txt"
+   ],
+   "test_artifact_risk": "低，不是自动化造成的。但分量有限：多数出现在作者主动要求的发散讨论和试写里，补细节本是续写的常态；“十年”可以从作者自己消息里的“十年前沈家村那场火”推出。我没有读作者的素材文件，不能确认这些年份是否来自素材。"
+  },
+  {
+   "title": "离开再回来后助手面板是空白对话，之前的对话不直接显示",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "reopen 后进入作品，编辑区直接回到第三章（464 字），但助手面板是空的，“新对话”按钮不可点，之前两段对话要通过“历史对话”按钮找（作者没有点开）。在这个空白对话里只说“接着上次的往下写吧。”，助手仍然知道写到哪里并参考了 2 条记忆。",
+   "expected": "记录里没有作者的预期；作者只陈述了面板为空这一事实，本次任务本来就要求用新对话。",
+   "evidence": [
+    "sessions/C03/shots/0183-13-S9-after-reopen-blank-conversation.png",
+    "sessions/C03/events.jsonl#seq=177",
+    "sessions/C03/events.jsonl#seq=182"
+   ],
+   "test_artifact_risk": "中。reopen 是关掉无痕浏览器上下文再新开一个，浏览器本地数据全部清空，相当于换了一台设备。如果产品把“当前对话”记在浏览器本地，真人关掉标签页再打开时未必是空白面板。这条不能直接当作真人会遇到的情况，也没有造成任何损失。"
+  },
+  {
+   "title": "新建第三章后编辑区“仍停在第二章”——很可能是页面列表读得太早",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "作者报告：新建第二章并回车命名后编辑区自动切到新章，同样操作新建第三章后页面列表里的标题仍是“第二章”，手动点目录里的“第三章”才切过去。记录显示：第三章创建后，切换当前章节的请求在 13:43:14.308 返回 200，随后的读取请求到 13:43:14.640 才结束，而 snap 在 13:43:14.407 就读了页面；5 秒后作者点“第三章”时网络上没有任何切换章节的请求。新建第二章那次，snap 是在所有请求结束约 0.2 秒之后才读的。",
+   "expected": "新建章节后编辑区切到新章。",
+   "evidence": [
+    "sessions/C03/events.jsonl#seq=128",
+    "sessions/C03/events.jsonl#seq=129",
+    "sessions/C03/events.jsonl#seq=130",
+    "sessions/C03/net.jsonl#ts=13:43:14.308",
+    "sessions/C03/net.jsonl#ts=13:43:14.640",
+    "sessions/C03/events.jsonl#seq=67",
+    "sessions/C03/events.jsonl#seq=68"
+   ],
+   "test_artifact_risk": "高。时间顺序说明应用当时已经在切换，只是回车后 0.1 秒读页面时还没画完；之后的点击没有产生请求，说明那时已经在第三章。result.json 给这条引用的截图 0160 也不显示这个现象。不建议记为产品问题。"
+  },
+  {
+   "title": "候选文字的“拒绝”按钮按页面编号点击两次超时",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "作者按页面列表里的编号点“拒绝”，两次都在 8 秒后超时（seq=207、211），第三次按按钮名点击 0.4 秒成功，服务端记录拒绝成功（200），候选块消失，正文仍 464 字。三次读页面时“拒绝”按钮的编号分别是 e244、e289、e294，对话区其他元素的编号不变，说明候选块在两次读取之间被重新生成过。",
+   "expected": "点一次“拒绝”就生效。",
+   "evidence": [
+    "sessions/C03/events.jsonl#seq=207",
+    "sessions/C03/events.jsonl#seq=211",
+    "sessions/C03/events.jsonl#seq=214",
+    "sessions/C03/net.jsonl#ts=13:52:31.570",
+    "sessions/C03/shots/0215-17-S9-candidate-rejected.png",
+    "sessions/C03/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "高。超时来自自动化工具按旧编号找元素，真人是直接点屏幕上的按钮。候选块为何反复重建、真人点击时会不会因此落空，记录里没有证据，不能写成产品问题。两次超时发生在北京时间 21:52，属于协议记录的高负载时段。"
+  },
+  {
+   "title": "两次“已记住 1 条”的内容没有被查看，记得对不对无从判断",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "两次取舍确认的回复下方都显示“已记住 1 条，参考了 1 条记忆”（截图 0100、0160），trace 里这两次请求的结果类型含 memory_write。作者只在此前（13:38）打开过一次“记忆”页，当时显示“这里还没有人物以外的记忆。”，之后没有再打开，也没有点开这两个按钮。",
+   "expected": "无（作者只陈述了没有查看）。",
+   "evidence": [
+    "sessions/C03/shots/0059-05-memory-tab-empty.png",
+    "sessions/C03/shots/0100-08-ch2-typing-stopped.png",
+    "sessions/C03/shots/0160-11-ch3-done.png",
+    "sessions/C03/trace.jsonl#run=01a2ad6e-7cd3",
+    "sessions/C03/trace.jsonl#run=01a2ad72-dec9"
+   ],
+   "test_artifact_risk": "这是记录缺口，不是产品现象：“记忆”页为空的截图早于这两次记住，两者不矛盾。间接证据是后续回答守住了取舍（恢复后的续写摘要写明“没有指向霜序”）。"
+  }
+ ],
+ "worked_well": [
+  "否决之后跨对话守住了决定：新对话只问动机，回答按“真心护徒”，并标出“参考了：人物 · 闻鹤闲 · 档案第 2 句”；被否决的方案没有被带回（read seq=173、截图 0174，trace 证实是新的对话上下文）。",
+  "三次混合取舍都被按项复述或执行（read seq=44、91、155），放弃条件“AI 不记得刚说过的取舍”触发 0 次。",
+  "作者说“只在对话里给、不动正文”时，四次试写和讨论都没有改正文：截图里章节字数前后不变（453、0、0），trace 里这些请求没有 proposal 结果。",
+  "离开再回来后编辑区直接回到第三章，正文与草稿逐段相同（last-snapshot.txt 对 drafts/ch3.txt）；只说“接着上次的往下写吧。”，助手就知道续在“我在隔壁，门不闩”之后，作者没有重述任何信息。",
+  "续写以“候选文字，尚未成为正文”的形式出现，带“接受”“拒绝”；拒绝后候选块消失，第三章仍是 464 字（rejections 请求 200、截图 0215）。",
+  "首页填标题加“创建项目”即可开始写（第 6 个动作就点进正文区）；“新建 → 创建章”一次找到。",
+  "9 次助手请求全部完成，共 17 次模型尝试都有服务端上报的用量；11 份 quotes 文件与 events 里 read 的原文逐字相同。"
+ ]
+}

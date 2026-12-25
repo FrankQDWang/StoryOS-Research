@@ -1,0 +1,291 @@
+{
+ "id": "seq-0238",
+ "seed": 238,
+ "profile": "selkeys_mouse_drag_cross_type_two_lines_dwell",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 2.32,
+  "end": 2.25
+ },
+ "ops": [
+  {
+   "op": "paste",
+   "sel": 0,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 41178948
+  },
+  {
+   "op": "select_keys",
+   "method": "mouse_drag",
+   "span": "cross",
+   "action": "type_two_lines",
+   "body": "老周在挂着铜铃的门廊下把怀表贴在耳朵上，水面起了一层细纹。",
+   "dwell_ms": 3000
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "reload"
+  }
+ ],
+ "signature": "5aa608fd782889d8",
+ "signature_normalized": "none;none;type45ms;paste|1000_multi|empty,p1,c1,nohist,nofault|>select_keys|mouse_drag:cross:type_two_lines:dwell3000|mid,p2-3,c1,hist,nofault|>undo|x1:page_step|small,p2-3,c1,hist,nofault|gap400>redo|ctrl_shift_zx1:nothing_to_redo|small,p2-3,c1,nohist,nofault|gap400>reload|settled|small,p2-3,c1,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 315,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 453,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_keys",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 769,
+   "variant": "mouse_drag:cross:type_two_lines:dwell3000",
+   "resolved": {
+    "from": {
+     "k": 0,
+     "o": 40
+    },
+    "to": {
+     "k": 2,
+     "o": 80
+    },
+    "selected_chars": 702,
+    "selection_card": {
+     "shown": true,
+     "text": "700 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+     "has_input": true
+    },
+    "focus_before_action": "editor"
+   },
+   "ms": 6872,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7642,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": false,
+      "target": "enter_and_type",
+      "announcement": null,
+      "status": null,
+      "actual": "other_history_state"
+     }
+    ]
+   },
+   "ms": 1738,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 9381,
+   "variant": "ctrl_shift_zx1:nothing_to_redo",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": false,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 2135,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 11517,
+   "variant": "settled",
+   "ms": 239,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "selection",
+   "at_op": 1,
+   "method": "mouse_drag",
+   "span": "cross",
+   "action": "type_two_lines",
+   "selected_chars": 702,
+   "paragraphs_spanned": 3,
+   "card_before_action": {
+    "shown": true,
+    "text": "700 字\n添加到对话\n技能\n核对前后矛盾\n局部去机器腔\n先对齐再动笔",
+    "has_input": true
+   },
+   "focus_before_action": "editor",
+   "focus_after_action": "editor"
+  },
+  {
+   "kind": "undo_grouping",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": false,
+   "target": "enter_and_type",
+   "announcement": null,
+   "status": null,
+   "actual": "other_history_state",
+   "expected_length": 319,
+   "actual_length": 320,
+   "restored_text": false
+  },
+  {
+   "kind": "redo_grouping",
+   "at_op": 3,
+   "how": "nothing_to_redo",
+   "exact": false,
+   "announcement": null,
+   "actual": "other_history_state"
+  }
+ ],
+ "saves": {
+  "requests": 9,
+  "ok": 9,
+  "faulted": 0,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 12124,
+  "per_op_ms": [
+   453,
+   6872,
+   1738,
+   2135,
+   239
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 243,
+    "scale": 0,
+    "seq": "0238"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 15.4,
+    "scale": 990,
+    "seq": "0238",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 990,
+    "seq": "0238"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 990,
+    "seq": "0238"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.5,
+    "scale": 990,
+    "seq": "0238"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.9,
+    "scale": 990,
+    "seq": "0238"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.2,
+    "scale": 335,
+    "seq": "0238"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.6,
+    "scale": 335,
+    "seq": "0238"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.4,
+    "scale": 335,
+    "seq": "0238"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.3,
+    "scale": 335,
+    "seq": "0238"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.7,
+    "scale": 335,
+    "seq": "0238",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.4,
+    "scale": 320,
+    "seq": "0238"
+   },
+   {
+    "kind": "page_open",
+    "ms": 131,
+    "scale": 335,
+    "seq": "0238",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 115,
+    "scale": 335,
+    "seq": "0238",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:04:44.796Z",
+ "ended_at": "2026-12-25T14:04:56.920Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 238 --id 238 --profile selkeys_mouse_drag_cross_type_two_lines_dwell --force"
+}

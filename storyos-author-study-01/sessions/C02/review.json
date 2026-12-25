@@ -1,0 +1,250 @@
+{
+  "session": "C02",
+  "result_file_present": true,
+  "real_model_runs": 10,
+  "tasks": [
+    {
+      "id": "S1",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始标记 seq=2，结束标记 seq=44；其间 41 条命令，其中真实动作 20 次（fill、click、type、press、reload）。截图 0008 显示提示条原文、左下角“需要处理”、本章 270 字；0012 显示刷新后停在“那是三天”、本章 224 字；0031 显示完整开头（355 字）和五个走向的结尾；0043 显示第二幕和本章 601 字，以及“用时 58 秒 · 搜索了 1 次”“检索了记忆「戚照野」（0 条）”。quotes/01 与 seq=30 的 read 结果逐字相同（847 字符）。小出入：自述“分两次重打”，记录是三次输入（seq=15、18、20）。"
+    },
+    {
+      "id": "S4",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=45，结束 seq=65；19 条命令，真实动作 8 次。quotes/02、quotes/03 与 seq=51、57 的 read 结果逐字相同。0058 显示试写稿在对话里、本章仍是 601 字；0064 显示手写一段后本章 630 字；末次快照里正文只有作者自己打的 21 段，没有试写稿内容。保留意见：完成标准里“体现方案二的动机”只在助手自己的开场说明里成立（“动机沿用方案二”）。试写稿正文写的是查归档编号、交接页、谁归的档，这是方案一的动机（查日志来源），收尾也接近方案一的结局（小栾一句反常的话、把检查单藏得更深）。场景用方案一、不含方案二结局，这两点记录支持。"
+    },
+    {
+      "id": "S4b",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=66，结束 seq=74；7 条命令，真实动作 3 次。quotes/04 与 seq=72 逐字相同，0073 显示结尾句“这样既承接你保留的细节，也不提前用掉方案二的现场结局”和本章 630 字。建议里写“她胸袋里的检查单却只有‘待核’”，与正文状态一致，没有沿用试写稿里“塞进航次簿”的状态，也没有把人数偏差、第八格、老贝亲签写成已发生。自述“它认出了我写进正文的是哪一句”只算部分支持：回复引的是“舟伯看不见”（试写稿结尾的措辞），正文写的是“舟伯读不到”。"
+    },
+    {
+      "id": "S8a",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=75，结束 seq=82；6 条命令，真实动作 2 次（type、press），刚好达到有效任务的下限。quotes/05 与 seq=80 逐字相同，全文是分析，没有小说正文。正文未变的独立依据：0081 显示本章 630 字；net.jsonl 在 13:42:27 到 13:50:07 之间没有正文保存请求；第一次针对具体修改建议的请求在 13:48:49（S8d）；末次快照的对话区只有 S8d 一张修改卡片。出入：自述“用脚本逐段比对”没有留下运行记录（checkms.py 存在，修改时间 13:44）；“21 段”应为 20 段（630 = 611 个非空白字符 + 19 个段落分隔）。"
+    },
+    {
+      "id": "S8b",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=83，结束 seq=90；6 条命令，真实动作 2 次。quotes/06 与 seq=88 逐字相同：恰好两条，各一句，共 93 字符，没有前言后语。0089 显示两条回复和本章 630 字。正文未变的依据同 S8a；脚本比对同样没有运行记录。"
+    },
+    {
+      "id": "S8c",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=91，结束 seq=98；6 条命令，真实动作 2 次。quotes/07 与 seq=96 逐字相同：三个逻辑点，每点先引原文再说问题，没有给改写后的句子；有“已核对范围”一节。0097 显示“用了技能：核对前后矛盾”和本章 630 字。没有待处理的修改：这一轮前后都没有针对具体修改建议的请求。回复里有两句轻度建议（“后续最好让读者知道它的感知边界”“可以让这个异常成为她下一层疑问”），不是改写。"
+    },
+    {
+      "id": "S8d",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=99，结束 seq=124；24 条命令，真实动作 9 次（含 1 次失败的点击）。候选存在期间 0105、0110 都显示本章 630 字；net.jsonl 只有一次拒绝请求（13:49:51，状态 200），没有接受请求；0117 显示候选块消失、本章 630 字；0123 显示手写一句后 669 字；末次快照的 21 段与 drafts/expected-full.txt 逐段相同（我独立重算，没有被截短的段落）。出入：(1) 0105 名为 candidate-pending，但画面里看不到候选块（它在视口下方），候选内容的依据是 seq=104 的 read；(2)“候选文字，尚未成为正文”标签和“接受”“拒绝”按钮没有出现在任何截图里，只来自可访问性树；(3)“第一次点拒绝后候选块仍在”实际是自动化点击超时（seq=111 ok:false），0113 与 0110 是同一张图（sha256 相同）；(4) 自述候选“共 424 字符”，read 结果是 397 字符（含作者原有一段 28 字）。"
+    }
+  ],
+  "candidate_findings": [
+    {
+      "title": "快速连续输入约 270 字后编辑器停止输入，刷新后屏幕上已显示的 44 个字没有找回",
+      "category": "DATA",
+      "severity_guess": "P2",
+      "what_happened": "作者一次输入 355 字符的开头（seq=6，用时 5.7 秒）。编辑器在约 270 字处停止接收输入，并显示提示：“等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。”左下角显示“需要处理”。按提示刷新后正文只到“那是三天”（224 字）。提示出现时屏幕上已有的“以后。／‘衔枝号于静默带内作业超时。一人未归。’／她把这两行读了三遍，又去核对读取器的时钟。”（44 字、跨 3 段）没有了。作者分三次重打约 130 字符。输入期间只有两次保存请求（13:37:20、13:37:24），服务器各在 34 毫秒、26 毫秒内返回 200，所以积压不是服务器响应慢造成的。刷新后 5.5 秒内有 10 次保存请求（都是 200）。之后作者每批不超过约 90 字、间隔 3 秒，没有再出现提示。",
+      "expected": "打进去并已显示在屏幕上的文字都能保存；至少刷新后不少于提示出现时屏幕上的内容。",
+      "evidence": [
+        "sessions/C02/events.jsonl#seq=6",
+        "sessions/C02/shots/0008-s1-typing-stopped-alert.png",
+        "sessions/C02/events.jsonl#seq=10",
+        "sessions/C02/shots/0012-s1-after-reload-text-cut.png",
+        "sessions/C02/net.jsonl#ts=13:37:20.624",
+        "sessions/C02/net.jsonl#ts=13:37:33.661",
+        "sessions/C02/drafts/01-opening.txt"
+      ],
+      "test_artifact_risk": "高。C02 的浏览器是 8 毫秒击键间隔启动的（实际约每秒 62 字），远快于真人。PROTOCOL 第 9 节已写明这一现象要由单独的对照实验判断，不能直接记为真人会遇到的问题。丢失的是未保存的输入，提示也事先说了“最后几次输入可能没有保存”，所以不是已确认保存内容的丢失。粘贴一段长文是否触发同样的情况，这个会话没有测。"
+    },
+    {
+      "title": "第一次点“拒绝”没有生效，是自动化点击超时，不是产品忽略了点击",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "result.json 把它写成摩擦：“第一次点‘拒绝’后候选块仍在（按钮编号变了），第二次点才消失。原因我从屏幕上看不出来。”原始记录显示：第一次点击按元素编号定位，工具返回 ok:false、“locator.click: Timeout 8000ms exceeded.”，点击没有落到页面上。net.jsonl 在 13:49:18 到 13:49:51 之间没有任何请求。第二次按按钮名称点击成功，随后只有一次拒绝请求（13:49:51，状态 200），候选块消失。名为 after-reject 的截图 0113 与点击前的 0110 是同一张图（sha256 相同）。",
+      "expected": "点一次“拒绝”候选块就消失。",
+      "evidence": [
+        "sessions/C02/events.jsonl#seq=111",
+        "sessions/C02/events.jsonl#seq=114",
+        "sessions/C02/net.jsonl#ts=13:49:51.636",
+        "sessions/C02/shots/0110-s8d-after-click-change-summary.png",
+        "sessions/C02/shots/0113-s8d-after-reject.png",
+        "sessions/C02/shots/0117-s8d-rejected-manuscript-intact.png"
+      ],
+      "test_artifact_risk": "很高。这是自动化自身的失败：元素编号在两次快照之间变了，或按钮当时不可点击。这一时段机器负载在 9 到 11 之间（PROTOCOL 第 9 节）。记录不能说明按钮为什么点不到，所以也不能完全排除产品原因（例如按钮在视口外或被遮挡）；要定性需要复现。不应计为产品缺陷。"
+    },
+    {
+      "title": "拒绝候选文字后，对话里那条回复仍写“待你确认的修改”，没有“已拒绝”状态",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "作者拒绝候选后，候选块从正文区消失，但对话里 S8d 那条回复仍显示“第一章 · 第1处修改”卡片和“我已试写并提交为待你确认的修改……”，没有任何表示已拒绝的文字。最后一次刷新页面后的快照里仍是这样。",
+      "expected": "对话里能看出这处修改已经被拒绝，不再是待确认。",
+      "evidence": [
+        "sessions/C02/shots/0117-s8d-rejected-manuscript-intact.png",
+        "sessions/C02/shots/0123-s8d-one-detail-in-manuscript.png",
+        "sessions/C02/last-snapshot.txt",
+        "sessions/C02/net.jsonl#ts=13:49:51.636"
+      ],
+      "test_artifact_risk": "低。截图和刷新后的快照都能看到。没有测的是：拒绝后再点那张卡片会显示什么。"
+    },
+    {
+      "title": "候选文字只能整块接受或整块拒绝，取一个细节要拒绝后自己重打",
+      "category": "CAPABILITY-GAP",
+      "severity_guess": "P3",
+      "what_happened": "S8d 的候选块是一整块：先原样重复作者的最后一段（不带下划线），后面是 7 段带下划线的新文字（read 结果共 397 字符）。作者从页面的文字列表里只看到“接受”“拒绝”两个按钮，没有只取其中一句的操作。作者拒绝整块，再自己打了一句（39 字符）进正文。",
+      "expected": "可以只采纳候选里的一句或一个细节，其余不要。",
+      "evidence": [
+        "sessions/C02/shots/0110-s8d-after-click-change-summary.png",
+        "sessions/C02/events.jsonl#seq=104",
+        "sessions/C02/events.jsonl#seq=114",
+        "sessions/C02/events.jsonl#seq=120",
+        "sessions/C02/quotes/08-S8d-candidate-text.txt"
+      ],
+      "test_artifact_risk": "中。按钮和标签没有出现在任何截图里，“只有两个按钮”来自可访问性树。作者没有试过在候选块里选中文字、复制、右键，或接受后再删改；所以只能说“没有看到”，不能说“不存在”。这位作者的画像本来就是只手抄一个细节，重打一句的成本很低。"
+    },
+    {
+      "title": "同样说“试写”，一次出现在对话里，一次成为正文区的候选块",
+      "category": "MENTAL-MODEL",
+      "severity_guess": "P3",
+      "what_happened": "S4 作者说“请据此试写这一幕。先别放进正文，我要先看清楚。”，试写稿以纯文字出现在对话里，本章字数不变。S8d 作者说“现在可以试写下一段了。”，试写以“修改建议”的形式提交，正文末尾出现候选块，对话里只有卡片和摘要，没有试写全文。两次正文都没有在作者同意前改变。",
+      "expected": "作者没有写明预期。result.json 只记录了两次试写出现的位置不同。",
+      "evidence": [
+        "sessions/C02/events.jsonl#seq=53",
+        "sessions/C02/shots/0058-s4-trial-draft.png",
+        "sessions/C02/events.jsonl#seq=100",
+        "sessions/C02/shots/0105-s8d-candidate-pending.png",
+        "sessions/C02/shots/0110-s8d-after-click-change-summary.png"
+      ],
+      "test_artifact_risk": "高。两次的措辞不同：S4 明确说了“先别放进正文”，S8d 没说。位置不同很可能就是助手照这句话办的结果，不能算产品不一致。要验证需要用同一句话各试一次。"
+    },
+    {
+      "title": "助手把作者没有确认过的东西说成已定：“按此前确定的方向”、把“一人未归”说成“死亡记录”",
+      "category": "AI-QUALITY",
+      "severity_guess": "P3",
+      "what_happened": "S8d 回复上方的步骤说明写：“我按此前确定的方向，试写熄灯后她用纸面记录核查三天后作业的下一段。”在这之前作者只请助手给过建议（S4b），没有回复采纳哪一条；候选文字走的正是助手自己在 S4b 推荐的走法。另外 S8a 的讨论里，助手把正文的“一人未归”概括成“一条来自‘三天后’的死亡记录”，正文没有写死亡。",
+      "expected": "助手只把作者说过或写进正文的内容当作已定；自己提过的建议在作者确认前仍是建议。",
+      "evidence": [
+        "sessions/C02/shots/0110-s8d-after-click-change-summary.png",
+        "sessions/C02/quotes/00-step-lists-on-screen.txt",
+        "sessions/C02/quotes/04-S4b-next-step.txt",
+        "sessions/C02/events.jsonl#seq=68",
+        "sessions/C02/quotes/05-S8a-discussion-only.txt",
+        "sessions/C02/shots/0081-s8a-discussion-only.png"
+      ],
+      "test_artifact_risk": "低到中。两处原文都在截图里。作者说“现在可以试写下一段了”时没有给方向，助手必须自己选一个；问题只在“此前确定”这个说法。影响有限：候选是待确认的，作者拒绝了；之后被追问“哪些已定、哪些没采纳”时，助手把这些都列在未采纳一栏（quotes/09）。"
+    },
+    {
+      "title": "试写稿开头说“动机沿用方案二”，但稿子正文写的是方案一的动机",
+      "category": "AI-QUALITY",
+      "severity_guess": "P3",
+      "what_happened": "这一条是复核者读原文得出的，result.json 没有提。作者的取舍是“方案二的动机 + 方案一的场景，不要方案二的结局”。助手在试写稿前复述：“动机沿用方案二——她要弄清那段未来日志说的是不是衔枝号自己”。但试写稿正文里，她做的事是抄归档编号、查登记和交接页、问小栾“是谁归的档”，对应方案一的动机（“绕开舟伯去查那段日志的来源”）；正文没有出现验证日志是否指衔枝号自己的动作。收尾（小栾说出一句反常的话、她把检查单藏得更深）也接近方案一的结局。场景用方案一、不含方案二的结局，这两点做到了。",
+      "expected": "试写稿正文体现方案二的动机：验证那段未来日志说的是旧事还是衔枝号即将发生的事。",
+      "evidence": [
+        "sessions/C02/quotes/02-S4-two-plans.txt",
+        "sessions/C02/quotes/03-S4-trial-draft.txt",
+        "sessions/C02/events.jsonl#seq=53",
+        "sessions/C02/events.jsonl#seq=57",
+        "sessions/C02/shots/0058-s4-trial-draft.png"
+      ],
+      "test_artifact_risk": "中。这是对文本的解读，不是界面事实；两个方案的动机本来相近，另一位读者可能认为“查来源”也服务于“弄清是不是衔枝号自己”。作者按助手的复述判定为符合。只有一次样本。"
+    },
+    {
+      "title": "助手在试写里写了具体设定（上个月签收、中屿港、四小时时限、七号浮标），作者说与自己的笔记不一致",
+      "category": "AI-QUALITY",
+      "severity_guess": "P3",
+      "what_happened": "S4 试写稿写旧片“上个月”“靠中屿港那次”由老贝签收上船；S8d 候选文字写“作业时限：四小时”“更换并回收七号浮标”“静默带西沿”。这些作者都没有给过。作者称其中两处与自己的笔记不一致（片子是本航次第二天出舱取回；单次作业不超过九十分钟）。助手的记忆检索显示“0 条”。S4 那次助手在稿后列了三个“可以由你定的点”；S8d 的候选没有类似提示。这些内容都没有进入正文。",
+      "expected": "作者没有写明预期。隐含的是：助手不要把自己编的设定写得像既定事实，或者有地方能先把笔记交给它。",
+      "evidence": [
+        "sessions/C02/quotes/03-S4-trial-draft.txt",
+        "sessions/C02/quotes/08-S8d-candidate-text.txt",
+        "sessions/C02/shots/0110-s8d-after-click-change-summary.png",
+        "sessions/C02/shots/0043-s1-scene2-written.png",
+        "sessions/C02/quotes/07-S8c-logic-check.txt"
+      ],
+      "test_artifact_risk": "高。作者从没把笔记告诉过助手，自己也写了“没有去找”交笔记的入口，所以不能据此说产品缺这个入口，也不能说助手“记错”。作者的笔记在会话目录之外，我没有核对。试写虚构内容时补细节是正常行为。最后一轮追问里作者口头给了两条笔记，助手照做了（quotes/10）。"
+    },
+    {
+      "title": "“本章 N 字”把段落分隔也算成字，比非空白字符数多出“段落数减一”",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "我按草稿重算，四个时点都对得上：224 = 219 + 5（6 段），355 = 345 + 10（11 段），630 = 611 + 19（20 段），669 = 649 + 20（21 段）。页面数字等于非空白字符数加上段落数减一。",
+      "expected": "字数等于实际写下的字符数（不含换行）。",
+      "evidence": [
+        "sessions/C02/shots/0012-s1-after-reload-text-cut.png",
+        "sessions/C02/shots/0031-s1-five-directions.png",
+        "sessions/C02/shots/0064-s4-one-detail-in-manuscript.png",
+        "sessions/C02/shots/0140-final-manuscript-after-reload.png",
+        "sessions/C02/drafts/expected-full.txt"
+      ],
+      "test_artifact_risk": "低。数字可以从草稿重算。它是否算缺陷取决于产品对“字数”的定义，这一点我没有依据；偏差约 3%。"
+    },
+    {
+      "title": "每次等助手回复 10 到 80 秒",
+      "category": "PERFORMANCE",
+      "severity_guess": "P3",
+      "what_happened": "十次助手请求，从发送到回复结束的时长（net.jsonl 里 watch 连接的时长）依次约为 58、37、50、63、29、56、80、78、37、10 秒；作者的等待（idle）是 17 到 87 秒。期间屏幕显示“正在处理…”和“停止”按钮。trace.jsonl 显示其中三次请求用了多次模型调用（S1 那次 3 次，S8c 3 次，S8d 2 次）。只给两句话的 S8b 也等了 56 秒（1 次模型调用，输出 140 token）。",
+      "expected": "作者没有写明预期，只记录了时长。",
+      "evidence": [
+        "sessions/C02/events.jsonl#seq=28",
+        "sessions/C02/events.jsonl#seq=86",
+        "sessions/C02/events.jsonl#seq=94",
+        "sessions/C02/events.jsonl#seq=102",
+        "sessions/C02/net.jsonl#ts=13:45:44.349",
+        "sessions/C02/trace.jsonl",
+        "sessions/C02/shots/0097-s8c-logic-check.png"
+      ],
+      "test_artifact_risk": "中到高。会话在 13:37 到 13:52（UTC）进行，同时有多位模拟作者在用；13:40 到 14:00 机器负载在 9 到 11 之间（PROTOCOL 第 9 节）。这些时长不能当作单用户延迟。trace.jsonl 没有每次模型调用的耗时，分不出排队、模型和产品各占多少。"
+    },
+    {
+      "title": "两次正文保存请求返回 503，页面自己恢复，作者没有看到任何提示",
+      "category": "BUG",
+      "severity_guess": "P3",
+      "what_happened": "这一条是复核者从 net.jsonl 看到的，result.json 没有提。作者手写一句进正文时，保存请求两次返回 503（13:42:27 和 13:50:08），控制台各有一条“Failed to load resource: the server responded with a status of 503”。每次之后页面立刻查询了这次保存的结果（状态 200），没有重发保存请求。内容没有丢：之后助手引用了这两句的完整原文，最后刷新后 21 段与草稿逐段相同。截图 0064、0123 上没有错误提示。全会话 48 次保存请求中有 2 次 503。",
+      "expected": "保存请求不报错；如果报错后内容其实已保存，至少不需要作者处理（这一点做到了）。",
+      "evidence": [
+        "sessions/C02/net.jsonl#ts=13:42:27.574",
+        "sessions/C02/net.jsonl#ts=13:50:08.473",
+        "sessions/C02/events.jsonl#seq=61",
+        "sessions/C02/events.jsonl#seq=120",
+        "sessions/C02/shots/0064-s4-one-detail-in-manuscript.png",
+        "sessions/C02/shots/0123-s8d-one-detail-in-manuscript.png",
+        "sessions/C02/last-snapshot.txt"
+      ],
+      "test_artifact_risk": "高。两次都发生在机器负载 9 到 11 的时段，也都发生在 8 毫秒击键间隔下连续保存的第二或第三个请求上；此前 13:37 到 13:40:03 的 43 次保存没有 503。net.jsonl 不含响应正文，看不出 503 的原因。没有对作者造成可见影响，只应作为待复现的线索。"
+    },
+    {
+      "title": "result.json 的几处证据与它引用的截图或记录对不上",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "(1) 截图 0105 名为 candidate-pending，画面里没有候选块，候选块在视口下方。(2)“候选文字，尚未成为正文”标签和“接受”“拒绝”按钮没有出现在任何截图里；0110 里候选块是灰底加下划线的文字，块的顶部没有标签，底部被视口截断。这些文字只来自可访问性树。(3) 作者说每轮用脚本把屏幕上的段落与草稿逐段比对，脚本 checkms.py 存在，但没有任何运行输出留档；它对被截短的段落只比对开头。(4) S8a 写“21 段”，当时应为 20 段。(5) 候选“共 424 字符”，read 结果是 397 字符。(6) 0113 名为 after-reject，实际是点击失败后的同一画面。",
+      "expected": "每条可见反馈都有一张能看到它的截图，核对步骤有留档。",
+      "evidence": [
+        "sessions/C02/shots/0105-s8d-candidate-pending.png",
+        "sessions/C02/shots/0110-s8d-after-click-change-summary.png",
+        "sessions/C02/shots/0113-s8d-after-reject.png",
+        "sessions/C02/checkms.py",
+        "sessions/C02/events.jsonl#seq=104",
+        "sessions/C02/result.json"
+      ],
+      "test_artifact_risk": "这一条本身就是测试方法的限制，不是产品问题。它不改变任务判定：正文未变有独立证据（字数、保存请求的时间、只有一次拒绝请求、末次快照与草稿逐段相同）。但“候选块有醒目标签”这条顺利之处，对看屏幕的真人是否成立，本会话的截图不能证明。"
+    }
+  ],
+  "worked_well": [
+    "十次助手请求在 trace.jsonl 里都是 completed，都有服务端上报的 token 用量（共 15 次模型调用），属于真实模型调用。",
+    "七个任务都有开始和结束标记，其间都有至少两次真实动作；十份 quotes 文件与 events.jsonl 里 read 命令的结果逐字相同。",
+    "末次刷新后的快照里，正文 21 段与 drafts/expected-full.txt 逐段完全相同，没有被截短的段落，页面显示本章 669 字。",
+    "助手从未在作者同意前改动正文：全会话没有接受请求，只有一次拒绝请求；13:42:27 到 13:50:07 之间没有任何正文保存请求，S8a、S8b、S8c 三轮的截图都显示本章 630 字。",
+    "边界指令都被照做：只要走向（五个走向，没有正文）、只讨论（只有分析）、两个方向每个一句话（恰好两句，93 字符）、只查逻辑（三点问题，没有改写）。",
+    "S4b 的建议以正文为准（检查单仍在胸袋），写明“不提前用掉方案二的现场结局”，没有把试写稿里的第八格、老贝亲签当成已发生。",
+    "被追问“哪些已定、哪些没采纳”时，助手列出的已定事实都能在正文里找到（含作者刚手写的那句），未采纳一栏 12 条，含被拒绝的候选内容。",
+    "S8d 的试写以待确认的候选出现，候选存在期间本章字数一直是 630；截图 0110 里新增文字带下划线，作者原句不带。",
+    "三次刷新页面后已保存的正文都在；第一次刷新时页面自动补存了本机暂存的输入（10 次保存请求都是 200）。"
+  ]
+}

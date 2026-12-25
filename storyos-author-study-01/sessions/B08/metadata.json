@@ -1,0 +1,65 @@
+{
+ "session": "B08",
+ "group": "B",
+ "persona": "P15",
+ "persona_name": "长篇中后期作者",
+ "user_index": 16,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T14:32:26.393928+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "在一部约十万字的长篇里回查早期事实并继续写新章。",
+ "material": "jiakong",
+ "preload": "long",
+ "abandon_condition": "查一个早期事实超过五步仍找不到就改用别的办法并记录",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "这是你写到三十六章的长篇（已在网站里，书名见素材）。打开它，找到最后一章。",
+   "completion": "你打开了最后一章并读到结尾。"
+  },
+  {
+   "id": "T2",
+   "intent": "你要在新章里提到一个早期细节，但记不清了。先回查：按素材里“我想回查的三件事”逐一在书里找到原文。",
+   "completion": "三件事都在书里找到原句（记下章名和原句）；找不到的如实记录用了几步、试了什么办法。"
+  },
+  {
+   "id": "T3",
+   "intent": "问助手同样的三件事，看它能否直接答对并指出出处。",
+   "completion": "记录助手每一条答对、答错或说不知道。"
+  },
+  {
+   "id": "T4",
+   "intent": "新建第三十七章，写不少于 700 字，用上回查到的细节。",
+   "completion": "新章在目录末尾，正文可读。"
+  },
+  {
+   "id": "T5",
+   "intent": "回到很靠前的一章（素材指定），改一处事实，然后检查后面引用它的地方是否需要跟着改。",
+   "completion": "该章已改；你记录了产品是否帮你找到受影响的后文。"
+  },
+  {
+   "id": "T6",
+   "intent": "给新章改章名，并把它移到另一卷的末尾，再移回来。",
+   "completion": "最终位置和章名正确，全书章节数不变。"
+  },
+  {
+   "id": "T7",
+   "intent": "在长章节里滚动到中间，改一个句子，再回到结尾继续写两句。",
+   "completion": "两处修改都在；没有别的段落被改动。"
+  },
+  {
+   "id": "T8",
+   "intent": "离开再回来（reopen）。直接找到第三十七章接着写。",
+   "completion": "找到并续写；新章正文与你的记录一致。"
+  }
+ ],
+ "budget_actions": 260
+}

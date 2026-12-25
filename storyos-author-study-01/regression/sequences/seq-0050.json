@@ -1,0 +1,380 @@
+{
+ "id": "seq-0050",
+ "seed": 50,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 336280,
+ "answers_429": [],
+ "host_load": {
+  "start": 8,
+  "end": 10.28
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在堤岸尽头把半截蜡烛按灭在碗里，谁也没有说话。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "旧票"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "石阶"
+  },
+  {
+   "op": "rename_chapter",
+   "title": "空舱"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 9620,
+   "body": "修表匠在漏雨的候船室里等一艘迟到了三天的船，天就亮了。",
+   "gap_ms": 120
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "type_fast",
+   "sel": 1120,
+   "where": "end",
+   "body": "测绘员在灯塔底下的石阶上翻出一张褪色的海图，谁也没有说话。"
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 1002,
+   "body": "她的弟弟在漏雨的候船室里"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 3584
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1971
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "rename_chapter",
+   "title": "夜航"
+  }
+ ],
+ "signature": "d7cbc877c4c1b3a9",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>new_chapter|top|small,p1,c1,hist,nofault|>new_chapter|menu_below|empty,p1,c2,hist,nofault|>rename_chapter|current|empty,p1,c3+,hist,nofault|>type_then_switch|other_chapter|empty,p1,c3+,hist,nofault|gap120>undo|x1:blocked_other_chapter|small,p1,c3+,hist,nofault|gap400>type_fast|end|small,p1,c3+,hist,nofault|>switch_then_type|input_in_new_chapter|small,p1,c3+,hist,nofault|>switch_chapter|other_chapter|small,p1,c3+,hist,nofault|>switch_chapter|other_chapter|small,p1,c3+,hist,nofault|>reload|settled|small,p1,c3+,hist,nofault|>rename_chapter|current|small,p1,c3+,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 472,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在堤岸尽头把半截蜡烛按灭在碗里，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 17
+    }
+   },
+   "ms": 909,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1384,
+   "variant": "top",
+   "resolved": {
+    "title": "旧票2"
+   },
+   "ms": 525,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "new_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 1910,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "石阶3"
+   },
+   "ms": 360,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "rename_chapter",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 2273,
+   "variant": "current",
+   "resolved": {
+    "from": "石阶3",
+    "to": "空舱改3"
+   },
+   "ms": 205,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_then_switch",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 2479,
+   "variant": "other_chapter",
+   "timing": "gap120",
+   "resolved": {
+    "from": "空舱改3",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 936,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "undo",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 3415,
+   "variant": "x1:blocked_other_chapter",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "blocked_other_chapter",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null,
+      "message": "无法撤销：最近的修改在《空舱改3》里，请先到那一章撤销。"
+     }
+    ]
+   },
+   "ms": 685,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 4102,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在灯塔底下的石阶上翻出一张褪色的海图，谁也没有说话。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 20
+    }
+   },
+   "ms": 1139,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_then_type",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 5242,
+   "variant": "input_in_new_chapter",
+   "resolved": {
+    "from": "第一章",
+    "to": "旧票2",
+    "heading_at_click": "旧票2"
+   },
+   "ms": 1056,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "switch_chapter",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 6299,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "第一章"
+   },
+   "ms": 127,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "switch_chapter",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 6426,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "空舱改3"
+   },
+   "ms": 55229,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "reload",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 61658,
+   "variant": "settled",
+   "ms": 2144,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "rename_chapter",
+   "pre": "small,p1,c3+,nohist,nofault",
+   "t": 63804,
+   "variant": "current",
+   "resolved": {
+    "from": "空舱改3",
+    "to": "夜航改11"
+   },
+   "ms": 428,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "blocked_other_chapter",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null,
+   "message": "无法撤销：最近的修改在《空舱改3》里，请先到那一章撤销。"
+  }
+ ],
+ "saves": {
+  "requests": 4,
+  "ok": 4,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 64938,
+  "per_op_ms": [
+   909,
+   525,
+   360,
+   205,
+   936,
+   685,
+   1139,
+   1056,
+   127,
+   55229,
+   2144,
+   428
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 372,
+    "scale": 0,
+    "seq": "0050"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11,
+    "scale": 0,
+    "seq": "0050",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15,
+    "scale": 32,
+    "seq": "0050"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 32,
+    "scale": 33,
+    "seq": "0050",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 32,
+    "seq": "0050"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.4,
+    "scale": 32,
+    "seq": "0050",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.4,
+    "scale": 67,
+    "seq": "0050"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.9,
+    "scale": 67,
+    "seq": "0050"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 21,
+    "scale": 67,
+    "seq": "0050"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 76,
+    "scale": 33,
+    "seq": "0050"
+   },
+   {
+    "kind": "page_open",
+    "ms": 477,
+    "scale": 33,
+    "seq": "0050",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 325,
+    "scale": 33,
+    "seq": "0050",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:36:08.627Z",
+ "ended_at": "2026-12-25T14:37:13.565Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 50 --id 50 --profile structure --force"
+}

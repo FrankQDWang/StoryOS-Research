@@ -1,0 +1,486 @@
+{
+ "id": "seq-0076",
+ "seed": 76,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 6.02,
+  "end": 5.61
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在漏雨的候船室里把半截蜡烛按灭在碗里，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 7876,
+   "body": "老周在退潮后的滩涂上看着雾一寸一寸地退，天就亮了。",
+   "gap_ms": 600
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 5319,
+   "body": "船上的少年在退潮后的滩涂上等一艘迟到了三天的船，雨点落在铁皮上。",
+   "gap_ms": 100
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 4715,
+   "body": "船上的少年在晒网的空场边把一封没有署名的信折了又折，钟敲了四下。",
+   "gap_ms": 400,
+   "profile": "same"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 872,
+   "body": "卖盐的女人在堤岸尽头把半截蜡烛按灭在碗里，水面起了一层细纹。",
+   "gap_ms": 300
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 6457,
+   "body": "卖盐的女人在堤岸尽头等一艘迟到了三天的船，钟敲了四下。",
+   "gap_ms": 0,
+   "profile": "same"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "回声"
+  }
+ ],
+ "signature": "81b082a35b004478",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_then_reload|save_started|small,p1,c1,hist,nofault|gap600>type_then_reload|no_save_started|small,p1,c1,nohist,nofault|gap100>reopen|same|small,p1,c1,nohist,nofault|>reopen|same|small,p1,c1,nohist,nofault|>type_then_reopen|same:save_started|small,p1,c1,nohist,nofault|gap400>type_then_reload|save_started|small,p1,c1,nohist,nofault|gap300>reload|settled|small,p1,c1,nohist,nofault|>type_then_reopen||small,p1,c1,nohist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "unconfirmed_loss",
+   "chapter": "C1 第一章",
+   "at_op": 8,
+   "expected_excerpt": "纹。@C1N5@卖盐的女人在堤岸尽头等一艘迟到了三天的船，钟敲了四下。@C1N6⟦@⟧",
+   "actual_excerpt": "纹。@C1N5@卖盐的女人在堤岸尽头等一艘迟到了三天的船，钟敲了四下。@C1N6⟦⟧",
+   "diff": {
+    "at": 213,
+    "expected_length": 214,
+    "actual_length": 213,
+    "expected_only": "@",
+    "actual_only": ""
+   },
+   "context": "reopen_same_after_input",
+   "lost_chars": 1,
+   "confirmed_length": 145,
+   "warning_before": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saving",
+    "save_requests_started": 0,
+    "close_dialogs": 1,
+    "profile": "same"
+   },
+   "warning_after": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "server_equals_visible": true,
+   "server_equals_expected": false,
+   "dialogs": [
+    {
+     "type": "beforeunload",
+     "message": "",
+     "at_op": 8
+    }
+   ]
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 627,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在漏雨的候船室里把半截蜡烛按灭在碗里，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 61
+    }
+   },
+   "ms": 2503,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3130,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 2767,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 5898,
+   "variant": "no_save_started",
+   "timing": "gap100",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 0,
+    "save_state_before": "saving"
+   },
+   "ms": 2811,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "reopen",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 8711,
+   "variant": "same",
+   "ms": 965,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reopen",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 9678,
+   "variant": "same",
+   "ms": 1274,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_then_reopen",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 10953,
+   "variant": "same:save_started",
+   "timing": "gap400",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1
+   },
+   "ms": 3293,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 14248,
+   "variant": "save_started",
+   "timing": "gap300",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saving"
+   },
+   "ms": 12410,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 26659,
+   "variant": "settled",
+   "ms": 10226,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_then_reopen",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 36885,
+   "ms": 4224,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "not_settled",
+   "at_op": 6,
+   "context": "reload_after_input",
+   "save": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2ada9-49fa-7ca1-9de8-8d82b9daf5c9",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": []
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 7,
+   "context": "reload",
+   "save": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2ada9-49fa-7ca1-9de8-8d82b9daf5c9",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": []
+  }
+ ],
+ "saves": {
+  "requests": 6,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 1,
+  "natural_503": 0,
+  "outcome_query_polls": 1
+ },
+ "dialogs": [
+  {
+   "type": "beforeunload",
+   "message": "",
+   "at_op": 8
+  }
+ ],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 41184,
+  "per_op_ms": [
+   2503,
+   2767,
+   2811,
+   965,
+   1274,
+   3293,
+   12410,
+   10226,
+   4224
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 464,
+    "scale": 0,
+    "seq": "0076"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 17.4,
+    "scale": 0,
+    "seq": "0076",
+    "dom_ms": 11.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26,
+    "scale": 38,
+    "seq": "0076"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.9,
+    "scale": 69,
+    "seq": "0076"
+   },
+   {
+    "kind": "page_open",
+    "ms": 207,
+    "scale": 69,
+    "seq": "0076",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "page_open",
+    "ms": 198,
+    "scale": 107,
+    "seq": "0076",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 46.5,
+    "scale": 107,
+    "seq": "0076"
+   },
+   {
+    "kind": "page_open",
+    "ms": 358,
+    "scale": 107,
+    "seq": "0076",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 514,
+    "scale": 107,
+    "seq": "0076",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.7,
+    "scale": 145,
+    "seq": "0076"
+   },
+   {
+    "kind": "page_open",
+    "ms": 299,
+    "scale": 145,
+    "seq": "0076",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 173,
+    "scale": 181,
+    "seq": "0076",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "page_open",
+    "ms": 166,
+    "scale": 181,
+    "seq": "0076",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 233,
+    "scale": 214,
+    "seq": "0076",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 214,
+    "seq": "0076"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0076",
+ "started_at": "2026-12-25T14:44:26.202Z",
+ "ended_at": "2026-12-25T14:45:07.386Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 76 --id 76 --profile lifecycle --force",
+ "minimized_ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在漏雨的候船室里把半截蜡烛按灭在碗里，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 4715,
+   "body": "船上的少年在晒网的空场边把一封没有署名的信折了又折，钟敲了四下。",
+   "gap_ms": 400,
+   "profile": "same"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 872,
+   "body": "卖盐的女人在堤岸尽头把半截蜡烛按灭在碗里，水面起了一层细纹。",
+   "gap_ms": 300
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 6457,
+   "body": "卖盐的女人在堤岸尽头等一艘迟到了三天的船，钟敲了四下。",
+   "gap_ms": 0,
+   "profile": "same"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 10,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 9,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 8,
+   "result": "pass",
+   "invariant": null,
+   "same": false
+  },
+  {
+   "note": "remove 1:type_then_reload",
+   "ops": 8,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 1:type_then_reload",
+   "ops": 7,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 1:reopen",
+   "ops": 6,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "remove 1:reopen",
+   "ops": 5,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0076.json --minimized"
+}

@@ -1,0 +1,429 @@
+{
+ "id": "seq-0074",
+ "seed": 74,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 245569,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.43,
+  "end": 6.47
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在没有路牌的岔口把怀表贴在耳朵上，雨点落在铁皮上。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "reopen",
+   "profile": "fresh"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1981,
+   "where": "mid",
+   "body": "船上的少年在退潮后的滩涂上把一封没有署名的信折了又折，天就亮了。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 8815
+  },
+  {
+   "op": "enter",
+   "sel": 7537,
+   "where": "mid"
+  },
+  {
+   "op": "two_tab",
+   "sel": 463,
+   "same": false,
+   "concurrent": false,
+   "body": "渡口的哑巴在挂着铜铃的门廊下把一封没有署名的信折了又折，水面起了一层细纹。",
+   "body2": "送信的邮差在漏雨的候船室里等一艘迟到了三天的船，天就亮了。"
+  },
+  {
+   "op": "reopen",
+   "profile": "fresh"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2584,
+   "where": "end",
+   "body": "船上的少年在堤岸尽头听见有人喊自己的小名，水面起了一层细纹。"
+  }
+ ],
+ "signature": "5310eb3bd8a407b9",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>reload|settled|small,p1,c1,hist,nofault|>reopen|fresh|small,p1,c1,nohist,nofault|>type_fast|mid|small,p1,c1,nohist,nofault|>reload|settled|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p1,c1,nohist,nofault|>enter|mid:only_para|small,p1,c1,nohist,nofault|>two_tab|diff_para:both_kept|small,p2-3,c1,hist,nofault|sequential>reopen|fresh|small,p2-3,c1,nohist,nofault|>reopen|same|small,p2-3,c1,nohist,nofault|>reopen|same|small,p2-3,c1,nohist,nofault|>reopen|same|small,p2-3,c1,nohist,nofault|>type_fast|end|small,p2-3,c1,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 457,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在没有路牌的岔口把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 923,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1381,
+   "variant": "settled",
+   "ms": 217,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "reopen",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 1599,
+   "variant": "fresh",
+   "ms": 830,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_fast",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 2429,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 2,
+    "text": "船上的少年在退潮后的滩涂上把一封没有署名的信折了又折，天就亮了。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 17
+    }
+   },
+   "ms": 1023,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3456,
+   "variant": "settled",
+   "ms": 343,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 3799,
+   "variant": "same_chapter",
+   "ms": 448,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "enter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 4248,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 12
+   },
+   "ms": 442,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "two_tab",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 4692,
+   "variant": "diff_para:both_kept",
+   "timing": "sequential",
+   "resolved": {
+    "para_a": 1,
+    "para_b": 0,
+    "second_tab_was_stale": true
+   },
+   "ms": 4843,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "reopen",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 9537,
+   "variant": "fresh",
+   "ms": 930,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "reopen",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 10467,
+   "variant": "same",
+   "ms": 825,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "reopen",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 11293,
+   "variant": "same",
+   "ms": 1190,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "reopen",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 12486,
+   "variant": "same",
+   "ms": 1069,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 13556,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在堤岸尽头听见有人喊自己的小名，水面起了一层细纹。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 17,
+     "max_gap_ms": 30
+    }
+   },
+   "ms": 1143,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "two_tab",
+   "at_op": 7,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": false,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  }
+ ],
+ "saves": {
+  "requests": 7,
+  "ok": 7,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 62202,
+  "per_op_ms": [
+   923,
+   217,
+   830,
+   1023,
+   343,
+   448,
+   442,
+   4843,
+   930,
+   825,
+   1190,
+   1069,
+   1143
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 342,
+    "scale": 0,
+    "seq": "0074"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 0,
+    "seq": "0074",
+    "dom_ms": 6.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 34,
+    "seq": "0074"
+   },
+   {
+    "kind": "page_open",
+    "ms": 115,
+    "scale": 34,
+    "seq": "0074",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 253,
+    "scale": 34,
+    "seq": "0074",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.8,
+    "scale": 34,
+    "seq": "0074",
+    "dom_ms": 10.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.8,
+    "scale": 72,
+    "seq": "0074"
+   },
+   {
+    "kind": "page_open",
+    "ms": 230,
+    "scale": 72,
+    "seq": "0074",
+    "how": "reload"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 73,
+    "seq": "0074"
+   },
+   {
+    "kind": "page_open",
+    "ms": 213,
+    "scale": 73,
+    "seq": "0074",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.3,
+    "scale": 73,
+    "seq": "0074"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.1,
+    "scale": 73,
+    "seq": "0074"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 36.5,
+    "scale": 73,
+    "seq": "0074"
+   },
+   {
+    "kind": "page_open",
+    "ms": 344,
+    "scale": 151,
+    "seq": "0074",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "page_open",
+    "ms": 287,
+    "scale": 151,
+    "seq": "0074",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 519,
+    "scale": 151,
+    "seq": "0074",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 389,
+    "scale": 151,
+    "seq": "0074",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 22.1,
+    "scale": 151,
+    "seq": "0074",
+    "dom_ms": 8.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 34.4,
+    "scale": 187,
+    "seq": "0074"
+   },
+   {
+    "kind": "page_open",
+    "ms": 157,
+    "scale": 187,
+    "seq": "0074",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:43:39.407Z",
+ "ended_at": "2026-12-25T14:44:41.609Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 74 --id 74 --profile lifecycle --force"
+}

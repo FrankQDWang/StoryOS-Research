@@ -1,0 +1,446 @@
+{
+ "id": "seq-0028",
+ "seed": 28,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 150,
+ "host_load": {
+  "start": 1.06,
+  "end": 0.85
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "渡口的哑巴在漏雨的候船室里听见有人喊自己的小名，门在身后合上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6152,
+   "where": "end",
+   "body": "卖盐的女人在挂着铜铃的门廊下看着雾一寸一寸地退，门在身后合上。"
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 3493
+  },
+  {
+   "op": "punct",
+   "sel": 7502,
+   "body": "「灯」「绳」「盐」——三样东西，一样也不能少！"
+  },
+  {
+   "op": "compose",
+   "sel": 8172,
+   "ime": [
+    "zh",
+    "ong",
+    "w",
+    "en",
+    "中文"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "type_paused",
+   "sel": 3935,
+   "chunks": [
+    "测绘员在灯塔底下的石阶上",
+    "修表匠在退潮后的滩涂上替别人",
+    "送信的邮差在漏雨的"
+   ],
+   "pause_ms": 927
+  },
+  {
+   "op": "type_paused",
+   "sel": 4680,
+   "chunks": [
+    "测绘员在旧仓库的二",
+    "送信的邮差在晒网的空场边数着远处的"
+   ],
+   "pause_ms": 1036
+  },
+  {
+   "op": "backspace_join",
+   "sel": 6799
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 1171
+  },
+  {
+   "op": "paste",
+   "sel": 6212,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 383121662
+  }
+ ],
+ "signature": "2923b20b572de521",
+ "signature_normalized": "none;none;type150ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>backspace_empty|empty_para|small,p1,c1,hist,nofault|>punct|end|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|slow_choice>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_paused|chunks2|small,p1,c1,hist,nofault|paused>backspace_join|text_first_line|small,p1,c1,hist,nofault|>backspace_empty|empty_para|small,p1,c1,hist,nofault|>paste|1000_multi|small,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 312,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在漏雨的候船室里听见有人喊自己的小名，门在身后合上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 161
+    }
+   },
+   "ms": 6015,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6328,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在挂着铜铃的门廊下看着雾一寸一寸地退，门在身后合上。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 158
+    }
+   },
+   "ms": 6252,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace_empty",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 12581,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 2070,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "punct",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 14652,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "「灯」「绳」「盐」——三样东西，一样也不能少！@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 29,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 159
+    }
+   },
+   "ms": 5024,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 19677,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "中文",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3508,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 23186,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 8412,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 31599,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 6376,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "backspace_join",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 37976,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 993,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "backspace_empty",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 38969,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 2069,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 41039,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 700,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 2,
+   "presses": 2,
+   "empty_paragraph": true
+  },
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 8,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 17,
+  "ok": 17,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 42106,
+  "per_op_ms": [
+   6015,
+   6252,
+   2070,
+   5024,
+   3508,
+   8412,
+   6376,
+   993,
+   2069,
+   700
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 247,
+    "scale": 0,
+    "seq": "0028"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.8,
+    "scale": 0,
+    "seq": "0028",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 37,
+    "seq": "0028"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.6,
+    "scale": 37,
+    "seq": "0028",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 74,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11,
+    "scale": 75,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.6,
+    "scale": 75,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.7,
+    "scale": 75,
+    "seq": "0028"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.2,
+    "scale": 74,
+    "seq": "0028",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 103,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.9,
+    "scale": 105,
+    "seq": "0028"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.8,
+    "scale": 105,
+    "seq": "0028",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.2,
+    "scale": 117,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 131,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 146,
+    "seq": "0028"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.9,
+    "scale": 146,
+    "seq": "0028",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 155,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 178,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 178,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.6,
+    "scale": 179,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.2,
+    "scale": 179,
+    "seq": "0028"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.3,
+    "scale": 179,
+    "seq": "0028"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 7.8,
+    "scale": 1168,
+    "seq": "0028",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 1168,
+    "seq": "0028"
+   },
+   {
+    "kind": "page_open",
+    "ms": 117,
+    "scale": 1168,
+    "seq": "0028",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:20:55.613Z",
+ "ended_at": "2026-12-25T14:21:37.719Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 28 --id 28 --profile input --force"
+}

@@ -1,0 +1,91 @@
+{
+ "session": "E04",
+ "result_file_present": true,
+ "real_model_runs": 0,
+ "trace_note": "collect-trace.py E04 以 FileNotFoundError 退出（sessions/E04/net.jsonl 不存在），没有写出 trace.jsonl；复核者没有手工补造该文件。events.jsonl 中没有任何一次成功的页面加载，也没有任何助手请求，所以带服务端上报用量的请求数为 0。",
+ "tasks": [
+  {
+   "id": "E1",
+   "outcome_claimed": "abandoned",
+   "verdict": "not_attempted",
+   "note": "自述的事实部分与原始记录一致：events.jsonl 共 17 条，只有 snap（url 为 blank）和两条 mark 返回 ok，其余 home、reopen、newtab、wait、shot 全部报 “Target page, context or browser has been closed”；shots/、drafts/ 为空，quotes/ 和 net.jsonl 不存在；last-snapshot.txt 是 “snapshot failed”。但按实验方法第 3 节，这不是一个有效任务，也不应计作对产品的一次“放弃”：E1 的 start 标记（seq 15）是在全部尝试之后才补的，start 与 abandoned（seq 17）之间只有一次失败的截图（seq 16），没有任何真实浏览器动作，作者从未看到网站的任何一屏。所以判为 not_attempted，而不是 confirmed 的放弃。自述有两处小出入：actions 写 13，实际记录 17 条（漏了第 3 次 home，即 seq 8，以及 help、--help、status 三条未知命令，seq 9–11）；“等待约 2 分 15 秒”实际从 14:17:15 到 14:19:35 约 2 分 20 秒。三次 reopen 各间隔 45 秒属实（seq 12–14）。"
+  },
+  {
+   "id": "E2",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "events.jsonl 没有 E2 的任何标记或动作；drafts/ 为空。与自述一致。"
+  },
+  {
+   "id": "E3",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "events.jsonl 没有 E3 的任何标记或动作。与自述一致。"
+  },
+  {
+   "id": "E4",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "events.jsonl 没有 E4 的任何标记或动作。与自述一致。"
+  },
+  {
+   "id": "E5",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "events.jsonl 没有 E5 的任何标记或动作。与自述一致。"
+  },
+  {
+   "id": "E6",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "events.jsonl 没有 E6 的任何标记或动作。与自述一致。"
+  },
+  {
+   "id": "E7",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "events.jsonl 没有 E7 的任何标记或动作。与自述一致。"
+  },
+  {
+   "id": "E8",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "events.jsonl 没有 E8 的任何标记或动作；没有新对话，没有助手回复可供逐字核对。与自述一致。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "E04 的浏览器在作者第一条命令之前已经关闭，reopen 也无法恢复，整个实例没有观察到产品",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "daemon.json 记录浏览器守护进程在 13:36:26Z 启动；作者的第一条命令 home 在 14:16:36Z（约 40 分钟后）即返回 “page.goto: Target page, context or browser has been closed”。之后 5 次 reopen 都返回 “browser.newContext: Target page, context or browser has been closed”，newtab、wait、shot 同样失败，snap 只得到 url 为 blank 的失败快照。daemon.log 为 0 字节，目录内没有关于浏览器为何关闭的记录。作者在 14:19:40Z 把 E1 标为 abandoned，E2–E8 未做。这里的 P3 不是产品级别：没有任何产品行为被观察到，这条不能当作产品问题；它对研究的影响是 E04（长期使用组）贡献 0 个有效任务、0 次真实模型调用，需要重跑才有数据。",
+   "expected": "说明写的是“浏览器已经为你打开并登录”，并且 reopen “关掉浏览器，之后重新打开网站首页”。作者预期 home 能看到首页，至少 reopen 能把浏览器重新打开。",
+   "evidence": [
+    "sessions/E04/events.jsonl#seq=1",
+    "sessions/E04/events.jsonl#seq=4",
+    "sessions/E04/events.jsonl#seq=12",
+    "sessions/E04/events.jsonl#seq=14",
+    "sessions/E04/events.jsonl#seq=16",
+    "sessions/E04/events.jsonl#seq=17",
+    "sessions/E04/daemon.json",
+    "sessions/E04/daemon.log",
+    "sessions/E04/last-snapshot.txt",
+    "sessions/E04/result.json"
+   ],
+   "test_artifact_risk": "完全是测试工具造成的：错误文本是浏览器自动化库的报错，不是网站的界面文字。可能的原因（仅为推测，目录内无记录可证实）：该守护进程在北京时间 21:36 启动，早于实验方法第 9 节所记 21:46 的“首次命令时才启动浏览器”改动，闲置约 40 分钟期间浏览器进程被结束或崩溃（同节记录 21:40–22:00 机器负载 9–11）；而 reopen 只在已死的浏览器对象上新建上下文，不会重新启动浏览器。"
+  },
+  {
+   "title": "collect-trace.py 在缺少 net.jsonl 时直接崩溃，E04 没有 trace.jsonl",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "按复核步骤运行 python3 harness/collect-trace.py E04，脚本在打开 sessions/E04/net.jsonl 时抛出 FileNotFoundError 并以状态码 1 退出，没有写出 trace.jsonl。E04 目录里没有 net.jsonl 和 quotes/，这与浏览器从未加载过任何页面的记录一致。",
+   "expected": "没有网络记录的会话应得到一个空的 trace，或一条明确的“无记录”说明，而不是脚本异常。",
+   "evidence": [
+    "sessions/E04/events.jsonl#seq=1",
+    "sessions/E04/daemon.log"
+   ],
+   "test_artifact_risk": "纯属研究工具的问题，与产品无关。汇总时不要把缺失的 trace.jsonl 理解为“采集过、结果为零”；real_model_runs 填 0 的依据是 events.jsonl 里没有一次成功的页面动作。"
+  }
+ ],
+ "worked_well": []
+}

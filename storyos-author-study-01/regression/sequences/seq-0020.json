@@ -1,0 +1,521 @@
+{
+ "id": "seq-0020",
+ "seed": 20,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.05,
+  "end": 1.05
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在漏雨的候船室里翻出一张褪色的海图，钟敲了四下。"
+  },
+  {
+   "op": "enter",
+   "sel": 7663,
+   "where": "end"
+  },
+  {
+   "op": "backspace_join",
+   "sel": 4087
+  },
+  {
+   "op": "backspace",
+   "sel": 9747,
+   "n": 1
+  },
+  {
+   "op": "type_paused",
+   "sel": 7601,
+   "chunks": [
+    "渡口的哑巴在挂着",
+    "守灯的人在晒网的空场边翻出一张褪"
+   ],
+   "pause_ms": 736
+  },
+  {
+   "op": "type_fast",
+   "sel": 6777,
+   "where": "end",
+   "body": "老周在退潮后的滩涂上听见有人喊自己的小名，风忽然停了。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 3912,
+   "chunks": [
+    "守灯的人在堤岸尽头把一封没有署",
+    "卖盐的女人在退潮后"
+   ],
+   "pause_ms": 855
+  },
+  {
+   "op": "paste",
+   "sel": 2806,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 785812054
+  },
+  {
+   "op": "select_replace",
+   "sel": 9311,
+   "len": 5,
+   "body": "阿禾在没有路牌的岔口"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6388,
+   "where": "end",
+   "body": "阿禾在挂着铜铃的门廊下替别人守了一夜的炉火，没有回头。"
+  },
+  {
+   "op": "paste",
+   "sel": 8191,
+   "size": 8000,
+   "multi": false,
+   "text_seed": 997074762
+  },
+  {
+   "op": "enter",
+   "sel": 8124,
+   "where": "mid"
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 5884
+  }
+ ],
+ "signature": "f9ed8c41609ae615",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>backspace_join|empty_para|small,p2-3,c1,hist,nofault|>backspace|one|small,p1,c1,hist,nofault|>type_paused|chunks2|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>type_paused|chunks2|small,p1,c1,hist,nofault|paused>paste|1000|small,p1,c1,hist,nofault|>select_replace|len2-5|mid,p1,c1,hist,nofault|>type_fast|end|mid,p1,c1,hist,nofault|>paste|8000|mid,p1,c1,hist,nofault|>enter|mid:only_para|large,p1,c1,hist,nofault|>backspace_empty|empty_para|large,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 313,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在漏雨的候船室里翻出一张褪色的海图，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2078,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2392,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 687,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace_join",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3080,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1375,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4456,
+   "variant": "one",
+   "resolved": {
+    "para": 0,
+    "n": 1
+   },
+   "ms": 704,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5161,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 2810,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7971,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在退潮后的滩涂上听见有人喊自己的小名，风忽然停了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2259,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 10230,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 2927,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 13158,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 699,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "select_replace",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 13858,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 415,
+    "to": 420,
+    "selection": "shift_click"
+   },
+   "ms": 1428,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 15287,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在挂着铜铃的门廊下替别人守了一夜的炉火，没有回头。@C1N8@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2297,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "paste",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 17585,
+   "variant": "8000",
+   "resolved": {
+    "para": 0,
+    "chars": 7989
+   },
+   "ms": 732,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "enter",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 18318,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 8125
+   },
+   "ms": 725,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "backspace_empty",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 19044,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 2,
+    "presses": 2
+   },
+   "ms": 2107,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 2,
+   "presses": 2,
+   "empty_paragraph": true
+  },
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 12,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 18,
+  "ok": 18,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 21517,
+  "per_op_ms": [
+   2078,
+   687,
+   1375,
+   704,
+   2810,
+   2259,
+   2927,
+   699,
+   1428,
+   2297,
+   732,
+   725,
+   2107
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 242,
+    "scale": 0,
+    "seq": "0020"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.5,
+    "scale": 0,
+    "seq": "0020",
+    "dom_ms": 6.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 34,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.2,
+    "scale": 35,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 35,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 35,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 33,
+    "seq": "0020"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.4,
+    "scale": 33,
+    "seq": "0020",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 41,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 63,
+    "seq": "0020"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.8,
+    "scale": 63,
+    "seq": "0020",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 96,
+    "seq": "0020"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.3,
+    "scale": 96,
+    "seq": "0020",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 111,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 126,
+    "seq": "0020"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 5.9,
+    "scale": 1114,
+    "seq": "0020",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 1114,
+    "seq": "0020"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.1,
+    "scale": 1114,
+    "seq": "0020",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 1125,
+    "seq": "0020"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.2,
+    "scale": 1125,
+    "seq": "0020",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 1158,
+    "seq": "0020"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 7.6,
+    "scale": 9147,
+    "seq": "0020",
+    "pasted": 7989
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.8,
+    "scale": 9147,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.5,
+    "scale": 9148,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 9149,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 9149,
+    "seq": "0020"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 9149,
+    "seq": "0020"
+   },
+   {
+    "kind": "page_open",
+    "ms": 119,
+    "scale": 9148,
+    "seq": "0020",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:19:24.342Z",
+ "ended_at": "2026-12-25T14:19:45.859Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 20 --id 20 --profile input --force"
+}

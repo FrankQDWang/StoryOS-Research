@@ -1,0 +1,391 @@
+{
+ "id": "seq-0002",
+ "seed": 2,
+ "profile": "basic",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "host_load": {
+  "start": 0.79,
+  "end": 0.97
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "渡口的哑巴在漏雨的候船室里把怀表贴在耳朵上，风忽然停了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 923,
+   "where": "end",
+   "body": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，雨点落在铁皮上。"
+  },
+  {
+   "op": "backspace",
+   "sel": 6523,
+   "n": 8
+  },
+  {
+   "op": "backspace",
+   "sel": 1322,
+   "n": 9
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "backspace",
+   "sel": 2230,
+   "n": 6
+  },
+  {
+   "op": "enter",
+   "sel": 555,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2481,
+   "where": "end",
+   "body": "测绘员在灯塔底下的石阶上听见有人喊自己的小名，水面起了一层细纹。"
+  },
+  {
+   "op": "backspace",
+   "sel": 6915,
+   "n": 1
+  },
+  {
+   "op": "backspace",
+   "sel": 2868,
+   "n": 1
+  },
+  {
+   "op": "type_fast",
+   "sel": 9945,
+   "where": "start",
+   "body": "送信的邮差在堤岸尽头翻出一张褪色的海图，谁也没有说话。"
+  }
+ ],
+ "signature": "6b76e80321f6f30a",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>backspace|many|small,p1,c1,hist,nofault|>backspace|many|small,p1,c1,hist,nofault|>reload|settled|small,p1,c1,hist,nofault|>backspace|many|small,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>backspace|one|small,p2-3,c1,hist,nofault|>backspace|one|small,p2-3,c1,hist,nofault|>type_fast|start|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 430,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在漏雨的候船室里把怀表贴在耳朵上，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 906,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1338,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，雨点落在铁皮上。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 1074,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2413,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 8
+   },
+   "ms": 749,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3163,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 9
+   },
+   "ms": 847,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4011,
+   "variant": "settled",
+   "ms": 216,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "backspace",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 4229,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 6
+   },
+   "ms": 591,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4821,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 690,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5511,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "测绘员在灯塔底下的石阶上听见有人喊自己的小名，水面起了一层细纹。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 1192,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 6704,
+   "variant": "one",
+   "resolved": {
+    "para": 1,
+    "n": 1
+   },
+   "ms": 612,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7317,
+   "variant": "one",
+   "resolved": {
+    "para": 0,
+    "n": 1
+   },
+   "ms": 706,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8024,
+   "variant": "start",
+   "resolved": {
+    "para": 1,
+    "at": "start",
+    "text": "送信的邮差在堤岸尽头翻出一张褪色的海图，谁也没有说话。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 1128,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 10,
+  "ok": 10,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 9520,
+  "per_op_ms": [
+   906,
+   1074,
+   749,
+   847,
+   216,
+   591,
+   690,
+   1192,
+   612,
+   706,
+   1128
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 330,
+    "scale": 0,
+    "seq": "0002"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.9,
+    "scale": 0,
+    "seq": "0002",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28,
+    "scale": 34,
+    "seq": "0002"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.3,
+    "scale": 34,
+    "seq": "0002",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.9,
+    "scale": 70,
+    "seq": "0002"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 62,
+    "seq": "0002"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 53,
+    "seq": "0002"
+   },
+   {
+    "kind": "page_open",
+    "ms": 111,
+    "scale": 53,
+    "seq": "0002",
+    "how": "reload"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 47,
+    "seq": "0002"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.9,
+    "scale": 48,
+    "seq": "0002"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.3,
+    "scale": 48,
+    "seq": "0002",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 86,
+    "seq": "0002"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15,
+    "scale": 85,
+    "seq": "0002"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 84,
+    "seq": "0002"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.8,
+    "scale": 84,
+    "seq": "0002",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 117,
+    "seq": "0002"
+   },
+   {
+    "kind": "page_open",
+    "ms": 114,
+    "scale": 117,
+    "seq": "0002",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:16:03.893Z",
+ "ended_at": "2026-12-25T14:16:13.413Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 2 --id 2 --profile basic --force"
+}

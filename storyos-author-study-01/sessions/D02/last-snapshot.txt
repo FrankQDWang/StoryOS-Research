@@ -1,0 +1,56 @@
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - separator "调整目录宽度" [ref=f1e4]
+    - separator "调整写作助手宽度" [ref=f1e5]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e8]:
+        - heading [level=1] [ref=f1e10]:
+          - button "迟到的回信" [ref=f1e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f1e15] [cursor=pointer]
+        - button "新建" [ref=f1e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f1e23]:
+        - list [ref=f1e24]:
+          - listitem [ref=f1e25]:
+            - generic [ref=f1e26]:
+              - button "折叠卷" [expanded] [ref=f1e27] [cursor=pointer]
+              - generic [ref=f1e30]:
+                - generic "第一卷" [ref=f1e31]
+                - button "卷菜单" [ref=f1e32] [cursor=pointer]
+            - list [ref=f1e37]:
+              - listitem [ref=f1e38]:
+                - button "第一章" [ref=f1e39] [cursor=pointer]
+                - button "章菜单" [ref=f1e40] [cursor=pointer]
+      - generic [ref=f1e45]:
+        - link "项目设置" [ref=f1e46] [cursor=pointer]:
+          - /url: /projects/01a2ad96-45a0-7452-aed2-0dcd521ee6df/settings
+        - button "导出稿件" [ref=f1e52] [cursor=pointer]
+    - generic [ref=f1e55]:
+      - button "更多" [ref=f1e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=f1e62]
+      - generic [aria-hidden] [ref=f1e64] [cursor=pointer]
+      - generic [ref=f1e78]:
+        - paragraph [ref=f1e79]: 四月八日上午九点，栎城市政设计院三楼的会议室里，投影仪的风扇嗡嗡地响。纪青禾习惯性地先听了一遍这间屋子：空调出风口偏左，窗外有轮渡的汽笛，隔得远，像闷在棉被里。
+        - paragraph [ref=f1e80]: “禾姐，录音机我放在桌角了，电池是新换的。”助理林晚压低声音，把议程表推到她手边，“结构负责人还没到，听说是刚从北方调回来的。”
+        - paragraph [ref=f1e81]: 门开了。进来的人把工牌往胸前一拨，绳子上一枚铜色的旧代币晃了一下。纪青禾抬起头，对面那个人也正好看过来。十年没见，程屿先开了口：“纪老师，你好。”她听见自己的声音很平：“程工，你好。”
+        - paragraph [ref=f1e82]: 林晚在桌子底下轻轻碰了碰她的鞋尖，递过来一张便签：那位程工，你们认识？纪青禾把便签翻过去扣在桌面上，按下了录音键。
+        - paragraph [ref=f1e83]: 启动会开了五十分钟。程屿讲旧桥的病害，一句多余的话都没有。
+        - paragraph [ref=f1e84]: 散会的时候林晚抱着设备箱跟在后面，小声说：“禾姐，那位程工刚才一直在看你的录音机。”纪青禾没有回头，只说了一句：“先去桥上，葛师傅在等。”
+        - paragraph [ref=f1e85]: 渡春桥的栏杆被江风吹得发凉。林晚架好话筒，冲她比了一个可以开始的手势。
+        - paragraph [ref=f1e86]: 葛师傅从桥头的值班亭里走出来，手里还拎着那把用了三十年的检修锤。纪青禾朝他点点头，把监听耳机戴上了。
+        - paragraph [ref=f1e87]: 葛师傅拿锤子在栏杆上敲了三下，一下比一下闷。
+        - paragraph [ref=f1e88]: “听见没有？”他说，“这座桥老了，声音是往里收的。”
+        - paragraph [ref=f1e89]: 林晚在旁边记下了时间码，抬头看见桥那头走来一个戴安全帽的人。
+        - paragraph [ref=f1e90]: 程屿在三步之外站住，没有先开口，等她把这一段录完。
+      - paragraph [ref=f1e91]
+      - generic [ref=f1e92]: 本章 590 字
+    - complementary "写作助手对话" [ref=f1e96]:
+      - generic [ref=f1e97]:
+        - generic [ref=f1e98]:
+          - strong [ref=f1e99]: 写作助手
+          - button "新对话" [disabled] [ref=f1e100]
+          - button "历史对话" [ref=f1e103] [cursor=pointer]
+        - generic [ref=f1e109]:
+          - textbox "给写作助手的消息" [ref=f1e110]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f1e112] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f1e113] [cursor=pointer]

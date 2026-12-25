@@ -1,0 +1,630 @@
+{
+ "id": "seq-0059",
+ "seed": 59,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.5,
+  "end": 4.24
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "测绘员在堤岸尽头翻出一张褪色的海图，水面起了一层细纹。"
+  },
+  {
+   "op": "select_replace",
+   "sel": 640,
+   "len": 8,
+   "body": "修表匠在堤岸尽头把一"
+  },
+  {
+   "op": "compose",
+   "sel": 1054,
+   "ime": [
+    "ni",
+    "h",
+    "ao",
+    "你好"
+   ],
+   "step_ms": 120
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 120
+  },
+  {
+   "op": "type_fast",
+   "sel": 7805,
+   "where": "start",
+   "body": "渡口的哑巴在堤岸尽头等一艘迟到了三天的船，天就亮了。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 5430,
+   "chunks": [
+    "船上的少年在堤岸尽头翻",
+    "送信的邮差在晒网的空场边听见有人喊",
+    "送信的邮差在没有"
+   ],
+   "pause_ms": 758
+  },
+  {
+   "op": "compose",
+   "sel": 2356,
+   "ime": [
+    "ni",
+    "h",
+    "ao",
+    "你好"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "paste",
+   "sel": 5831,
+   "size": 8000,
+   "multi": false,
+   "text_seed": 504490048
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "enter",
+   "sel": 3516,
+   "where": "mid"
+  },
+  {
+   "op": "backspace",
+   "sel": 5909,
+   "n": 6
+  },
+  {
+   "op": "type_fast",
+   "sel": 6375,
+   "where": "end",
+   "body": "送信的邮差在灯塔底下的石阶上数着远处的桅灯，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 2027,
+   "chunks": [
+    "渡口的哑巴在堤岸尽头翻出一张褪色的",
+    "修表匠在漏雨的候船室里",
+    "送信的邮差在旧仓库的二"
+   ],
+   "pause_ms": 1007
+  },
+  {
+   "op": "backspace_join",
+   "sel": 4572
+  }
+ ],
+ "signature": "3e1dc0fff48f0b26",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>select_replace|len6+|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|fast>undo|x2:page_step+page_step|small,p1,c1,hist,nofault|gap120>type_fast|start|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|slow_choice>paste|8000|small,p1,c1,hist,nofault|>undo|x1:page_step|large,p1,c1,hist,nofault|gap120>enter|mid:only_para|small,p1,c1,hist,nofault|>backspace|many|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>backspace_join|text_para|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 361,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在堤岸尽头翻出一张褪色的海图，水面起了一层细纹。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2182,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2545,
+   "variant": "len6+",
+   "resolved": {
+    "para": 0,
+    "from": 20,
+    "to": 28,
+    "selection": "shift_click"
+   },
+   "ms": 1400,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3946,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "你好",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1065,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5012,
+   "variant": "x2:page_step+page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "compose",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "select_replace",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1343,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6355,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "渡口的哑巴在堤岸尽头等一艘迟到了三天的船，天就亮了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2238,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8594,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 4144,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 12739,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "你好",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 2808,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 15547,
+   "variant": "8000",
+   "resolved": {
+    "para": 0,
+    "chars": 7988
+   },
+   "ms": 729,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "undo",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 16278,
+   "variant": "x1:page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "paste",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 787,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 17066,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 61
+   },
+   "ms": 596,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 17663,
+   "variant": "many",
+   "resolved": {
+    "para": 1,
+    "n": 6
+   },
+   "ms": 795,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 18459,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "送信的邮差在灯塔底下的石阶上数着远处的桅灯，雨点落在铁皮上。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 50
+    }
+   },
+   "ms": 2390,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 20850,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 4850,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "backspace_join",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 25701,
+   "variant": "text_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1380,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "compose",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "select_replace",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 8,
+   "how": "page_step",
+   "exact": true,
+   "target": "paste",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 13,
+   "presses": 2,
+   "empty_paragraph": false
+  }
+ ],
+ "saves": {
+  "requests": 20,
+  "ok": 20,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 27534,
+  "per_op_ms": [
+   2182,
+   1400,
+   1065,
+   1343,
+   2238,
+   4144,
+   2808,
+   729,
+   787,
+   596,
+   795,
+   2390,
+   4850,
+   1380
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 282,
+    "scale": 0,
+    "seq": "0059"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.2,
+    "scale": 0,
+    "seq": "0059",
+    "dom_ms": 6.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 32.6,
+    "scale": 33,
+    "seq": "0059"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.7,
+    "scale": 33,
+    "seq": "0059",
+    "dom_ms": 7.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.4,
+    "scale": 41,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.2,
+    "scale": 43,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.7,
+    "scale": 43,
+    "seq": "0059"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.9,
+    "scale": 43,
+    "seq": "0059",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.1,
+    "scale": 41,
+    "seq": "0059"
+   },
+   {
+    "kind": "undo",
+    "ms": 8.7,
+    "scale": 41,
+    "seq": "0059",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.2,
+    "scale": 33,
+    "seq": "0059",
+    "dom_ms": 1.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.2,
+    "scale": 65,
+    "seq": "0059"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.4,
+    "scale": 65,
+    "seq": "0059",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.5,
+    "scale": 76,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 93,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18,
+    "scale": 107,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 109,
+    "seq": "0059"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 17.7,
+    "scale": 8097,
+    "seq": "0059",
+    "pasted": 7988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.7,
+    "scale": 8097,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 8097,
+    "seq": "0059"
+   },
+   {
+    "kind": "undo",
+    "ms": 6.3,
+    "scale": 8097,
+    "seq": "0059",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 110,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 104,
+    "seq": "0059"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.1,
+    "scale": 104,
+    "seq": "0059",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 140,
+    "seq": "0059"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.3,
+    "scale": 140,
+    "seq": "0059",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.5,
+    "scale": 157,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 168,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.3,
+    "scale": 185,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.4,
+    "scale": 185,
+    "seq": "0059"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 185,
+    "seq": "0059"
+   },
+   {
+    "kind": "page_open",
+    "ms": 143,
+    "scale": 184,
+    "seq": "0059",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:39:46.131Z",
+ "ended_at": "2026-12-25T14:40:13.665Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 59 --id 59 --profile undo --force"
+}

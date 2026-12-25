@@ -1,0 +1,221 @@
+{
+  "session": "D05",
+  "result_file_present": true,
+  "real_model_runs": 4,
+  "tasks": [
+    {
+      "id": "T1",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始/结束标记在 events seq=2 与 seq=35，其间 20 次真实动作（press/type），全会话没有任何 click/hover/fill/paste 命令。seq=33、34 两次 read 的全文与 drafts/expected_T1.txt（14:23:32 写成，早于 14:23:36 开始输入）逐段逐字一致，复核者独立重算为 4 段 283 字。截图 0032 显示四段正文与“本章 286 字”。自述 actions=21 多算了开始标记之前的 home，一处小出入。"
+    },
+    {
+      "id": "T2",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq=36 与 seq=132，其间 45 次动作。按键次数与自述一致：Shift+Tab 11 次（seq=44–64）、Tab 1 次、回车接受（seq=68）；Shift+Tab 14 次（seq=98–124）、回车拒绝（seq=127）。net.jsonl 在 14:24:46 有 1 次 acceptances、14:25:48 有 1 次 rejections，均 200。接受后 read（seq=72）第二段等于截图 0043 里接受前显示的候选文字，其余三段不变；拒绝后 read（seq=130）与 seq=72 完全相同。截图 0043/0073/0097/0131 显示候选、接受与拒绝按钮、“用时 14 秒 · 做了 1 步”和字数 286→275。保留：第二段的预期文件 p2_ai.txt 写于接受之后（14:24:58），不是事前登记，但它与接受前截图里的候选一致。"
+    },
+    {
+      "id": "T3",
+      "outcome_claimed": "failed",
+      "verdict": "confirmed",
+      "note": "标记 seq=133 与 seq=233（failed），其间 36 次动作。失败结论有原始记录支持：接受后 read（seq=174）与事前登记的 expected_after_T3_accept.txt 一致；第 1 次 Ctrl+Z（seq=177）后第四段恢复原句且候选重新出现（seq=179，截图 0181）；第 2 次 Ctrl+Z（seq=182）后正文文字不变、已拒绝的第三段候选重新出现（seq=184，截图 0186）；Ctrl+Y 两次与 Ctrl+Shift+Z 之后的 read（seq=189/194/199）与 seq=184 完全相同，截图 0186/0191/0196/0201 四个文件字节相同。截图 0204、0225 显示“更多”菜单里“撤销 ⌘Z”可用、“重做 ⇧⌘Z”为灰色。net.jsonl 有 3 次 author-actions/undo，没有任何重做请求。最终状态靠第 3 次接受回到（seq=229，read seq=231 一致）。"
+    },
+    {
+      "id": "T4",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq=234 与 seq=291，其间 26 次动作。完成条件有记录支持：9 段输入共 200 字（seq=266–284）在生成结束后的 read（seq=288）里连续、逐字出现一次，第五段“沈砚舟没有动。”和其余段落不变；候选落在第一段下方，内容等于这 200 字加改写后的原第一段（截图 0289）。但任务意图只覆盖了一部分，计数时应标为部分覆盖：打字在 14:28:55–14:29:25，助手到 14:30:09 才结束（net.jsonl 里 watch 请求 80047 毫秒），候选在 14:29:55 才生成，候选到达的那一刻没有任何击键；200 字落在第一段开头而不是第五段末尾（截图 0277）。这两点作者都已自述。生成期间的状态文字和“三点理由”只出现在未存档的 snap 里，截图里助手栏停在旧消息处，无法核对。"
+    },
+    {
+      "id": "T5",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq=292 与 seq=300，其间恰好 2 次动作（Tab；一条命令连按两次回车），达到有效任务的下限。预期文件 expected_t5.txt 写于 14:30:49.31，早于按键 14:30:50.29；read（seq=297）与它逐段逐字一致，5 段 555 字，原始文本里没有多出的空段。net.jsonl 只有 1 次 acceptances 请求（14:30:50.022）。截图 0299 显示候选消失、“本章 559 字”。局限见候选发现“重复接受的测试只覆盖了界面一侧”。"
+    },
+    {
+      "id": "T6",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq=301 与 seq=329，其间 11 次动作。截图 0306 显示选中 200 字后弹出的浮层，内容与自述一致；Esc 后的截图 0310 与开关“更多”菜单再回正文后的截图 0319 字节相同，选区高亮仍在；截图 0314 显示菜单打开时选区高亮仍在。Ctrl+X 后的 read（seq=322）正好少了这 200 字，Ctrl+V 后的 read（seq=326）与预期一致。“当前焦点在哪个元素”的说法来自未存档的 snap，只能由截图和剪切结果间接支持。"
+    },
+    {
+      "id": "T7",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq=330 与 seq=342，其间 5 次动作，含 reopen（seq=332，浏览器上下文由 1 变 2）。预期文件 expected.txt 写于 14:31:30，早于 reopen；重新打开后的 read（seq=339）与它逐段逐字一致，5 段 555 字。截图 0341 显示正文、“本章 559 字”和空的写作助手栏。"
+    }
+  ],
+  "candidate_findings": [
+    {
+      "title": "撤销一次“接受”之后不能重做",
+      "category": "BUG",
+      "severity_guess": "P2",
+      "what_happened": "用键盘接受第四段候选后按 Ctrl+Z，正文回到原句、候选重新出现。此后 Ctrl+Y 两次、Ctrl+Shift+Z 一次，正文和候选都没有变化。“更多”菜单里“撤销 ⌘Z”可用，“重做 ⇧⌘Z”是灰色。作者又做了一次干净的重试（接受、Ctrl+Z、立刻 Ctrl+Shift+Z），结果相同。网络记录里有 3 次撤销请求，没有任何重做请求。作者只能重新按“接受”回到接受后的状态。",
+      "expected": "按重做后第四段回到接受后的文字，候选消失。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=177",
+        "sessions/D05/events.jsonl#seq=187",
+        "sessions/D05/events.jsonl#seq=197",
+        "sessions/D05/events.jsonl#seq=219",
+        "sessions/D05/events.jsonl#seq=221",
+        "sessions/D05/shots/0201-t3-redo-ctrl-shift-z.png",
+        "sessions/D05/shots/0204-t3-more-menu-redo-disabled.png",
+        "sessions/D05/shots/0225-t3-after-one-undo-redo-menu.png",
+        "sessions/D05/net.jsonl"
+      ],
+      "test_artifact_risk": "低。菜单项为灰色有截图，不依赖按键映射；撤销用同样的 Ctrl 组合键是生效的。未确认的是这是否属于产品的有意设计（撤销“接受”后靠再次接受恢复）；复核者没有读源码或文档，所以 BUG 这个标签是暂定的，也可能应归为 CAPABILITY-GAP。"
+    },
+    {
+      "title": "第二次 Ctrl+Z 把更早一轮已拒绝的候选恢复出来",
+      "category": "MENTAL-MODEL",
+      "severity_guess": "P3",
+      "what_happened": "接受第四段候选后连按两次 Ctrl+Z。第一次撤回了这次接受。第二次正文文字没有变化，但 T2 里已经拒绝的第三段候选连同“接受”“拒绝”重新出现，屏幕上同时有两处待确认候选。因为不能重做，作者用键盘把第三段候选再拒绝了一次（第二次 rejections 请求在 14:27:39）。",
+      "expected": "第二次 Ctrl+Z 不会让一个已经拒绝、且没有改动过正文的候选回来。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=182",
+        "sessions/D05/events.jsonl#seq=184",
+        "sessions/D05/events.jsonl#seq=208",
+        "sessions/D05/shots/0186-t3-undo2.png"
+      ],
+      "test_artifact_risk": "低。行为本身前后一致（撤销按顺序回退作者的每个决定，包括拒绝），很可能是有意设计；问题在于作者没有预期“拒绝”也在撤销历史里。正文没有丢失。"
+    },
+    {
+      "title": "助手输入框与正文里的“接受”“拒绝”之间只有 Tab 一条键盘路径，且随对话变长",
+      "category": "UX",
+      "severity_guess": "P2",
+      "what_happened": "从助手输入框回到候选的按钮，一轮对话后按了 11 次 Shift+Tab，两轮后 14 次，三轮后 20 次；三轮后从正文到输入框按了 19 次 Tab。作者自述屏幕上没有看到跳转的快捷键提示。全程键盘可达，没有用鼠标。",
+      "expected": "在正文、候选按钮和助手输入框之间有固定次数的键盘跳转。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=44",
+        "sessions/D05/events.jsonl#seq=98",
+        "sessions/D05/events.jsonl#seq=157",
+        "sessions/D05/events.jsonl#seq=243",
+        "sessions/D05/shots/0097-t2-candidate2.png"
+      ],
+      "test_artifact_risk": "低到中。按键次数由 events 直接数出。但作者没有试过别的跳转键，也没有找快捷键说明，“没有快捷路径”只是“屏幕上没看到”，不等于不存在。这条只影响纯键盘用户，P2 是对这类用户而言。"
+    },
+    {
+      "title": "助手生成期间 Tab 停靠点数量变化，按原次数会越过正文",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "发送第四个请求前，从正文到输入框是 19 次 Tab。发送后作者按 17 次 Shift+Tab 想回正文，焦点越过正文到了目录栏；作者自述生成期间实际只需 13 次。之后又按了 6 次，到了作品名按钮。",
+      "expected": "生成期间与生成前，输入框和正文之间的键盘距离相同。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=243",
+        "sessions/D05/events.jsonl#seq=251",
+        "sessions/D05/events.jsonl#seq=263",
+        "sessions/D05/shots/0277-t4-typing-during-generation.png"
+      ],
+      "test_artifact_risk": "中。按键次数有记录，但“13 次”“落在章菜单”来自未存档的 snap，原始记录只能间接支持（截图显示生成期间“新对话”“历史对话”为灰色，文字落在了别处）。作者用一条命令连按 17 次，中途没有看焦点；真人每按一次都能看到焦点位置，不容易按过头。"
+    },
+    {
+      "title": "焦点在目录栏按钮上时打字，200 字进了正文第一段开头",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "作者离开正文前光标在第五段末尾。生成期间作者自述焦点在作品名按钮“借火”上，此时用 type 命令输入 9 句共 200 字，这些字出现在第一段开头（“垂云岭的雾”之前），而不是第五段末尾。文字本身逐字无误，没有丢失；作者后来用剪切粘贴移回第五段。",
+      "expected": "文字接在第五段“沈砚舟没有动。”之后；或者焦点不在正文时打字不写入正文。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=266",
+        "sessions/D05/events.jsonl#seq=288",
+        "sessions/D05/shots/0277-t4-typing-during-generation.png",
+        "sessions/D05/drafts/actual_layout_t4.txt"
+      ],
+      "test_artifact_risk": "高。文字落在第一段开头有 read 和截图支持，但“当时焦点在按钮上”只来自未存档的 snap。自动化工具输入中文时可能是直接插入文字而不是逐键按下，这种方式有可能绕过当前焦点写进编辑区；真人在按钮上按键通常不会写入正文。起因也是作者自己按过了头。需要用真实键盘事件复现后才能判断这是不是产品问题；若复现成立，应改归 UX 或 BUG，级别可能升到 P2。"
+    },
+    {
+      "title": "用键盘接受或拒绝之后焦点丢失，下一次 Tab 的落点不固定",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "作者自述：按回车接受或拒绝后，页面上没有元素显示为当前焦点；接受后下一次 Tab 落到正文，第一次拒绝后落到“新对话”，另一次拒绝后按两次 Shift+Tab 到了“更多”。按键次数与此吻合：接受后到输入框共按 10 次 Tab（第一次落在正文），拒绝后共按 14 次（第一次落在正文之后一格）。",
+      "expected": "接受或拒绝之后焦点落在固定位置，例如回到正文。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=74",
+        "sessions/D05/events.jsonl#seq=135",
+        "sessions/D05/events.jsonl#seq=137",
+        "sessions/D05/events.jsonl#seq=209",
+        "sessions/D05/shots/0131-t2-rejected-by-keyboard.png"
+      ],
+      "test_artifact_risk": "中。具体落点来自未存档的 snap，events 只能通过按键次数间接支持；截图不显示焦点。被按下的按钮消失后焦点回到页面本身是浏览器的通常行为，不是自动化造成的。"
+    },
+    {
+      "title": "“更多”菜单的快捷键写的是 ⌘Z、⇧⌘Z，作者按的是 Ctrl+Z",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "菜单里两项显示为“撤销 ⌘Z”“重做 ⇧⌘Z”。作者用 Ctrl+Z 撤销是生效的。",
+      "expected": "菜单上的快捷键提示与作者键盘上实际可用的按键一致。",
+      "evidence": [
+        "sessions/D05/shots/0204-t3-more-menu-redo-disabled.png",
+        "sessions/D05/shots/0314-t6-more-menu-open-with-selection.png",
+        "sessions/D05/events.jsonl#seq=177"
+      ],
+      "test_artifact_risk": "中。测试浏览器是无界面的 Chromium，它向页面报告的操作系统在记录里看不到；如果它报告的是苹果系统，显示 ⌘ 就是正确的。需要在真实的非苹果浏览器上再看一次。"
+    },
+    {
+      "title": "离开再回来后写作助手栏是空的，之前四轮对话没有直接显示",
+      "category": "MENTAL-MODEL",
+      "severity_guess": "P3",
+      "what_happened": "reopen 后打开作品，正文完整，写作助手栏只有输入框，之前四轮对话不在屏幕上。“历史对话”按钮在，作者没有打开它。",
+      "expected": "回来后能直接看到上次的对话。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=332",
+        "sessions/D05/shots/0341-t7-reopened.png",
+        "sessions/D05/last-snapshot.txt"
+      ],
+      "test_artifact_risk": "中。作者没有打开“历史对话”，所以对话是否保存、能否找回没有验证；这条只说明默认不显示。reopen 会换一个全新的浏览器上下文，本地保存的状态会被清掉，真人在同一个浏览器里回来时可能不同。"
+    },
+    {
+      "title": "“生成期间继续打字”只覆盖了前 35 秒，候选到达时没有击键",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "作者在发送后约 35 秒停止打字（最后一次正文保存在 14:29:25），助手到 14:30:09 才结束，候选在 14:29:55 才生成。作者自述是把进度文字的变化误当成了结束。所以“打字与候选同时到达”这个时刻没有被测到。另外文字意外落在了助手正在改写的同一段里；候选原样带上了这 200 字，没有冲掉。",
+      "expected": "按任务意图一直打到助手结束。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=284",
+        "sessions/D05/events.jsonl#seq=286",
+        "sessions/D05/events.jsonl#seq=291",
+        "sessions/D05/net.jsonl",
+        "sessions/D05/trace.jsonl"
+      ],
+      "test_artifact_risk": "这是测试执行本身的局限，不是产品问题。T4 的“成功”只能说明：生成前 35 秒内打进被改写段落的字没有丢。候选到达瞬间仍在打字的情况需要另做一次。"
+    },
+    {
+      "title": "重复接受的测试只覆盖了界面一侧",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "T5 的两次回车由一条命令连按，整条命令 372 毫秒，两次之间的间隔没有记录。网络记录里只发出了 1 次接受请求，修改只写入一次。第二次回车没有产生请求，所以服务端收到两次接受请求时会怎样没有被测到。",
+      "expected": "不适用（记录测试覆盖范围）。",
+      "evidence": [
+        "sessions/D05/events.jsonl#seq=295",
+        "sessions/D05/events.jsonl#seq=297",
+        "sessions/D05/net.jsonl",
+        "sessions/D05/shots/0299-t5-double-enter-accept.png"
+      ],
+      "test_artifact_risk": "这是测试方法的局限。“连按两次回车只写入一次”这个结论成立；“重复请求不会重复写入”不能由本次记录得出。"
+    },
+    {
+      "title": "作者在被改写的段落里打字的那一轮，助手用了 80 秒、3 次模型请求",
+      "category": "PERFORMANCE",
+      "severity_guess": "P3",
+      "what_happened": "前三轮改写各用 14–15 秒、2 次模型请求。第四轮用了 80 秒、3 次模型请求：第一次请求在 14:29:27 结束时没有生成候选，候选在第二次请求结束后（14:29:55）才出现。这一轮里作者在 14:28:55–14:29:25 往同一段打了 200 字。",
+      "expected": "作者没有把它列为障碍；这里只记录时间差异。",
+      "evidence": [
+        "sessions/D05/trace.jsonl",
+        "sessions/D05/net.jsonl",
+        "sessions/D05/events.jsonl#seq=286"
+      ],
+      "test_artifact_risk": "中。时长和请求次数有服务端记录；原因没有证据。这一轮的请求本身更重（段落变长，还要求分三点说明理由），不能据此断定是同时编辑导致了重试。net.jsonl 没有排队迹象，前三轮时长稳定。"
+    }
+  ],
+  "worked_well": [
+    "全会话 342 条记录里没有任何鼠标命令：新建作品、输入、发消息、接受、拒绝、撤销、选中、剪切粘贴、重新打开，都由按键完成。",
+    "复核者独立重算了 12 次全文读取与预期文件的比对（T1、T2 接受后与拒绝后、T3 三次接受后、T4 发送前、T5、T6 剪切后与粘贴后、T7），全部逐段逐字一致；T3、T5、T6、T7 的预期文件写在对应操作之前。",
+    "在“接受”上连按两次回车，网络记录里只有 1 次接受请求，正文只写入一次。",
+    "助手生成期间打进正文的 200 字全部保留；候选原样带上了这些字，其余段落不变。",
+    "四次请求各指定一段，四次候选都只改了指定的那一段（由前后 read 对比确认）。",
+    "选中 200 字后，关闭浮层、开关“更多”菜单再回正文，选区都还在（截图 0310 与 0319 字节相同），剪切到的正是这 200 字。",
+    "关闭浏览器再打开后正文与离开前逐字一致。",
+    "net.jsonl 共 235 条请求，没有 4xx/5xx，没有控制台错误；仅有的 4 条失败记录是助手结束时被关闭的 watch 长连接。",
+    "trace.jsonl 有 4 个已完成的助手请求，9 次模型请求全部带服务端上报的用量。"
+  ]
+}

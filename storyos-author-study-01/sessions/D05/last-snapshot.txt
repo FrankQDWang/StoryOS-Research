@@ -1,0 +1,49 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "借火" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2ad95-7f75-72f2-b552-51353b89987f/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e77]
+      - generic [aria-hidden] [ref=e79] [cursor=pointer]
+      - generic [ref=e86]:
+        - paragraph [ref=e87]: 垂云岭的雾到卯时还没有散。沈砚舟提着油壶走进灯塔底层，壶底磕在门槛上，轻轻一响。秦婆坐在门槛上打盹，背抵着门框，听见脚步声也不抬头，只把腿往里收了收，哑着嗓子…〔共170字符，可用 read e87 读全文〕
+        - paragraph [ref=e88]: 他没有答话。三层共四十七盏灯，他从东墙擦起，到第十九盏，油壶已见了底。油是昨天傍晚才添满的，可昨夜的事，他一点也想不起来。
+        - paragraph [ref=e89]: 右边袖口的内侧有一行小字，是他自己的笔迹：“别去小比。”墨迹还没有干透。他把袖口翻回去，左手不自觉地摸了摸怀里那盏没有灯芯的青铜小灯。
+        - paragraph [ref=e90]: 塔外传来三声钟响。外门小比开始了。他刚走到塔门口，就看见卫凛带着两名执律堂弟子站在石阶下面。卫凛抬起下巴，说：“沈杂役，三层少了半壶灯油。走吧。”
+        - paragraph [ref=e91]: 沈砚舟没有动。他先看了一眼石阶上的霜，又看了一眼卫凛腰间的执律牌。“我昨夜没有进过三层。”他说。话一出口，他自己也不敢确定。卫凛笑了一声：“有没有进过，到了执…〔共230字符，可用 read e91 读全文〕
+      - paragraph [ref=e92]
+      - generic [ref=e93]: 本章 559 字
+    - complementary "写作助手对话" [ref=e97]:
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - strong [ref=e100]: 写作助手
+          - button "新对话" [disabled] [ref=e101]
+          - button "历史对话" [ref=e104] [cursor=pointer]
+        - generic [ref=e110]:
+          - textbox "给写作助手的消息" [ref=e111]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e113] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e114] [cursor=pointer]

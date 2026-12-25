@@ -1,0 +1,459 @@
+{
+ "id": "seq-0001",
+ "seed": 1,
+ "profile": "basic",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "host_load": {
+  "start": 0.79,
+  "end": 0.98
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在挂着铜铃的门廊下等一艘迟到了三天的船，天就亮了。"
+  },
+  {
+   "op": "backspace",
+   "sel": 8593,
+   "n": 1
+  },
+  {
+   "op": "backspace",
+   "sel": 6216,
+   "n": 6
+  },
+  {
+   "op": "type_paused",
+   "sel": 246,
+   "chunks": [
+    "阿禾在退潮后的滩涂上数",
+    "测绘员在旧仓库的二楼用粉笔在地",
+    "老周在漏雨的候船室里等"
+   ],
+   "pause_ms": 804
+  },
+  {
+   "op": "type_fast",
+   "sel": 2191,
+   "where": "end",
+   "body": "送信的邮差在漏雨的候船室里用粉笔在地上画了一条线，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6619,
+   "where": "mid",
+   "body": "送信的邮差在晒网的空场边听见有人喊自己的小名，天就亮了。"
+  },
+  {
+   "op": "enter",
+   "sel": 6090,
+   "where": "end"
+  },
+  {
+   "op": "enter",
+   "sel": 3468,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7604,
+   "where": "mid",
+   "body": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，钟敲了四下。"
+  },
+  {
+   "op": "backspace",
+   "sel": 514,
+   "n": 3
+  },
+  {
+   "op": "backspace",
+   "sel": 5642,
+   "n": 9
+  },
+  {
+   "op": "type_paused",
+   "sel": 7105,
+   "chunks": [
+    "测绘员在晒网的空场",
+    "卖盐的女人在灯塔底下的石阶上把一封没",
+    "测绘员在晒网的空场边看着雾一寸一寸"
+   ],
+   "pause_ms": 671
+  }
+ ],
+ "signature": "ccb9d6f68a38386b",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>backspace|one|small,p1,c1,hist,nofault|>backspace|many|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>type_fast|mid|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>enter|end:first_para|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>backspace|skipped_no_simple_tail|small,p2-3,c1,hist,nofault|>backspace|many|small,p2-3,c1,hist,nofault|>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 415,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在挂着铜铃的门廊下等一艘迟到了三天的船，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 18
+    }
+   },
+   "ms": 908,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1325,
+   "variant": "one",
+   "resolved": {
+    "para": 0,
+    "n": 1
+   },
+   "ms": 614,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1940,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 6
+   },
+   "ms": 795,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2736,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 2843,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5579,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在漏雨的候船室里用粉笔在地上画了一条线，天就亮了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 1068,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6648,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 5,
+    "text": "送信的邮差在晒网的空场边听见有人喊自己的小名，天就亮了。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 1052,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7701,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 597,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8299,
+   "variant": "end:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 694,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8993,
+   "variant": "end",
+   "resolved": {
+    "para": 2,
+    "at": "end",
+    "text": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，钟敲了四下。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 20
+    }
+   },
+   "ms": 1186,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10179,
+   "variant": "skipped_no_simple_tail",
+   "ms": 99,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10279,
+   "variant": "many",
+   "resolved": {
+    "para": 2,
+    "n": 9
+   },
+   "ms": 659,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10939,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 2549,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 15,
+  "ok": 15,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 13829,
+  "per_op_ms": [
+   908,
+   614,
+   795,
+   2843,
+   1068,
+   1052,
+   597,
+   694,
+   1186,
+   99,
+   659,
+   2549
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 309,
+    "scale": 0,
+    "seq": "0001"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.3,
+    "scale": 0,
+    "seq": "0001",
+    "dom_ms": 6.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.7,
+    "scale": 34,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 33,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 27,
+    "seq": "0001"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.7,
+    "scale": 27,
+    "seq": "0001",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 38,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.5,
+    "scale": 53,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.5,
+    "scale": 70,
+    "seq": "0001"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4,
+    "scale": 70,
+    "seq": "0001",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 106,
+    "seq": "0001"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.6,
+    "scale": 106,
+    "seq": "0001",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 140,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.2,
+    "scale": 141,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 142,
+    "seq": "0001"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.9,
+    "scale": 142,
+    "seq": "0001",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15,
+    "scale": 177,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 168,
+    "seq": "0001"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.4,
+    "scale": 168,
+    "seq": "0001",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 177,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.7,
+    "scale": 195,
+    "seq": "0001"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 218,
+    "seq": "0001"
+   },
+   {
+    "kind": "page_open",
+    "ms": 110,
+    "scale": 218,
+    "seq": "0001",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:16:03.892Z",
+ "ended_at": "2026-12-25T14:16:17.721Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 1 --id 1 --profile basic --force"
+}

@@ -1,0 +1,51 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "慢三分钟" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2ad95-7d80-7491-a79f-8c77eac1ed7a/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e77]
+      - generic [aria-hidden] [ref=e79] [cursor=pointer]
+      - generic [ref=e88]:
+        - paragraph [ref=e89]: 许知微拖着箱子拐进榆钱巷的时候，是下午四点十七分。她瞥了一眼手机，又抬头看了一眼铺子正墙上的挂钟——四点十四分。黄铜钟摆不紧不慢地晃着，钟面右下角那道斜着的裂纹，和十二年前一样。
+        - paragraph [ref=e90]: “微姐，你回来啦。”陈小满从柜台后面探出头，手里捏着一把镊子。许知微没有答话，她在数秒：一、二、三……钟还是慢的。他身后的玻璃柜里，躺着一排拆开的机芯，像一排睡着的小兽。她把箱子靠在门边，说：“老许呢？”
+        - paragraph [ref=e91]: “师父在后院晒太阳。”小满放下镊子，压低声音，“邬姨上午来过，她说：‘丫头回来了，叫她先别动那只钟。’我也不知道是什么意思。”
+        - paragraph [ref=e92]: 许知微笑了一下。在物流公司的五年里，她最恨的就是“不准”两个字——晚到三分钟，要写说明，晚到三十分钟，要扣钱。可是这间铺子叫“准点钟表行”，墙上最大的那只钟，偏偏没有准过一天。
+        - paragraph [ref=e93]: 柜台上压着一本翻旧了的《钟表维修手册》，书页里夹着半张便签，是老许的字，歪歪扭扭，显然是左手写的：“微微，饭在锅里。”她盯着那行字看了很久，才发现便签的角上，还画着一个小小的笑脸🙂。
+        - paragraph [ref=e94]: 后院传来敲桌子的声音，一下，两下，三下。停了……过了一会儿，又是三下。许知微把便签折了一下，夹回书页里。
+        - paragraph [ref=e95]: “微微。”后院有人含含糊糊地喊了一声。
+      - paragraph [ref=e96]
+      - generic [ref=e97]: 本章 524 字
+    - complementary "写作助手对话" [ref=e101]:
+      - generic [ref=e102]:
+        - generic [ref=e103]:
+          - strong [ref=e104]: 写作助手
+          - button "新对话" [disabled] [ref=e105]
+          - button "历史对话" [ref=e108] [cursor=pointer]
+        - generic [ref=e114]:
+          - textbox "给写作助手的消息" [ref=e115]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e117] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e118] [cursor=pointer]

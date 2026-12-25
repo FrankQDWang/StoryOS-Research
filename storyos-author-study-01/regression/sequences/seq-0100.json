@@ -1,0 +1,546 @@
+{
+ "id": "seq-0100",
+ "seed": 9700,
+ "profile": "fault_status503",
+ "link": "none",
+ "injected_fault": "status503",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 2.2,
+  "end": 1.37
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在晒网的空场边等一艘迟到了三天的船，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2899,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。"
+  },
+  {
+   "op": "fault_on",
+   "kind": "status503",
+   "delay_ms": 7046,
+   "times": 2
+  },
+  {
+   "op": "paste",
+   "sel": 5715,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 463570358
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 5852
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 7965,
+   "body": "渡口的哑巴在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。",
+   "gap_ms": 120
+  },
+  {
+   "op": "fault_off",
+   "kind": "status503"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5535,
+   "where": "end",
+   "body": "渡口的哑巴在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "signature": "0f9c7a83c4ec6cb0",
+ "signature_normalized": "none;status503;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>fault_on|status503|small,p1,c1,hist,nofault|times2>paste|1000|small,p1,c1,hist,fault:status503|>switch_chapter|same_chapter|mid,p1,c1,hist,fault:status503|>type_then_switch|end|mid,p1,c1,hist,fault:status503|>fault_off|status503|mid,p1,c1,hist,fault:status503|>type_fast|end|mid,p1,c1,hist,nofault|>reopen|same|mid,p1,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "save_stuck",
+   "chapter": "C1 第一章",
+   "at_op": 9,
+   "expected_excerpt": "1N1@她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N2@⟦@C1N3@阿禾在晒网的空场边等一艘迟到了三天的船，雨点落在铁皮上。老周在晒网的空场边看着雾一寸一寸地退，风忽然停了。测绘员在退潮后的滩涂上看着雾一寸一寸地退，风忽然停了。测绘员在挂着铜铃的门廊下用粉笔在地上画了一条线，钟敲了四下。守灯的人在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。修表匠在退潮后的滩涂上数着远处的桅灯，天就亮了。阿禾在灯塔底下的石阶上听见有人喊自己的小名，钟敲了…(1107)",
+   "actual_excerpt": "1N1@她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N2@⟦⟧",
+   "diff": {
+    "at": 70,
+    "expected_length": 1135,
+    "actual_length": 70,
+    "expected_only": "@C1N3@阿禾在晒网的空场边等一艘迟到了三天的船，雨点落在铁皮上。老周在晒网的空场边看着雾一寸一寸地退，风忽然停了。测绘员在退潮后的滩涂上看着雾一寸一寸地退，风忽然停了。测绘员在挂着铜铃的门廊下用粉笔在地上画了一条线，钟敲了四下。守灯的人在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。修表匠在退潮后的滩涂上数着远处的桅灯，天就亮了。阿禾在灯塔底下的石阶上听见有人喊自己的小名，钟敲了四下。她的弟弟在挂着铜铃的门廊下替别人守了一夜的炉火，谁也没有说话。守灯的人在没有路牌的岔口把半截蜡烛按灭在碗里，雨点落在铁皮上。守灯的人在旧仓库的二楼用粉笔在地上画了一条线，雨点落在铁皮上。修表匠在旧仓库的二楼把怀表贴在耳朵上，谁也没有说话。船上的少年在漏雨的候船室里把一封没有署名的信折了又折，风忽然停了。阿禾在晒网的空场边看着雾一寸一寸地退，风忽然停了。守灯的人在没有路牌的岔口替别人守了一夜的炉…(1065)",
+    "actual_only": ""
+   },
+   "context": "final",
+   "note": "页面一直没有把输入保存完；“实际”是公开读取接口返回的服务端正文",
+   "server_equals_expected": false,
+   "chars_only_in_this_browser": 1065,
+   "save_state": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "78",
+    "revision": "01a2ad86-425e-76c3-b5d2-3953fa76c650",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": [
+    "状态行：保存中"
+   ],
+   "editor_shows_expected": true,
+   "save_requests": 3,
+   "save_statuses_tail": [
+    200,
+    200,
+    "fault:503"
+   ],
+   "natural_503": 0,
+   "seconds_since_last_save_request": 145,
+   "injected_fault_earlier": "status503"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 393,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在晒网的空场边等一艘迟到了三天的船，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2132,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2527,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2518,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "fault_on",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5046,
+   "variant": "status503",
+   "timing": "times2",
+   "resolved": {
+    "kind": "status503",
+    "times": 2
+   },
+   "ms": 0,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,fault:status503",
+   "t": 5046,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 20286,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 4,
+   "op": "switch_chapter",
+   "pre": "mid,p1,c1,hist,fault:status503",
+   "t": 25333,
+   "variant": "same_chapter",
+   "ms": 20326,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 5,
+   "op": "type_then_switch",
+   "pre": "mid,p1,c1,hist,fault:status503",
+   "t": 45660,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。@C1N5@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 70
+    }
+   },
+   "ms": 21851,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 6,
+   "op": "fault_off",
+   "pre": "mid,p1,c1,hist,fault:status503",
+   "t": 67512,
+   "variant": "status503",
+   "resolved": {
+    "requests_hit": 1,
+    "warning_at_end": [
+     "状态行：保存中"
+    ]
+   },
+   "ms": 25081,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 92594,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。@C1N6@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 43,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 12269,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 8,
+   "op": "reopen",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 104864,
+   "variant": "same",
+   "ms": 10746,
+   "save_state_after": "saving"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "not_settled",
+   "at_op": 3,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "1",
+    "revision": "01a2ad86-425e-76c3-b5d2-3953fa76c650",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": "status503",
+   "waited_ms": 20088
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 4,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "1",
+    "revision": "01a2ad86-425e-76c3-b5d2-3953fa76c650",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": "status503",
+   "waited_ms": 20001
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 5,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "35",
+    "revision": "01a2ad86-425e-76c3-b5d2-3953fa76c650",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": "status503",
+   "waited_ms": 20080
+  },
+  {
+   "kind": "status503",
+   "at_op": 6,
+   "requests_hit": 1,
+   "warnings": [
+    "状态行：保存中"
+   ],
+   "save_state": "saving"
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 6,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "35",
+    "revision": "01a2ad86-425e-76c3-b5d2-3953fa76c650",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": null,
+   "waited_ms": 25076
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 7,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "78",
+    "revision": "01a2ad86-425e-76c3-b5d2-3953fa76c650",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": null,
+   "waited_ms": 10088
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 8,
+   "context": "reopen_same",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "78",
+    "revision": "01a2ad86-425e-76c3-b5d2-3953fa76c650",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": [
+    "状态行：保存中"
+   ]
+  },
+  {
+   "kind": "warning_after_reopen_same",
+   "at_op": 8,
+   "texts": [
+    "状态行：保存中"
+   ]
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 9,
+   "context": "final",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "78",
+    "revision": "01a2ad86-425e-76c3-b5d2-3953fa76c650",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": null,
+   "waited_ms": 10013
+  }
+ ],
+ "saves": {
+  "requests": 3,
+  "ok": 2,
+  "faulted": 1,
+  "failed": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 150784,
+  "per_op_ms": [
+   2132,
+   2518,
+   0,
+   20286,
+   20326,
+   21851,
+   25081,
+   12269,
+   10746
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 301,
+    "scale": 0,
+    "seq": "0100"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.5,
+    "scale": 0,
+    "seq": "0100",
+    "dom_ms": 7.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 34,
+    "seq": "0100"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.4,
+    "scale": 34,
+    "seq": "0100",
+    "dom_ms": 2.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17,
+    "scale": 70,
+    "seq": "0100"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 7.6,
+    "scale": 1058,
+    "seq": "0100",
+    "pasted": 988
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.7,
+    "scale": 1058,
+    "seq": "0100",
+    "dom_ms": 4.6
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.2,
+    "scale": 1092,
+    "seq": "0100",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "page_open",
+    "ms": 260,
+    "scale": 1135,
+    "seq": "0100",
+    "how": "reopen_same"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0100",
+ "started_at": "2026-12-25T14:06:22.073Z",
+ "ended_at": "2026-12-25T14:08:52.857Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 9700 --id 100 --profile fault_status503 --force",
+ "minimized_ops": [
+  {
+   "op": "type_fast",
+   "sel": 2899,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。"
+  },
+  {
+   "op": "fault_on",
+   "kind": "status503",
+   "delay_ms": 7046,
+   "times": 2
+  },
+  {
+   "op": "paste",
+   "sel": 5715,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 463570358
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 5852
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 7965,
+   "body": "渡口的哑巴在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。",
+   "gap_ms": 120
+  },
+  {
+   "op": "fault_off",
+   "kind": "status503"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5535,
+   "where": "end",
+   "body": "渡口的哑巴在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 9,
+   "result": "fail",
+   "invariant": "save_stuck",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 8,
+   "result": "fail",
+   "invariant": "save_stuck",
+   "same": true
+  },
+  {
+   "note": "remove 0:type_fast",
+   "ops": 7,
+   "result": "blocked",
+   "invariant": null,
+   "same": false
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0100.json --minimized"
+}

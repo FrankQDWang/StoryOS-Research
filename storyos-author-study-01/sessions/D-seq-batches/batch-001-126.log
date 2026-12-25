@@ -1,0 +1,57 @@
+seq-0002 basic seed=2 → pass 10s sig=6b76e80321f6f30a
+seq-0001 basic seed=1 → pass 14s sig=ccb9d6f68a38386b
+seq-0003 basic seed=3 → pass 23s sig=49c024a410de6e6c
+seq-0004 basic seed=4 → pass 25s sig=282d80844cfc44e2
+seq-0005 basic seed=5 → pass 13s sig=6a2ede782abbf47a
+seq-0006 input seed=6 → pass 11s sig=868e78e5fba75008
+seq-0007 input seed=7 → pass 21s sig=5cd35c8caee9e20c
+seq-0008 input seed=8 → pass 25s sig=1f39d5b6138e8814
+seq-0009 input seed=9 → blocked (the caret did not go to paragraph 0 offset 0) 12s sig=2d8f8fb8e4b427cf
+seq-0010 input seed=10 → pass 20s sig=11f45612394db8c6
+seq-0012 input seed=12 → pass 19s sig=32bc25c767df5ae5
+seq-0013 input seed=13 → pass 13s sig=91d9303be186740d
+seq-0014 input seed=14 → pass 14s sig=f7bb03fdae4aff64
+seq-0011 input seed=11 → pass 71s sig=e674ad445b4ad726
+seq-0015 input seed=15 → pass 17s sig=98ea466aa69d993c
+seq-0016 input seed=16 → pass 30s sig=3bf0f78b131d0fd6
+seq-0017 input seed=17 → pass 33s sig=99a5c8ce7c38e3ab
+seq-0019 input seed=19 → blocked (the caret did not go to paragraph 0 offset 0) 10s sig=273c8e21ec40135c
+seq-0018 input seed=18 → pass 41s sig=da4de5a1fac2f56a
+seq-0020 input seed=20 → pass 22s sig=f9ed8c41609ae615
+seq-0021 input seed=21 → pass 21s sig=d3df7bdb63569648
+seq-0023 input seed=23 → blocked (the caret did not go to paragraph 0 offset 0) 9s sig=a142e016a4ec3015
+seq-0022 input seed=22 → pass 38s sig=963682b80dab2f3f
+seq-0024 input seed=24 → pass 15s sig=863714485ece14ac
+seq-0025 input seed=25 → pass 26s sig=f84bf39b60f6ce23
+seq-0026 input seed=26 → pass 26s sig=62d89b99cc45c794
+seq-0027 input seed=27 → pass 13s sig=1fcbc68de8e5e6ee
+seq-0029 input seed=29 → pass 22s sig=05e05676f87dd2bc
+seq-0028 input seed=28 → pass 42s sig=2923b20b572de521
+seq-0030 input seed=30 → pass 22s sig=b2d99b2e36b6578b
+seq-0031 structure seed=31 → pass 16s sig=28efeb33296283e6
+seq-0033 structure seed=33 → pass 18s sig=87ed870ed93e4469
+seq-0034 structure seed=34 → pass 9s sig=4f1326959f556874
+seq-0032 structure seed=32 → pass 46s sig=19d845203cd3697a
+seq-0035 structure seed=35 → pass 15s sig=3246fd9c9fafab65
+seq-0037 structure seed=37 → pass 10s sig=42802302dc7a3118
+seq-0036 structure seed=36 → pass 13s sig=41436f7a40f24b00
+seq-0039 structure seed=39 → pass 21s sig=03640be0bbb803eb
+seq-0038 structure seed=38 → pass 23s sig=1752049154ae386f
+seq-0041 structure seed=41 → pass 14s sig=3326ea97e0d3dfc6
+seq-0042 structure seed=42 → pass 9s sig=99c76d8c1a43057d
+seq-0043 structure seed=43 → fail [new_chapter @op8] 22s sig=e846557e69b4cbc7
+seq-0044 structure seed=44 → pass 6s sig=f4d1b9a7281b7cc4
+seq-0040 structure seed=40 → fail [new_chapter @op12] 25s sig=e4d6f833279c3be2
+seq-0045 structure seed=45 → pass 15s sig=e58c055c960a125a
+seq-0046 structure seed=46 → pass 18s sig=928fc7ab1bb9b6dc
+seq-0047 structure seed=47 → pass 12s sig=304ce42c0913a2a4
+seq-0049 structure seed=49 → pass 16s sig=64dbb1c6792f1162
+seq-0050 structure seed=50 → fail [wrong_chapter_shown @op11] 7s sig=d7cbc877c4c1b3a9
+seq-0051 undo seed=51 → pass 15s sig=a1d0862f6d249799
+seq-0052 undo seed=52 → pass 37s sig=099ab22445e96373
+seq-0048 structure seed=48 → fail [silent_overwrite @op11] 28s sig=0a29fcd3c1c506b7
+seq-0054 undo seed=54 → pass 24s sig=b08200d217ff2ce6
+seq-0053 undo seed=53 → pass 26s sig=cda49fe34ce6d6f9
+seq-0055 undo seed=55 → pass 24s sig=cd4033f2ac46c60b
+seq-0057 undo seed=57 → blocked (执行器错误：page.evaluate: Target page, context or browser has been closed) 25s sig=56d50e9295faf179
+seq-0056 undo seed=56 → blocked (执行器错误：page.evaluate: Target page, context or browser has been closed) 48s sig=4b7b511b7f6b2254

@@ -1,0 +1,210 @@
+{
+  "session": "D03",
+  "result_file_present": true,
+  "real_model_runs": 0,
+  "tasks": [
+    {
+      "id": "T1",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始标记 seq=2、成功标记 seq=49，其间 46 条命令，其中 31 条是真实浏览器动作（fill/click/type/press）。net.jsonl 有 2 次 POST /projects 和 2 次新建章节的 POST，全部 200；截图 0048 显示《静默带》目录有第一章、第二章，“本章 208 字”，截图 0084 显示《慢三分钟》目录有两章。完成条件“两本书各两章”成立。两处出入：(1) 自述“用 read 把四章全文比对”，但 T1 时间窗内只有 1 次 read（seq=47，《静默带》第一章）；其余三章当时只有 snap，而 snap 的内容不入记录，drafts/cmp.py 的修改时间（14:26:18）也晚于 T1 的成功标记（14:25:20）。这三章的逐字一致要靠后面的 read 才成立：seq=83、97、102 读出的文字里，T1 输入的段落与 events 里的输入原文逐字相同（复核者重算）。(2) 自述 actions=48，原始记录是 46 条命令、31 次真实动作。misoperations=1 对应 seq=6 的点击超时。字数 207/193/208/204 与“字符数+段落数−1”的重算一致。"
+    },
+    {
+      "id": "T2",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=50、成功 seq=85，其间 34 条命令、29 次真实动作。五轮都是 type → 点“第二章” → 点“第一章”（seq=58–60、63–65、68–70、73–75、78–80），全部 ok。seq=83 读出的第一章是 3 段 302 字，与 events 里的输入原文（两段 + 五句依次相连）逐字相同（复核者重算）；截图 0084 显示第三段含五句、“本章 304 字”。第二章没有混入任何一句：seq=102 读出的第二章前两段与 T1 输入逐字相同，全章等于“T1 两段 + 粘贴稿”。自述里每轮的中间字数（225/246/264/283/304、第二章始终 193）来自工具的差异输出，原始记录不保存它，只能确认与字数算法自洽。限制：五轮里保存请求都在切章请求之前约 180–250 毫秒已返回 200（net.jsonl 第 165→171、192→198、219→225、246→252、273→279 行），所以这次没有测到“还没保存就切章”的情况，见候选发现“快速切换没有落在保存窗口内”。"
+    },
+    {
+      "id": "T3",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=86、成功 seq=104，其间 17 条命令、10 次真实动作。seq=91 粘贴（drafts/T3-paste.txt：12 段、1564 字，不含换行；events 只保存粘贴内容的前 400 字，这 400 字是该文件的开头），随后 seq=92–93 在约 0.9 秒内切到《静默带》。seq=94、97 读出的《静默带》两章与输入原文逐字相同；seq=102 读出的《慢三分钟》第二章是 14 段 1756 字，等于“T1 两段 + T3-paste.txt 的 12 段”，逐字相同（复核者重算）。截图 0103 显示“本章 1769 字”，截图 0098 显示《静默带》第二章“本章 204 字”。出入：任务写的是“在第一本书里复制一大段”，作者是把本地文件放进剪贴板再粘贴，没有在书里选中复制；不影响完成条件。限制：粘贴的保存请求（net.jsonl 第 316 行，200）比打开项目菜单早约 0.4 秒完成，同样没有测到“保存未完成就切书”。"
+    },
+    {
+      "id": "T4",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=105、成功 seq=137，其间 31 条命令、15 次真实动作（含 newtab、两次 tab 切换、reload）。五张截图与自述逐项相符：0113 标签页 1 加句后“本章 319 字”；0116 标签页 0 仍是旧内容“本章 304 字”；0122 标签页 0 打字后第一段有新句、第三段出现标签页 1 的句子，“本章 330 字”；0125 标签页 1 仍是“本章 319 字”，没有第一段的新句；0132 标签页 1 再打字后两处都在，“本章 342 字”。seq=131（标签页 1）和 seq=136（标签页 0 刷新后）读出的全文都是 3 段 340 字，与输入原文逐字相同（复核者重算）。截图和记录里没有任何提示文字。net.jsonl 显示切换标签页时没有任何请求；在旧标签页打字时的顺序是：保存请求 200 → 重新读取本章 → 新建编辑会话 → 再一次保存请求 200（第 386–397、402–413 行）。完成条件是“记录结果”，记录属实：两处修改都保留，没有提示。只测了不同段落，没有测同一段落。"
+    },
+    {
+      "id": "T5",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=138、成功 seq=170，其间 31 条命令、16 次真实动作。删除：截图 0145 显示目录行内“确认删除此章节？”“取消”；net.jsonl 第 444 行 DELETE 200；截图 0148 显示目录只剩第一章，没有提示文字。撤销：seq=149 按 Control+z，net.jsonl 第 458 行 POST author-actions/undo 200；seq=154 读出的第二章与输入原文逐字相同；截图 0151 显示“更多”菜单为“撤销 ⌘Z”（可点）和“重做 ⇧⌘Z”（灰色）。重命名：seq=160–163，第 498 行 PATCH 200；截图 0166 左上角为“榆钱巷的钟”，截图 0174 首页列表也已更新。其他章节：seq=157、165、169 读出的三章与输入原文逐字相同。"
+    },
+    {
+      "id": "T6",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始 seq=171、成功 seq=191，其间 19 条命令、6 次真实动作（reopen、4 次 click 等）。seq=172 reopen 后上下文编号从 1 变为 2。截图 0174 首页列出“榆钱巷的钟”“静默带”。seq=177、180、186、189 读出的四章分别是 14 段 1756 字、3 段 340 字、2 段 207 字、2 段 203 字，全部与输入原文逐字相同（复核者重算）；截图 0181 为“本章 342 字”，0190 为“本章 204 字”。全部 15 次 read 里，两本书的专有人名没有一次出现在对方的书里。"
+    }
+  ],
+  "candidate_findings": [
+    {
+      "title": "同一章开两个标签页：另一页的修改不会自己出现，也没有提示，要在本页打字后才合并显示",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "标签页 1 在第一章第三段末尾加一句并保存后，切回未刷新的标签页 0，它仍显示旧内容“本章 304 字”。在标签页 0 第一段开头打字后，第三段立刻出现标签页 1 的那一句，字数变为 330；此时标签页 1 仍显示 319，直到在它里面再打字才出现标签页 0 的那一句（342）。全程没有任何提示。两处修改最终都保留，刷新后与预期逐字相同，没有丢字。",
+      "expected": "任务要求记录“两处都保留、一处丢失，还是出现提示”。作者把“另一页的修改不会自己出现、也没有提示、两页字数不同”记为摩擦。",
+      "evidence": [
+        "sessions/D03/shots/0116-T4-tab0-stale-before-edit.png",
+        "sessions/D03/shots/0122-T4-tab0-after-edit-merged.png",
+        "sessions/D03/shots/0125-T4-tab1-after-tab0-edit.png",
+        "sessions/D03/shots/0132-T4-tab1-final.png",
+        "sessions/D03/events.jsonl#seq=114",
+        "sessions/D03/events.jsonl#seq=119",
+        "sessions/D03/events.jsonl#seq=131",
+        "sessions/D03/events.jsonl#seq=136",
+        "sessions/D03/net.jsonl#line=386"
+      ],
+      "test_artifact_risk": "中。无头浏览器里用工具切换标签页，未必像真人切换那样触发页面的“重新可见/获得焦点”事件；net.jsonl 显示切换时没有任何请求。如果产品靠这类事件刷新，真人可能看到的是新内容，需要在真实浏览器里复现。另外只测了不同段落，同一段落的冲突没有测，不能据此推断。"
+    },
+    {
+      "title": "“本章 N 字”把分段也算进字数，比作者自己数的多",
+      "category": "MENTAL-MODEL",
+      "severity_guess": "P3",
+      "what_happened": "屏幕上的字数总是等于“正文字符数 + 段落数 − 1”。复核者用 events 里的输入原文重算了六处，全部吻合：206 字 2 段显示 207，192 字 2 段显示 193，207 字 2 段显示 208，203 字 2 段显示 204，1756 字 14 段显示 1769，340 字 3 段显示 342。",
+      "expected": "作者按自己输入的字数计数（97+109=206），预期屏幕显示相同的数。",
+      "evidence": [
+        "sessions/D03/shots/0048-T1-book2-ch1.png",
+        "sessions/D03/shots/0103-T3-book1-ch2-pasted.png",
+        "sessions/D03/shots/0181-T6-book1-ch1.png",
+        "sessions/D03/events.jsonl#seq=47",
+        "sessions/D03/events.jsonl#seq=102",
+        "sessions/D03/events.jsonl#seq=180"
+      ],
+      "test_artifact_risk": "低。差值在六处都等于段落数减一，与输入速度和并发无关。标点本来就计入，这一点作者和屏幕一致。"
+    },
+    {
+      "title": "保存状态只有短暂的“保存中”，没有“已保存”之类的确认",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "作者自述打字时正文下方出现“保存中”，随后消失，没有看到“已保存”文字。16 张截图都是静止状态，编辑区底部只有“本章 N 字”，没有任何保存状态文字。",
+      "expected": "作者想在每次操作后确认正文已保存，预期有一个持续可见的已保存标志。",
+      "evidence": [
+        "sessions/D03/shots/0084-T2-ch1-after-5-rounds.png",
+        "sessions/D03/shots/0113-T4-tab1-edited.png",
+        "sessions/D03/events.jsonl#seq=21"
+      ],
+      "test_artifact_risk": "中。“保存中”三个字只在作者自述里，没有截图拍到，snap 的内容也不入记录；能由原始记录确认的只有“静止状态下没有保存状态文字”。net.jsonl 里 25 次保存请求全部 200，耗时 8–29 毫秒。"
+    },
+    {
+      "title": "删除章节后屏幕上没有可撤销的提示，撤销入口只在“更多”菜单里",
+      "category": "DISCOVERABILITY",
+      "severity_guess": "P3",
+      "what_happened": "点“确认删除此章节？”后，章从目录消失，编辑区跳到第一章，屏幕上没有任何提示文字或撤销入口。作者直接试了 Ctrl+Z，章节和正文完整恢复（逐字相同）；之后打开“更多”菜单才看到“撤销”“重做”两项。",
+      "expected": "作者要“看能否撤销”，预期删除后屏幕上直接出现撤销的提示或入口。",
+      "evidence": [
+        "sessions/D03/shots/0145-T5-delete-confirm.png",
+        "sessions/D03/shots/0148-T5-after-delete.png",
+        "sessions/D03/shots/0151-T5-more-menu-after-undo.png",
+        "sessions/D03/events.jsonl#seq=146",
+        "sessions/D03/events.jsonl#seq=149",
+        "sessions/D03/events.jsonl#seq=154",
+        "sessions/D03/net.jsonl#line=458"
+      ],
+      "test_artifact_risk": "低。但作者第一次尝试（Ctrl+Z）就成功，没有被卡住；这是一位作者一次的观察，不能说明真人作者找不到。"
+    },
+    {
+      "title": "“更多”菜单里的快捷键写的是 ⌘Z、⇧⌘Z，作者实际按的是 Ctrl+Z",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "截图里“撤销”旁边是“⌘Z”，“重做”旁边是“⇧⌘Z”。作者按 Control+z 撤销成功。",
+      "expected": "菜单上写的快捷键与作者键盘上实际起作用的按键相同。",
+      "evidence": [
+        "sessions/D03/shots/0151-T5-more-menu-after-undo.png",
+        "sessions/D03/events.jsonl#seq=149"
+      ],
+      "test_artifact_risk": "中。metadata.json 只写了“headless Chromium”，没有记录浏览器向网站报告的操作系统；如果它报告的是 Mac，这个写法就是对的。需要在 Windows 或 Linux 的真实浏览器里确认。"
+    },
+    {
+      "title": "用 Ctrl+Z 撤销删除后，“重做”是灰色不可点，“撤销”仍可点",
+      "category": "MENTAL-MODEL",
+      "severity_guess": "P3",
+      "what_happened": "撤销删除章节之后打开“更多”菜单：“撤销 ⌘Z”可点，“重做 ⇧⌘Z”灰色。作者没有点其中任何一项，按 Esc 关掉了菜单。",
+      "expected": "作者只记录了事实，没有写预期。按常见编辑器的习惯，刚撤销过一步之后“重做”应当可用。",
+      "evidence": [
+        "sessions/D03/shots/0151-T5-more-menu-after-undo.png",
+        "sessions/D03/events.jsonl#seq=150",
+        "sessions/D03/events.jsonl#seq=152"
+      ],
+      "test_artifact_risk": "低，但含义不确定。可能是产品有意不让“撤销删除”被重做；“撤销”再点一次会撤销什么也没有测。复核者没有读产品设计，不能判定为缺陷。"
+    },
+    {
+      "title": "切回一本书时打开的是上次停留的那一章，不是第一章",
+      "category": "MENTAL-MODEL",
+      "severity_guess": "P3",
+      "what_happened": "从《静默带》切回《慢三分钟》后直接读正文，读到的是上次停留的第二章（seq=100 之后的 seq=102，seq=175 之后的 seq=177）；reopen 之后也是如此。作者每次要看章标题确认，再点“第一章”。",
+      "expected": "作者的行为约束是“每次切换后核对当前是哪本书”，记录里把“需要自己看章标题确认”记为摩擦。",
+      "evidence": [
+        "sessions/D03/events.jsonl#seq=52",
+        "sessions/D03/events.jsonl#seq=54",
+        "sessions/D03/events.jsonl#seq=100",
+        "sessions/D03/events.jsonl#seq=102",
+        "sessions/D03/events.jsonl#seq=175",
+        "sessions/D03/events.jsonl#seq=177"
+      ],
+      "test_artifact_risk": "低。但这很可能是有意的“回到上次位置”，章标题和目录高亮都显示了当前章；作者没有因此写错章。证据强度弱，只宜作为多作品作者的一条观察。"
+    },
+    {
+      "title": "新建项目后点正文下方的空白段落，点击 8 秒超时",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "seq=6 点击元素 e72 报“locator.click: Timeout 8000ms exceeded.”。随后 seq=7 直接打字，文字进了正文（seq=83 读出的第一段与输入逐字相同）。同类的“点正文”动作在另外三个空章里都成功（seq=17、30、39）。",
+      "expected": "作者预期点一下正文区就能开始写。",
+      "evidence": [
+        "sessions/D03/events.jsonl#seq=6",
+        "sessions/D03/events.jsonl#seq=7",
+        "sessions/D03/events.jsonl#seq=17"
+      ],
+      "test_artifact_risk": "高。这是自动化点击的可操作性判断超时，全场只此一次，没有截图；真人点同一位置是否有反应无从得知。不应记为产品问题。"
+    },
+    {
+      "title": "“打完立刻切章/切书”没有落在保存窗口内，T2、T3 的结论不覆盖“未保存就切走”",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "T2 五轮里，每句话的保存请求都在切章请求之前约 180–250 毫秒返回 200；T3 的粘贴保存请求比打开项目菜单早约 0.4 秒返回 200。原因是工具每个动作之后固定等约 0.36 秒，而产品在最后一次按键后约 0.3 秒就保存。所以原始记录能支持的是“保存完成后约 0.2 秒内切走不丢字”，不能支持“保存前切走也不丢字”。",
+      "expected": "任务意图是“不停顿地立刻点到第二章”，想测的是保存未完成时切换会不会丢句或串章。",
+      "evidence": [
+        "sessions/D03/net.jsonl#line=165",
+        "sessions/D03/net.jsonl#line=171",
+        "sessions/D03/net.jsonl#line=192",
+        "sessions/D03/net.jsonl#line=198",
+        "sessions/D03/net.jsonl#line=273",
+        "sessions/D03/net.jsonl#line=279",
+        "sessions/D03/net.jsonl#line=316",
+        "sessions/D03/events.jsonl#seq=63",
+        "sessions/D03/events.jsonl#seq=64",
+        "sessions/D03/events.jsonl#seq=91",
+        "sessions/D03/events.jsonl#seq=92"
+      ],
+      "test_artifact_risk": "高。这是测试工具的节奏造成的覆盖缺口，不是产品现象。要测保存窗口内的切换，需要一个打字后不等待、直接点击的脚本回放。"
+    },
+    {
+      "title": "删除章节后，页面又请求了一次刚删掉的章，得到 404 并在控制台报错",
+      "category": "BUG",
+      "severity_guess": "P3",
+      "what_happened": "DELETE 该章返回 200 之后 13 毫秒，页面对同一章发出 GET，返回 404，控制台记下“Failed to load resource: the server responded with a status of 404 (Not Found)”。这是全场唯一的非 200 响应和唯一的控制台错误。屏幕上没有任何可见后果，页面随即打开了第一章。",
+      "expected": "删除成功后不再读取已删除的章。",
+      "evidence": [
+        "sessions/D03/net.jsonl#line=444",
+        "sessions/D03/net.jsonl#line=447",
+        "sessions/D03/net.jsonl#line=448",
+        "sessions/D03/shots/0148-T5-after-delete.png"
+      ],
+      "test_artifact_risk": "低。但作者看不到它，不在作者的记录里；只是一次删除的观察，对作者没有影响。"
+    }
+  ],
+  "worked_well": [
+    "全部 15 次 read 读出的正文，与复核者用 events 里的输入原文（加 drafts/T3-paste.txt）独立拼出的预期逐字相同；drafts 里四份 expected 文件也与这份独立预期相同。",
+    "两本书都有同名人物“周衡”，用书名菜单切换 6 次；15 次 read 里，一本书的专有人名没有一次出现在另一本书里。",
+    "打一句、切到第二章、切回第一章，重复五次：五句都在第一章第三段，第二章没有多出任何一句。",
+    "一次粘贴 12 段 1564 字后约 0.9 秒切到另一本书：粘贴内容完整，12 个换行各成一段，另一本书两章未变。",
+    "两个标签页编辑同一章的不同段落：两处修改都保留，刷新后一致。",
+    "删除章节有二次确认；Ctrl+Z 一次就把章节和正文完整恢复。",
+    "重命名项目后，编辑页左上角和首页列表都显示新书名。",
+    "关闭浏览器再打开后，两本书的书名、章节数和四章正文都与关闭前相同。",
+    "net.jsonl 的 559 个请求里，558 个是 200；25 次正文保存请求全部 200，耗时 8–29 毫秒。"
+  ]
+}

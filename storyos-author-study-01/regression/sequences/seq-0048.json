@@ -1,0 +1,478 @@
+{
+ "id": "seq-0048",
+ "seed": 48,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 325997,
+ "answers_429": [],
+ "host_load": {
+  "start": 8.58,
+  "end": 8.65
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "老周在漏雨的候船室里听见有人喊自己的小名，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 9896,
+   "body": "修表匠在晒网的空场边用粉笔在地上画了一条线，雨点落在铁皮上。",
+   "gap_ms": 260
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 6939,
+   "body": "老周在堤岸尽头用粉笔在地上画了一条线，谁也没有说话。",
+   "gap_ms": 0
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "旧票"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 1235,
+   "body": "送信的邮差在挂着铜铃的门廊下看着雾一寸一寸地退，钟敲了四下。",
+   "gap_ms": 120
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 112
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "雾灯"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2981
+  },
+  {
+   "op": "type_fast",
+   "sel": 2815,
+   "where": "mid",
+   "body": "老周在晒网的空场边用粉笔在地上画了一条线，风忽然停了。"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 2684
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 8837,
+   "body": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，天就亮了。",
+   "gap_ms": 260
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 8689,
+   "body": "她的弟弟在晒网的空场边把"
+  }
+ ],
+ "signature": "1f69d47b5d3ea43e",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_then_switch|end|small,p1,c1,hist,nofault|>type_then_switch|end|small,p1,c1,hist,nofault|>new_chapter|menu_below|small,p1,c1,hist,nofault|>type_then_switch|other_chapter|empty,p1,c2,hist,nofault|gap120>switch_chapter|other_chapter|small,p1,c2,hist,nofault|>new_chapter|menu_below|small,p1,c2,hist,nofault|>switch_chapter|other_chapter|empty,p1,c3+,hist,nofault|>type_fast|mid|small,p1,c3+,hist,nofault|>delete_chapter|other|small,p1,c3+,hist,nofault|>type_then_switch|other_chapter|small,p1,c2,hist,nofault|gap260",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "wrong_chapter_shown",
+   "chapter": "C1 第一章",
+   "at_op": 10,
+   "expected_excerpt": "⟦第一章⟧",
+   "actual_excerpt": "⟦旧票2⟧",
+   "diff": {
+    "at": 0,
+    "expected_length": 3,
+    "actual_length": 3,
+    "expected_only": "第一章",
+    "actual_only": "旧票2"
+   }
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 736,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在漏雨的候船室里听见有人喊自己的小名，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 18,
+     "max_gap_ms": 33
+    }
+   },
+   "ms": 1252,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_then_switch",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1990,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在晒网的空场边用粉笔在地上画了一条线，雨点落在铁皮上。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 23
+    }
+   },
+   "ms": 1071,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_then_switch",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3069,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在堤岸尽头用粉笔在地上画了一条线，谁也没有说话。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 16
+    }
+   },
+   "ms": 1014,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4084,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "旧票2"
+   },
+   "ms": 483,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_then_switch",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 4568,
+   "variant": "other_chapter",
+   "timing": "gap120",
+   "resolved": {
+    "from": "旧票2",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 989,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 5559,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "旧票2"
+   },
+   "ms": 293,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "new_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 5852,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "雾灯3"
+   },
+   "ms": 340,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_chapter",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 6196,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "旧票2"
+   },
+   "ms": 146,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 6342,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 16,
+    "text": "老周在晒网的空场边用粉笔在地上画了一条线，风忽然停了。@C2N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 17
+    }
+   },
+   "ms": 900,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "delete_chapter",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 7243,
+   "variant": "other",
+   "resolved": {
+    "deleted": "雾灯3",
+    "opened": "旧票2"
+   },
+   "ms": 55137,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_then_switch",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 62384,
+   "variant": "other_chapter",
+   "timing": "gap260",
+   "resolved": {
+    "from": "旧票2",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 18891,
+   "save_state_after": "saving"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 81503,
+  "per_op_ms": [
+   1252,
+   1071,
+   1014,
+   483,
+   989,
+   293,
+   340,
+   146,
+   900,
+   55137,
+   18891
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 532,
+    "scale": 0,
+    "seq": "0048"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 23.6,
+    "scale": 0,
+    "seq": "0048",
+    "dom_ms": 14.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 41.9,
+    "scale": 35,
+    "seq": "0048"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.1,
+    "scale": 35,
+    "seq": "0048",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.7,
+    "scale": 71,
+    "seq": "0048"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.2,
+    "scale": 71,
+    "seq": "0048",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.6,
+    "scale": 103,
+    "seq": "0048"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 21,
+    "scale": 36,
+    "seq": "0048",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 103,
+    "seq": "0048"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 34,
+    "scale": 36,
+    "seq": "0048"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 49,
+    "scale": 36,
+    "seq": "0048"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.9,
+    "scale": 36,
+    "seq": "0048",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.4,
+    "scale": 69,
+    "seq": "0048"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 77,
+    "scale": 103,
+    "seq": "0048",
+    "after_input": true
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0048",
+ "started_at": "2026-12-25T14:35:49.148Z",
+ "ended_at": "2026-12-25T14:37:10.651Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 48 --id 48 --profile structure --force",
+ "minimized_ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "老周在漏雨的候船室里听见有人喊自己的小名，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 9896,
+   "body": "修表匠在晒网的空场边用粉笔在地上画了一条线，雨点落在铁皮上。",
+   "gap_ms": 260
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 6939,
+   "body": "老周在堤岸尽头用粉笔在地上画了一条线，谁也没有说话。",
+   "gap_ms": 0
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "旧票"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 1235,
+   "body": "送信的邮差在挂着铜铃的门廊下看着雾一寸一寸地退，钟敲了四下。",
+   "gap_ms": 120
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 112
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "雾灯"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2981
+  },
+  {
+   "op": "type_fast",
+   "sel": 2815,
+   "where": "mid",
+   "body": "老周在晒网的空场边用粉笔在地上画了一条线，风忽然停了。"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 2684
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 8837,
+   "body": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，天就亮了。",
+   "gap_ms": 260
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 8689,
+   "body": "她的弟弟在晒网的空场边把"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 12,
+   "result": "pass",
+   "invariant": null,
+   "same": false
+  }
+ ],
+ "minimized_verified": false,
+ "flaky": true,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0048.json --minimized"
+}

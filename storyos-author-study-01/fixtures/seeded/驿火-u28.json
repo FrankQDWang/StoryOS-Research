@@ -1,0 +1,405 @@
+{
+  "title": "驿火",
+  "user_index": 28,
+  "project_id": "01a2ad99-1777-7633-8a17-0e4c1442db3b",
+  "volumes": [
+    {
+      "title": "卷一 青石",
+      "volume_id": "01a2ad99-177f-7b01-9f2a-3a3f758ead27",
+      "chapters": 9
+    },
+    {
+      "title": "卷二 朔庭",
+      "volume_id": "01a2ad9a-04bf-7a92-abd9-8e8be52c0562",
+      "chapters": 9
+    },
+    {
+      "title": "卷三 南行",
+      "volume_id": "01a2ad9b-d75b-7a02-b1c4-6019ace2963f",
+      "chapters": 9
+    },
+    {
+      "title": "卷四 归驿",
+      "volume_id": "01a2ad9d-ac41-72f2-b1ac-bf7354d61834",
+      "chapters": 9
+    }
+  ],
+  "chapters": [
+    {
+      "title": "第一章 夜火",
+      "chapter_id": "01a2ad99-177f-7b01-9f2a-3a4c7301bfe5",
+      "volume": "卷一 青石",
+      "kind": "core",
+      "source_file": "core01.txt",
+      "paragraphs": 80,
+      "chars": 3266,
+      "verified": true
+    },
+    {
+      "title": "第二章 马厩",
+      "chapter_id": "01a2ad99-17ba-7332-8c78-98337a79431d",
+      "volume": "卷一 青石",
+      "kind": "core",
+      "source_file": "core02.txt",
+      "paragraphs": 82,
+      "chars": 3402,
+      "verified": true
+    },
+    {
+      "title": "第三章 候信",
+      "chapter_id": "01a2ad99-17f9-7c43-9eaf-17f67130f0da",
+      "volume": "卷一 青石",
+      "kind": "fill",
+      "source_file": "fill01.txt",
+      "paragraphs": 36,
+      "chars": 3160,
+      "verified": true
+    },
+    {
+      "title": "第四章 晒料",
+      "chapter_id": "01a2ad99-1832-7a80-9711-fd35694d2f36",
+      "volume": "卷一 青石",
+      "kind": "fill",
+      "source_file": "fill02.txt",
+      "paragraphs": 37,
+      "chars": 3149,
+      "verified": true
+    },
+    {
+      "title": "第五章 渡黑水",
+      "chapter_id": "01a2ad99-1876-76e3-b7c9-d79bd9eb1455",
+      "volume": "卷一 青石",
+      "kind": "core",
+      "source_file": "core03.txt",
+      "paragraphs": 82,
+      "chars": 3487,
+      "verified": true
+    },
+    {
+      "title": "第六章 白草黄芦",
+      "chapter_id": "01a2ad99-18bf-7d32-8657-575116fbb2ee",
+      "volume": "卷一 青石",
+      "kind": "fill",
+      "source_file": "fill03.txt",
+      "paragraphs": 37,
+      "chars": 3179,
+      "verified": true
+    },
+    {
+      "title": "第七章 野狐驿",
+      "chapter_id": "01a2ad9a-01bb-7072-b4e3-896e7956bd9b",
+      "volume": "卷一 青石",
+      "kind": "fill",
+      "source_file": "fill04.txt",
+      "paragraphs": 36,
+      "chars": 3162,
+      "verified": true
+    },
+    {
+      "title": "第八章 临朔",
+      "chapter_id": "01a2ad9a-020b-70a1-9c44-f0c06a391ebe",
+      "volume": "卷一 青石",
+      "kind": "fill",
+      "source_file": "fill05.txt",
+      "paragraphs": 34,
+      "chars": 3143,
+      "verified": true
+    },
+    {
+      "title": "第九章 朔庭城",
+      "chapter_id": "01a2ad9a-0460-7c10-9b2f-70388e793366",
+      "volume": "卷一 青石",
+      "kind": "core",
+      "source_file": "core04.txt",
+      "paragraphs": 70,
+      "chars": 3202,
+      "verified": true
+    },
+    {
+      "title": "第十章 槐荫馆",
+      "chapter_id": "01a2ad9a-04d3-7af3-ba57-6b529550b3c0",
+      "volume": "卷二 朔庭",
+      "kind": "fill",
+      "source_file": "fill06.txt",
+      "paragraphs": 41,
+      "chars": 3151,
+      "verified": true
+    },
+    {
+      "title": "第十一章 墙外市声",
+      "chapter_id": "01a2ad9a-ec03-7f53-9edb-6e5f503ca0bd",
+      "volume": "卷二 朔庭",
+      "kind": "fill",
+      "source_file": "fill07.txt",
+      "paragraphs": 39,
+      "chars": 3182,
+      "verified": true
+    },
+    {
+      "title": "第十二章 换药",
+      "chapter_id": "01a2ad9a-ec59-7c81-a76f-4f81c7308342",
+      "volume": "卷二 朔庭",
+      "kind": "fill",
+      "source_file": "fill08.txt",
+      "paragraphs": 38,
+      "chars": 3172,
+      "verified": true
+    },
+    {
+      "title": "第十三章 候节帅",
+      "chapter_id": "01a2ad9a-eca7-71a2-a3b9-cbdd137375f3",
+      "volume": "卷二 朔庭",
+      "kind": "fill",
+      "source_file": "fill09.txt",
+      "paragraphs": 37,
+      "chars": 3136,
+      "verified": true
+    },
+    {
+      "title": "第十四章 节堂",
+      "chapter_id": "01a2ad9a-ecf6-7d43-af0c-f5eba31ccc80",
+      "volume": "卷二 朔庭",
+      "kind": "core",
+      "source_file": "core05.txt",
+      "paragraphs": 81,
+      "chars": 3523,
+      "verified": true
+    },
+    {
+      "title": "第十五章 添岗",
+      "chapter_id": "01a2ad9a-ed52-7632-bfba-9086b030e174",
+      "volume": "卷二 朔庭",
+      "kind": "fill",
+      "source_file": "fill10.txt",
+      "paragraphs": 38,
+      "chars": 3144,
+      "verified": true
+    },
+    {
+      "title": "第十六章 城南消息",
+      "chapter_id": "01a2ad9b-d668-7af3-bd81-831febf4e671",
+      "volume": "卷二 朔庭",
+      "kind": "fill",
+      "source_file": "fill11.txt",
+      "paragraphs": 43,
+      "chars": 3214,
+      "verified": true
+    },
+    {
+      "title": "第十七章 馆中长日",
+      "chapter_id": "01a2ad9b-d6b2-7a43-8d40-8027005c0c99",
+      "volume": "卷二 朔庭",
+      "kind": "fill",
+      "source_file": "fill12.txt",
+      "paragraphs": 43,
+      "chars": 3164,
+      "verified": true
+    },
+    {
+      "title": "第十八章 秋鼓",
+      "chapter_id": "01a2ad9b-d704-7c03-9626-ea149bbece5e",
+      "volume": "卷二 朔庭",
+      "kind": "fill",
+      "source_file": "fill13.txt",
+      "paragraphs": 43,
+      "chars": 3153,
+      "verified": true
+    },
+    {
+      "title": "第十九章 槐叶",
+      "chapter_id": "01a2ad9b-d76c-7e62-8725-367bf60f1275",
+      "volume": "卷三 南行",
+      "kind": "fill",
+      "source_file": "fill14.txt",
+      "paragraphs": 38,
+      "chars": 3141,
+      "verified": true
+    },
+    {
+      "title": "第二十章 旧图",
+      "chapter_id": "01a2ad9b-d7cd-7c80-b2aa-330947131601",
+      "volume": "卷三 南行",
+      "kind": "core",
+      "source_file": "core06.txt",
+      "paragraphs": 79,
+      "chars": 3318,
+      "verified": true
+    },
+    {
+      "title": "第二十一章 东柳堡",
+      "chapter_id": "01a2ad9c-c115-7bf3-9bd6-4ae0599e0b88",
+      "volume": "卷三 南行",
+      "kind": "fill",
+      "source_file": "fill15.txt",
+      "paragraphs": 38,
+      "chars": 3206,
+      "verified": true
+    },
+    {
+      "title": "第二十二章 苦水铺",
+      "chapter_id": "01a2ad9c-c17b-7243-a304-5ff077a8a30f",
+      "volume": "卷三 南行",
+      "kind": "fill",
+      "source_file": "fill16.txt",
+      "paragraphs": 35,
+      "chars": 3150,
+      "verified": true
+    },
+    {
+      "title": "第二十三章 盐池",
+      "chapter_id": "01a2ad9c-c1d8-7af1-acf6-dce69997eeca",
+      "volume": "卷三 南行",
+      "kind": "fill",
+      "source_file": "fill17.txt",
+      "paragraphs": 39,
+      "chars": 3170,
+      "verified": true
+    },
+    {
+      "title": "第二十四章 三眼井",
+      "chapter_id": "01a2ad9c-c238-7363-91d1-15837cc78832",
+      "volume": "卷三 南行",
+      "kind": "fill",
+      "source_file": "fill18.txt",
+      "paragraphs": 33,
+      "chars": 3127,
+      "verified": true
+    },
+    {
+      "title": "第二十五章 石炭沟",
+      "chapter_id": "01a2ad9c-c2a0-7340-9ce1-ef343f39cb82",
+      "volume": "卷三 南行",
+      "kind": "fill",
+      "source_file": "fill19.txt",
+      "paragraphs": 44,
+      "chars": 3193,
+      "verified": true
+    },
+    {
+      "title": "第二十六章 沙蒿坡",
+      "chapter_id": "01a2ad9d-ab53-7d60-8051-b0a35e31d26c",
+      "volume": "卷三 南行",
+      "kind": "fill",
+      "source_file": "fill20.txt",
+      "paragraphs": 43,
+      "chars": 3261,
+      "verified": true
+    },
+    {
+      "title": "第二十七章 饮马川",
+      "chapter_id": "01a2ad9d-abc6-7361-81c2-4b159a97f8f6",
+      "volume": "卷三 南行",
+      "kind": "core",
+      "source_file": "core07.txt",
+      "paragraphs": 82,
+      "chars": 3644,
+      "verified": true
+    },
+    {
+      "title": "第二十八章 饮马驿",
+      "chapter_id": "01a2ad9d-ac4d-7261-afe9-712c80227afe",
+      "volume": "卷四 归驿",
+      "kind": "fill",
+      "source_file": "fill21.txt",
+      "paragraphs": 36,
+      "chars": 3161,
+      "verified": true
+    },
+    {
+      "title": "第二十九章 牛栏驿",
+      "chapter_id": "01a2ad9d-acad-7900-be84-8875d4f458a7",
+      "volume": "卷四 归驿",
+      "kind": "fill",
+      "source_file": "fill22.txt",
+      "paragraphs": 35,
+      "chars": 3115,
+      "verified": true
+    },
+    {
+      "title": "第三十章 长亭驿",
+      "chapter_id": "01a2ad9e-9586-7341-b14a-e85b03ab0d70",
+      "volume": "卷四 归驿",
+      "kind": "fill",
+      "source_file": "fill23.txt",
+      "paragraphs": 36,
+      "chars": 3155,
+      "verified": true
+    },
+    {
+      "title": "第三十一章 清水驿",
+      "chapter_id": "01a2ad9e-9616-7bc3-a4bf-f1565be38b3d",
+      "volume": "卷四 归驿",
+      "kind": "fill",
+      "source_file": "fill24.txt",
+      "paragraphs": 41,
+      "chars": 3175,
+      "verified": true
+    },
+    {
+      "title": "第三十二章 三岔驿",
+      "chapter_id": "01a2ad9e-96ef-7312-867c-28109ff2dfe6",
+      "volume": "卷四 归驿",
+      "kind": "fill",
+      "source_file": "fill25.txt",
+      "paragraphs": 38,
+      "chars": 3180,
+      "verified": true
+    },
+    {
+      "title": "第三十三章 落雁驿",
+      "chapter_id": "01a2ad9e-9750-78a0-9c04-b3a9330e9b99",
+      "volume": "卷四 归驿",
+      "kind": "fill",
+      "source_file": "fill26.txt",
+      "paragraphs": 35,
+      "chars": 3135,
+      "verified": true
+    },
+    {
+      "title": "第三十四章 板桥驿",
+      "chapter_id": "01a2ad9e-97dc-7782-84bc-0fe027750362",
+      "volume": "卷四 归驿",
+      "kind": "fill",
+      "source_file": "fill27.txt",
+      "paragraphs": 40,
+      "chars": 3129,
+      "verified": true
+    },
+    {
+      "title": "第三十五章 柳林驿",
+      "chapter_id": "01a2ad9f-7fff-7d63-8150-b90aae9b6576",
+      "volume": "卷四 归驿",
+      "kind": "fill",
+      "source_file": "fill28.txt",
+      "paragraphs": 35,
+      "chars": 3126,
+      "verified": true
+    },
+    {
+      "title": "第三十六章 驿火",
+      "chapter_id": "01a2ad9f-80fa-7070-8921-efb5bdc683d1",
+      "volume": "卷四 归驿",
+      "kind": "core",
+      "source_file": "core08.txt",
+      "paragraphs": 89,
+      "chars": 3416,
+      "verified": true
+    }
+  ],
+  "total_chars": 115791,
+  "seeded_at": "2026-12-25T14:34:18.063Z",
+  "method": "public command API",
+  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+  "verified": true,
+  "tree_verified": true,
+  "total_paragraphs": 1713,
+  "product_character_count": 115791,
+  "current_chapter_id": "01a2ad9f-80fa-7070-8921-efb5bdc683d1",
+  "source": "fixtures/works/long-jiakong",
+  "count_profile": "storyos.statistics.unicode-16.0.0.v1: Unicode scalar values, and one line feed between two paragraphs",
+  "elapsed_seconds": 480,
+  "author_undo_frontier_chapter_id": "01a2ad9f-80fa-7070-8921-efb5bdc683d1",
+  "command_challenges_shared_budget": 74,
+  "author_edits": 124,
+  "budget_wait_seconds": 416
+}

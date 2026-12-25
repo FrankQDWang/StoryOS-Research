@@ -1,0 +1,743 @@
+{
+ "id": "seq-0056",
+ "seed": 56,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 150,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.59,
+  "end": 6.31
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在漏雨的候船室里把一封没有署名的信折了又折，没有回头。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7546,
+   "where": "end",
+   "body": "老周在灯塔底下的石阶上用粉笔在地上画了一条线，钟敲了四下。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 2678,
+   "chunks": [
+    "老周在晒网的空场边把怀表贴在耳朵上，",
+    "送信的邮差在漏雨的候船室里把怀表贴在",
+    "船上的少年在退潮"
+   ],
+   "pause_ms": 889
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 1345
+  },
+  {
+   "op": "type_paused",
+   "sel": 6148,
+   "chunks": [
+    "修表匠在堤岸尽头听见有人喊自己的小名",
+    "船上的少年在堤岸尽头把怀表贴在",
+    "老周在没有路牌的"
+   ],
+   "pause_ms": 665
+  },
+  {
+   "op": "type_fast",
+   "sel": 5549,
+   "where": "end",
+   "body": "守灯的人在堤岸尽头把半截蜡烛按灭在碗里，钟敲了四下。"
+  },
+  {
+   "op": "undo",
+   "times": 5,
+   "gap_ms": 400
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 120
+  },
+  {
+   "op": "paste",
+   "sel": 9149,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 394149422
+  },
+  {
+   "op": "paste",
+   "sel": 2790,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 329918272
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 1,
+   "gap_ms": 120
+  }
+ ],
+ "signature": "f7da99b6784e0cfd",
+ "signature_normalized": "none;none;type150ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>delete_chapter|skipped_single_chapter|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>undo|x5:page_step+page_step+page_step+page_step+page_step|small,p1,c1,hist,nofault|gap400>undo|x3:page_step+page_step+page_step|small,p1,c1,hist,nofault|gap120>paste|1000|small,p1,c1,hist,nofault|>paste|1000_multi|mid,p1,c1,hist,nofault|>undo|x1:page_step|mid,p2-3,c1,hist,nofault|gap120>redo|ctrl_shift_zx1:page_step|mid,p1,c1,hist,nofault|gap400>redo|ctrl_yx1:nothing_to_redo|mid,p2-3,c1,hist,nofault|gap120",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 343,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在漏雨的候船室里把一封没有署名的信折了又折，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 150,
+     "real_ms_per_char": 156,
+     "max_gap_ms": 167
+    }
+   },
+   "ms": 6139,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6484,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在灯塔底下的石阶上用粉笔在地上画了一条线，钟敲了四下。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 150,
+     "real_ms_per_char": 158,
+     "max_gap_ms": 164
+    }
+   },
+   "ms": 5947,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 12432,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 9808,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "delete_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 22241,
+   "variant": "skipped_single_chapter",
+   "ms": 97,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 22339,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 8777,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 31116,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在堤岸尽头把半截蜡烛按灭在碗里，钟敲了四下。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 166
+    }
+   },
+   "ms": 5598,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 36716,
+   "variant": "x5:page_step+page_step+page_step+page_step+page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 4110,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 40827,
+   "variant": "x3:page_step+page_step+page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1928,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 42755,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 505,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "paste",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 43261,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 719,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "undo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 43981,
+   "variant": "x1:page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "paste",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 798,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "redo",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 44779,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 689,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "redo",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 45468,
+   "variant": "ctrl_yx1:nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 4763,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 10,
+   "how": "page_step",
+   "exact": true,
+   "target": "paste",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 21,
+  "ok": 21,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 50609,
+  "per_op_ms": [
+   6139,
+   5947,
+   9808,
+   97,
+   8777,
+   5598,
+   4110,
+   1928,
+   505,
+   719,
+   798,
+   689,
+   4763
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 256,
+    "scale": 0,
+    "seq": "0056"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.7,
+    "scale": 0,
+    "seq": "0056",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.1,
+    "scale": 37,
+    "seq": "0056"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.8,
+    "scale": 37,
+    "seq": "0056",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 72,
+    "seq": "0056"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.4,
+    "scale": 72,
+    "seq": "0056",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.2,
+    "scale": 90,
+    "seq": "0056"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.4,
+    "scale": 108,
+    "seq": "0056"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.7,
+    "scale": 122,
+    "seq": "0056"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.2,
+    "scale": 122,
+    "seq": "0056",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 140,
+    "seq": "0056"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.2,
+    "scale": 155,
+    "seq": "0056"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 169,
+    "seq": "0056"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.5,
+    "scale": 169,
+    "seq": "0056",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.2,
+    "scale": 201,
+    "seq": "0056"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.5,
+    "scale": 201,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 6.3,
+    "scale": 201,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 33.4,
+    "scale": 169,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 7.5,
+    "scale": 169,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.5,
+    "scale": 155,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 3.9,
+    "scale": 155,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 140,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.4,
+    "scale": 140,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.5,
+    "scale": 122,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 3.9,
+    "scale": 122,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.2,
+    "scale": 108,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.1,
+    "scale": 108,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.2,
+    "scale": 90,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 8,
+    "scale": 90,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 72,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 9.9,
+    "scale": 72,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 9.5,
+    "scale": 1025,
+    "seq": "0056",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.6,
+    "scale": 1025,
+    "seq": "0056"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 15.6,
+    "scale": 2015,
+    "seq": "0056",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.5,
+    "scale": 2015,
+    "seq": "0056"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 32.1,
+    "scale": 2015,
+    "seq": "0056"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.4,
+    "scale": 2015,
+    "seq": "0056",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.2,
+    "scale": 1025,
+    "seq": "0056"
+   },
+   {
+    "kind": "page_open",
+    "ms": 144,
+    "scale": 2015,
+    "seq": "0056",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:38:44.320Z",
+ "ended_at": "2026-12-25T14:39:34.929Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 56 --id 56 --profile undo --force"
+}

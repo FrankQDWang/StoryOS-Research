@@ -1,0 +1,476 @@
+{
+ "id": "seq-0080",
+ "seed": 80,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 6.43,
+  "end": 6.31
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在没有路牌的岔口把一封没有署名的信折了又折，天就亮了。"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 6728,
+   "body": "她的弟弟在漏雨的候船室里用粉笔在地上画了一条线，谁也没有说话。",
+   "gap_ms": 400,
+   "profile": "same"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 5886,
+   "body": "守灯的人在漏雨的候船室里把怀表贴在耳朵上，水面起了一层细纹。",
+   "gap_ms": 0
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "长堤"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5427,
+   "where": "start",
+   "body": "渡口的哑巴在堤岸尽头用粉笔在地上画了一条线，钟敲了四下。"
+  },
+  {
+   "op": "paste",
+   "sel": 5356,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 388491915
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 2552,
+   "body": "船上的少年在退潮后的滩涂上听见有人喊自己的小名，门在身后合上。",
+   "gap_ms": 600
+  },
+  {
+   "op": "two_tab",
+   "sel": 3045,
+   "same": true,
+   "concurrent": true,
+   "body": "修表匠在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。",
+   "body2": "渡口的哑巴在挂着铜铃的门廊下替别人守了一夜的炉火，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3196,
+   "where": "mid",
+   "body": "她的弟弟在退潮后的滩涂上把半截蜡烛按灭在碗里，没有回头。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7277,
+   "where": "end",
+   "body": "测绘员在灯塔底下的石阶上用粉笔在地上画了一条线，钟敲了四下。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "signature": "bdbde994e2cebe80",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_then_reopen|same:save_started|small,p1,c1,hist,nofault|gap400>type_then_reload|no_save_started|small,p1,c1,nohist,nofault|gap0>new_chapter|menu_below|small,p1,c1,nohist,nofault|>type_fast|end|empty,p1,c2,hist,nofault|>paste|1000|small,p1,c2,hist,nofault|>type_then_reload|save_started|mid,p1,c2,hist,nofault|gap600>two_tab||mid,p1,c2,nohist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 长堤2",
+   "at_op": 7,
+   "expected_excerpt": "N6@船上的少年在退潮后的滩涂上听见有人喊自己的小名，门在身后合上。@C2N7@⟦修表匠在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。@C2N8@⟧渡口的哑巴在挂着铜铃的门廊下替别人守了一夜的炉火，天就亮了。@C2N9@",
+   "actual_excerpt": "N6@船上的少年在退潮后的滩涂上听见有人喊自己的小名，门在身后合上。@C2N7@⟦⟧渡口的哑巴在挂着铜铃的门廊下替别人守了一夜的炉火，天就亮了。@C2N9@",
+   "diff": {
+    "at": 1059,
+    "expected_length": 1129,
+    "actual_length": 1095,
+    "expected_only": "修表匠在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。@C2N8@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adaa-e0e3-70e2-b8f1-7b27258bf62b",
+    "frontier": "9",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": true,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 485,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在没有路牌的岔口把一封没有署名的信折了又折，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 45,
+     "real_ms_per_char": 54,
+     "max_gap_ms": 69
+    }
+   },
+   "ms": 2633,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_then_reopen",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3124,
+   "variant": "same:save_started",
+   "timing": "gap400",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1
+   },
+   "ms": 3271,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 6396,
+   "variant": "no_save_started",
+   "timing": "gap0",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 0,
+    "save_state_before": "saving"
+   },
+   "ms": 2570,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 8966,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "长堤2"
+   },
+   "ms": 434,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 9403,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在堤岸尽头用粉笔在地上画了一条线，钟敲了四下。@C2N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 61
+    }
+   },
+   "ms": 2242,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "paste",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 11645,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 632,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_then_reload",
+   "pre": "mid,p1,c2,hist,nofault",
+   "t": 12279,
+   "variant": "save_started",
+   "timing": "gap600",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 1,
+    "save_state_before": "saved"
+   },
+   "ms": 3074,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "two_tab",
+   "pre": "mid,p1,c2,nohist,nofault",
+   "t": 15354,
+   "ms": 5848,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 9,
+  "ok": 9,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [
+  {
+   "type": "beforeunload",
+   "message": "",
+   "at_op": 2
+  }
+ ],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 21287,
+  "per_op_ms": [
+   2633,
+   3271,
+   2570,
+   434,
+   2242,
+   632,
+   3074,
+   5848
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 358,
+    "scale": 0,
+    "seq": "0080"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13,
+    "scale": 0,
+    "seq": "0080",
+    "dom_ms": 8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 55.4,
+    "scale": 38,
+    "seq": "0080"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.1,
+    "scale": 75,
+    "seq": "0080"
+   },
+   {
+    "kind": "page_open",
+    "ms": 265,
+    "scale": 75,
+    "seq": "0080",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 230,
+    "scale": 111,
+    "seq": "0080",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.6,
+    "scale": 111,
+    "seq": "0080"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.7,
+    "scale": 0,
+    "seq": "0080",
+    "dom_ms": 3.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17,
+    "scale": 34,
+    "seq": "0080"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 13.9,
+    "scale": 1022,
+    "seq": "0080",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.2,
+    "scale": 1022,
+    "seq": "0080"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26,
+    "scale": 1059,
+    "seq": "0080"
+   },
+   {
+    "kind": "page_open",
+    "ms": 204,
+    "scale": 1059,
+    "seq": "0080",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "page_open",
+    "ms": 210,
+    "scale": 1059,
+    "seq": "0080",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24,
+    "scale": 1059,
+    "seq": "0080"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 10,
+    "scale": 1059,
+    "seq": "0080"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.2,
+    "scale": 1059,
+    "seq": "0080"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0080",
+ "started_at": "2026-12-25T14:46:09.173Z",
+ "ended_at": "2026-12-25T14:46:30.460Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 80 --id 80 --profile lifecycle --force",
+ "minimized_ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在没有路牌的岔口把一封没有署名的信折了又折，天就亮了。"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 6728,
+   "body": "她的弟弟在漏雨的候船室里用粉笔在地上画了一条线，谁也没有说话。",
+   "gap_ms": 400,
+   "profile": "same"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 5886,
+   "body": "守灯的人在漏雨的候船室里把怀表贴在耳朵上，水面起了一层细纹。",
+   "gap_ms": 0
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "长堤"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5427,
+   "where": "start",
+   "body": "渡口的哑巴在堤岸尽头用粉笔在地上画了一条线，钟敲了四下。"
+  },
+  {
+   "op": "paste",
+   "sel": 5356,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 388491915
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 2552,
+   "body": "船上的少年在退潮后的滩涂上听见有人喊自己的小名，门在身后合上。",
+   "gap_ms": 600
+  },
+  {
+   "op": "two_tab",
+   "sel": 3045,
+   "same": true,
+   "concurrent": true,
+   "body": "修表匠在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。",
+   "body2": "渡口的哑巴在挂着铜铃的门廊下替别人守了一夜的炉火，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3196,
+   "where": "mid",
+   "body": "她的弟弟在退潮后的滩涂上把半截蜡烛按灭在碗里，没有回头。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7277,
+   "where": "end",
+   "body": "测绘员在灯塔底下的石阶上用粉笔在地上画了一条线，钟敲了四下。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 11,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": false
+  }
+ ],
+ "minimized_verified": false,
+ "flaky": true,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0080.json --minimized"
+}

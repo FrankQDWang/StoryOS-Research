@@ -1,0 +1,361 @@
+{
+ "id": "seq-0006",
+ "seed": 6,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "host_load": {
+  "start": 0.92,
+  "end": 0.78
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 3774,
+   "where": "mid",
+   "body": "老周在没有路牌的岔口等一艘迟到了三天的船，谁也没有说话。"
+  },
+  {
+   "op": "backspace",
+   "sel": 1552,
+   "n": 2
+  },
+  {
+   "op": "backspace_join",
+   "sel": 9054
+  },
+  {
+   "op": "enter",
+   "sel": 8133,
+   "where": "mid"
+  },
+  {
+   "op": "punct",
+   "sel": 8627,
+   "body": "“你听见了吗？”她问——没有人回答……"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7862,
+   "where": "mid",
+   "body": "船上的少年在灯塔底下的石阶上看着雾一寸一寸地退，风忽然停了。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 3852,
+   "chunks": [
+    "修表匠在晒网的空场边",
+    "阿禾在旧仓库的二楼把半截蜡烛按灭在",
+    "船上的少年在晒网的空场边把怀表"
+   ],
+   "pause_ms": 892
+  },
+  {
+   "op": "select_replace",
+   "sel": 9522,
+   "len": 12,
+   "body": "送信的邮差在挂着"
+  },
+  {
+   "op": "backspace",
+   "sel": 1688,
+   "n": 9
+  }
+ ],
+ "signature": "868e78e5fba75008",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>backspace|many|small,p1,c1,hist,nofault|>backspace_join|text_first_line|small,p1,c1,hist,nofault|>enter|mid:only_para|small,p1,c1,hist,nofault|>punct|end|small,p2-3,c1,hist,nofault|>type_fast|mid|small,p2-3,c1,hist,nofault|>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>select_replace|len6+|small,p2-3,c1,hist,nofault|>backspace|many|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 323,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在没有路牌的岔口等一艘迟到了三天的船，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 16
+    }
+   },
+   "ms": 892,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1215,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 2
+   },
+   "ms": 634,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace_join",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1850,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 996,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2847,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 12
+   },
+   "ms": 697,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "punct",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3544,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "“你听见了吗？”她问——没有人回答……@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 960,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 4505,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 9,
+    "text": "船上的少年在灯塔底下的石阶上看着雾一寸一寸地退，风忽然停了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 20
+    }
+   },
+   "ms": 1227,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5733,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3019,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8753,
+   "variant": "len6+",
+   "resolved": {
+    "para": 0,
+    "from": 28,
+    "to": 40,
+    "selection": "shift_click"
+   },
+   "ms": 740,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9494,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 9
+   },
+   "ms": 851,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 11,
+  "ok": 11,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 10702,
+  "per_op_ms": [
+   892,
+   634,
+   996,
+   697,
+   960,
+   1227,
+   3019,
+   740,
+   851
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 257,
+    "scale": 0,
+    "seq": "0006"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.1,
+    "scale": 0,
+    "seq": "0006",
+    "dom_ms": 6.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 34,
+    "seq": "0006"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 32,
+    "seq": "0006"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.9,
+    "scale": 32,
+    "seq": "0006"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 33,
+    "seq": "0006"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.1,
+    "scale": 33,
+    "seq": "0006",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.1,
+    "scale": 58,
+    "seq": "0006"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.3,
+    "scale": 58,
+    "seq": "0006",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 94,
+    "seq": "0006"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.7,
+    "scale": 94,
+    "seq": "0006",
+    "dom_ms": 1.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 104,
+    "seq": "0006"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.6,
+    "scale": 121,
+    "seq": "0006"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 142,
+    "seq": "0006"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.4,
+    "scale": 142,
+    "seq": "0006",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.2,
+    "scale": 144,
+    "seq": "0006"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.9,
+    "scale": 135,
+    "seq": "0006"
+   },
+   {
+    "kind": "page_open",
+    "ms": 121,
+    "scale": 135,
+    "seq": "0006",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:16:43.075Z",
+ "ended_at": "2026-12-25T14:16:53.777Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 6 --id 6 --profile input --force"
+}

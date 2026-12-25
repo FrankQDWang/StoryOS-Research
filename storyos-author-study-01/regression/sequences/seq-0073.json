@@ -1,0 +1,404 @@
+{
+ "id": "seq-0073",
+ "seed": 73,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.66,
+  "end": 2.39
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "卖盐的女人在漏雨的候船室里数着远处的桅灯，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5834,
+   "where": "mid",
+   "body": "她的弟弟在堤岸尽头用粉笔在地上画了一条线，雨点落在铁皮上。"
+  },
+  {
+   "op": "two_tab",
+   "sel": 8198,
+   "same": false,
+   "concurrent": false,
+   "body": "守灯的人在旧仓库的二楼把一封没有署名的信折了又折，谁也没有说话。",
+   "body2": "老周在灯塔底下的石阶上把怀表贴在耳朵上，钟敲了四下。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2855
+  },
+  {
+   "op": "enter",
+   "sel": 6263,
+   "where": "end"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "回声"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1238,
+   "where": "end",
+   "body": "送信的邮差在晒网的空场边把怀表贴在耳朵上，水面起了一层细纹。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "type_fast",
+   "sel": 8777,
+   "where": "start",
+   "body": "船上的少年在漏雨的候船室里用粉笔在地上画了一条线，没有回头。"
+  }
+ ],
+ "signature": "1533f619331cfa24",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|mid|small,p1,c1,hist,nofault|>two_tab|diff_para:both_kept|small,p1,c1,hist,nofault|sequential>switch_chapter|same_chapter|small,p2-3,c1,nohist,nofault|>enter|end:last_para|small,p2-3,c1,nohist,nofault|>new_chapter|menu_below|small,p2-3,c1,hist,nofault|>reopen|same|empty,p1,c2,hist,nofault|>type_fast|end|empty,p1,c2,nohist,nofault|>reopen|same|small,p1,c2,hist,nofault|>type_fast|start|small,p1,c2,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 474,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在漏雨的候船室里数着远处的桅灯，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 2267,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2742,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 21,
+    "text": "她的弟弟在堤岸尽头用粉笔在地上画了一条线，雨点落在铁皮上。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2398,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "two_tab",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5141,
+   "variant": "diff_para:both_kept",
+   "timing": "sequential",
+   "resolved": {
+    "para_a": 0,
+    "para_b": 1,
+    "second_tab_was_stale": true
+   },
+   "ms": 8297,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 13441,
+   "variant": "same_chapter",
+   "ms": 423,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 13865,
+   "variant": "end:last_para",
+   "resolved": {
+    "para": 1,
+    "at": "end"
+   },
+   "ms": 432,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14298,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "回声2"
+   },
+   "ms": 585,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "reopen",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 14884,
+   "variant": "same",
+   "ms": 694,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "empty,p1,c2,nohist,nofault",
+   "t": 15579,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在晒网的空场边把怀表贴在耳朵上，水面起了一层细纹。@C2N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2279,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "reopen",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 17859,
+   "variant": "same",
+   "ms": 763,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "small,p1,c2,nohist,nofault",
+   "t": 18623,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "船上的少年在漏雨的候船室里用粉笔在地上画了一条线，没有回头。@C2N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 64
+    }
+   },
+   "ms": 2345,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "two_tab",
+   "at_op": 2,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": false,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  }
+ ],
+ "saves": {
+  "requests": 10,
+  "ok": 10,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 21355,
+  "per_op_ms": [
+   2267,
+   2398,
+   8297,
+   423,
+   432,
+   585,
+   694,
+   2279,
+   763,
+   2345
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 367,
+    "scale": 0,
+    "seq": "0073"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 17.9,
+    "scale": 0,
+    "seq": "0073",
+    "dom_ms": 14.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 32.1,
+    "scale": 35,
+    "seq": "0073"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.4,
+    "scale": 35,
+    "seq": "0073",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.8,
+    "scale": 70,
+    "seq": "0073"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.2,
+    "scale": 71,
+    "seq": "0073"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.8,
+    "scale": 71,
+    "seq": "0073",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 85,
+    "seq": "0073"
+   },
+   {
+    "kind": "page_open",
+    "ms": 162,
+    "scale": 85,
+    "seq": "0073",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.3,
+    "scale": 85,
+    "seq": "0073"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 8.9,
+    "scale": 85,
+    "seq": "0073"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.6,
+    "scale": 85,
+    "seq": "0073"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 156,
+    "seq": "0073"
+   },
+   {
+    "kind": "page_open",
+    "ms": 192,
+    "scale": 0,
+    "seq": "0073",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10,
+    "scale": 0,
+    "seq": "0073",
+    "dom_ms": 6.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 41,
+    "scale": 36,
+    "seq": "0073"
+   },
+   {
+    "kind": "page_open",
+    "ms": 232,
+    "scale": 36,
+    "seq": "0073",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.9,
+    "scale": 36,
+    "seq": "0073",
+    "dom_ms": 5.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.9,
+    "scale": 72,
+    "seq": "0073"
+   },
+   {
+    "kind": "page_open",
+    "ms": 130,
+    "scale": 72,
+    "seq": "0073",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:43:21.273Z",
+ "ended_at": "2026-12-25T14:43:42.628Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 73 --id 73 --profile lifecycle --force"
+}

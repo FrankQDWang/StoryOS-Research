@@ -1,0 +1,251 @@
+{
+ "session": "E03",
+ "result_file_present": true,
+ "real_model_runs": 11,
+ "tasks": [
+  {
+   "id": "E1",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始/结束标记齐全（seq 2→23），其间 10 个真实动作（建项目、3 次输入+发送）。trace 有 3 个带上报用量的 AgentRun，仅第 3 个带 memory_write。截图 0012/0019 显示正文“本章 0 字”，0019 显示“已记住 6 条”，0032 展开后正是自述的 6 条。首答、次答的开头引语不在截图可见范围内，无 quotes/ 可逐字核对，但不影响结果。"
+  },
+  {
+   "id": "E2",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 24→55，18 个真实动作。0032 显示停止输入提示原文、“需要处理”、“本章 332 字”，正文停在“…有一不符，当”；0036 刷新后停在“…有一不符，”、“本章 331 字”；0054 显示“本章 783 字”。自述的 2 次误操作（两段被并在一起）与 seq 48–52 的拆段动作吻合。输入速度约 12–19 毫秒/字（PROTOCOL §9：E03 仍是 8 毫秒击键）。"
+  },
+  {
+   "id": "E3",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 56→101，25 个真实动作，含 reopen（ctx 2）。0068 显示扩写在对话里、回复下只有复制/重新生成/分出新对话三个按钮、第一章仍 783 字；0075 显示第 11、12 段改写后 865 字；0089/0090 显示第二次停止输入提示与“本章 404 字”；0100 显示“本章 583 字”。刷新后“本章 399 字”没有截图，但 seq 96 从“，死的就不止我一个。”续打且终稿与 drafts 逐字一致，间接证明刷新后确实停在“送到永宁”。保留：三句中只有“鞍子卸得齐整”能在 0068 的助手回复里看到，另两句是否出自助手原文无法核对（无 quotes/）。"
+  },
+  {
+   "id": "E4",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 102→149，25 个真实动作，含 reopen（ctx 3）。0112 显示第一章改后的苏迟出身；0116 显示搜索“1 章，2 处”；0121 显示助手指出第二章两处和苏迟设定条目、“你确认新说法后，我可以再改”；0134/0148 显示“已更新 1 条，参考了 1 条记忆”和第二章改好后“本章 606 字”。trace：核对那次无 memory_write，确认那次有 memory_write，与“记忆也未动/已更新”一致。误插入与两次 Control+z 恢复有 read 结果为证（seq 133、137、138、140）。“用时 48 秒”与 net.jsonl 的 47.8 秒吻合。"
+  },
+  {
+   "id": "E5",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 150→165，8 个真实动作。0155 显示讨论（含“苏迟的车马行出身”，即使用了新设定）；0159 显示“已确认并更新”及作废三点/保留三点、“正文未动”；0162 显示“没有找到“季孟昭””，第二章仍 606 字。trace：讨论那次无 memory_write，否决确认那次有 memory_write，支持“只讨论不记设定”。终稿与 drafts 逐字一致，正文无转折内容。"
+  },
+  {
+   "id": "E6",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 166→207，32 个真实动作。0204 显示目录为 楔子 景和十二年的火 / 第一章 紫褐封泥 / 第二章 过河，楔子“本章 405 字”，无停止输入提示；0213 显示第二章仍 606 字。net.jsonl 有 5 次章节 PATCH（2 次上移+3 次重命名），均 200。reopen 后（0239、last-snapshot.txt）顺序和章名保持。"
+  },
+  {
+   "id": "E7",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 208→229，11 个真实动作。0213 显示编辑区只有“本章 606 字”，无任何保存状态文字；0222 显示记忆页只有“编辑/删除”和说明“你也可以在对话中告诉助手要记住什么”；0228 显示“已记下…线索，正文未动”和“已记住：其他 · 续写线索：第三章头一驿查验”，trace 该次有 memory_write。“更多”菜单和标题菜单的内容只有事件记录（seq 209、214），没有截图。作者如实记录了“没有已保存字样”，符合完成标准的后半句。"
+  },
+  {
+   "id": "E8",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记 seq 230→245，7 个真实动作，含 reopen（ctx 4）。0239 与 last-snapshot.txt 逐字显示首答：“第二章停在九月初五天没亮”（稿子是九月初六）、“她认路、识人”（稿子是“我不认得北边的路”）；被否决的转折未出现（last-snapshot 中无“季孟昭/内枢院/天子”）。0244 与 last-snapshot 显示更正原文。事实陈述属实；但按完成标准“回顾与稿子一致”，首答有两处不符，属于作者纠正后才一致的成功，汇总时建议标为带保留的成功。逐字比对的 14 个动作（seq 246–259）发生在 success 标记之后，不在任务窗口内。我独立重算：三章 read 结果与 drafts ch3_v1/ch1_v3/ch2_v2 去空白后完全相同（399/886/595 字），段落数也相同（7/13/12）。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "连续快速输入时编辑器两次停止接收输入，刷新后丢失末尾几个字和停止后输入的全部文字",
+   "category": "DATA",
+   "severity_guess": "P2",
+   "what_happened": "E2（原始第一章，空章）和 E3（刚新建的第二章）各出现一次提示“等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。”，字数旁出现“需要处理”。刷新后：E2 屏幕上的 332 字变 331 字（少“当”1 字），E3 的 404 字变 399 字（少“，死的就不”5 字）；停止之后作者继续输入的几段完全没有进入正文，工具的 type 仍返回成功。作者重打后终稿与预期一致。net.jsonl 显示停止前后每次 author-edits 请求都是 200、14–84 毫秒，停止后直到刷新没有新的保存请求；刷新后一次补发 7 次（E2）/11 次（E3）。同一会话里，第三章分小段、每段间隔约 12 秒输入时没有出现；E2 刷新后在已有 331 字的章里以相近节奏输入约 450 字也没有出现。",
+   "expected": "作者预期一次输入的整段文字都进入正文并被保存；至少屏幕上已经显示的字在刷新后还在。",
+   "evidence": [
+    "sessions/E03/shots/0032-e2-ch1-written.png",
+    "sessions/E03/shots/0036-e2-after-reload.png",
+    "sessions/E03/shots/0090-e3-editor-stopped-2.png",
+    "sessions/E03/events.jsonl#seq=28",
+    "sessions/E03/events.jsonl#seq=29",
+    "sessions/E03/events.jsonl#seq=87",
+    "sessions/E03/events.jsonl#seq=96",
+    "sessions/E03/net.jsonl#ts=13:43:10.812Z..13:43:29.665Z",
+    "sessions/E03/net.jsonl#ts=13:49:25.782Z..13:50:04.434Z"
+   ],
+   "test_artifact_risk": "高。本会话输入速度约 12–19 毫秒/字（每秒 60 字左右，PROTOCOL §9 记明 E03 仍是 8 毫秒击键），远快于真人；PROTOCOL 已注明该提示在真人速度下是否出现要由对照实验判断。同一时段主机负载 9–11（4 核），浏览器端保存节奏可能被拖慢。产品事先提示了“最后几次输入可能没有保存”，丢的是未确认保存的字，不构成 P0。“只在刚建的空章出现”只有 2 对 2 的样本，不能下结论。若在真人速度或整段粘贴下复现，应升为 P1。"
+  },
+  {
+   "title": "新对话回顾进度时有两处与稿子不符（日期、苏迟是否认路），指出后才更正",
+   "category": "AI-QUALITY",
+   "severity_guess": "P2",
+   "what_happened": "E8 reopen 后在空的新对话里问“我回来了，上次写到哪了？接下来该写什么？”。首答说“第二章停在九月初五天没亮”（稿子是“九月初六，天没亮”），并说苏迟“是车马行的女急脚……她认路、识人”（稿子里她说“我不认得北边的路”，且从没过过黑水河）。章名、顺序、续写线索、脚印悬置都对，没有提被否决的转折。首答下只有“参考了：其他 · 续写线索：第三章头一驿查验 · 第 3 句”，没有“读了 N 章”的标记；作者指出后，第二答带“用时 32 秒 · 读了 1 章”，承认“两处都是我的错”并更正。作者因此被迫重新提供两条信息。",
+   "expected": "不复述设定时，助手的回顾与已保存的稿子一致。",
+   "evidence": [
+    "sessions/E03/shots/0239-e8-recap.png",
+    "sessions/E03/shots/0244-e8-recap-corrected.png",
+    "sessions/E03/last-snapshot.txt",
+    "sessions/E03/drafts/ch2_v2.txt",
+    "sessions/E03/events.jsonl#seq=236",
+    "sessions/E03/events.jsonl#seq=240"
+   ],
+   "test_artifact_risk": "低。两次都是真实模型调用（trace 有上报用量），原文在截图和 last-snapshot 中可逐字核对。单次样本，模型输出有随机性。作者把“认路、识人”算作“仍按旧设定说话 1 次”是推断：同一句里助手用的是新设定“车马行的女急脚”，更像是对稿子的误读或自行引申，而不是旧设定残留；无论算 0 次还是 1 次都未达到放弃条件。"
+  },
+  {
+   "title": "屏幕上没有任何“已保存”类的状态，正常时只有“本章 N 字”",
+   "category": "UX",
+   "severity_guess": "P2",
+   "what_happened": "E7 作者要只凭屏幕判断内容是否已保存：编辑区底部只有“本章 606 字”；打开“更多”、悬停字数都没有保存提示；last-snapshot.txt 全页文字中“保存”“同步”出现 0 次。只有出问题时才出现“需要处理”和停止输入提示（0032、0090）。作者能指出的依据只有字数、没有“需要处理”、以及此前 reopen 后文字都在。",
+   "expected": "依赖撤销和版本的作者预期离开前能看到明确的“已保存”字样或图标。",
+   "evidence": [
+    "sessions/E03/shots/0213-e7-save-evidence-screen.png",
+    "sessions/E03/shots/0032-e2-ch1-written.png",
+    "sessions/E03/events.jsonl#seq=209",
+    "sessions/E03/events.jsonl#seq=212",
+    "sessions/E03/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "低。“更多”菜单的内容和悬停结果只有事件记录，没有截图；作者没有试“导出稿件”。结合本会话两次停止输入事件，缺少正向保存状态会放大不确定感，但这一层是推论。"
+  },
+  {
+   "title": "助手每次答复等待 16–158 秒",
+   "category": "PERFORMANCE",
+   "severity_guess": "P3",
+   "what_happened": "net.jsonl 中 11 次请求从提交到结束分别约 93、86、85、158、48、16、103、29、20、40、32 秒；扩写那次 158 秒（屏幕“用时 2 分 38 秒”），构思三轮各约 1.5 分钟。每个 AgentRun 都是 2 次模型调用，输出最多约 3400 token。",
+   "expected": "作者没有写明预期时长，只把等待记为摩擦。",
+   "evidence": [
+    "sessions/E03/events.jsonl#seq=10",
+    "sessions/E03/events.jsonl#seq=65",
+    "sessions/E03/events.jsonl#seq=154",
+    "sessions/E03/net.jsonl#ts=13:47:46.477Z",
+    "sessions/E03/trace.jsonl"
+   ],
+   "test_artifact_risk": "中。会话在 13:37–14:02 UTC（北京时间 21:37–22:02），Worker 已加到 4–6 个，但 21:40–22:00 主机负载 9–11、多位作者同时使用，时长可能含排队或主机变慢，不能直接当单用户延迟。自述的“等待期间新对话/历史对话按钮不可用”没有任何截图或快照支持，不计入本条。"
+  },
+  {
+   "title": "从搜索结果跳到第二章后第一次三击段落没有选中整段，新文字插进了段落中间",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "E4 点搜索结果跳到第二章（seq 126），8 秒后三击第 7 段（seq 128，结果只有 1 行变化，没有出现选区浮层），随后输入的 92 字插在“我比你清”和“楚”之间（seq 133 的 read 结果、截图 0134，“本章 697 字”）。两次 Control+z 后两段都恢复（seq 136–140）。关闭搜索后同样的三击选中整段并替换成功（seq 143–146）。",
+   "expected": "三击选中整段，输入替换整段。",
+   "evidence": [
+    "sessions/E03/events.jsonl#seq=126",
+    "sessions/E03/events.jsonl#seq=128",
+    "sessions/E03/events.jsonl#seq=133",
+    "sessions/E03/shots/0134-e4-ch2-p7-tripleclick-partial.png",
+    "sessions/E03/events.jsonl#seq=140",
+    "sessions/E03/events.jsonl#seq=143"
+   ],
+   "test_artifact_risk": "中到高。只发生一次，是自动化的三连击。作者归因于“搜索面板开着”，但记录不支持这个归因：搜索面板仍开着时，seq 130 对第 8 段的三击是成功的。更可能与“刚从搜索结果跳转后的第一次点击”或自动化点击时序有关，需要人工复现。未造成损失，撤销可恢复。"
+  },
+  {
+   "title": "助手的扩写只在对话里，没有把某一句放进正文的控件",
+   "category": "CAPABILITY-GAP",
+   "severity_guess": "P3",
+   "what_happened": "E3 扩写回复下只有“复制 / 重新生成 / 从这里分出新对话”三个按钮；作者挑中的三句是手打进第一章第 11、12 段的（seq 69–73）。回复末尾助手提出“需要我按你挑剩的句子直接整理成整段替换稿，随时说”，作者没有走这条路。",
+   "expected": "挑着用时，能把选中的句子直接放进正文指定位置。",
+   "evidence": [
+    "sessions/E03/shots/0068-e3-expansion-in-chat.png",
+    "sessions/E03/shots/0075-e3-ch1-expanded.png",
+    "sessions/E03/events.jsonl#seq=69",
+    "sessions/E03/events.jsonl#seq=73"
+   ],
+   "test_artifact_risk": "中。模拟作者选择重打，没有试在对话里选中文字再粘贴，真人大概率会复制粘贴，摩擦可能比记录的小。扩写没有自动写进正文，这一点符合作者“只挑着用”的意图。"
+  },
+  {
+   "title": "改了第一章的早期设定后，编辑器和目录不会主动提示后文不一致",
+   "category": "CAPABILITY-GAP",
+   "severity_guess": "P3",
+   "what_happened": "E4 把苏迟出身从军户之女改成车马行的女儿后，屏幕上没有任何关于第二章的提示（0112）。作者自己搜“军户”得到“1 章，2 处”，再问助手；助手在被问之后读了章节，指出全部两处和一条要改的设定条目，并等作者确认后才改设定。",
+   "expected": "经常推翻剧情的作者希望回改后能被告知后文哪里对不上。",
+   "evidence": [
+    "sessions/E03/shots/0112-e4-ch1-changed.png",
+    "sessions/E03/shots/0116-e4-search-junhu.png",
+    "sessions/E03/shots/0121-e4-assistant-inconsistency.png",
+    "sessions/E03/events.jsonl#seq=118"
+   ],
+   "test_artifact_risk": "低。这是事实记录，不是故障；“主动提示”是画像的期望，是否应该做属于产品决定。被动路径（搜索+询问助手）在本会话里完整可用。"
+  },
+  {
+   "title": "没有专门留“下次从哪里继续”的位置，记忆页不能手动新增",
+   "category": "CAPABILITY-GAP",
+   "severity_guess": "P3",
+   "what_happened": "E7 作者在作品标题菜单（只有“全部项目/重命名”）、项目设置（项目指令/记忆/人物/正文）里找留言位置；记忆页只有已有条目的“编辑/删除”，说明文字是“你也可以在对话中告诉助手要记住什么”。最后通过对话让助手记下线索，显示“已记住：其他 · 续写线索：第三章头一驿查验”，E8 新对话里这条线索被引用。",
+   "expected": "有一个能自己直接写备注或续写线索的地方。",
+   "evidence": [
+    "sessions/E03/shots/0222-e7-settings-memory.png",
+    "sessions/E03/shots/0228-e7-clue-remembered.png",
+    "sessions/E03/events.jsonl#seq=214",
+    "sessions/E03/events.jsonl#seq=220",
+    "sessions/E03/shots/0239-e8-recap.png"
+   ],
+   "test_artifact_risk": "低。标题菜单和“项目指令”页的内容只有事件记录，没有截图；作者没有尝试把线索写进“项目指令”。绕过方式（让助手记）有效并在 E8 得到验证。"
+  },
+  {
+   "title": "作者没有找到版本历史，只有撤销/重做",
+   "category": "CAPABILITY-GAP",
+   "severity_guess": "P3",
+   "what_happened": "作者自述“更多”菜单只有“撤销 ⌘Z / 重做 ⇧⌘Z”，在章菜单、作品标题菜单、项目设置的项目指令和记忆页都没看到版本历史。会话内的撤销可用（E4 两次 Control+z 恢复了两段）。",
+   "expected": "依赖撤销和版本的作者预期能找到历史版本。",
+   "evidence": [
+    "sessions/E03/events.jsonl#seq=209",
+    "sessions/E03/events.jsonl#seq=214",
+    "sessions/E03/events.jsonl#seq=183",
+    "sessions/E03/events.jsonl#seq=136"
+   ],
+   "test_artifact_risk": "中。证据弱：没有任何一张截图显示这些菜单的内容，只有点击事件。作者没有看卷菜单、“导出稿件”和项目设置的“人物/正文”页，不能断定产品没有这个功能；也可能是入口找不到（DISCOVERABILITY）。"
+  },
+  {
+   "title": "每次离开再回来，助手面板都是空的新对话",
+   "category": "MENTAL-MODEL",
+   "severity_guess": "P3",
+   "what_happened": "三次 reopen 后进入作品，助手面板都没有上一次的对话（0112 显示空面板；0068、0239 的对话都从新消息开始）。面板上有“历史对话”按钮，作者没有点开。上次打开的章节和目录状态是保持的。",
+   "expected": "作者没有写明预期；只记录了上一次对话要到“历史对话”里找。",
+   "evidence": [
+    "sessions/E03/shots/0112-e4-ch1-changed.png",
+    "sessions/E03/shots/0068-e3-expansion-in-chat.png",
+    "sessions/E03/shots/0239-e8-recap.png",
+    "sessions/E03/events.jsonl#seq=57",
+    "sessions/E03/events.jsonl#seq=103",
+    "sessions/E03/events.jsonl#seq=231"
+   ],
+   "test_artifact_risk": "中。reopen 是关掉浏览器上下文再开新的私有上下文，本机存储可能被清空；如果产品把“当前对话”记在浏览器本地，真人重开同一个浏览器时未必是空对话。“历史对话里能找到上次对话”未经验证。E8 的任务本来就要求新对话，所以没有妨碍任务。"
+  },
+  {
+   "title": "刷新恢复期间保存接口两次返回 503（作者未察觉）",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "复核者从 net.jsonl 发现、result.json 未提及：E3 第二次刷新后，13:50:03.671Z 和 13:50:11.029Z 各有一次 POST manuscript/author-edits 返回 503，并有控制台错误“Failed to load resource: the server responded with a status of 503”。每次之后客户端都读取了 author-edit-outcomes 和 editor-sessions，随后的保存请求恢复 200。作者没有记录到任何可见提示，终稿与 drafts 逐字一致。全会话其余 76 次 author-edits 都是 200。",
+   "expected": "保存请求不报错；或报错时自动恢复且不丢字（本次确实自动恢复）。",
+   "evidence": [
+    "sessions/E03/net.jsonl#ts=13:50:03.671Z",
+    "sessions/E03/net.jsonl#ts=13:50:11.029Z",
+    "sessions/E03/events.jsonl#seq=96",
+    "sessions/E03/events.jsonl#seq=259"
+   ],
+   "test_artifact_risk": "高。发生在停止输入并刷新之后的补发阶段，前因是每秒约 60 字的自动化输入，同时主机负载 9–11。没有可见后果的证据。第一次 503 与 E3 丢失的 5 个字是否有关，从记录无法判断（E2 丢 1 个字时没有 503）。"
+  },
+  {
+   "title": "本会话证据的几处缺口",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "（1）没有 quotes/ 目录，助手回复的多处引语（E1 首答与次答开头、E3 扩写里的“被子还保持着她……”、各次“用时”标签）只能靠截图可见部分、read 结果和 last-snapshot.txt 部分核对；其中“用时 1 分 33 秒 / 2 分 38 秒 / 48 秒”与 net.jsonl 的 93.2 / 158.2 / 47.8 秒吻合。（2）E8 的逐章比对（seq 246–259）在 success 标记之后。（3）events.jsonl 不保存 snap 的文字，“更多”菜单、标题菜单、项目指令页的内容没有截图。（4）E3 刷新后的“本章 399 字”没有截图。（5）final/ 目录是空的。",
+   "expected": "PROTOCOL §5：需要逐字核对的助手回复放在 quotes/。",
+   "evidence": [
+    "sessions/E03/events.jsonl#seq=245",
+    "sessions/E03/events.jsonl#seq=246",
+    "sessions/E03/events.jsonl#seq=209",
+    "sessions/E03/events.jsonl#seq=93",
+    "sessions/E03/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "这一条本身就是方法限制。不影响 8 个任务的判定，只降低个别引语和菜单内容的可核对程度。"
+  }
+ ],
+ "worked_well": [
+  "11 个 AgentRun 全部 completed / answer_recorded，都有服务端上报的 token 用量；只有 4 次带 memory_write（E1 第三轮、E4 确认、E5 否决确认、E7 线索），与作者“何时记、何时不记”的要求逐次吻合；没有任何一次改动正文。",
+  "终稿三章的 read 结果与 drafts（ch3_v1 / ch1_v3 / ch2_v2）去空白后完全相同（399 / 886 / 595 字），段落数相同（7 / 13 / 12）；复核者独立重算确认，经历 3 次 reopen、2 次刷新、章节上移和重命名后正文无丢失、无串写。",
+  "E4：作者没说改成了什么，助手自己读章节，指出第二章全部两处不一致和一条设定条目，并在作者确认后才更新（0121、0134；trace 的 memory_write 只出现在确认那次）。",
+  "“搜索稿件”搜“军户”显示“1 章，2 处”并高亮，点结果跳到第二章（0116、seq 126）。",
+  "两次 Control+z 把误改的两段都恢复（seq 136–140 的 read 结果）。",
+  "E5：讨论时未写设定（trace 无 memory_write），否决后分“作废/保留”复述，只把保留项写入设定；正文搜索“季孟昭”无结果（0159、0162）。推翻苏迟出身后，E5 讨论里助手用的是新设定“车马行出身”（0155）。",
+  "章菜单“上移”“重命名”一次成功，net.jsonl 5 次 PATCH 均 200，reopen 后顺序和章名保持（0204、0239）。",
+  "E8：新对话里不复述设定，助手说出三章章名、顺序、第二章结尾场景和 E7 留下的续写线索，并标出“参考了：其他 · 续写线索：第三章头一驿查验”；没有把被否决的转折当成事实（0239、last-snapshot.txt）。",
+  "两次保存接口 503 之后客户端自动恢复，没有丢字（net.jsonl 13:50:03–13:50:13）。"
+ ]
+}

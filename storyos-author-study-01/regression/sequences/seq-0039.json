@@ -1,0 +1,517 @@
+{
+ "id": "seq-0039",
+ "seed": 39,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 1.6,
+  "end": 3.26
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "测绘员在没有路牌的岔口把一封没有署名的信折了又折，门在身后合上。"
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 3831,
+   "body": "修表匠在堤岸尽头等一艘迟"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 3635
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 6382
+  },
+  {
+   "op": "type_fast",
+   "sel": 682,
+   "where": "end",
+   "body": "守灯的人在晒网的空场边把怀表贴在耳朵上，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2827,
+   "where": "mid",
+   "body": "船上的少年在堤岸尽头看着雾一寸一寸地退，水面起了一层细纹。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 8372,
+   "body": "渡口的哑巴在灯塔底下的石"
+  },
+  {
+   "op": "enter",
+   "sel": 7956,
+   "where": "start"
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 788,
+   "body": "船上的少年在没有路牌的岔"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 5774,
+   "body": "送信的邮差在灯塔底下的石阶上把怀表贴在耳朵上，风忽然停了。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_fast",
+   "sel": 7838,
+   "where": "end",
+   "body": "测绘员在堤岸尽头数着远处的桅灯，钟敲了四下。"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 7658,
+   "body": "阿禾在挂着铜铃的门廊下把一封没有署名的信折了又折，钟敲了四下。",
+   "gap_ms": 120
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "雾灯"
+  }
+ ],
+ "signature": "03640be0bbb803eb",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>switch_then_type|end|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>type_fast|mid|small,p1,c1,hist,nofault|>reload|settled|small,p1,c1,hist,nofault|>switch_then_type|end|small,p1,c1,nohist,nofault|>enter|start:only_para|small,p1,c1,hist,nofault|>switch_then_type|end|small,p2-3,c1,hist,nofault|>type_then_switch|end|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>type_then_switch|end|small,p2-3,c1,hist,nofault|>new_chapter|top|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 350,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在没有路牌的岔口把一封没有署名的信折了又折，门在身后合上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2301,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "switch_then_type",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2651,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在堤岸尽头等一艘迟@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 1544,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4196,
+   "variant": "same_chapter",
+   "ms": 680,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4876,
+   "variant": "same_chapter",
+   "ms": 413,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5289,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在晒网的空场边把怀表贴在耳朵上，天就亮了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 1940,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7232,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 76,
+    "text": "船上的少年在堤岸尽头看着雾一寸一寸地退，水面起了一层细纹。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2461,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9694,
+   "variant": "settled",
+   "ms": 295,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_then_type",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 9989,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在灯塔底下的石@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 1423,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 11413,
+   "variant": "start:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "start"
+   },
+   "ms": 597,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "switch_then_type",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12011,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在没有路牌的岔@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 1579,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_then_switch",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 13590,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在灯塔底下的石阶上把怀表贴在耳朵上，风忽然停了。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 62
+    }
+   },
+   "ms": 2601,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 16192,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在堤岸尽头数着远处的桅灯，钟敲了四下。@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 28,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 62
+    }
+   },
+   "ms": 2085,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "type_then_switch",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 18279,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在挂着铜铃的门廊下把一封没有署名的信折了又折，钟敲了四下。@C1N9@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2549,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 20828,
+   "variant": "top",
+   "resolved": {
+    "title": "雾灯2"
+   },
+   "ms": 608,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 10,
+  "ok": 10,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 22037,
+  "per_op_ms": [
+   2301,
+   1544,
+   680,
+   413,
+   1940,
+   2461,
+   295,
+   1423,
+   597,
+   1579,
+   2601,
+   2085,
+   2549,
+   608
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 280,
+    "scale": 0,
+    "seq": "0039"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.8,
+    "scale": 0,
+    "seq": "0039",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 38,
+    "seq": "0039"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.5,
+    "scale": 38,
+    "seq": "0039",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 56,
+    "seq": "0039"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.7,
+    "scale": 56,
+    "seq": "0039",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 87,
+    "seq": "0039"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.2,
+    "scale": 87,
+    "seq": "0039",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.3,
+    "scale": 122,
+    "seq": "0039"
+   },
+   {
+    "kind": "page_open",
+    "ms": 173,
+    "scale": 122,
+    "seq": "0039",
+    "how": "reload"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12,
+    "scale": 122,
+    "seq": "0039",
+    "dom_ms": 2.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.6,
+    "scale": 140,
+    "seq": "0039"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 141,
+    "seq": "0039"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.7,
+    "scale": 141,
+    "seq": "0039",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.7,
+    "scale": 159,
+    "seq": "0039"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.7,
+    "scale": 159,
+    "seq": "0039",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 41.9,
+    "scale": 194,
+    "seq": "0039"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.6,
+    "scale": 194,
+    "seq": "0039",
+    "dom_ms": 1.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28,
+    "scale": 222,
+    "seq": "0039"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.1,
+    "scale": 222,
+    "seq": "0039",
+    "dom_ms": 2.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.5,
+    "scale": 259,
+    "seq": "0039"
+   },
+   {
+    "kind": "page_open",
+    "ms": 269,
+    "scale": 0,
+    "seq": "0039",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:32:45.589Z",
+ "ended_at": "2026-12-25T14:33:07.626Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 39 --id 39 --profile structure --force"
+}

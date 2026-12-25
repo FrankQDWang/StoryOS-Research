@@ -12,7 +12,9 @@ origin = "http://127.0.0.1:38100"
 
 
 def handle_of(session):
-    user = json.load(open(os.path.join(study, "sessions", session, "daemon.json")))["user"]
+    directory = os.path.join(study, "sessions", session)
+    path = os.path.join(directory, "phase1.json")
+    user = json.load(open(path))["user"] if os.path.exists(path) else json.load(open(os.path.join(directory, "daemon.json")))["user"]
     return list(json.load(open(os.path.join(study, "run", "sessions.json"))).keys())[user - 1]
 
 

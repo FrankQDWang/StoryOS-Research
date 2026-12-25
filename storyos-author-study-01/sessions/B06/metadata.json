@@ -1,0 +1,65 @@
+{
+ "session": "B06",
+ "group": "B",
+ "persona": "P11",
+ "persona_name": "言情作者",
+ "user_index": 14,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T14:32:26.392694+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "接着一部已有两万字左右的书继续写两到三章，并回修早期细节。",
+ "material": "yanqing",
+ "preload": "medium",
+ "abandon_condition": "称呼或关系阶段被写错三次就自己写",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "这是你自己写到第六章的书（已在网站里，书名见素材）。打开它，找到你上次写到的最后一章，读一遍结尾。",
+   "completion": "你打开了最后一章并能复述结尾发生了什么。"
+  },
+  {
+   "id": "T2",
+   "intent": "接着写第七章，不少于 700 字，称呼和关系阶段要对。",
+   "completion": "第七章正文可读，字数达标。"
+  },
+  {
+   "id": "T3",
+   "intent": "让助手为第七章里的一场对话试写两个不同语气的版本，你挑一个再亲手改。",
+   "completion": "正文里只有你选中并改过的版本，另一个版本不在正文里。"
+  },
+  {
+   "id": "T4",
+   "intent": "把第三章的章名改得更贴切。",
+   "completion": "目录与标题显示新章名。"
+  },
+  {
+   "id": "T5",
+   "intent": "回到第二章，把两人初见时的一个称呼细节改掉，使它符合你现在的设想。",
+   "completion": "第二章显示新称呼，其余段落不变。"
+  },
+  {
+   "id": "T6",
+   "intent": "问助手：按现在的稿子，两位主角现在互相怎么称呼、关系到了哪个阶段？不要把答案先告诉它。",
+   "completion": "助手的回答与你稿子里的事实一致；不一致就记录它说错了什么。"
+  },
+  {
+   "id": "T7",
+   "intent": "写第八章不少于 500 字，然后发现它应该放在第七章之前：调整顺序。",
+   "completion": "目录顺序正确，各章正文完整。"
+  },
+  {
+   "id": "T8",
+   "intent": "离开再回来（reopen）。找到最新一章接着写两句。",
+   "completion": "找到并续写；之前的修改都还在。"
+  }
+ ],
+ "budget_actions": 260
+}

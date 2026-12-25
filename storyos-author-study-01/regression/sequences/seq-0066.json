@@ -1,0 +1,522 @@
+{
+ "id": "seq-0066",
+ "seed": 66,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.73,
+  "end": 4.94
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5823,
+   "where": "end",
+   "body": "阿禾在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 400
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 900
+  },
+  {
+   "op": "type_paused",
+   "sel": 9302,
+   "chunks": [
+    "测绘员在旧仓库的二楼等一艘迟到了",
+    "修表匠在退潮后的滩涂上听见有人喊自"
+   ],
+   "pause_ms": 1042
+  },
+  {
+   "op": "enter",
+   "sel": 6988,
+   "where": "mid"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 8698
+  },
+  {
+   "op": "type_paused",
+   "sel": 275,
+   "chunks": [
+    "测绘员在堤岸尽头翻出一",
+    "修表匠在灯塔底下的石阶"
+   ],
+   "pause_ms": 1075
+  },
+  {
+   "op": "enter",
+   "sel": 1846,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 5794,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，门在身后合上。"
+  }
+ ],
+ "signature": "c0afe3882b4567d0",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>undo|x1:page_step|small,p1,c1,hist,nofault|gap120>undo|x3:page_step+nothing+nothing|small,p1,c1,hist,nofault|gap400>undo|x2:nothing+nothing|empty,p1,c1,nohist,nofault|gap900>type_paused|chunks2|empty,p1,c1,nohist,nofault|paused>enter|mid:only_para|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p2-3,c1,hist,nofault|>type_paused|chunks2|small,p2-3,c1,hist,nofault|paused>enter|end:first_para|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 589,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2304,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2894,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 40,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 65
+    }
+   },
+   "ms": 2691,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5586,
+   "variant": "x1:page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 806,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6393,
+   "variant": "x3:page_step+nothing+nothing",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 10250,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "undo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 16644,
+   "variant": "x2:nothing+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 9996,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 26641,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3504,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 30146,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 35
+   },
+   "ms": 701,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 30848,
+   "variant": "same_chapter",
+   "ms": 676,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 31525,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 2838,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 34363,
+   "variant": "end:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 696,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 35059,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，门在身后合上。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 59
+    }
+   },
+   "ms": 2609,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  }
+ ],
+ "saves": {
+  "requests": 11,
+  "ok": 11,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 38127,
+  "per_op_ms": [
+   2304,
+   2691,
+   806,
+   10250,
+   9996,
+   3504,
+   701,
+   676,
+   2838,
+   696,
+   2609
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 442,
+    "scale": 0,
+    "seq": "0066"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.4,
+    "scale": 0,
+    "seq": "0066",
+    "dom_ms": 6.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.6,
+    "scale": 35,
+    "seq": "0066"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7,
+    "scale": 35,
+    "seq": "0066",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23,
+    "scale": 75,
+    "seq": "0066"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.3,
+    "scale": 75,
+    "seq": "0066"
+   },
+   {
+    "kind": "undo",
+    "ms": 11.8,
+    "scale": 75,
+    "seq": "0066",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.8,
+    "scale": 35,
+    "seq": "0066"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.9,
+    "scale": 35,
+    "seq": "0066",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.4,
+    "scale": 0,
+    "seq": "0066",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 33.9,
+    "scale": 16,
+    "seq": "0066"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.5,
+    "scale": 39,
+    "seq": "0066"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.6,
+    "scale": 40,
+    "seq": "0066"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.1,
+    "scale": 40,
+    "seq": "0066",
+    "dom_ms": 3.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.7,
+    "scale": 51,
+    "seq": "0066"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 68,
+    "seq": "0066"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.7,
+    "scale": 69,
+    "seq": "0066"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.3,
+    "scale": 69,
+    "seq": "0066",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.3,
+    "scale": 105,
+    "seq": "0066"
+   },
+   {
+    "kind": "page_open",
+    "ms": 164,
+    "scale": 105,
+    "seq": "0066",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:41:23.320Z",
+ "ended_at": "2026-12-25T14:42:01.447Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 66 --id 66 --profile undo --force"
+}

@@ -1,0 +1,495 @@
+{
+ "id": "seq-0024",
+ "seed": 24,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "host_load": {
+  "start": 1.19,
+  "end": 1.09
+ },
+ "ops": [
+  {
+   "op": "backspace_first",
+   "sel": 6356
+  },
+  {
+   "op": "type_fast",
+   "sel": 8355,
+   "where": "end",
+   "body": "她的弟弟在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。"
+  },
+  {
+   "op": "backspace",
+   "sel": 3484,
+   "n": 3
+  },
+  {
+   "op": "compose",
+   "sel": 4579,
+   "ime": [
+    "y",
+    "u",
+    "y",
+    "e",
+    "雨夜"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "select_replace",
+   "sel": 7967,
+   "len": 3,
+   "body": "测绘员在退潮后的滩"
+  },
+  {
+   "op": "compose",
+   "sel": 2183,
+   "ime": [
+    "d",
+    "eng",
+    "t",
+    "a",
+    "灯塔"
+   ],
+   "step_ms": 30
+  },
+  {
+   "op": "emoji",
+   "sel": 4209,
+   "body": "雨停了🌧️🌈"
+  },
+  {
+   "op": "paste",
+   "sel": 1471,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 514073614
+  },
+  {
+   "op": "type_fast",
+   "sel": 8354,
+   "where": "mid",
+   "body": "阿禾在退潮后的滩涂上数着远处的桅灯，门在身后合上。"
+  },
+  {
+   "op": "enter",
+   "sel": 4280,
+   "where": "end"
+  },
+  {
+   "op": "backspace",
+   "sel": 9712,
+   "n": 2
+  },
+  {
+   "op": "type_fast",
+   "sel": 511,
+   "where": "end",
+   "body": "卖盐的女人在挂着铜铃的门廊下把怀表贴在耳朵上，风忽然停了。"
+  },
+  {
+   "op": "emoji",
+   "sel": 5470,
+   "body": "他比了个👍🏽就走了"
+  }
+ ],
+ "signature": "863714485ece14ac",
+ "signature_normalized": "none;none;type8ms;backspace_first|empty_first_line|empty,p1,c1,nohist,nofault|>type_fast|end|empty,p1,c1,hist,nofault|>backspace|many|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|slow_choice>select_replace|len2-5|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|fast>emoji|end|small,p1,c1,hist,nofault|>paste|1000|small,p1,c1,hist,nofault|>type_fast|mid|mid,p1,c1,hist,nofault|>enter|end:only_para|mid,p1,c1,hist,nofault|>backspace|many|mid,p2-3,c1,hist,nofault|>type_fast|end|mid,p2-3,c1,hist,nofault|>emoji|end|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "backspace_first",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 348,
+   "variant": "empty_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 735,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 1084,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 12
+    }
+   },
+   "ms": 1144,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2229,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 3
+   },
+   "ms": 650,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2880,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "雨夜",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3508,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6389,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 31,
+    "to": 34,
+    "selection": "shift_click"
+   },
+   "ms": 947,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7337,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "灯塔",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 734,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "emoji",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8073,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "雨停了🌧️🌈@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 12,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 821,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8894,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 699,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 9594,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 1012,
+    "text": "阿禾在退潮后的滩涂上数着远处的桅灯，门在身后合上。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 16
+    }
+   },
+   "ms": 1051,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "enter",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 10646,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 728,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "backspace",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 11375,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 2
+   },
+   "ms": 760,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_fast",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 12136,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "卖盐的女人在挂着铜铃的门廊下把怀表贴在耳朵上，风忽然停了。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 13
+    }
+   },
+   "ms": 1166,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "emoji",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 13303,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "他比了个👍🏽就走了@C1N8@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 15,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 12
+    }
+   },
+   "ms": 891,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 13,
+  "ok": 13,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 14569,
+  "per_op_ms": [
+   735,
+   1144,
+   650,
+   3508,
+   947,
+   734,
+   821,
+   699,
+   1051,
+   728,
+   760,
+   1166,
+   891
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 278,
+    "scale": 0,
+    "seq": "0024"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.2,
+    "scale": 0,
+    "seq": "0024"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.3,
+    "scale": 0,
+    "seq": "0024",
+    "dom_ms": 5.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.2,
+    "scale": 35,
+    "seq": "0024"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.4,
+    "scale": 32,
+    "seq": "0024"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 34,
+    "seq": "0024"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.7,
+    "scale": 34,
+    "seq": "0024",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 46,
+    "seq": "0024"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 48,
+    "seq": "0024"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.4,
+    "scale": 48,
+    "seq": "0024",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 62,
+    "seq": "0024"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 14.7,
+    "scale": 1050,
+    "seq": "0024",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.8,
+    "scale": 1050,
+    "seq": "0024"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.1,
+    "scale": 1050,
+    "seq": "0024",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 1081,
+    "seq": "0024"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 1082,
+    "seq": "0024"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 1080,
+    "seq": "0024"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.7,
+    "scale": 1080,
+    "seq": "0024",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.5,
+    "scale": 1115,
+    "seq": "0024"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.5,
+    "scale": 1115,
+    "seq": "0024",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.3,
+    "scale": 1132,
+    "seq": "0024"
+   },
+   {
+    "kind": "page_open",
+    "ms": 126,
+    "scale": 1132,
+    "seq": "0024",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:20:15.496Z",
+ "ended_at": "2026-12-25T14:20:30.065Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 24 --id 24 --profile input --force"
+}

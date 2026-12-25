@@ -1,0 +1,439 @@
+{
+ "id": "seq-0019",
+ "seed": 19,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 1.83,
+  "end": 1.55
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在晒网的空场边把一封没有署名的信折了又折，天就亮了。"
+  },
+  {
+   "op": "backspace_first",
+   "sel": 6241
+  },
+  {
+   "op": "backspace_first",
+   "sel": 9466
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 2435
+  },
+  {
+   "op": "punct",
+   "sel": 7332,
+   "body": "‘别动！’他压低声音：“潮，要来了。”"
+  },
+  {
+   "op": "type_paused",
+   "sel": 3340,
+   "chunks": [
+    "卖盐的女人在漏雨",
+    "阿禾在退潮后的滩涂上把半",
+    "她的弟弟在旧仓库的"
+   ],
+   "pause_ms": 819
+  },
+  {
+   "op": "paste",
+   "sel": 1803,
+   "size": 8000,
+   "multi": false,
+   "text_seed": 125543594
+  },
+  {
+   "op": "backspace_first",
+   "sel": 2020
+  },
+  {
+   "op": "select_replace",
+   "sel": 4957,
+   "len": 5,
+   "body": "阿禾在漏雨的候船室里数着远处"
+  },
+  {
+   "op": "punct",
+   "sel": 8145,
+   "body": "‘别动！’他压低声音：“潮，要来了。”"
+  },
+  {
+   "op": "emoji",
+   "sel": 5338,
+   "body": "旗子🇨🇳在风里响"
+  }
+ ],
+ "signature": "3554ba3938c7a868",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>backspace_first|text_first_line|small,p1,c1,hist,nofault|>backspace_first|text_first_line|small,p1,c1,hist,nofault|>backspace_empty|empty_para|small,p1,c1,hist,nofault|>punct|end|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>paste|8000|small,p1,c1,hist,nofault|>backspace_first|text_first_line|large,p1,c1,hist,nofault|>select_replace|len2-5|large,p1,c1,hist,nofault|>punct|end|large,p1,c1,hist,nofault|>emoji|end|large,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 441,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在晒网的空场边把一封没有署名的信折了又折，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 949,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "backspace_first",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1391,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 903,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace_first",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2295,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 991,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace_empty",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3287,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 2071,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "punct",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5359,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "‘别动！’他压低声音：“潮，要来了。”@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 960,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6320,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 2685,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9006,
+   "variant": "8000",
+   "resolved": {
+    "para": 0,
+    "chars": 7988
+   },
+   "ms": 696,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "backspace_first",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 9703,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 987,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "select_replace",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 10690,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 4957,
+    "to": 4962,
+    "selection": "shift_click"
+   },
+   "ms": 1040,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "punct",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 11730,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "‘别动！’他压低声音：“潮，要来了。”@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 1007,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "emoji",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 12738,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "旗子🇨🇳在风里响@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 14,
+     "delay_ms": 8,
+     "real_ms_per_char": 14,
+     "max_gap_ms": 17
+    }
+   },
+   "ms": 765,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 3,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 13,
+  "ok": 13,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 13877,
+  "per_op_ms": [
+   949,
+   903,
+   991,
+   2071,
+   960,
+   2685,
+   696,
+   987,
+   1040,
+   1007,
+   765
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 351,
+    "scale": 0,
+    "seq": "0019"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.6,
+    "scale": 0,
+    "seq": "0019",
+    "dom_ms": 9.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 37,
+    "seq": "0019"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.6,
+    "scale": 37,
+    "seq": "0019"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.5,
+    "scale": 38,
+    "seq": "0019"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 38,
+    "seq": "0019"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.9,
+    "scale": 38,
+    "seq": "0019"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.7,
+    "scale": 37,
+    "seq": "0019",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.6,
+    "scale": 62,
+    "seq": "0019"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.8,
+    "scale": 62,
+    "seq": "0019",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 70,
+    "seq": "0019"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 82,
+    "seq": "0019"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 97,
+    "seq": "0019"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 7.4,
+    "scale": 8085,
+    "seq": "0019",
+    "pasted": 7988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.8,
+    "scale": 8085,
+    "seq": "0019"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.1,
+    "scale": 8085,
+    "seq": "0019",
+    "dom_ms": 3.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 8100,
+    "seq": "0019"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.1,
+    "scale": 8100,
+    "seq": "0019",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 8125,
+    "seq": "0019"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.7,
+    "scale": 8125,
+    "seq": "0019",
+    "dom_ms": 3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 8141,
+    "seq": "0019"
+   },
+   {
+    "kind": "page_open",
+    "ms": 108,
+    "scale": 8141,
+    "seq": "0019",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:30:27.477Z",
+ "ended_at": "2026-12-25T14:30:41.354Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 19 --id 19 --profile input --force"
+}

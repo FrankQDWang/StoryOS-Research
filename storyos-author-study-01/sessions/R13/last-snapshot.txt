@@ -1,0 +1,50 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - separator "调整目录宽度" [ref=e4]
+    - separator "调整写作助手宽度" [ref=e5]
+    - complementary [ref=e6]:
+      - generic [ref=e8]:
+        - heading [level=1] [ref=e10]:
+          - button "复现R13-2" [ref=e11] [cursor=pointer]
+        - button "搜索稿件" [ref=e15] [cursor=pointer]
+        - button "新建" [ref=e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=e23]:
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e26]:
+              - button "折叠卷" [expanded] [ref=e27] [cursor=pointer]
+              - generic [ref=e30]:
+                - generic "第一卷" [ref=e31]
+                - button "卷菜单" [ref=e32] [cursor=pointer]
+            - list [ref=e37]:
+              - listitem [ref=e38]:
+                - button "第一章" [ref=e39] [cursor=pointer]
+                - button "章菜单" [ref=e40] [cursor=pointer]
+              - listitem [ref=e45]:
+                - button "第二章" [ref=e46] [cursor=pointer]
+                - button "章菜单" [ref=e47] [cursor=pointer]
+      - generic [ref=e52]:
+        - link "项目设置" [ref=e53] [cursor=pointer]:
+          - /url: /projects/01a2adab-476d-7951-a2b2-fb325c0942d6/settings
+        - button "导出稿件" [ref=e59] [cursor=pointer]
+    - generic [ref=e62]:
+      - button "更多" [active] [ref=e63] [cursor=pointer]
+      - heading "第二章" [level=2] [ref=e69]
+      - generic [aria-hidden] [ref=e71] [cursor=pointer]
+      - generic [ref=e76]:
+        - paragraph [ref=e77]: 二章甲段：下游的镇子叫白沙。
+        - paragraph [ref=e78]: 二章乙段：镇口有个卖茶的老人认出了他的口音。
+        - paragraph [ref=e79]: 对照句：今天新写的一句话。
+      - paragraph [ref=e80]
+      - generic [ref=e81]: 本章 51 字
+    - complementary "写作助手对话" [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - strong [ref=e88]: 写作助手
+          - button "新对话" [disabled] [ref=e89]
+          - button "历史对话" [ref=e92] [cursor=pointer]
+        - generic [ref=e98]:
+          - textbox "给写作助手的消息" [ref=e99]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e104] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e101] [cursor=pointer]

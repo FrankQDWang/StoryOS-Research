@@ -1,0 +1,447 @@
+{
+ "id": "seq-0013",
+ "seed": 13,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "host_load": {
+  "start": 1.44,
+  "end": 1.29
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在挂着铜铃的门廊下等一艘迟到了三天的船，天就亮了。"
+  },
+  {
+   "op": "type_during_save",
+   "sel": 1869,
+   "body": "卖盐的女人在挂着铜铃的门廊下把半截蜡烛按灭在碗里，门在身后合上。",
+   "body2": "老周在没有路牌的岔口用粉笔在地上画了一条线，雨点落在铁皮上。",
+   "gap_ms": 255
+  },
+  {
+   "op": "paste",
+   "sel": 595,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 986339698
+  },
+  {
+   "op": "type_during_save",
+   "sel": 348,
+   "body": "送信的邮差在灯塔底下的石阶上把怀表贴在耳朵上，风忽然停了。",
+   "body2": "卖盐的女人在晒网的空场边把一封没有署名的信折了又折，风忽然停了。",
+   "gap_ms": 270
+  },
+  {
+   "op": "type_fast",
+   "sel": 3630,
+   "where": "end",
+   "body": "卖盐的女人在漏雨的候船室里把怀表贴在耳朵上，天就亮了。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 113,
+   "chunks": [
+    "老周在没有路牌的岔口",
+    "阿禾在没有路牌的岔口把怀表贴在耳朵上"
+   ],
+   "pause_ms": 688
+  },
+  {
+   "op": "type_fast",
+   "sel": 7804,
+   "where": "end",
+   "body": "测绘员在堤岸尽头把一封没有署名的信折了又折，风忽然停了。"
+  },
+  {
+   "op": "backspace",
+   "sel": 2702,
+   "n": 4
+  },
+  {
+   "op": "select_replace",
+   "sel": 4925,
+   "len": 7,
+   "body": "修表匠在挂着"
+  },
+  {
+   "op": "select_replace",
+   "sel": 6139,
+   "len": 2,
+   "body": "她的弟弟在没有路牌"
+  }
+ ],
+ "signature": "91d9303be186740d",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_during_save|save_between|small,p1,c1,hist,nofault|gap255>paste|1000|small,p1,c1,hist,nofault|>type_during_save|save_between|mid,p1,c1,hist,nofault|gap270>type_fast|end|mid,p1,c1,hist,nofault|>type_paused|chunks2|mid,p1,c1,hist,nofault|paused>type_fast|end|mid,p1,c1,hist,nofault|>backspace|many|mid,p1,c1,hist,nofault|>select_replace|len6+|mid,p1,c1,hist,nofault|>select_replace|len2-5|mid,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 329,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在挂着铜铃的门廊下等一艘迟到了三天的船，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 898,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_during_save",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1228,
+   "variant": "save_between",
+   "timing": "gap255",
+   "resolved": {
+    "para": 0,
+    "saves_started": 1,
+    "save_open_at_second_input": false
+   },
+   "ms": 2108,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3337,
+   "variant": "1000",
+   "resolved": {
+    "para": 0,
+    "chars": 988
+   },
+   "ms": 435,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_during_save",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 3773,
+   "variant": "save_between",
+   "timing": "gap270",
+   "resolved": {
+    "para": 0,
+    "saves_started": 1,
+    "save_open_at_second_input": false
+   },
+   "ms": 2288,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 6062,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在漏雨的候船室里把怀表贴在耳朵上，天就亮了。@C1N8@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 18
+    }
+   },
+   "ms": 923,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 6985,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 1778,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 8764,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在堤岸尽头把一封没有署名的信折了又折，风忽然停了。@C1N10@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 1083,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "backspace",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 9849,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 4
+   },
+   "ms": 704,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "select_replace",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 10554,
+   "variant": "len6+",
+   "resolved": {
+    "para": 0,
+    "from": 1127,
+    "to": 1134,
+    "selection": "shift_click"
+   },
+   "ms": 835,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "select_replace",
+   "pre": "mid,p1,c1,hist,nofault",
+   "t": 11390,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 1051,
+    "to": 1053,
+    "selection": "shift_click"
+   },
+   "ms": 862,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 15,
+  "ok": 15,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 12609,
+  "per_op_ms": [
+   898,
+   2108,
+   435,
+   2288,
+   923,
+   1778,
+   1083,
+   704,
+   835,
+   862
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 262,
+    "scale": 0,
+    "seq": "0013"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.6,
+    "scale": 0,
+    "seq": "0013",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.2,
+    "scale": 35,
+    "seq": "0013"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.6,
+    "scale": 35,
+    "seq": "0013",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.4,
+    "scale": 35,
+    "seq": "0013"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 109,
+    "seq": "0013"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 109,
+    "seq": "0013"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 8,
+    "scale": 1097,
+    "seq": "0013",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 1097,
+    "seq": "0013"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.3,
+    "scale": 1097,
+    "seq": "0013",
+    "dom_ms": 2.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.7,
+    "scale": 1097,
+    "seq": "0013"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 1170,
+    "seq": "0013"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 1170,
+    "seq": "0013"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.6,
+    "scale": 1170,
+    "seq": "0013",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 1203,
+    "seq": "0013"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14,
+    "scale": 1203,
+    "seq": "0013",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.1,
+    "scale": 1213,
+    "seq": "0013"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 1237,
+    "seq": "0013"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.6,
+    "scale": 1237,
+    "seq": "0013",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.6,
+    "scale": 1272,
+    "seq": "0013"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.5,
+    "scale": 1268,
+    "seq": "0013"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.8,
+    "scale": 1268,
+    "seq": "0013",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 1274,
+    "seq": "0013"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.3,
+    "scale": 1274,
+    "seq": "0013",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.7,
+    "scale": 1288,
+    "seq": "0013"
+   },
+   {
+    "kind": "page_open",
+    "ms": 101,
+    "scale": 1288,
+    "seq": "0013",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:17:57.818Z",
+ "ended_at": "2026-12-25T14:18:10.427Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 13 --id 13 --profile input --force"
+}

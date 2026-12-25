@@ -1,0 +1,526 @@
+{
+ "id": "seq-0053",
+ "seed": 53,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 6.84,
+  "end": 6.52
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在挂着铜铃的门廊下听见有人喊自己的小名，雨点落在铁皮上。"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 900
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 900
+  },
+  {
+   "op": "compose",
+   "sel": 9646,
+   "ime": [
+    "d",
+    "eng",
+    "t",
+    "a",
+    "灯塔"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "type_fast",
+   "sel": 4374,
+   "where": "end",
+   "body": "船上的少年在漏雨的候船室里把一封没有署名的信折了又折，谁也没有说话。"
+  },
+  {
+   "op": "enter",
+   "sel": 7468,
+   "where": "mid"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "enter",
+   "sel": 3940,
+   "where": "end"
+  },
+  {
+   "op": "backspace",
+   "sel": 1525,
+   "n": 9
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 900
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "潮信"
+  }
+ ],
+ "signature": "cda49fe34ce6d6f9",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>undo|x2:page_step+nothing|small,p1,c1,hist,nofault|gap900>undo|x1:nothing|empty,p1,c1,nohist,nofault|gap900>compose|linux_synthetic_composition|empty,p1,c1,nohist,nofault|slow_choice>redo|ctrl_shift_zx1:nothing_to_redo|small,p1,c1,hist,nofault|gap120>type_fast|end|small,p1,c1,hist,nofault|>enter|mid:only_para|small,p1,c1,hist,nofault|>reload|settled|small,p2-3,c1,hist,nofault|>enter|end:first_para|small,p2-3,c1,nohist,nofault|>backspace|skipped_no_simple_tail|small,p2-3,c1,hist,nofault|>undo|x1:page_step|small,p2-3,c1,hist,nofault|gap900>undo|x2:server_step+server_step|small,p2-3,c1,nohist,nofault|gap400>new_chapter|menu_below|small,p1,c1,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 428,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在挂着铜铃的门廊下听见有人喊自己的小名，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 19
+    }
+   },
+   "ms": 970,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1399,
+   "variant": "x2:page_step+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 6019,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 7421,
+   "variant": "x1:nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 4681,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "compose",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 12103,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "灯塔",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3430,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "redo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 15542,
+   "variant": "ctrl_shift_zx1:nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 4860,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 20403,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在漏雨的候船室里把一封没有署名的信折了又折，谁也没有说话。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 40,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 23
+    }
+   },
+   "ms": 1082,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 21486,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 7
+   },
+   "ms": 601,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "reload",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 22087,
+   "variant": "settled",
+   "ms": 218,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "enter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 22306,
+   "variant": "end:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 491,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 22800,
+   "variant": "skipped_no_simple_tail",
+   "ms": 101,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 22902,
+   "variant": "x1:page_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 678,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "undo",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 23581,
+   "variant": "x2:server_step+server_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "server_step",
+      "exact": false,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "server_step",
+      "exact": false,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1516,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 25098,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "潮信2"
+   },
+   "ms": 471,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 10,
+   "how": "page_step",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "server_step",
+   "exact": false,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "server_step",
+   "exact": false,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 7,
+  "ok": 7,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 25916,
+  "per_op_ms": [
+   970,
+   6019,
+   4681,
+   3430,
+   4860,
+   1082,
+   601,
+   218,
+   491,
+   101,
+   678,
+   1516,
+   471
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 333,
+    "scale": 0,
+    "seq": "0053"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.2,
+    "scale": 0,
+    "seq": "0053",
+    "dom_ms": 6.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.5,
+    "scale": 37,
+    "seq": "0053"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.2,
+    "scale": 37,
+    "seq": "0053"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.2,
+    "scale": 37,
+    "seq": "0053",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.6,
+    "scale": 2,
+    "seq": "0053"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.9,
+    "scale": 2,
+    "seq": "0053",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 42,
+    "seq": "0053"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 43,
+    "seq": "0053"
+   },
+   {
+    "kind": "page_open",
+    "ms": 114,
+    "scale": 43,
+    "seq": "0053",
+    "how": "reload"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.8,
+    "scale": 44,
+    "seq": "0053"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.2,
+    "scale": 44,
+    "seq": "0053"
+   },
+   {
+    "kind": "undo",
+    "ms": 8.2,
+    "scale": 44,
+    "seq": "0053",
+    "via": "page"
+   },
+   {
+    "kind": "undo",
+    "ms": 3.6,
+    "scale": 43,
+    "seq": "0053",
+    "via": "server"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.1,
+    "scale": 42,
+    "seq": "0053",
+    "via": "server"
+   },
+   {
+    "kind": "page_open",
+    "ms": 102,
+    "scale": 0,
+    "seq": "0053",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:38:08.366Z",
+ "ended_at": "2026-12-25T14:38:34.282Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 53 --id 53 --profile undo --force"
+}

@@ -1,0 +1,394 @@
+{
+ "id": "seq-0043",
+ "seed": 43,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 271588,
+ "answers_429": [],
+ "host_load": {
+  "start": 7.77,
+  "end": 6.08
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "阿禾在挂着铜铃的门廊下翻出一张褪色的海图，没有回头。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "潮信"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "旧票"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3384,
+   "where": "start",
+   "body": "阿禾在灯塔底下的石阶上把一封没有署名的信折了又折，没有回头。"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 8422,
+   "body": "渡口的哑巴在晒网的空场边等一艘迟到了三天的船，风忽然停了。",
+   "gap_ms": 120
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 9884,
+   "body": "卖盐的女人在晒网的空场边看着雾一寸一寸地退，水面起了一层细纹。",
+   "gap_ms": 0
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "空舱"
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 9463,
+   "body": "测绘员在堤岸尽头翻出一张"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "旧票"
+  },
+  {
+   "op": "rename_chapter",
+   "title": "石阶"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 3906,
+   "body": "老周在旧仓库的二楼数着远"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "盐路"
+  }
+ ],
+ "signature": "69fe4c4fc1939df7",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>new_chapter|top|small,p1,c1,hist,nofault|>new_chapter|top|empty,p1,c2,hist,nofault|>type_fast|end|empty,p1,c3+,hist,nofault|>type_then_switch|other_chapter|small,p1,c3+,hist,nofault|gap120>type_then_switch|other_chapter|small,p1,c3+,hist,nofault|gap0>new_chapter|menu_below|empty,p1,c3+,hist,nofault|>switch_then_type|input_in_new_chapter|empty,p1,c3+,hist,nofault|>new_chapter|menu_below|small,p1,c3+,hist,nofault|>rename_chapter|current|empty,p1,c3+,hist,nofault|>reload|settled|empty,p1,c3+,hist,nofault|>switch_then_type|input_dropped_no_notice|empty,p1,c3+,nohist,nofault|>new_chapter|menu_below|small,p1,c3+,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 1294,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在挂着铜铃的门廊下翻出一张褪色的海图，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 61,
+     "max_gap_ms": 73
+    }
+   },
+   "ms": 2479,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3775,
+   "variant": "top",
+   "resolved": {
+    "title": "潮信2"
+   },
+   "ms": 730,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "new_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 4505,
+   "variant": "top",
+   "resolved": {
+    "title": "旧票3"
+   },
+   "ms": 580,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_fast",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 5087,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在灯塔底下的石阶上把一封没有署名的信折了又折，没有回头。@C3N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 64,
+     "max_gap_ms": 116
+    }
+   },
+   "ms": 2780,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_then_switch",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 7868,
+   "variant": "other_chapter",
+   "timing": "gap120",
+   "resolved": {
+    "from": "旧票3",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 2863,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_then_switch",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 10731,
+   "variant": "other_chapter",
+   "timing": "gap0",
+   "resolved": {
+    "from": "第一章",
+    "to": "潮信2",
+    "para": 0
+   },
+   "ms": 2456,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "new_chapter",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 13188,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "空舱4"
+   },
+   "ms": 526,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_then_type",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 13716,
+   "variant": "input_in_new_chapter",
+   "resolved": {
+    "from": "空舱4",
+    "to": "潮信2",
+    "heading_at_click": "潮信2"
+   },
+   "ms": 49937,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "new_chapter",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 63654,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "旧票5"
+   },
+   "ms": 2377,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "rename_chapter",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 66033,
+   "variant": "current",
+   "resolved": {
+    "from": "旧票5",
+    "to": "石阶改9"
+   },
+   "ms": 243,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "reload",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 66277,
+   "variant": "settled",
+   "ms": 453,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "switch_then_type",
+   "pre": "empty,p1,c3+,nohist,nofault",
+   "t": 66732,
+   "variant": "input_dropped_no_notice",
+   "resolved": {
+    "from": "石阶改9",
+    "to": "旧票3",
+    "heading_at_click": "石阶改9"
+   },
+   "ms": 804,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "new_chapter",
+   "pre": "small,p1,c3+,nohist,nofault",
+   "t": 67537,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "盐路6"
+   },
+   "ms": 7150,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "input_not_kept_during_switch",
+   "at_op": 11,
+   "heading_at_click": "石阶改9",
+   "warnings": [],
+   "sign_shown": false
+  }
+ ],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 75337,
+  "per_op_ms": [
+   2479,
+   730,
+   580,
+   2780,
+   2863,
+   2456,
+   526,
+   49937,
+   2377,
+   243,
+   453,
+   804,
+   7150
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 942,
+    "scale": 0,
+    "seq": "0043"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 18.7,
+    "scale": 0,
+    "seq": "0043",
+    "dom_ms": 11.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 76.7,
+    "scale": 32,
+    "seq": "0043"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 17.5,
+    "scale": 0,
+    "seq": "0043",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.6,
+    "scale": 36,
+    "seq": "0043"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 88,
+    "scale": 71,
+    "seq": "0043",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 44.1,
+    "scale": 32,
+    "seq": "0043"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 46,
+    "scale": 69,
+    "seq": "0043",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 0,
+    "seq": "0043"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.3,
+    "scale": 0,
+    "seq": "0043"
+   },
+   {
+    "kind": "page_open",
+    "ms": 324,
+    "scale": 0,
+    "seq": "0043",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 248,
+    "scale": 0,
+    "seq": "0043",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:34:15.467Z",
+ "ended_at": "2026-12-25T14:35:30.804Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 43 --id 43 --profile structure --force"
+}

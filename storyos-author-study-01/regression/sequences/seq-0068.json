@@ -1,0 +1,550 @@
+{
+ "id": "seq-0068",
+ "seed": 68,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.94,
+  "end": 4.71
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "她的弟弟在漏雨的候船室里等一艘迟到了三天的船，钟敲了四下。"
+  },
+  {
+   "op": "select_replace",
+   "sel": 7887,
+   "len": 6,
+   "body": "她的弟弟在没有路牌"
+  },
+  {
+   "op": "backspace_join",
+   "sel": 4592
+  },
+  {
+   "op": "compose",
+   "sel": 5846,
+   "ime": [
+    "y",
+    "u",
+    "y",
+    "e",
+    "雨夜"
+   ],
+   "step_ms": 120
+  },
+  {
+   "op": "compose",
+   "sel": 867,
+   "ime": [
+    "y",
+    "u",
+    "y",
+    "e",
+    "雨夜"
+   ],
+   "step_ms": 120
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 373
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "backspace_join",
+   "sel": 1814
+  },
+  {
+   "op": "select_replace",
+   "sel": 2705,
+   "len": 5,
+   "body": "守灯的人在漏雨的候船"
+  },
+  {
+   "op": "select_replace",
+   "sel": 3077,
+   "len": 3,
+   "body": "阿禾在堤岸尽头"
+  },
+  {
+   "op": "compose",
+   "sel": 2349,
+   "ime": [
+    "y",
+    "u",
+    "y",
+    "e",
+    "雨夜"
+   ],
+   "step_ms": 30
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1838,
+   "where": "end",
+   "body": "阿禾在漏雨的候船室里替别人守了一夜的炉火，天就亮了。"
+  }
+ ],
+ "signature": "efc670af7a6a338b",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>select_replace|len6+|small,p1,c1,hist,nofault|>backspace_join|text_first_line|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|fast>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|fast>undo|x1:page_step|small,p1,c1,hist,nofault|gap120>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>undo|x2:page_step+page_step|small,p1,c1,hist,nofault|gap400>backspace_join|text_first_line|small,p1,c1,hist,nofault|>select_replace|len2-5|small,p1,c1,hist,nofault|>select_replace|len2-5|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|fast>reload|settled|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,nohist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 470,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在漏雨的候船室里等一艘迟到了三天的船，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 55,
+     "max_gap_ms": 104
+    }
+   },
+   "ms": 2377,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2848,
+   "variant": "len6+",
+   "resolved": {
+    "para": 0,
+    "from": 0,
+    "to": 6,
+    "selection": "shift_click"
+   },
+   "ms": 1426,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace_join",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4276,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 928,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5207,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "雨夜",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1209,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6417,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "雨夜",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1197,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7614,
+   "variant": "x1:page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "compose",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 804,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8421,
+   "variant": "same_chapter",
+   "ms": 557,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8979,
+   "variant": "x2:page_step+page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "compose",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": false,
+      "target": "first_line_flush",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1362,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "backspace_join",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 10342,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 891,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 11234,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 17,
+    "to": 22,
+    "selection": "shift_click"
+   },
+   "ms": 1452,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 12687,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 3,
+    "to": 6,
+    "selection": "shift_click"
+   },
+   "ms": 1333,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 14022,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "雨夜",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 829,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 14851,
+   "variant": "settled",
+   "ms": 210,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "type_fast",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 15062,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在漏雨的候船室里替别人守了一夜的炉火，天就亮了。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2016,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "page_step",
+   "exact": true,
+   "target": "compose",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "compose",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": false,
+   "target": "first_line_flush",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 13,
+  "ok": 13,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 17442,
+  "per_op_ms": [
+   2377,
+   1426,
+   928,
+   1209,
+   1197,
+   804,
+   557,
+   1362,
+   891,
+   1452,
+   1333,
+   829,
+   210,
+   2016
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 357,
+    "scale": 0,
+    "seq": "0068"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.2,
+    "scale": 0,
+    "seq": "0068",
+    "dom_ms": 6.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.9,
+    "scale": 35,
+    "seq": "0068"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.8,
+    "scale": 35,
+    "seq": "0068",
+    "dom_ms": 3.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.5,
+    "scale": 44,
+    "seq": "0068"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.4,
+    "scale": 44,
+    "seq": "0068"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.5,
+    "scale": 46,
+    "seq": "0068"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.6,
+    "scale": 48,
+    "seq": "0068"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 48,
+    "seq": "0068"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.6,
+    "scale": 48,
+    "seq": "0068",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.4,
+    "scale": 46,
+    "seq": "0068"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.4,
+    "scale": 46,
+    "seq": "0068",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15,
+    "scale": 44,
+    "seq": "0068"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.2,
+    "scale": 44,
+    "seq": "0068"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.3,
+    "scale": 44,
+    "seq": "0068",
+    "dom_ms": 1.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.2,
+    "scale": 55,
+    "seq": "0068"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.8,
+    "scale": 55,
+    "seq": "0068",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 65,
+    "seq": "0068"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 67,
+    "seq": "0068"
+   },
+   {
+    "kind": "page_open",
+    "ms": 105,
+    "scale": 67,
+    "seq": "0068",
+    "how": "reload"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.2,
+    "scale": 67,
+    "seq": "0068",
+    "dom_ms": 2.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 99,
+    "seq": "0068"
+   },
+   {
+    "kind": "page_open",
+    "ms": 120,
+    "scale": 99,
+    "seq": "0068",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:42:01.447Z",
+ "ended_at": "2026-12-25T14:42:18.889Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 68 --id 68 --profile undo --force"
+}

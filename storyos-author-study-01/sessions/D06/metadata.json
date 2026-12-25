@@ -1,0 +1,55 @@
+{
+ "session": "D06",
+ "group": "D",
+ "persona": "P15",
+ "persona_name": "长篇中后期作者",
+ "user_index": 28,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T14:37:22.890447+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "像平时一样编辑稿子，同时留意每一次操作后正文是否和你预期的逐字一致。在本地文件里维护一份“我预期的正文”，每个任务结束时和屏幕核对。",
+ "material": "jiakong",
+ "preload": "long",
+ "abandon_condition": "查一个早期事实超过五步仍找不到就改用别的办法并记录",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "打开你的长篇（书名见素材），滚动到某个很长章节的中部，改一个句子。",
+   "completion": "修改生效，视口没有跳走。"
+  },
+  {
+   "id": "T2",
+   "intent": "不停顿地在三个相距很远的章节之间来回切换，每到一章就在末尾加一句不同的话，共三轮。",
+   "completion": "九句话各在其章；没有丢失或跑章。"
+  },
+  {
+   "id": "T3",
+   "intent": "在最后一章粘贴一段约 3000 字的文字（可自己凑），随即切到第一章。回来核对。",
+   "completion": "粘贴内容完整；记录保存前后界面的任何提示。"
+  },
+  {
+   "id": "T4",
+   "intent": "用网站里的查找功能查一个只在早期章节出现的专有名词，跳到该处，改掉一个字，再回到最新章。",
+   "completion": "修改生效；记录查找是否覆盖全书。"
+  },
+  {
+   "id": "T5",
+   "intent": "在长章节中部请助手改写一段，在它返回前滚动到别处并切到另一章。之后回来看修改出现在哪里。",
+   "completion": "待确认的修改出现在正确的段落；另一章未被改动。"
+  },
+  {
+   "id": "T6",
+   "intent": "刷新（reload）后再离开回来（reopen），核对你改过的所有位置。",
+   "completion": "全部与你的记录一致。"
+  }
+ ],
+ "budget_actions": 230
+}

@@ -1,0 +1,407 @@
+{
+ "id": "seq-0032",
+ "seed": 32,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 150,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 1.69,
+  "end": 0.87
+ },
+ "ops": [
+  {
+   "op": "switch_then_type",
+   "sel": 2544,
+   "body": "她的弟弟在旧仓库的二楼翻"
+  },
+  {
+   "op": "type_fast",
+   "sel": 2741,
+   "where": "end",
+   "body": "修表匠在堤岸尽头数着远处的桅灯，风忽然停了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 8346,
+   "where": "end",
+   "body": "阿禾在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 4647
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 24,
+   "body": "她的弟弟在灯塔底下的石阶上把一封没有署名的信折了又折，谁也没有说话。",
+   "gap_ms": 120
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 5279,
+   "body": "送信的邮差在堤岸尽头用粉笔在地上画了一条线，天就亮了。",
+   "gap_ms": 260
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "铜铃"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 566,
+   "body": "测绘员在挂着铜铃的门廊下看着雾一寸一寸地退，谁也没有说话。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 5388,
+   "body": "她的弟弟在挂着铜铃的门廊下等一艘迟到了三天的船，谁也没有说话。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_fast",
+   "sel": 3467,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上用粉笔在地上画了一条线，天就亮了。"
+  }
+ ],
+ "signature": "19d845203cd3697a",
+ "signature_normalized": "none;none;type150ms;switch_then_type|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>type_then_switch|end|small,p1,c1,hist,nofault|>type_then_switch|end|small,p1,c1,hist,nofault|>new_chapter|menu_below|small,p1,c1,hist,nofault|>type_then_switch|other_chapter|empty,p1,c2,hist,nofault|gap0>type_then_switch|other_chapter|small,p1,c2,hist,nofault|gap0>type_fast|end|small,p1,c2,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "switch_then_type",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 341,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在旧仓库的二楼翻@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 150,
+     "real_ms_per_char": 156,
+     "max_gap_ms": 157
+    }
+   },
+   "ms": 3178,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3522,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在堤岸尽头数着远处的桅灯，风忽然停了。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 28,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 156
+    }
+   },
+   "ms": 4763,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8286,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 159
+    }
+   },
+   "ms": 5642,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 13929,
+   "variant": "same_chapter",
+   "ms": 688,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_then_switch",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 14617,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上把一封没有署名的信折了又折，谁也没有说话。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 40,
+     "delay_ms": 150,
+     "real_ms_per_char": 154,
+     "max_gap_ms": 158
+    }
+   },
+   "ms": 6446,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_then_switch",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 21064,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在堤岸尽头用粉笔在地上画了一条线，天就亮了。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 157
+    }
+   },
+   "ms": 5643,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 26708,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "铜铃2"
+   },
+   "ms": 534,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_then_switch",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 27243,
+   "variant": "other_chapter",
+   "timing": "gap0",
+   "resolved": {
+    "from": "铜铃2",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 5785,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_then_switch",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 33029,
+   "variant": "other_chapter",
+   "timing": "gap0",
+   "resolved": {
+    "from": "第一章",
+    "to": "铜铃2",
+    "para": 0
+   },
+   "ms": 6248,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 39278,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上用粉笔在地上画了一条线，天就亮了。@C2N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 158
+    }
+   },
+   "ms": 6006,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 8,
+  "ok": 8,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 45634,
+  "per_op_ms": [
+   3178,
+   4763,
+   5642,
+   688,
+   6446,
+   5643,
+   534,
+   5785,
+   6248,
+   6006
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 277,
+    "scale": 0,
+    "seq": "0032"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.1,
+    "scale": 0,
+    "seq": "0032",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.6,
+    "scale": 18,
+    "seq": "0032"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.9,
+    "scale": 18,
+    "seq": "0032",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 46,
+    "seq": "0032"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 46,
+    "seq": "0032",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 79,
+    "seq": "0032"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.6,
+    "scale": 79,
+    "seq": "0032",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.7,
+    "scale": 119,
+    "seq": "0032"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.7,
+    "scale": 119,
+    "seq": "0032",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19,
+    "scale": 152,
+    "seq": "0032"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 58,
+    "scale": 35,
+    "seq": "0032",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.7,
+    "scale": 152,
+    "seq": "0032"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 43,
+    "scale": 189,
+    "seq": "0032",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 35,
+    "seq": "0032"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.4,
+    "scale": 35,
+    "seq": "0032",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.2,
+    "scale": 71,
+    "seq": "0032"
+   },
+   {
+    "kind": "page_open",
+    "ms": 102,
+    "scale": 71,
+    "seq": "0032",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:30:57.933Z",
+ "ended_at": "2026-12-25T14:31:43.567Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 32 --id 32 --profile structure --force"
+}

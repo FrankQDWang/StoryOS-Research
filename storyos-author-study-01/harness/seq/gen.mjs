@@ -166,6 +166,11 @@ function generateOps(seed, profile, count) {
   if (lag) {
     return { ops: [{ op: 'lag_run', delay_ms: Number(lag[1]), length: Number(lag[2]), concurrent: lag[3] === 'busy', leave: lag[4], static_ms: 8000, text_seed: r.int(1e9) }], fault: 'none', link: 'none', type_delay_ms: Number(lag[1]) };
   }
+  const rapid = profile.match(/^ratelimit_switch_(\d+)ms$/);
+  if (rapid) {
+    return { ops: [{ op: 'type_fast', sel: 0, where: 'end', body: sentence(r) }, { op: 'new_chapter', via: 'top', title: r.pick(TITLE) }, { op: 'type_fast', sel: 0, where: 'end', body: sentence(r) },
+      { op: 'rapid_switches', count: 14, interval_ms: Number(rapid[1]) }, { op: 'type_fast', sel: 0, where: 'end', body: sentence(r) }, { op: 'reload' }], fault: 'none', link: 'none', type_delay_ms: 45, no_pace: true };
+  }
   const keys = profile.match(/^selkeys_(shift_arrows|home_shift_end|triple_click|ctrl_a|shift_up_backward|mouse_drag|shift_click)_(within|cross)_(type|paste|backspace|type_two_lines)(_dwell)?$/);
   if (keys) {
     return { ops: [three, { op: 'select_keys', method: keys[1], span: keys[2], action: keys[3], body: sentence(r), dwell_ms: keys[4] ? 3000 : 350 }, { op: 'undo', times: 1, gap_ms: 400 }, { op: 'redo', key: 'Control+Shift+z', times: 1, gap_ms: 400 }, { op: 'reload' }], fault: 'none', link: 'none', type_delay_ms: 45 };
@@ -226,6 +231,7 @@ export function planned(id) {
     return `selkeys_${['ctrl_a', 'shift_up_backward', 'mouse_drag', 'shift_click'][Math.floor(x / 3)]}_cross_${['type', 'type_two_lines', 'paste'][x % 3]}_dwell`;
   }
   if (id <= 245) return ['selkeys_ctrl_a_cross_backspace_dwell', 'selkeys_ctrl_a_cross_paste', 'selkeys_ctrl_a_cross_type'][id - 243];
+  if (id <= 248) return `ratelimit_switch_${[1000, 3000, 5500][id - 246]}ms`;
   return ['input', 'structure', 'undo', 'lifecycle'][id % 4];
 }
 

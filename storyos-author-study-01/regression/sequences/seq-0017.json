@@ -1,0 +1,580 @@
+{
+ "id": "seq-0017",
+ "seed": 17,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.64,
+  "end": 1.24
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "老周在灯塔底下的石阶上替别人守了一夜的炉火，谁也没有说话。"
+  },
+  {
+   "op": "emoji",
+   "sel": 3514,
+   "body": "夜里只有🌙和⭐️还有🚢"
+  },
+  {
+   "op": "punct",
+   "sel": 681,
+   "body": "她说：“我……我不记得了。”（其实记得）"
+  },
+  {
+   "op": "enter",
+   "sel": 1128,
+   "where": "end"
+  },
+  {
+   "op": "select_replace",
+   "sel": 3230,
+   "len": 4,
+   "body": "阿禾在灯塔底下的石阶上"
+  },
+  {
+   "op": "select_replace",
+   "sel": 1310,
+   "len": 3,
+   "body": "船上的少年在晒"
+  },
+  {
+   "op": "emoji",
+   "sel": 3983,
+   "body": "一家人👨‍👩‍👧‍👦站在岸上"
+  },
+  {
+   "op": "type_paused",
+   "sel": 4620,
+   "chunks": [
+    "老周在漏雨的候船室里听见有人喊",
+    "船上的少年在没有路牌的岔口把"
+   ],
+   "pause_ms": 910
+  },
+  {
+   "op": "type_paused",
+   "sel": 6488,
+   "chunks": [
+    "守灯的人在退潮后的滩涂上把一封没",
+    "船上的少年在灯塔底下的石阶上用粉"
+   ],
+   "pause_ms": 658
+  },
+  {
+   "op": "compose",
+   "sel": 9953,
+   "ime": [
+    "d",
+    "eng",
+    "t",
+    "a",
+    "灯塔"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "type_during_save",
+   "sel": 4225,
+   "body": "她的弟弟在漏雨的候船室里用粉笔在地上画了一条线，天就亮了。",
+   "body2": "送信的邮差在退潮后的滩涂上用粉笔在地上画了一条线，水面起了一层细纹。",
+   "gap_ms": 300
+  },
+  {
+   "op": "type_fast",
+   "sel": 729,
+   "where": "mid",
+   "body": "渡口的哑巴在灯塔底下的石阶上替别人守了一夜的炉火，风忽然停了。"
+  },
+  {
+   "op": "type_during_save",
+   "sel": 3152,
+   "body": "守灯的人在漏雨的候船室里替别人守了一夜的炉火，雨点落在铁皮上。",
+   "body2": "守灯的人在堤岸尽头翻出一张褪色的海图，雨点落在铁皮上。",
+   "gap_ms": 300
+  }
+ ],
+ "signature": "99a5c8ce7c38e3ab",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>emoji|end|small,p1,c1,hist,nofault|>punct|end|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>select_replace|end|small,p2-3,c1,hist,nofault|>select_replace|end|small,p2-3,c1,hist,nofault|>emoji|end|small,p2-3,c1,hist,nofault|>type_paused|chunks2|small,p2-3,c1,hist,nofault|paused>type_paused|chunks2|small,p2-3,c1,hist,nofault|paused>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|slow_choice>type_during_save|save_open|small,p2-3,c1,hist,nofault|gap300>type_fast|mid|small,p2-3,c1,hist,nofault|>type_during_save|save_between|small,p2-3,c1,hist,nofault|gap300",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 324,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在灯塔底下的石阶上替别人守了一夜的炉火，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2115,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "emoji",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2439,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "夜里只有🌙和⭐️还有🚢@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 17,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 57
+    }
+   },
+   "ms": 1500,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "punct",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3940,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她说：“我……我不记得了。”（其实记得）@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 26,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 1938,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5878,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 691,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 6569,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在灯塔底下的石阶上@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 17,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 1489,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8059,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在晒@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 13,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 1293,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "emoji",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9353,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "一家人👨‍👩‍👧‍👦站在岸上@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 20,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 1619,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10973,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3224,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14198,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3113,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 17312,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 1,
+    "commit": "灯塔",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3507,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_during_save",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 20820,
+   "variant": "save_open",
+   "timing": "gap300",
+   "resolved": {
+    "para": 1,
+    "saves_started": 2,
+    "save_open_at_second_input": true
+   },
+   "ms": 5017,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 25838,
+   "variant": "mid",
+   "resolved": {
+    "para": 1,
+    "at": 23,
+    "text": "渡口的哑巴在灯塔底下的石阶上替别人守了一夜的炉火，风忽然停了。@C1N11@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2249,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "type_during_save",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 28088,
+   "variant": "save_between",
+   "timing": "gap300",
+   "resolved": {
+    "para": 0,
+    "saves_started": 1,
+    "save_open_at_second_input": false
+   },
+   "ms": 4444,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 19,
+  "ok": 19,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 32896,
+  "per_op_ms": [
+   2115,
+   1500,
+   1938,
+   691,
+   1489,
+   1293,
+   1619,
+   3224,
+   3113,
+   3507,
+   5017,
+   2249,
+   4444
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 258,
+    "scale": 0,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.9,
+    "scale": 0,
+    "seq": "0017",
+    "dom_ms": 6.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 35,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.4,
+    "scale": 35,
+    "seq": "0017",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.3,
+    "scale": 54,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.4,
+    "scale": 54,
+    "seq": "0017",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 80,
+    "seq": "0017"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 81,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.8,
+    "scale": 81,
+    "seq": "0017",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 98,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.9,
+    "scale": 98,
+    "seq": "0017",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.8,
+    "scale": 111,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.1,
+    "scale": 111,
+    "seq": "0017",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.9,
+    "scale": 135,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.7,
+    "scale": 135,
+    "seq": "0017",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 150,
+    "seq": "0017"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 170,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.3,
+    "scale": 170,
+    "seq": "0017",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.2,
+    "scale": 186,
+    "seq": "0017"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 208,
+    "seq": "0017"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 210,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.9,
+    "scale": 210,
+    "seq": "0017",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 210,
+    "seq": "0017"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.9,
+    "scale": 210,
+    "seq": "0017"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 286,
+    "seq": "0017"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 286,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.6,
+    "scale": 286,
+    "seq": "0017",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 324,
+    "seq": "0017"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.8,
+    "scale": 324,
+    "seq": "0017",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 324,
+    "seq": "0017"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 396,
+    "seq": "0017"
+   },
+   {
+    "kind": "page_open",
+    "ms": 116,
+    "scale": 396,
+    "seq": "0017",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:18:41.558Z",
+ "ended_at": "2026-12-25T14:19:14.454Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 17 --id 17 --profile input --force"
+}

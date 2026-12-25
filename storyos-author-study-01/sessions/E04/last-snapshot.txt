@@ -1,0 +1,62 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "慢三分钟" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章 回榆钱巷" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第二章 铜锁" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "第三章 倒排表" [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+      - generic [ref=e74]:
+        - link "项目设置" [ref=e75] [cursor=pointer]:
+          - /url: /projects/01a2ad95-8eb1-77f1-88f2-182f1cadca4d/settings
+        - button "导出稿件" [ref=e81] [cursor=pointer]
+    - generic [ref=e84]:
+      - button "更多" [ref=e85] [cursor=pointer]
+      - heading "第一章 回榆钱巷" [level=2] [ref=e91]
+      - generic [aria-hidden] [ref=e93] [cursor=pointer]
+      - generic [ref=e107]:
+        - paragraph [ref=e108]: 许知微拖着两只箱子拐进榆钱巷的时候，是下午四点一刻。她看了一眼手机，又在心里把接下来的事排了一遍：先放行李，再去医院取老许的复查单，六点前回来做饭。在临港市…〔共164字符，可用 read e108 读全文〕
+        - paragraph [ref=e109]: “准点钟表行”的招牌还在，只是“准”字掉了一点漆。陈小满正蹲在门口擦玻璃柜，看见她就站起来，手在围裙上蹭了两下：“微姐，师父在里头，刚睡醒。”
+        - paragraph [ref=e110]: 铺子比她记忆里暗。老许坐在工作台后面的藤椅上，右手搁在腿上，像搁着一件不属于他的东西。他看见她，嘴唇动了动，含含糊糊地喊了一声：“微微。”
+        - paragraph [ref=e111]: “老许。”她把箱子靠墙放好，“我回来住一阵。”
+        - paragraph [ref=e112]: 他没有问为什么，只是用左手在桌面上敲了三下，一下，一下，又一下。
+        - paragraph [ref=e113]: 她抬头去看正墙上那只老挂钟。黄铜钟摆还在晃，钟面右下角那道斜着的裂纹也还在。钟上是四点十七分，她的手机是四点二十分。
+        - paragraph [ref=e114]: “还是慢三分钟。”她说，转身去拖墙角那只方凳，“我给它调一下。”凳子腿常年不平，在水泥地上刮出一声长响。
+        - paragraph [ref=e115]: “微姐，别。”小满手里的擦布都没放下，两步跨过来，按住了凳面，手背上还沾着油泥。他把声音压得很低：“师父不让碰。谁都不让。”
+        - paragraph [ref=e116]: 老许的左手停在桌面上，没有再敲。许知微看看他，又看看钟，把凳子拖回了墙角，凳腿又在水泥地上刮了一声。十二年了，这只钟一直这样慢着，她从来没有问过为什么，今天也没有问。
+        - paragraph [ref=e117]: 隔壁裁缝铺的邬姨隔着墙喊她：“丫头回来啦？晚上过来吃饺子！”她应了一声，出门去看，裁缝铺的卷帘门却已经拉下了一半，才五点不到。
+        - paragraph [ref=e118]: 第三天上午，街道办来了两个人，递给她一张盖了章的通知：有人实名举报钟表行后院的阁楼属于违章搭建，限三十天内自行拆除。举报信的复印件附在后面，落款的位置被一条黑杠遮住了。
+        - paragraph [ref=e119]: 许知微把通知从头到尾看了两遍，然后在手机备忘录里新建了一条：三十天，倒排。
+      - paragraph [ref=e120]
+      - generic [ref=e121]: 本章 785 字
+    - complementary "写作助手对话" [ref=e125]:
+      - generic [ref=e126]:
+        - generic [ref=e127]:
+          - strong [ref=e128]: 写作助手
+          - button "新对话" [disabled] [ref=e129]
+          - button "历史对话" [ref=e132] [cursor=pointer]
+        - generic [ref=e138]:
+          - textbox "给写作助手的消息" [ref=e139]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e141] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e142] [cursor=pointer]

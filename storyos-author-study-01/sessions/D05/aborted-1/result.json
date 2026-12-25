@@ -1,0 +1,35 @@
+{
+  "session": "D05",
+  "tasks": [
+    {
+      "id": "T1",
+      "outcome": "abandoned",
+      "actions": 13,
+      "what_i_did": "读完说明和素材后执行 home，报错；先后执行 reopen 三次（其中一次等待 20 秒后再试）、home 三次、snap、newtab、reload、tab --index 0、shot、help，全部失败。从未看到网站的任何画面，没有输入任何正文。",
+      "visible_feedback": "home：\"page.goto: Target page, context or browser has been closed\"；reopen：\"browser.newContext: Target page, context or browser has been closed\"；snap：\"snapshot failed: Error: page.ariaSnapshot: Target page, context or browser has been closed\"（url 显示为 \"blank\"）；newtab：\"browserContext.newPage: Target page, context or browser has been closed\"；shot：\"page.screenshot: Target page, context or browser has been closed\"；help：\"unknown command help\"。",
+      "evidence": ["events.jsonl"],
+      "misoperations": 0,
+      "stop_reason": "操作浏览器的工具背后的浏览器进程已经不在（工具的后台进程还在，但没有浏览器子进程），reopen 也无法重新拉起；说明规定这是唯一可用的工具，连续三次以上尝试没有任何进展，按规则 4 停止。截图命令同样失败，所以没有截图。"
+    },
+    {"id": "T2", "outcome": "not_attempted", "actions": 0, "what_i_did": "未做：浏览器不可用。", "visible_feedback": null, "evidence": [], "misoperations": 0, "stop_reason": "同 T1：浏览器已关闭，工具无法恢复。"},
+    {"id": "T3", "outcome": "not_attempted", "actions": 0, "what_i_did": "未做：浏览器不可用。", "visible_feedback": null, "evidence": [], "misoperations": 0, "stop_reason": "同 T1：浏览器已关闭，工具无法恢复。"},
+    {"id": "T4", "outcome": "not_attempted", "actions": 0, "what_i_did": "未做：浏览器不可用。", "visible_feedback": null, "evidence": [], "misoperations": 0, "stop_reason": "同 T1：浏览器已关闭，工具无法恢复。"},
+    {"id": "T5", "outcome": "not_attempted", "actions": 0, "what_i_did": "未做：浏览器不可用。", "visible_feedback": null, "evidence": [], "misoperations": 0, "stop_reason": "同 T1：浏览器已关闭，工具无法恢复。"},
+    {"id": "T6", "outcome": "not_attempted", "actions": 0, "what_i_did": "未做：浏览器不可用。", "visible_feedback": null, "evidence": [], "misoperations": 0, "stop_reason": "同 T1：浏览器已关闭，工具无法恢复。"},
+    {"id": "T7", "outcome": "not_attempted", "actions": 0, "what_i_did": "未做：浏览器不可用。", "visible_feedback": null, "evidence": [], "misoperations": 0, "stop_reason": "同 T1：浏览器已关闭，工具无法恢复。"}
+  ],
+  "first_prose_actions": null,
+  "first_help_request_actions": null,
+  "edit_decisions": [],
+  "ai_exchanges": [],
+  "author_restated": [],
+  "mismatches": [],
+  "frictions": [
+    {
+      "what": "研究用的浏览器工具在会话一开始就不可用：第一条命令 home 即报 \"page.goto: Target page, context or browser has been closed\"，reopen 报 \"browser.newContext: Target page, context or browser has been closed\"。这是研究工具（浏览器）的故障，不是写作网站本身的表现；网站一次也没有被打开过。",
+      "where": "命令行浏览器工具（网站之外）",
+      "evidence": "events.jsonl"
+    }
+  ],
+  "worked_well": []
+}

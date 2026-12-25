@@ -1,0 +1,54 @@
+{"ok":true,"ms":6,"url":"/projects/01a2ad95-8660-7e20-9a93-990172e5603c"}
+- main [ref=e2]:
+  - generic [ref=e26]:
+    - separator "调整目录宽度" [ref=e27]
+    - separator "调整写作助手宽度" [ref=e28]
+    - complementary [ref=e29]:
+      - generic [ref=e31]:
+        - heading [level=1] [ref=e33]:
+          - button "退潮线" [ref=e34] [cursor=pointer]
+        - button "搜索稿件" [ref=e38] [cursor=pointer]
+        - button "新建" [ref=e43] [cursor=pointer]
+      - navigation "稿件目录" [ref=e46]:
+        - list [ref=e47]:
+          - listitem [ref=e48]:
+            - generic [ref=e49]:
+              - button "折叠卷" [expanded] [ref=e50] [cursor=pointer]
+              - generic [ref=e53]:
+                - generic "第一卷" [ref=e54]
+                - button "卷菜单" [ref=e55] [cursor=pointer]
+            - list [ref=e60]:
+              - listitem [ref=e61]:
+                - button "第一章" [ref=e62] [cursor=pointer]
+                - button "章菜单" [ref=e63] [cursor=pointer]
+      - generic [ref=e68]:
+        - link "项目设置" [ref=e69] [cursor=pointer]:
+          - /url: /projects/01a2ad95-8660-7e20-9a93-990172e5603c/settings
+        - button "导出稿件" [ref=e75] [cursor=pointer]
+    - generic [ref=e78]:
+      - button "更多" [ref=e79] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e85]
+      - generic [aria-hidden] [ref=e87] [cursor=pointer]
+      - generic [ref=e98]:
+        - paragraph [ref=e99]: 十月二十六日下午，方既白拖着箱子走进盐仓街四十三号。阿婆的老屋锁了一个多月，门一推开，潮气和旧纸的味道一齐扑到脸上。她没有开灯，先把朝海的那扇窗撑起来，退潮的滩涂一直铺到灰白的天边。
+        - paragraph [ref=e100]: 四十一本蓝色硬壳的潮汐记录本码在五斗橱里，一年一本，脊背上的年份是阿婆用钢笔写的。方既白只打算用一个周末把它们装箱带走。她抽出第二十一本，还没翻开，院门就被人敲响了。
+        - paragraph [ref=e101]: 门外站着一个穿灰色开衫的女人，手里捏着一把没撑开的伞。“既白姐，我是林晚，镇中心小学教语文的。”她停了一下，“二十年前灯塔上失踪的骆承海，是我父亲。我想求你看一看兰贞婆的本子，十一月十七日那一夜，她记了什么。”
+        - paragraph [ref=e102]: 方既白没有立刻让开门。她看了看林晚的鞋，鞋帮上沾着北滩才有的黑泥，那是一路走过来的，没有骑车。“进来说吧，”她说，“本子我也是刚打开。”
+        - paragraph [ref=e103]: 第二十一本摊在八仙桌上。十一月十六日那页记着潮高和风向，字迹一丝不乱；再往后翻，就是十一月十八日。中间那一页不见了，撕口平直，是裁纸刀贴着装订线裁下来的。
+        - paragraph [ref=e104]: 林晚的手指停在撕口上，没有碰下去。“阿婆从来不撕本子，”方既白说，“写错了她只划一道线，在旁边重写。”屋后的船棚里，不知什么东西被风吹得响了一声。
+        - paragraph [ref=e105]: 林晚把本子合上，又翻开，像是怕自己看错了。
+        - paragraph [ref=e106]: “既白姐，这一页是谁裁的，你能看出来吗？”
+        - paragraph [ref=e107]: 方既白把台灯拧亮，侧着光去看下一页，纸面上有一道极浅的压痕。
+      - paragraph [ref=e108]
+      - generic [ref=e109]: 本章 577 字
+    - complementary "写作助手对话" [ref=e113]:
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - strong [ref=e116]: 写作助手
+          - button "新对话" [disabled] [ref=e117]
+          - button "历史对话" [ref=e120] [cursor=pointer]
+        - generic [ref=e126]:
+          - textbox "给写作助手的消息" [ref=e127]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e129] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e130] [cursor=pointer]

@@ -1,0 +1,154 @@
+- main [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - separator "调整目录宽度" [ref=f2e4]
+    - separator "调整写作助手宽度" [ref=f2e5]
+    - complementary [ref=f2e6]:
+      - generic [ref=f2e8]:
+        - heading [level=1] [ref=f2e10]:
+          - button "迟到的回信" [ref=f2e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f2e15] [cursor=pointer]
+        - button "新建" [ref=f2e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f2e23]:
+        - list [ref=f2e24]:
+          - listitem [ref=f2e25]:
+            - generic [ref=f2e26]:
+              - button "折叠卷" [expanded] [ref=f2e27] [cursor=pointer]
+              - generic [ref=f2e30]:
+                - generic "第一卷" [ref=f2e31]
+                - button "卷菜单" [ref=f2e32] [cursor=pointer]
+            - list [ref=f2e37]:
+              - listitem [ref=f2e38]:
+                - button "第一章 久仰" [ref=f2e231] [cursor=pointer]
+                - button "章菜单" [ref=f2e40] [cursor=pointer]
+              - listitem [ref=f2e339]:
+                - button "第二章 没录完的那一段" [ref=f2e604] [cursor=pointer]
+                - button "章菜单" [ref=f2e341] [cursor=pointer]
+              - listitem [ref=f2e45]:
+                - button "第三章 桥叹了一口气" [ref=f2e637] [cursor=pointer]
+                - button "章菜单" [ref=f2e47] [cursor=pointer]
+      - generic [ref=f2e52]:
+        - link "项目设置" [ref=f2e53] [cursor=pointer]:
+          - /url: /projects/01a2ad9e-1f91-7313-b0fc-e1f571494bab/settings
+        - button "导出稿件" [ref=f2e59] [cursor=pointer]
+    - generic [ref=f2e62]:
+      - button "更多" [ref=f2e63] [cursor=pointer]
+      - heading "第三章 桥叹了一口气" [level=2] [ref=f2e996]
+      - generic [aria-hidden] [ref=f2e998] [cursor=pointer]
+      - generic [active] [ref=f2e1024]:
+        - paragraph [ref=f2e1025]: 周四早上六点四十，渡春桥两头拉起了黄色的警戒带。
+        - paragraph [ref=f2e1026]: 纪青禾到的时候，桥上已经没有车了。一座跑了五十年车的桥忽然空下来，安静得有点不像话。她站在桥头，听见江水拍桥墩的声音，比平时清楚得多，像有人在很远的地方慢慢翻一本厚书。
+        - paragraph [ref=f2e1027]: 阮棠蹲在栏杆边架话筒，嘴里念叨：“禾姐，那位程工说七点开始加载，让我们别越过第三根灯柱。”
+        - paragraph [ref=f2e1028]: “他什么时候说的？”
+        - paragraph [ref=f2e1029]: “昨晚十一点给我发的消息，还附了一张图，哪儿能站哪儿不能站，画得清清楚楚。”阮棠把手机举给她看，“他怎么不直接发给你啊？”
+        - paragraph [ref=f2e1030]: 纪青禾没有回答。她戴上耳机，把增益往上推了一格。
+        - paragraph [ref=f2e1031]: 葛师傅是自己走过来的。七十一岁的人，腰板还直，手里提着一只掉了漆的铁皮水壶。所有人都叫他葛师傅，纪青禾也跟着这么叫。
+        - paragraph [ref=f2e1032]: “录声音的？”葛师傅打量她胸前的机器，“这桥有什么好录的，吵了一辈子。”
+        - paragraph [ref=f2e1033]: “吵了一辈子才要录。”纪青禾说，“葛师傅，等会儿桥上压重车，会有什么响动，您给我讲讲？”
+        - paragraph [ref=f2e1034]: 老人笑了一下，用水壶指了指桥中间的伸缩缝：“听那儿。车一压，它会叹一口气。我听了三十多年，哪天它叹得不对，我就知道该修了。”
+        - paragraph [ref=f2e1035]: 七点整，四辆装满沙袋的重卡排着队慢慢开上桥面。程屿站在第二跨的中间，手里拿着对讲机，工牌绳被江风吹到肩膀后面，绳子上那枚铜色的旧轮渡代币贴着他的外套，一闪一闪。
+        - paragraph [ref=f2e1036]: 纪青禾从耳机里听见桥叹了一口气。很低，很长，像一个人把憋了很久的话咽了回去。
+        - paragraph [ref=f2e1037]: 她也看见了那枚代币。高二那年冬天，轮渡还没有停航，两毛钱一枚的铜代币，他们一人留了一枚。她的那枚早就不知道丢在哪次搬家里了。
+        - paragraph [ref=f2e1038]: 检测做到九点。卡车退下去以后，程屿朝她走过来，在离她两步远的地方停住。
+        - paragraph [ref=f2e1039]: “纪老师，录到了吗？”
+        - paragraph [ref=f2e1040]: “录到了。”她摘下一边耳机，“程工，伸缩缝的声音比我想的好听。”
+        - paragraph [ref=f2e1041]: “它快不行了，所以好听。”他说完，自己像是觉得这话不妥，顿了一下，“我是说，结构上。”
+        - paragraph [ref=f2e1042]: 江风把两个人中间的那点空当吹得很大。纪青禾看着桥下的水，忽然问：“当年你们家为什么搬走？”
+        - paragraph [ref=f2e1043]: 她问得太快，连自己都没准备好。
+        - paragraph [ref=f2e1044]: 程屿沉默了几秒。江水在桥墩上拍了两下。“家里出了事。”他说，“我爸负责的一段引桥出了事故，人被带走调查。三天，我妈带我去了北方，投奔我舅。”
+        - paragraph [ref=f2e1045]: “你一个字都没说。”
+        - paragraph [ref=f2e1046]: “那时候不知道怎么说。”他看着她，“禾——纪老师，我走之前，给你留过东西的。”
+        - paragraph [ref=f2e1047]: 纪青禾把耳机重新戴上了。
+        - paragraph [ref=f2e1048]: “程工，”她说，“我还要补录一段环境声，麻烦你们的人先别说话。”
+      - paragraph [ref=f2e1049]
+      - generic [ref=f2e1050]: 本章 995 字
+    - complementary "写作助手对话" [ref=f2e103]:
+      - generic [ref=f2e104]:
+        - generic [ref=f2e105]:
+          - strong [ref=f2e106]: 写作助手
+          - button "新对话" [ref=f2e107] [cursor=pointer]
+          - button "历史对话" [ref=f2e110] [cursor=pointer]
+        - generic [ref=f2e114]:
+          - paragraph [ref=f2e444]:
+            - generic [ref=f2e445]: 我改主意了：程屿一家当年搬走，不是因为父亲工作调动，而是家里出了事——他父亲负责的一段引桥出了事故，人被带走调查，母亲带他去北方投奔舅舅，前后只有三…〔共169字符〕
+          - generic [ref=f2e446]:
+            - paragraph [ref=f2e448]: 帮我试写一段对白：第三章结尾，程屿晚上打电话给纪青禾，确认周四上午上桥录音的时间和注意事项。六到八句，按前两章里两人现在的称呼和各自的说话方式来写。只要对白，我自己再改，先不要动我的正文。
+            - button "用时 33 秒 · 读了 2 章" [ref=f2e451] [cursor=pointer]
+            - generic [ref=f2e454]:
+              - paragraph [ref=f2e455]: 试写如下（八句，未改正文）：
+              - paragraph [ref=f2e456]: “纪老师，我是程屿。”
+              - paragraph [ref=f2e457]: “程工，你好。”
+              - paragraph [ref=f2e458]: “周四上午七点封桥，你们六点五十到东岸口，我在那儿等。”
+              - paragraph [ref=f2e459]: “器材车能开进去吗？”
+              - paragraph [ref=f2e460]: “只能停在警戒带外，设备自己抬进去。”
+              - paragraph [ref=f2e461]: “好。还有什么要注意的？”
+              - paragraph [ref=f2e462]: “八点加载，人和设备别越过第三根灯柱；江风大，话筒线别贴栏杆，会有共振。”
+              - paragraph [ref=f2e463]: “知道了，谢谢程工。”
+            - generic [ref=f2e464]:
+              - button "复制" [ref=f2e465] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e942] [cursor=pointer]
+              - time [ref=f2e469]: 4 分钟前
+          - generic [ref=f2e869]:
+            - paragraph [ref=f2e871]: 称呼是对的。两处要改：第二章写的是七点开始加载，不是八点；灯柱那句第二章里他是发给阮棠的，这里不要重复。再试一版：程屿的句子更短，结尾加两三句——他想提一句当年的事，被青禾用工作的话挡回去，称呼不能变。
+            - generic [ref=f2e872]:
+              - paragraph [ref=f2e873]: 再试一版（未动正文）：
+              - paragraph [ref=f2e874]: “纪老师，我是程屿。”
+              - paragraph [ref=f2e875]: “程工。”
+              - paragraph [ref=f2e876]: “周四，七点加载。你六点五十到，东岸口。”
+              - paragraph [ref=f2e877]: “车能进去吗？”
+              - paragraph [ref=f2e878]: “不能。设备自己抬。”
+              - paragraph [ref=f2e879]: “好。江上录音，风大，还有别的吗？”
+              - paragraph [ref=f2e880]: “线离栏杆远点。剩下的，现场说。”
+              - paragraph [ref=f2e881]: “知道了。”
+              - paragraph [ref=f2e882]: “纪老师，有件事——”
+              - paragraph [ref=f2e883]: “程工，”她说，“周四我六点五十准时到。”
+              - paragraph [ref=f2e884]: “好。周四见。”
+              - paragraph [ref=f2e885]: “周四见。”
+            - generic [ref=f2e886]:
+              - button "复制" [ref=f2e887] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e945] [cursor=pointer]
+              - time [ref=f2e891]: 3 分钟前
+          - generic [ref=f2e393]:
+            - paragraph [ref=f2e395]: 我改主意了：程屿一家当年搬走，不是因为父亲工作调动，而是家里出了事——他父亲负责的一段引桥出了事故，人被带走调查，母亲带他去北方投奔舅舅，前后只…〔共171字符〕
+            - button "用时 57 秒 · 读了 2 章" [ref=f2e948] [cursor=pointer]
+            - generic [ref=f2e949]:
+              - paragraph [ref=f2e950]: 读完了。现在第二章是老房子和电话，第三章是桥上问答。按新设定（父亲负责的引桥出事故、被带走调查，母亲三天内带他投奔舅舅），受影响的地方如下，正文我一处都没动。
+              - paragraph [ref=f2e951]:
+                - strong [ref=f2e952]: 必须改的（直接矛盾）
+              - list [ref=f2e953]:
+                - listitem [ref=f2e954]:
+                  - paragraph [ref=f2e955]: 第三章，程屿回答搬家原因那一整句： “我爸工作调动。”他说，“单位一纸调令，去北方的分院，六月底之前必须到岗。没有别的原因。” ——“工作调动”“调令”“分院”“六月底到岗”全部与新设定冲突，必须重写。
+                - listitem [ref=f2e956]:
+                  - paragraph [ref=f2e957]: 紧接着的一组问答： “就这样？”／“就这样。” ——新事实是重大事故和仓促离家，“就这样”不再成立；青禾这一问也不像追问一件普通家事的口气，这两句建议一起调整（或保留追问，换掉他的回答）。
+              - paragraph [ref=f2e958]:
+                - strong [ref=f2e959]: 不用改、但含义变了，建议你过一遍的
+              - list [ref=f2e960]:
+                - listitem [ref=f2e961]:
+                  - paragraph [ref=f2e962]: 第三章他差点喊出口的那句：“禾——纪老师，我走之前，给你留过东西的。” ——与新设定不冲突。三天内离家更显仓促，这句反而更重，可保留。
+                - listitem [ref=f2e963]:
+                  - paragraph [ref=f2e964]: 第二章录音：“最后一个文件的日期是二〇一四年六月”，以及十八岁的程屿说“纪青禾，我跟你说个事——”就被汽笛盖住。 ——时间不矛盾。但…〔共148字符〕
+                - listitem [ref=f2e965]:
+                  - paragraph [ref=f2e966]: 第二章“轮流保管，高考以后轮到她，就再没有交出去”。 ——新设定下“没交出去”有了具体原因（三天内离家），不矛盾，不用改。
+                - listitem [ref=f2e967]:
+                  - paragraph [ref=f2e968]: 第二章饭桌上，青禾说“对面的结构负责人姓程”，母亲那个“空拍”。 ——不冲突。如果冯佩云当年听说过程家的事故，这个空拍更成立；她岔开话头也更顺。不用改，但你要决定她到底知道多少。
+                - listitem [ref=f2e969]:
+                  - paragraph [ref=f2e970]: 第一章没有提到程屿父亲或搬家原因，不受影响。
+              - paragraph [ref=f2e971]:
+                - strong [ref=f2e972]: 一个设定层面的提醒（不是文字矛盾）
+              - paragraph [ref=f2e973]: 父亲因桥梁事故被带走，程屿如今偏偏是新桥的结构负责人——这不是漏洞，是很有力的人物动机。建议你自己定个调：他是为了证明什么、赎罪，还是子承父…〔共137字符〕
+              - paragraph [ref=f2e974]:
+                - strong [ref=f2e975]: 桥上回答试写（两三句，短句，称呼不变）
+              - paragraph [ref=f2e976]: 程屿沉默了几秒。
+              - paragraph [ref=f2e977]: “不是调动。”他说，“我爸负责的一段引桥出了事故，人被带走了。第三天，我妈带我去了北方，投奔我舅。”
+              - paragraph [ref=f2e978]: 如果想更短、更像他：
+              - paragraph [ref=f2e979]: “不是调动。”他说，“引桥出了事故，我爸被带走调查。三天，我妈带我走的，去北方投亲。”
+              - paragraph [ref=f2e980]: 两版都把“没有别的原因”删掉了——那件事本身就是原因，他不必再加一句解释。
+            - generic [ref=f2e982]:
+              - button "复制" [ref=f2e983] [cursor=pointer]
+              - button "重新生成" [ref=f2e1054] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f2e991] [cursor=pointer]
+              - time [ref=f2e994]: 1 分钟前
+        - generic [ref=f2e116]:
+          - textbox "给写作助手的消息" [ref=f2e117]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f2e119] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f2e120] [cursor=pointer]

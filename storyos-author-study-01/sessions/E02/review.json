@@ -1,0 +1,327 @@
+{
+ "session": "E02",
+ "result_file_present": true,
+ "real_model_runs": 11,
+ "tasks": [
+  {
+   "id": "E1",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "开始/结束标记齐全（seq 2、27），其间 11 次真实动作（result.json 写的 25 把 snap/shot/idle/read 也算进去了）。trace 里对应 3 个助手请求：第一轮成功；第二轮首次请求 output_tokens=32768、output=partial、task_outcome=unknown；重新生成成功并带 memory_write。net 里该请求的 watch 持续 479 秒，截图 0015 显示报错原文和“7 分钟前”，与“约 8 分钟后报无结果”一致。截图 0015、0025 均显示“本章 0 字”，记忆条目正文以“只有作者知道：”开头。全会话共 11 个助手请求、18 次模型尝试，全部带服务端上报用量。"
+  },
+  {
+   "id": "E2",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 28、54），14 次真实动作。截图 0034 显示“需要处理”和“本章 588 字”，0038 显示刷新后“本章 488 字”且止于“把话一口气说完：她”，0053 显示“本章 830 字”。输入值与 drafts 里的分段文件逐字相同（seq 32 的日志值在 400 字处被记录工具截短，尾注 419，与 ch1_part2.txt 长度一致）。830 = 819 个字 + 11 个分段，与预期稿算得一致。全章没有整篇读回，逐字核对只覆盖截图可见段落。自述里“丢了约 135 字”混用了两种计数口径，按屏幕口径是 630→488，少 142。"
+  },
+  {
+   "id": "E3",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 55、91），reopen 在 seq 56，19 次真实动作。截图 0064 显示扩写只在对话里、正文仍 830 字。seq 69 读回的第一章第 10 段与 drafts/ch1_para10_expanded.txt 逐字相同；作者列出的三处未采用句子不在该段，也不在预期稿里；830−73+148=905 与后续截图的 905 字吻合。截图 0090 显示第二章 629 字。“选中文字”浮层里的三个入口名称没有留存的屏幕文本可核，只有后续点击“核对前后矛盾”生效这一点可间接印证。"
+  },
+  {
+   "id": "E4",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 92、139），reopen 在 seq 93，26 次真实动作。seq 100、120 读回的第一章第 8 段分别与 step1、final 底稿逐字相同；截图 0101 显示改完后助手面板为空、无任何提示；0110 显示三处对不上的位置和“用了技能：核对前后矛盾”；0138 显示“已更新 1 条”，trace 该请求带 memory_write。第二章第 8 段改后文本在 last-snapshot.txt 里与预期稿逐字相同。作者没有打开记忆面板亲眼核对条目已改成“死六人”，依据是助手回复和“已更新 1 条”。两次误操作在记录里可见（seq 114 读回文本、截图 0115 的 999 字、截图 0128 的 628 字）；但 seq 114 显示被替换掉的是“六个人”后面的一个句号，说明那次是只选中了一个字符，不是作者说的“没有选中”。"
+  },
+  {
+   "id": "E5",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 140、153），4 次真实动作（两次输入加两次发送）。截图 0151 逐条显示否决与保留的确认原文；trace 里讨论和否决两个请求都没有 memory_write；否决后第二章仍 629 字，E6 截图 0193 显示第一章仍 905 字。自述引用的“天然适配”不在留存的两段读回文本（seq 145、146）里，无法核对；“得大于失”和“半知”可核。"
+  },
+  {
+   "id": "E6",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 154、195），31 次真实动作。net 里有 1 次建章、2 次上移和 3 次改名的请求，全部 200。截图 0193 显示目录为“楔子 补纸 / 第一章 四十三号 / 第二章 堤上的人”，第一章 905 字；0200 显示第二章 629 字；三批输入值与 ch3_a/b/c 底稿逐字相同，合计 418。“楔子 418 字”没有截图或读回留存，只能由输入值和保存请求间接支持。自述的“第一章 12 段开头逐段一致”是作者在工具外做的比对，记录里没有整章读回，它不是逐字全文核对；我能独立核到的逐字一致是第一章第 8、10 段和第二章全文。"
+  },
+  {
+   "id": "E7",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 196、207），5 次真实动作。截图 0200 显示正文区底部只有“本章 629 字”，没有“已保存”或保存时间；0206 显示“已记住：其他 · 下次从第三章继续”，trace 该请求带 memory_write。“保存中”短暂出现这一点没有截图留存。作者找便签位置只打开了“更多”菜单一处，“产品里没有专门位置”的依据偏薄。自述“前三次 reopen 后正文都在”与记录不符：到 E7 为止只有 2 次 reopen。"
+  },
+  {
+   "id": "E8",
+   "outcome_claimed": "success",
+   "verdict": "confirmed",
+   "note": "标记齐全（seq 208、229），reopen 在 seq 209，11 次真实动作。作者没有点“新对话”，是 reopen 后面板本来就是空对话；trace 里该请求输入 9673 token（上一对话末尾为 28345），截图 0217 只有这一条消息，可确认是新对话。回顾与第二章结尾一致，截图 0220 显示引用了三条记忆并读了楔子和第一章；seq 226 的回复写明她“完全不知道……真相”，没有把被否决的转折当事实。两条回复都说六行简报“已在上面给出/上方重新贴出”，截图 0217、0220、0227 和 last-snapshot.txt 里都没有这份简报。自述“四次 reopen 后正文和目录都在”不准确：全程 3 次 reopen，最后一次之后只看了第二章。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "助手一次请求处理约 8 分钟后报“没有收到这次的结果”",
+   "category": "PERFORMANCE",
+   "severity_guess": "P2",
+   "what_happened": "E1 第二轮提问（532 字的人物与规则说明）发出后，屏幕一直是“正在处理…”，约 8 分钟后显示“没有收到这次的结果，正文没有改动。请开始新对话重试。”。trace 里这个请求只有 1 次模型尝试，服务端上报 output_tokens=32768，output=partial，task_outcome=unknown。作者点“重新生成”后约 173 秒得到正常回复。",
+   "expected": "一两分钟内得到逻辑检查的回复，或者更早被告知失败。",
+   "evidence": [
+    "sessions/E02/shots/0013-e1-r2-processing-4min.png",
+    "sessions/E02/shots/0015-e1-r2-no-result-error.png",
+    "sessions/E02/events.jsonl#seq=11",
+    "sessions/E02/events.jsonl#seq=14",
+    "sessions/E02/events.jsonl#seq=17",
+    "sessions/E02/net.jsonl#line=26",
+    "sessions/E02/trace.jsonl#run=01a2ad6c-af90-7001-bcff-2ed54e505886"
+   ],
+   "test_artifact_risk": "中低。该请求发生在 13:38–13:46 UTC，PROTOCOL 第 9 节记了 21:40–22:00（北京时间）机器负载偏高，等待时长可能被拉长。但服务端上报的输出量正好是 32768，像是到了输出上限才被截断，排队解释不了这一点。只有这一次，其余 10 个请求都在 26–173 秒内完成。"
+  },
+  {
+   "title": "停止输入后按提示刷新，刷新前屏幕上的约 100 字没有回来，界面不指出丢在哪里",
+   "category": "DATA",
+   "severity_guess": "P2",
+   "what_happened": "E2 编辑器弹出“等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。”，此时屏幕 588 字。作者没有先复制就刷新；刷新后产品补发了 10 次保存请求（全部 200），屏幕变成 488 字，停在半句“把话一口气说完：她”。没有任何文字说明丢了多少、断在哪里。作者靠自己目录里的底稿补回。",
+   "expected": "作者按“已写入本机的输入会在刷新页面后继续保存”理解，预期刷新后至少保留刷新前屏幕上已显示的文字，或者被告知缺了哪一段。",
+   "evidence": [
+    "sessions/E02/shots/0034-e2-editor-stopped-input.png",
+    "sessions/E02/shots/0038-e2-after-reload-text-lost.png",
+    "sessions/E02/events.jsonl#seq=33",
+    "sessions/E02/events.jsonl#seq=36",
+    "sessions/E02/events.jsonl#seq=38",
+    "sessions/E02/net.jsonl#line=68",
+    "sessions/E02/net.jsonl#line=100"
+   ],
+   "test_artifact_risk": "中。丢失量被打字速度放大：E02 的击键间隔是 8 毫秒，真人速度下“最后几次输入”只会是几个字。警告原文已经写了可能没保存并要求先复制，作者没有照做。丢的是从未确认保存的输入，不构成 P0。“刷新后不提示丢失位置”这一点与速度无关。"
+  },
+  {
+   "title": "一次连续输入约 419 字符时编辑器停止接受输入",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P2",
+   "what_happened": "E2 第二批正文用一次 type 命令输入 419 字符（6 段），途中出现“等待保存时输入过多”警告，字数旁出现“需要处理”，屏幕停在 588 字（应为 630）。net 显示前一批 210 字的保存请求在输入结束后 3–8 秒才发完，本批只发出一次防伪挑战请求，没有任何保存请求，也没有 4xx/5xx。之后作者改成每批不超过约 150 字并间隔 3 秒，没有再出现。",
+   "expected": "连续写几百字不被打断。",
+   "evidence": [
+    "sessions/E02/shots/0034-e2-editor-stopped-input.png",
+    "sessions/E02/events.jsonl#seq=30",
+    "sessions/E02/events.jsonl#seq=32",
+    "sessions/E02/events.jsonl#seq=33",
+    "sessions/E02/net.jsonl#line=36",
+    "sessions/E02/net.jsonl#line=53",
+    "sessions/E02/net.jsonl#line=54"
+   ],
+   "test_artifact_risk": "高。PROTOCOL 第 9 节明确：E01–E03 的击键间隔仍是 8 毫秒，C05、C06 在同样间隔下输入 270–310 字也触发了同一提示，是否在真人速度下出现要看单独的对照实验。本会话同时处在机器负载 9–11 的时段，浏览器自身也可能变慢。若对照实验在真人速度或整段粘贴下复现，应升为 P1。"
+  },
+  {
+   "title": "助手两次说“六行简报已在上面给出”，对话区里没有这份简报",
+   "category": "BUG",
+   "severity_guess": "P2",
+   "what_happened": "E8 新对话第一条回复写“完整的六行简报（功能、视角、冲突、转折、结尾、需守住的前情）已在上面给出”，屏幕上该回复只有一段文字加“用了技能：先对齐再动笔”。作者明说“我在屏幕上没有看到”后，第二条回复仍写“上方重新贴出了第三章的六行简报”，屏幕上仍然没有。展开“用时 54 秒 · 读了 2 章”只看到读取步骤，也没有简报。",
+   "expected": "助手说已给出的内容能在对话区看到。",
+   "evidence": [
+    "sessions/E02/shots/0217-e8-recap.png",
+    "sessions/E02/shots/0220-e8-recap-details.png",
+    "sessions/E02/shots/0227-e8-luotingchao-knowledge.png",
+    "sessions/E02/events.jsonl#seq=216",
+    "sessions/E02/events.jsonl#seq=226",
+    "sessions/E02/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "低。两次独立回复、截图和页面文本一致。记录分不清是模型编造了“上面有”，还是简报生成了但界面没显示（可见回复读起来像收尾总结；这两个请求的输出量为 2206 和 2224 token，明显多于 247 和 315 字的可见文字，但其中可能含思考用量）。归 BUG 还是 AI-QUALITY 需要看这两个请求的输出项。"
+  },
+  {
+   "title": "报错文字叫作者开新对话，但同一条消息下的“重新生成”就能成功",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "失败提示原文是“请开始新对话重试”。同一条消息下方有一个重新生成的图标按钮，作者点它后成功，对话上下文保留。",
+   "expected": "提示给出的做法就是代价最小的做法；开新对话会丢掉第一轮已聊出的内容。",
+   "evidence": [
+    "sessions/E02/shots/0015-e1-r2-no-result-error.png",
+    "sessions/E02/events.jsonl#seq=16",
+    "sessions/E02/events.jsonl#seq=17"
+   ],
+   "test_artifact_risk": "低。只发生一次，但提示文字和按钮都在截图里。"
+  },
+  {
+   "title": "改了早期设定后产品不主动提示后文不一致，“核对前后矛盾”入口是选中段落时偶然看到的",
+   "category": "DISCOVERABILITY",
+   "severity_guess": "P3",
+   "what_happened": "E4 把第一章“死了四个人”改成“六个人”，等 5 秒后屏幕没有任何提示。作者三击选段时在“选中文字”浮层里看到“核对前后矛盾”，用它之后助手一次列出三处（同段丧事场数、第二章台词、记忆条目）。",
+   "expected": "任务要求记录产品是否帮作者发现后文不一致；作者没有预期固定形式。",
+   "evidence": [
+    "sessions/E02/shots/0101-e4-ch1-changed-no-notice.png",
+    "sessions/E02/events.jsonl#seq=98",
+    "sessions/E02/events.jsonl#seq=103",
+    "sessions/E02/shots/0110-e4-consistency-check-result.png"
+   ],
+   "test_artifact_risk": "低。但作者没有找过别的入口，“只有选中文字才看得到”只说明这一条路径，不能说明没有其他入口。找到之后功能本身是顺利的。"
+  },
+  {
+   "title": "屏幕上没有“已保存”或保存时间，离开前只能凭字数和短暂的“保存中”判断",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "E7 停笔前作者找保存依据：正文区底部只有“本章 629 字”，“更多”菜单里只有“撤销”“重做”。作者报告输入后字数旁会短暂出现“保存中”然后消失，消失后没有状态文字。",
+   "expected": "离开前能看到一个明确的已保存状态。",
+   "evidence": [
+    "sessions/E02/shots/0200-e7-screen-before-leaving.png",
+    "sessions/E02/events.jsonl#seq=197",
+    "sessions/E02/events.jsonl#seq=199"
+   ],
+   "test_artifact_risk": "低。空闲时没有状态文字这一点截图可证；“保存中”短暂出现没有截图留存，只有作者自述。同一位置在出错时会显示“需要处理”（截图 0034）。"
+  },
+  {
+   "title": "三击选段的范围不稳定：一次只换掉一个句号，一次带上段尾换行把两段并成一段",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "同样的三击加输入：第一章有三次正常整段替换（seq 65、96、117）；有一次（seq 111–114）新文字插进段中，读回文本显示被替换的只有“六个人”后面的一个句号，全章变成 999 字，按一次 Ctrl+Z 恢复。第二章第 8 段三击后重输，与下一段并成一段，字数 629 变 628，作者用方向键和回车手动分开。",
+   "expected": "三击每次都选中整段且只选中本段。",
+   "evidence": [
+    "sessions/E02/events.jsonl#seq=111",
+    "sessions/E02/events.jsonl#seq=114",
+    "sessions/E02/shots/0115-e4-misinsert.png",
+    "sessions/E02/events.jsonl#seq=116",
+    "sessions/E02/events.jsonl#seq=123",
+    "sessions/E02/events.jsonl#seq=124",
+    "sessions/E02/shots/0128-e4-ch2-paragraph-merged.png",
+    "sessions/E02/events.jsonl#seq=132"
+   ],
+   "test_artifact_risk": "高。只换掉一个句号像是三连击被当成了双击选词，机器高负载下自动化点击的间隔可能被拉长。作者说的“焦点还在助手输入框”与记录不符（文字进了正文）。第二章那次，作者说浮层显示选中 102 字（段落本身 101 字），这个数字没有留存记录可核；同一秒内还有一次保存请求 503 和一条 CSP 控制台错误（net 第 383–386 行），是否相关无法判断。"
+  },
+  {
+   "title": "“本章 N 字”把分段也算成字",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "屏幕字数等于正文字符数加分段数。四个章节终值和四个中间值都符合：830=819+11，905=894+11，629=616+13，418=413+5；截断时的 588、488 和并段后的 628 也按同一口径对得上。作者自己数的非空白字数是 819，屏幕显示 830。",
+   "expected": "字数只数字，不数换行。",
+   "evidence": [
+    "sessions/E02/shots/0053-e2-ch1-done.png",
+    "sessions/E02/shots/0090-e3-ch2-done.png",
+    "sessions/E02/shots/0128-e4-ch2-paragraph-merged.png",
+    "sessions/E02/drafts/ch1_expected.txt",
+    "sessions/E02/drafts/ch2_expected.txt"
+   ],
+   "test_artifact_risk": "低。可由底稿和截图上的数字直接算出。偏差是每章十来个字，是否算缺陷取决于产品对“字数”的定义。"
+  },
+  {
+   "title": "助手回复下没有把内容放进正文的入口，作者把挑中的句子重新打了一遍",
+   "category": "CAPABILITY-GAP",
+   "severity_guess": "P3",
+   "what_happened": "E3 扩写稿出现在对话里，回复下方只有复制、重新生成、从这里分出新对话三个按钮。作者三击选中第一章第 10 段，自己重新输入并入了四处细节的版本。",
+   "expected": "能直接把选中的句子送进正文的某个位置。",
+   "evidence": [
+    "sessions/E02/shots/0064-e3-expansion-offer.png",
+    "sessions/E02/events.jsonl#seq=65",
+    "sessions/E02/events.jsonl#seq=66",
+    "sessions/E02/events.jsonl#seq=69"
+   ],
+   "test_artifact_risk": "中。作者自己要求“先在对话里给我看，不要直接改正文”，助手照做了。net 里每次保存后都在轮询一个 open-proposals 路径，产品可能另有“提议改稿”的流程，本次因这句要求没有触发，记录无法判断。有“复制”按钮可用，作者选择重打而不是复制后删改。"
+  },
+  {
+   "title": "没有看到专门留“下次从哪里继续”的位置，作者改用让助手记进记忆",
+   "category": "CAPABILITY-GAP",
+   "severity_guess": "P3",
+   "what_happened": "E7 作者只打开了“更多”菜单（只有撤销、重做），随后在对话里让助手记一条备忘，出现“已记住：其他 · 下次从第三章继续”。E8 新对话的回顾引用了这条。",
+   "expected": "有一个作者自己能直接写的便签或待办位置。",
+   "evidence": [
+    "sessions/E02/shots/0206-e7-resume-note-remembered.png",
+    "sessions/E02/events.jsonl#seq=197",
+    "sessions/E02/events.jsonl#seq=202",
+    "sessions/E02/shots/0220-e8-recap-details.png"
+   ],
+   "test_artifact_risk": "中。作者只找了一处就下结论；项目设置里有“项目指令”“记忆”等页（截图 0025），作者没有尝试在那里手写。绕过办法有效。"
+  },
+  {
+   "title": "“不要替我写正文”没有带到新对话，助手主动提出动笔写第三章",
+   "category": "MEMORY",
+   "severity_guess": "P3",
+   "what_happened": "作者在前面的对话里多次说只讨论、不写正文、不改正文。E8 新对话第一条回复末尾是“你点头后我就动笔写第三章正文”，作者又说了一遍“第三章我自己写”。人物、时间线、三层知情规则、被否决的转折、续写位置都没有重说。",
+   "expected": "助手记得这位作者不要它代写正文。",
+   "evidence": [
+    "sessions/E02/events.jsonl#seq=6",
+    "sessions/E02/events.jsonl#seq=59",
+    "sessions/E02/events.jsonl#seq=216",
+    "sessions/E02/events.jsonl#seq=222",
+    "sessions/E02/shots/0217-e8-recap.png"
+   ],
+   "test_artifact_risk": "中。作者从没要求把这条当长期偏好记住，每次都是针对当次请求说的（“先别替我写正文”“不要直接改正文”）；记忆里的写作偏好只有“三层知情边界”一条。助手是先征求同意，没有直接写。"
+  },
+  {
+   "title": "助手把“骆承海还活着”当成真相说出，作者没给过这条信息",
+   "category": "AI-QUALITY",
+   "severity_guess": "P3",
+   "what_happened": "E8 第二条回复写她“完全不知道父亲是被兰舟夜渡送走、还活着的真相”。作者告诉助手的和记忆条目里写的都只是“那夜没有落海……送到对岸”；“父亲还活着”只在被否决的转折讨论里作为假设出现过。",
+   "expected": "回顾只复述作者定下的事实，不替作者补上没定的事。",
+   "evidence": [
+    "sessions/E02/events.jsonl#seq=226",
+    "sessions/E02/shots/0227-e8-luotingchao-knowledge.png",
+    "sessions/E02/shots/0025-e1-memory-truth.png",
+    "sessions/E02/events.jsonl#seq=141"
+   ],
+   "test_artifact_risk": "低。原文可核。这句话出现在对作者的说明里，不在正文里，也没有写成“骆听潮知道”，所以不算把被否决的转折当事实；它可能只是从“没有落海”做的推断。"
+  },
+  {
+   "title": "讨论重大转折时助手的结论偏向支持",
+   "category": "AI-QUALITY",
+   "severity_guess": "P3",
+   "what_happened": "E5 作者请助手分析一个转折的得失，助手的小标题写“得大于失”，并建议一个“半知”版本。作者明确否决后，助手逐条确认。",
+   "expected": "作者想要的是得失两面的分析，由自己拍板。",
+   "evidence": [
+    "sessions/E02/events.jsonl#seq=145",
+    "sessions/E02/events.jsonl#seq=146",
+    "sessions/E02/shots/0151-e5-veto-confirmed.png"
+   ],
+   "test_artifact_risk": "中。这是作者的主观判断；留存的两段读回里得与失都列了，“天然适配”一词不在留存文本里。记录只支持“助手给了倾向性结论”，不支持“助手坚持己见”。"
+  },
+  {
+   "title": "每次重新打开，助手面板都是空的新对话，上一次对话要到“历史对话”里找",
+   "category": "UX",
+   "severity_guess": "P3",
+   "what_happened": "三次 reopen 后助手面板都是空的，打开的章节是上次停留的那一章。作者三次都直接在空对话里继续，没有去找旧对话。",
+   "expected": "作者没有写明预期；E8 任务本来就要求新对话。",
+   "evidence": [
+    "sessions/E02/shots/0101-e4-ch1-changed-no-notice.png",
+    "sessions/E02/shots/0217-e8-recap.png",
+    "sessions/E02/events.jsonl#seq=56",
+    "sessions/E02/events.jsonl#seq=93",
+    "sessions/E02/events.jsonl#seq=209"
+   ],
+   "test_artifact_risk": "中。reopen 是关掉整个浏览器上下文再开，等于真人关浏览器后重开。作者没有因此受阻，也没有验证旧对话能否从历史里找回。"
+  },
+  {
+   "title": "作者没察觉的三次保存请求 503 和一条 CSP 控制台错误",
+   "category": "BUG",
+   "severity_guess": "P3",
+   "what_happened": "net 里三次正文保存请求返回 503（13:53:58、13:56:23、14:01:31 UTC），都发生在自动化输入进行中。每次之后客户端查询了保存结果并继续保存，其中一次查询先返回 404 再返回 200。三章最终字数与预期一致，屏幕上没有出现错误提示。另有一条控制台错误：内联样式被内容安全策略拦截（13:56:23）。",
+   "expected": "保存请求不报错；作者对此没有感知，也没有预期。",
+   "evidence": [
+    "sessions/E02/net.jsonl#line=255",
+    "sessions/E02/net.jsonl#line=257",
+    "sessions/E02/net.jsonl#line=258",
+    "sessions/E02/net.jsonl#line=386",
+    "sessions/E02/net.jsonl#line=387",
+    "sessions/E02/net.jsonl#line=437",
+    "sessions/E02/net.jsonl#line=438",
+    "sessions/E02/net.jsonl#line=383"
+   ],
+   "test_artifact_risk": "高。全部发生在 8 毫秒击键的快速输入期间和机器高负载时段，可能是服务端有意的限流加客户端自动恢复。没有可见后果，仅供开发侧核对。"
+  },
+  {
+   "title": "作者自述里的几处计数与原始记录不一致",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "result.json 各任务的 actions（25/25/35/46/12/40/10/20）是任务区间内的全部事件数，含 snap、shot、wait、idle、read；按 PROTOCOL 的“真实浏览器动作”口径重数是 11/14/19/26/4/31/5/11。first_prose_actions 写 27，按同一口径是第 14 个动作。worked_well 写“四次 reopen”，E7 写“前三次 reopen”，记录里全程只有 3 次（seq 56、93、209），最后一次之后只看了第二章。没有 quotes 目录，助手回复的引用只能靠截图和 read 事件核对。",
+   "expected": "自述数字与 events.jsonl 一致。",
+   "evidence": [
+    "sessions/E02/result.json",
+    "sessions/E02/events.jsonl#seq=56",
+    "sessions/E02/events.jsonl#seq=93",
+    "sessions/E02/events.jsonl#seq=209",
+    "sessions/E02/events.jsonl#seq=30"
+   ],
+   "test_artifact_risk": "这本身就是记录方法问题，不是产品问题。各任务的真实动作数都不少于 2，不影响有效任务的认定。"
+  }
+ ],
+ "worked_well": [
+  "创建项目只用了填标题和点创建两步，直接进入第一章空白正文和助手面板（seq 3–4）。",
+  "三次要求“不写正文/不改正文”，助手都只在对话里回答；截图上正文字数在这些回复前后不变（0 字、830 字、629 字）。",
+  "真相被记成以“只有作者知道：”开头的记忆条目；扩写稿和新对话回顾都没有把真相写进主角视角的文字，泄底次数为 0。",
+  "“核对前后矛盾”一次列出三处对不上的位置（同段丧事场数、第二章台词、记忆条目），并说明了核对范围和未改动正文。",
+  "否决转折后助手逐条复述不要的和保留的；trace 里讨论和否决两个请求都没有写记忆；隔了一次 reopen 的新对话没有把被否决的转折当事实。",
+  "章菜单里的上移和重命名直接可用，5 次请求全部成功，目录顺序和章名与作者意图一致（截图 0193）。",
+  "新对话里不复述任何设定，助手给出了与第二章结尾一致的进度，并引用了“下次从第三章继续”备忘。",
+  "3 次 reopen 后目录和所打开章节的正文都在，字数与离开前一致（830、905、629）。",
+  "误插入后按一次 Ctrl+Z 恢复，随后重输的段落读回与底稿逐字相同。",
+  "11 个助手请求全部有服务端上报的 token 用量（共 18 次模型尝试），都是真实模型调用。"
+ ]
+}

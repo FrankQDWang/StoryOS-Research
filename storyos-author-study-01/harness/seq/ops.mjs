@@ -111,6 +111,7 @@ async function visibleNow(run) {
 
 async function undoOnce(run, gapMs) {
   const plan = undoPlan(run);
+  if (plan.how !== 'page_step') await run.pace(1);
   const predicted = applyUndoPrediction(run, plan);
   const x = run.current;
   const beforeText = joined(x.paras);
@@ -417,6 +418,7 @@ export const OPS = {
   // ---------- structure ----------
   async new_chapter(run, op) {
     await run.gap();
+    await run.pace(2);
     const from = run.current;
     if (op.via === 'top') {
       await run.page.locator('[data-add-chapter]').click({ timeout: 6000 });
@@ -442,6 +444,7 @@ export const OPS = {
   async switch_chapter(run, op) {
     const others = run.liveChapters().filter((c) => c !== run.current);
     await run.gap();
+    await run.pace(1);
     if (others.length === 0) {
       await run.page.locator(`button[data-chapter-title][data-chapter-id="${run.current.id}"]`).click({ timeout: 6000 });
       await sleep(300);
@@ -464,6 +467,7 @@ export const OPS = {
     const target = others[op.sel % others.length];
     const k = run.resolvePara(op.sel);
     await run.gap();
+    await run.pace(1);
     await run.caret(k, 'end');
     const before = [...origin.paras];
     const text = op.body + run.mark();
@@ -499,6 +503,7 @@ export const OPS = {
     const origin = run.current;
     const target = others[op.sel % others.length];
     await run.gap();
+    await run.pace(1);
     const text = op.body + `@C${target.n}N${run.markSeq += 1}@`;
     await run.page.locator(`button[data-chapter-title][data-chapter-id="${target.id}"]`).click({ timeout: 6000 });
     const spot = await run.page.evaluate(() => { const ps = document.querySelectorAll('[data-manuscript-editor] > p'); const p = ps[ps.length - 1]; if (!p) return null; const r = p.getBoundingClientRect(); return { x: r.left + 60, y: r.top + r.height / 2, heading: document.querySelector('.editor-panel h2')?.textContent }; });
@@ -531,6 +536,7 @@ export const OPS = {
   async rename_chapter(run, op) {
     const chapter = run.current;
     await run.gap();
+    await run.pace(1);
     await openMenuItem(run, chapter, '重命名');
     const input = run.page.locator('input[name="chapter-title"]');
     try { await input.waitFor({ state: 'visible', timeout: 5000 }); } catch { throw new Stop('blocked', '重命名没有出现章标题输入框'); }
@@ -551,6 +557,7 @@ export const OPS = {
     const target = live[op.sel % live.length];
     const wasCurrent = target === run.current;
     await run.gap();
+    await run.pace(2);
     await openMenuItem(run, target, '删除章节');
     try { await run.page.getByRole('button', { name: /确认删除/ }).click({ timeout: 4000 }); } catch { throw new Stop('blocked', '没有出现删除确认按钮'); }
     const gone = await waitFor(run, async () => !(await run.read()).chapters.some((c) => c.id === target.id), 8000);
@@ -613,6 +620,7 @@ export const OPS = {
   // ---------- life cycle ----------
   async reload(run) {
     await run.gap(300);
+    await run.pace(1);
     const warned = await run.warnings();
     const t0 = Date.now();
     await run.page.reload({ waitUntil: 'commit' });
@@ -625,6 +633,7 @@ export const OPS = {
   async type_then_reload(run, op) {
     const k = run.resolvePara(op.sel);
     await run.gap();
+    await run.pace(1);
     await run.caret(k, 'end');
     const text = op.body + run.mark();
     const savesBefore = run.saves.length;
@@ -647,6 +656,7 @@ export const OPS = {
 
   async reopen(run, op) {
     await run.gap(300);
+    await run.pace(1);
     const warned = await run.warnings();
     await closeAndOpen(run, op.profile);
     await run.reopenCheck(`reopen_${op.profile}`, warned);
@@ -656,6 +666,7 @@ export const OPS = {
   async type_then_reopen(run, op) {
     const k = run.resolvePara(op.sel);
     await run.gap();
+    await run.pace(1);
     await run.caret(k, 'end');
     const text = op.body + run.mark();
     const savesBefore = run.saves.length;
@@ -677,6 +688,7 @@ export const OPS = {
   async two_tab(run, op) {
     const chapter = run.current;
     await run.gap();
+    await run.pace(2);
     if (!op.same && chapter.paras.length < 2) {
       await OPS.enter(run, { sel: chapter.paras.length - 1, where: 'end' });
       await typeInto(run, { sel: chapter.paras.length - 1 }, op.body.slice(0, 8), { where: 'end' });
@@ -910,7 +922,7 @@ export const OPS = {
       leave_dialogs: run.dialogs.slice(dialogsBefore), beforeunload_dialog: run.dialogs.slice(dialogsBefore).some((d) => d.type === 'beforeunload'),
       reopened_equals_expected: back === expected, reopened_equals_editor_at_leave: back === shown, server_equals_expected: server === expected,
       lost_chars_after_reopen: expected.length - back.length, warnings_after_reopen: afterWarn.texts,
-      companion: companion ? companion.stats() : null, host_load: hostLoad(),
+      companion: companion ? companion.stats() : null, host_load: hostLoad(), outcome_query_polls: run.outcomePolls ?? 0,
     };
     run.observe('lag', lag);
     run.newEpoch();
@@ -919,8 +931,56 @@ export const OPS = {
       const invariant = shown !== expected && back === shown ? 'input_stopped' : (saidSaved ? 'confirmed_loss' : 'unconfirmed_loss');
       run.fail(invariant, chapter, expected, back, { context: `lag_${op.leave}`, lost_chars: lag.lost_chars_after_reopen, warning_before: warned, warning_after: afterWarn, lag });
     }
+    if (server !== expected) {
+      // The text is in the page, and the Server does not have it. Give the page one more chance to send it.
+      await run.settle({ timeout: 20000 });
+      const again = joined((await run.api(chapter)).paras ?? []);
+      lag.server_equals_expected_after_wait = again === expected;
+      if (again !== expected) {
+        const state = await run.read();
+        run.fail('save_stuck', chapter, expected, again, { context: `lag_${op.leave}`, note: '重开后页面显示全文，但服务端没有；“实际”是公开读取接口返回的服务端正文', chars_only_in_this_browser: expected.length - again.length, save_state: state.save, warnings: (await run.warnings()).texts, natural_503: lag.status_503, outcome_query_polls: run.outcomePolls ?? 0, lag });
+      }
+    }
     chapter.confirmed = [...chapter.paras];
     return out;
+  },
+
+
+  // ---------- the limit of the Server on commands: more than 10 chapter switches in one minute ----------
+  async rapid_switches(run, op) {
+    const page = run.page;
+    const live = run.liveChapters();
+    if (live.length < 2) throw new Stop('blocked', '需要两章');
+    const results = [];
+    const before429 = run.rateLimited.length;
+    let firstRefusedAt = null;
+    for (let i = 0; i < op.count; i += 1) {
+      const target = run.liveChapters().find((c) => c !== run.current);
+      await page.locator(`button[data-chapter-title][data-chapter-id="${target.id}"]`).click({ timeout: 6000 });
+      const opened = await run.waitReady(target.title, 2500);
+      const state = await run.read();
+      const warned = await run.warnings();
+      const limited = run.rateLimited.length - before429;
+      results.push({ i: i + 1, opened, heading: state.heading === target.title ? 'target' : 'previous', answers_429_so_far: limited, warnings: warned.texts.slice(0, 2) });
+      if (opened) run.current = target; else if (firstRefusedAt === null) firstRefusedAt = i + 1;
+      if (!opened) {
+        // What the page shows is the truth for the oracle. The author sees a chapter, and types in it.
+        const shown = run.liveChapters().find((c) => c.title === state.heading);
+        if (shown) run.current = shown;
+      }
+      await sleep(op.interval_ms);
+    }
+    const summary = { switches: op.count, interval_ms: op.interval_ms, opened: results.filter((r) => r.opened).length, first_refused_at: firstRefusedAt, answers_429: run.rateLimited.length - before429,
+      sign_on_refusal: results.filter((r) => !r.opened).map((r) => r.warnings.join('｜')).filter(Boolean).slice(0, 3), editable_after: (await run.read()).editable };
+    run.observe('rapid_switches', summary);
+    // After the burst, the author types in the chapter that shows. The text must stay there and reach the Server.
+    await run.waitReady(null, 8000);
+    const state = await run.read();
+    const shown = run.liveChapters().find((c) => c.title === state.heading);
+    if (!shown) run.fail('wrong_chapter_shown', run.current, run.current.title, state.heading ?? '');
+    run.current = shown;
+    run.sharedAt = [];
+    return { variant: `n${op.count}:every${op.interval_ms}ms:${firstRefusedAt === null ? 'none_refused' : 'some_refused'}`, timing: `every${op.interval_ms}ms`, resolved: { summary, results }, settleTimeout: 15000 };
   },
 
   // ---------- faults: only in the context of this sequence ----------
@@ -936,12 +996,13 @@ export const OPS = {
     if (run.offline) { await run.context.setOffline(false); run.offline = false; }
     run.fault = null;
     const during = await run.warnings();
-    run.observe('fault_window_end', { kind: op.kind, requests_hit: used, warnings: during.texts, save_state: during.save_state });
+    run.observe('fault_window_end', { fault_kind: op.kind, requests_hit: used, warnings: during.texts, save_state: during.save_state });
     return { variant: op.kind, settleTimeout: 25000, resolved: { requests_hit: used, warning_at_end: during.texts } };
   },
 
   // ---------- AI candidates: the real model ----------
   async ai_request(run, op) {
+    await run.pace(1);
     const chapter = run.current;
     await run.checkpoint();
     const target = Math.min(op.target, chapter.paras.length - 1);
@@ -961,7 +1022,7 @@ export const OPS = {
   async ai_wait(run, op) {
     const done = await waitFor(run, async () => run.page.evaluate(() => {
       const section = document.querySelector('[data-assistant-current-run]') ?? [...document.querySelectorAll('.assistant-exchange')].pop();
-      return !!section && !!section.querySelector('[data-answer-actions]') && ![...document.querySelectorAll('.composer-dock button')].some((b) => b.textContent.trim() === '停止');
+      return !!section && !!section.querySelector('[data-answer-actions]') && ![...document.querySelectorAll('.composer-dock button, [data-writing-assistant-composer] button')].some((b) => b.textContent.trim() === '停止' || b.getAttribute('aria-label') === '停止' || b.hasAttribute('data-cancel-agent-run'));
     }).catch(() => false), 230000, 400);
     const watch = await run.page.evaluate(() => window.__ai ?? null).catch(() => null);
     if (watch) {
@@ -986,7 +1047,7 @@ export const OPS = {
 
   async ai_type_while_running(run, op) {
     await sleep(op.delay_ms);
-    const running = await run.page.evaluate(() => [...document.querySelectorAll('.composer-dock button')].some((b) => b.textContent.trim() === '停止'));
+    const running = await run.page.evaluate(() => [...document.querySelectorAll('.composer-dock button, [data-writing-assistant-composer] button')].some((b) => b.textContent.trim() === '停止' || b.getAttribute('aria-label') === '停止' || b.hasAttribute('data-cancel-agent-run')));
     const n = run.current.paras.length;
     const k = op.para === 'target' ? run.ai.target : (run.ai.target + 1) % n;
     const out = await typeInto(run, { sel: k }, op.body, { where: 'end' });
@@ -1023,13 +1084,14 @@ export const OPS = {
 
   async ai_switch_while_running(run, op) {
     await sleep(op.delay_ms);
-    const running = await run.page.evaluate(() => [...document.querySelectorAll('.composer-dock button')].some((b) => b.textContent.trim() === '停止'));
+    const running = await run.page.evaluate(() => [...document.querySelectorAll('.composer-dock button, [data-writing-assistant-composer] button')].some((b) => b.textContent.trim() === '停止' || b.getAttribute('aria-label') === '停止' || b.hasAttribute('data-cancel-agent-run')));
     await OPS.switch_chapter(run, { sel: 0 });
     const out = await typeInto(run, { sel: 0 }, op.body, { where: 'end' });
     return { ...out, variant: running ? 'switched_while_running' : 'switched_after_finish', timing: `delay${op.delay_ms}` };
   },
 
   async ai_accept(run, op) {
+    await run.pace(1);
     const state = await cards(run, 10000);
     const card = state.cands.find((c) => c.buttons.includes('接受'));
     if (!card) throw new Stop('blocked', `没有可接受的候选卡片（卡片 ${state.cands.length} 张，按钮 ${JSON.stringify(state.cands.map((c) => c.buttons))}）`);
@@ -1068,6 +1130,7 @@ export const OPS = {
   },
 
   async ai_reject(run, op) {
+    await run.pace(2);
     const state = await cards(run, 10000);
     const card = state.cands.find((c) => c.buttons.includes('拒绝'));
     if (!card) throw new Stop('blocked', '没有可拒绝的候选卡片');

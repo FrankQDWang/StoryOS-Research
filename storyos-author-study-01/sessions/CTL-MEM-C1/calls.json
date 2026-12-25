@@ -78,6 +78,52 @@
     }
    ],
    "background": null
+  },
+  {
+   "run_id": "01a2ad8c-2481-70a2-aa79-42e69b40506a",
+   "run_kind": "memory_capture",
+   "state": "completed",
+   "time": "2026-12-25T14:12:52.483117Z",
+   "conversation_id": null,
+   "capture_outcome": "no_observation",
+   "task_outcome": "no_observation",
+   "result_kinds": null,
+   "operations": [
+    "read_memory_entry",
+    "read_memory_entry",
+    "record_memory_observations"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad8c-44c6-7f73-906a-6aa56680ef21"
+    },
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad8c-44c7-7da2-af52-fc6ba681f9f9"
+    },
+    {
+     "position": "1",
+     "operation": "record_memory_observations",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad8c-73a2-7bd2-aa5f-16d443a2b95e"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "no_observation",
+    "run_effect": null
+   }
   }
  ]
 }

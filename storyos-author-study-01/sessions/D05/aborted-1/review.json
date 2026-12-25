@@ -1,0 +1,83 @@
+{
+ "session": "D05",
+ "result_file_present": true,
+ "real_model_runs": 0,
+ "tasks": [
+  {
+   "id": "T1",
+   "outcome_claimed": "abandoned",
+   "verdict": "confirmed",
+   "note": "原始记录支持“因研究工具的浏览器已关闭而放弃、从未看到网站”：events.jsonl seq=1–13 的 home/reopen/newtab/reload/tab/shot 全部 ok=false，错误原文与自述引用逐字一致（已逐条比对）；last-snapshot.txt 的内容与自述引用的 snap 报错逐字一致；shots/ 和 drafts/ 为空，net.jsonl 不存在（没有任何请求）。但按 PROTOCOL 第 3 节这不是有效任务：T1 的开始标记在 seq=12、放弃标记在 seq=14，其间只有 1 次动作（seq=13 的 home，失败），其余 11 次尝试都发生在开始标记之前。它不应计入产品的放弃或失败次数。自述的小出入：自述写 13 次动作，记录里非 mark 的命令是 12 条（home×3、reopen×3、snap、newtab、reload、tab、shot、help）；自述写“等待 20 秒后再试”，记录里 seq=8 到 seq=9 相隔约 46 秒且没有 wait 事件；自述写“没有浏览器子进程”，会话记录里没有可核对的依据。"
+  },
+  {
+   "id": "T2",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "浏览器从未可用；events.jsonl 里没有该任务的开始或结束标记，也没有任何相关动作。与自述一致。"
+  },
+  {
+   "id": "T3",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "浏览器从未可用；events.jsonl 里没有该任务的开始或结束标记，也没有任何相关动作。与自述一致。"
+  },
+  {
+   "id": "T4",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "浏览器从未可用；events.jsonl 里没有该任务的开始或结束标记，也没有任何相关动作。与自述一致。"
+  },
+  {
+   "id": "T5",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "浏览器从未可用；events.jsonl 里没有该任务的开始或结束标记，也没有任何相关动作。与自述一致。"
+  },
+  {
+   "id": "T6",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "浏览器从未可用；events.jsonl 里没有该任务的开始或结束标记，也没有任何相关动作。与自述一致。"
+  },
+  {
+   "id": "T7",
+   "outcome_claimed": "not_attempted",
+   "verdict": "not_attempted",
+   "note": "浏览器从未可用；events.jsonl 里没有该任务的开始或结束标记，也没有任何相关动作。与自述一致。"
+  }
+ ],
+ "candidate_findings": [
+  {
+   "title": "D05 的研究用浏览器在作者开始前已关闭，reopen 无法重新拉起，整个会话没有任何产品观察",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "daemon.json 显示工具后台进程于 13:36:27Z 启动；作者的第一条命令在 14:16:36Z（约 40 分钟后），home 立即报 \"page.goto: Target page, context or browser has been closed\"。之后 reopen 三次都报 \"browser.newContext: Target page, context or browser has been closed\"，newtab、reload、tab、shot 同样失败。daemon.log 为 0 字节，没有记录浏览器何时、为何关闭。网站一次也没有被打开：没有 net.jsonl、没有截图、没有草稿、没有助手请求。T1 记为放弃，T2–T7 未做。这不是产品的表现，D05 对产品不提供任何证据（正面和负面都没有）；键盘接受/拒绝、撤销重做、助手生成时并行打字、连按接受、重开后核对这些情境在本会话里完全没有覆盖，需要重跑才有数据。",
+   "expected": "BRIEF.md 写明“浏览器已经为你打开并登录”，作者预期 home 能看到首页；浏览器关闭后预期 reopen 能重新打开。",
+   "evidence": [
+    "sessions/D05/events.jsonl#seq=1",
+    "sessions/D05/events.jsonl#seq=2",
+    "sessions/D05/events.jsonl#seq=7",
+    "sessions/D05/events.jsonl#seq=9",
+    "sessions/D05/events.jsonl#seq=11",
+    "sessions/D05/events.jsonl#seq=14",
+    "sessions/D05/daemon.json",
+    "sessions/D05/daemon.log",
+    "sessions/D05/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "确定是测试方法造成的，不是产品问题。后台进程在 13:36Z（北京时间 21:36）启动，早于 PROTOCOL 第 9 节记载的 21:46“首次命令时才启动浏览器”的修订，所以浏览器在无人使用的状态下空等了约 40 分钟；同一节记载 21:40–22:00 机器负载在 9–11（4 核）。浏览器关闭的直接原因在记录里查不到（daemon.log 为空），这只是与记录相符的推测。从报错看，reopen 只在原浏览器对象上新建上下文，浏览器进程没了就无法恢复。"
+  },
+  {
+   "title": "工具在浏览器已关闭时仍把 snap 记为成功，留下的会话缺少 net.jsonl，collect-trace.py 因此崩溃",
+   "category": "TEST-LIMITATION",
+   "severity_guess": "P3",
+   "what_happened": "events.jsonl seq=3 的 snap 记为 ok=true、url=\"blank\"、snapshot_chars=90，而 last-snapshot.txt 的 90 个字符正是报错文字 \"snapshot failed: Error: page.ariaSnapshot: Target page, context or browser has been closed\"。只按 ok 字段统计会把这次失败算成一次成功的看屏幕。另外，复核时运行 `python3 harness/collect-trace.py D05` 以 FileNotFoundError 退出（sessions/D05/net.jsonl 不存在），没有写出 trace.jsonl；复核者没有手工补造这个文件。real_model_runs 填 0 的依据是：网站从未被打开，不可能有助手请求；它不是从 trace.jsonl 读出来的。",
+   "expected": "snap 失败时 ok=false；会话没有网络记录时，采集脚本写出空的 trace.jsonl 或给出明确提示，而不是抛异常。",
+   "evidence": [
+    "sessions/D05/events.jsonl#seq=3",
+    "sessions/D05/last-snapshot.txt"
+   ],
+   "test_artifact_risk": "纯测试工具问题，与产品无关。这条是复核者自己观察到的，不来自 result.json。汇总脚本如果默认每个会话都有 net.jsonl 和 trace.jsonl，需要对 D05 单独处理。"
+  }
+ ],
+ "worked_well": []
+}

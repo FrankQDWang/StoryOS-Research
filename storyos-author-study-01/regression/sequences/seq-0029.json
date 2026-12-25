@@ -1,0 +1,525 @@
+{
+ "id": "seq-0029",
+ "seed": 29,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 0.97,
+  "end": 0.7
+ },
+ "ops": [
+  {
+   "op": "enter",
+   "sel": 3221,
+   "where": "mid"
+  },
+  {
+   "op": "enter",
+   "sel": 2858,
+   "where": "start"
+  },
+  {
+   "op": "punct",
+   "sel": 3740,
+   "body": "《潮汐手册》第三页写着：风力七级；浪高（约）两米。"
+  },
+  {
+   "op": "select_replace",
+   "sel": 1389,
+   "len": 5,
+   "body": "老周在没有路牌的岔口"
+  },
+  {
+   "op": "backspace_join",
+   "sel": 5828
+  },
+  {
+   "op": "compose",
+   "sel": 6001,
+   "ime": [
+    "y",
+    "u",
+    "y",
+    "e",
+    "雨夜"
+   ],
+   "step_ms": 120
+  },
+  {
+   "op": "compose",
+   "sel": 992,
+   "ime": [
+    "ch",
+    "ao",
+    "x",
+    "i",
+    "潮汐"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "emoji",
+   "sel": 1254,
+   "body": "雨停了🌧️🌈"
+  },
+  {
+   "op": "punct",
+   "sel": 679,
+   "body": "‘别动！’他压低声音：“潮，要来了。”"
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 6031
+  },
+  {
+   "op": "type_fast",
+   "sel": 4963,
+   "where": "end",
+   "body": "卖盐的女人在挂着铜铃的门廊下把怀表贴在耳朵上，谁也没有说话。"
+  },
+  {
+   "op": "select_replace",
+   "sel": 539,
+   "len": 6,
+   "body": "测绘员在晒网的"
+  },
+  {
+   "op": "compose",
+   "sel": 169,
+   "ime": [
+    "w",
+    "u",
+    "g",
+    "ang",
+    "雾港"
+   ],
+   "step_ms": 120
+  }
+ ],
+ "signature": "05e05676f87dd2bc",
+ "signature_normalized": "none;none;type45ms;enter|end:only_para|empty,p1,c1,nohist,nofault|>enter|end:first_para|small,p2-3,c1,hist,nofault|>punct|end|small,p2-3,c1,hist,nofault|>select_replace|end|small,p2-3,c1,hist,nofault|>backspace_join|empty_para|small,p2-3,c1,hist,nofault|>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|fast>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|slow_choice>emoji|end|small,p2-3,c1,hist,nofault|>punct|end|small,p2-3,c1,hist,nofault|>backspace_empty|empty_para|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>select_replace|len6+|small,p2-3,c1,hist,nofault|>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|fast",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "enter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 318,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 430,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 749,
+   "variant": "end:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 692,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "punct",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 1442,
+   "variant": "end",
+   "resolved": {
+    "para": 2,
+    "at": "end",
+    "text": "《潮汐手册》第三页写着：风力七级；浪高（约）两米。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2173,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3616,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在没有路牌的岔口@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 16,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 50
+    }
+   },
+   "ms": 1431,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "backspace_join",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5048,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1378,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 6426,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 1,
+    "commit": "雨夜",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1190,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7617,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "潮汐",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3505,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "emoji",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 11122,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "雨停了🌧️🌈@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 12,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 1256,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "punct",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12379,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "‘别动！’他压低声音：“潮，要来了。”@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 1874,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "backspace_empty",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14254,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 2,
+    "presses": 2
+   },
+   "ms": 2076,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 16331,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "卖盐的女人在挂着铜铃的门廊下把怀表贴在耳朵上，谁也没有说话。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2409,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 18740,
+   "variant": "len6+",
+   "resolved": {
+    "para": 1,
+    "from": 79,
+    "to": 85,
+    "selection": "shift_click"
+   },
+   "ms": 1287,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 20028,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 1,
+    "commit": "雾港",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1183,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 4,
+   "presses": 2,
+   "empty_paragraph": true
+  },
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 9,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 16,
+  "ok": 16,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 21560,
+  "per_op_ms": [
+   430,
+   692,
+   2173,
+   1431,
+   1378,
+   1190,
+   3505,
+   1256,
+   1874,
+   2076,
+   2409,
+   1287,
+   1183
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 250,
+    "scale": 0,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.8,
+    "scale": 1,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 2,
+    "seq": "0029"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.7,
+    "scale": 2,
+    "seq": "0029",
+    "dom_ms": 5.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.9,
+    "scale": 33,
+    "seq": "0029"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.4,
+    "scale": 33,
+    "seq": "0029",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 49,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 49,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.4,
+    "scale": 49,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.5,
+    "scale": 50,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 52,
+    "seq": "0029"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.9,
+    "scale": 52,
+    "seq": "0029",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.1,
+    "scale": 66,
+    "seq": "0029"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.9,
+    "scale": 66,
+    "seq": "0029",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 91,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 92,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.2,
+    "scale": 92,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 92,
+    "seq": "0029"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.9,
+    "scale": 91,
+    "seq": "0029",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 127,
+    "seq": "0029"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.4,
+    "scale": 127,
+    "seq": "0029",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.6,
+    "scale": 134,
+    "seq": "0029"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 136,
+    "seq": "0029"
+   },
+   {
+    "kind": "page_open",
+    "ms": 101,
+    "scale": 136,
+    "seq": "0029",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:21:02.636Z",
+ "ended_at": "2026-12-25T14:21:24.196Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 29 --id 29 --profile input --force"
+}

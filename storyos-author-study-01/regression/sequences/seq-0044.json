@@ -1,0 +1,309 @@
+{
+ "id": "seq-0044",
+ "seed": 44,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 9.36,
+  "end": 9.89
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在漏雨的候船室里替别人守了一夜的炉火，天就亮了。"
+  },
+  {
+   "op": "enter",
+   "sel": 4333,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1064,
+   "where": "mid",
+   "body": "修表匠在灯塔底下的石阶上数着远处的桅灯，没有回头。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "潮信"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 632
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 9285
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 5403
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 8739,
+   "body": "测绘员在灯塔底下的石阶上"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "石阶"
+  }
+ ],
+ "signature": "f4d1b9a7281b7cc4",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_fast|mid|small,p2-3,c1,hist,nofault|>new_chapter|menu_below|small,p2-3,c1,hist,nofault|>delete_chapter|other|empty,p1,c2,hist,nofault|>reload|settled|empty,p1,c1,hist,nofault|>switch_chapter|same_chapter|empty,p1,c1,nohist,nofault|>switch_chapter|same_chapter|empty,p1,c1,nohist,nofault|>switch_then_type|end|empty,p1,c1,nohist,nofault|>new_chapter|menu_below|small,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 984,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在漏雨的候船室里替别人守了一夜的炉火，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 20,
+     "max_gap_ms": 44
+    }
+   },
+   "ms": 1493,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2478,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 449,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 2928,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 11,
+    "text": "修表匠在灯塔底下的石阶上数着远处的桅灯，没有回头。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 1159,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 4088,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "潮信2"
+   },
+   "ms": 481,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "delete_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 4569,
+   "variant": "other",
+   "resolved": {
+    "deleted": "第一章",
+    "opened": "潮信2"
+   },
+   "ms": 216,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "reload",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 4786,
+   "variant": "settled",
+   "ms": 280,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "switch_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 5066,
+   "variant": "same_chapter",
+   "ms": 449,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 5517,
+   "variant": "same_chapter",
+   "ms": 410,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "switch_then_type",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 5928,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在灯塔底下的石阶上@C2N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 8,
+     "real_ms_per_char": 14,
+     "max_gap_ms": 18
+    }
+   },
+   "ms": 748,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6677,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "石阶3"
+   },
+   "ms": 526,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 4,
+  "ok": 4,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 7706,
+  "per_op_ms": [
+   1493,
+   449,
+   1159,
+   481,
+   216,
+   280,
+   449,
+   410,
+   748,
+   526
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 679,
+    "scale": 0,
+    "seq": "0044"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 19.9,
+    "scale": 0,
+    "seq": "0044",
+    "dom_ms": 11.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 38.1,
+    "scale": 35,
+    "seq": "0044"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 36.3,
+    "scale": 36,
+    "seq": "0044"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.5,
+    "scale": 36,
+    "seq": "0044",
+    "dom_ms": 3.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.5,
+    "scale": 67,
+    "seq": "0044"
+   },
+   {
+    "kind": "page_open",
+    "ms": 153,
+    "scale": 0,
+    "seq": "0044",
+    "how": "reload"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.1,
+    "scale": 0,
+    "seq": "0044",
+    "dom_ms": 3.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.8,
+    "scale": 18,
+    "seq": "0044"
+   },
+   {
+    "kind": "page_open",
+    "ms": 226,
+    "scale": 0,
+    "seq": "0044",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:34:24.062Z",
+ "ended_at": "2026-12-25T14:34:31.768Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 44 --id 44 --profile structure --force"
+}

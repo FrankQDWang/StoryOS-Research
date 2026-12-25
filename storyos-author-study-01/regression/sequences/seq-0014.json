@@ -1,0 +1,454 @@
+{
+ "id": "seq-0014",
+ "seed": 14,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "host_load": {
+  "start": 1.29,
+  "end": 1.79
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "卖盐的女人在退潮后的滩涂上听见有人喊自己的小名，水面起了一层细纹。"
+  },
+  {
+   "op": "compose",
+   "sel": 1138,
+   "ime": [
+    "zh",
+    "ong",
+    "w",
+    "en",
+    "中文"
+   ],
+   "step_ms": 120
+  },
+  {
+   "op": "emoji",
+   "sel": 4121,
+   "body": "他比了个👍🏽就走了"
+  },
+  {
+   "op": "backspace",
+   "sel": 9037,
+   "n": 3
+  },
+  {
+   "op": "type_paused",
+   "sel": 9757,
+   "chunks": [
+    "测绘员在漏雨的候",
+    "修表匠在漏雨的候船室里",
+    "渡口的哑巴在退潮后的滩涂上听见有"
+   ],
+   "pause_ms": 974
+  },
+  {
+   "op": "backspace_join",
+   "sel": 5695
+  },
+  {
+   "op": "backspace",
+   "sel": 9874,
+   "n": 1
+  },
+  {
+   "op": "type_fast",
+   "sel": 173,
+   "where": "end",
+   "body": "船上的少年在堤岸尽头替别人守了一夜的炉火，水面起了一层细纹。"
+  },
+  {
+   "op": "punct",
+   "sel": 5151,
+   "body": "‘别动！’他压低声音：“潮，要来了。”"
+  },
+  {
+   "op": "enter",
+   "sel": 8057,
+   "where": "end"
+  },
+  {
+   "op": "type_during_save",
+   "sel": 5912,
+   "body": "老周在退潮后的滩涂上替别人守了一夜的炉火，谁也没有说话。",
+   "body2": "老周在没有路牌的岔口把半截蜡烛按灭在碗里，钟敲了四下。",
+   "gap_ms": 300
+  }
+ ],
+ "signature": "f7bb03fdae4aff64",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|fast>emoji|end|small,p1,c1,hist,nofault|>backspace|many|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>backspace_join|text_first_line|small,p1,c1,hist,nofault|>backspace|one|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>punct|end|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_during_save|save_open|small,p2-3,c1,hist,nofault|gap300",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 323,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在退潮后的滩涂上听见有人喊自己的小名，水面起了一层细纹。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 39,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 956,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1280,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "中文",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1094,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "emoji",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2375,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "他比了个👍🏽就走了@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 15,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 13
+    }
+   },
+   "ms": 848,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3223,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 3
+   },
+   "ms": 742,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3966,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3072,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "backspace_join",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7039,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 988,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8027,
+   "variant": "one",
+   "resolved": {
+    "para": 0,
+    "n": 1
+   },
+   "ms": 704,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8732,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在堤岸尽头替别人守了一夜的炉火，水面起了一层细纹。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 11
+    }
+   },
+   "ms": 1146,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "punct",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9879,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "‘别动！’他压低声音：“潮，要来了。”@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 13
+    }
+   },
+   "ms": 953,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 10833,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 599,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_during_save",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 11433,
+   "variant": "save_open",
+   "timing": "gap300",
+   "resolved": {
+    "para": 0,
+    "saves_started": 2,
+    "save_open_at_second_input": true
+   },
+   "ms": 2170,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 16,
+  "ok": 16,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 13959,
+  "per_op_ms": [
+   956,
+   1094,
+   848,
+   742,
+   3072,
+   988,
+   704,
+   1146,
+   953,
+   599,
+   2170
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 254,
+    "scale": 0,
+    "seq": "0014"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.7,
+    "scale": 0,
+    "seq": "0014",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.1,
+    "scale": 39,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.5,
+    "scale": 41,
+    "seq": "0014"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4,
+    "scale": 41,
+    "seq": "0014",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18,
+    "scale": 58,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.2,
+    "scale": 55,
+    "seq": "0014"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12,
+    "scale": 55,
+    "seq": "0014",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 63,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.3,
+    "scale": 74,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 96,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.1,
+    "scale": 96,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 95,
+    "seq": "0014"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.6,
+    "scale": 95,
+    "seq": "0014",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 131,
+    "seq": "0014"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.2,
+    "scale": 131,
+    "seq": "0014",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 156,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 157,
+    "seq": "0014"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.5,
+    "scale": 157,
+    "seq": "0014",
+    "dom_ms": 2.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.6,
+    "scale": 157,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.2,
+    "scale": 157,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.3,
+    "scale": 224,
+    "seq": "0014"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 224,
+    "seq": "0014"
+   },
+   {
+    "kind": "page_open",
+    "ms": 110,
+    "scale": 224,
+    "seq": "0014",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:18:10.427Z",
+ "ended_at": "2026-12-25T14:18:24.386Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 14 --id 14 --profile input --force"
+}

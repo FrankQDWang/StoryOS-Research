@@ -43,3 +43,4 @@
 {"seq":43,"ts":"2026-12-25T13:22:21.162Z","ctx":2,"note":"重开作品","cmd":"click","role":"button","name":"雾港来信","result":{"ok":true,"ms":390,"url":"/projects/01a2ad5a-ceac-7f23-b88b-666ec379ebaa"},"snapshot_chars":2381}
 {"seq":44,"ts":"2026-12-25T13:22:21.564Z","ctx":2,"cmd":"snap","full":true,"result":{"ok":true,"ms":355,"url":"/projects/01a2ad5a-ceac-7f23-b88b-666ec379ebaa"},"snapshot_chars":2381}
 {"seq":45,"ts":"2026-12-25T13:22:21.660Z","ctx":2,"cmd":"shot","name":"reopened","result":{"ok":true,"ms":36,"url":"/projects/01a2ad5a-ceac-7f23-b88b-666ec379ebaa","screenshot":"sessions/pilot-00/shots/0045-reopened.png"}}
+{"seq":46,"ts":"2026-12-25T14:22:35.881Z","cmd":"stop"}

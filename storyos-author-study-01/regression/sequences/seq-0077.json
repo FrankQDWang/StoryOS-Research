@@ -1,0 +1,194 @@
+{
+ "id": "seq-0077",
+ "seed": 77,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 6.47,
+  "end": 6.59
+ },
+ "ops": [
+  {
+   "op": "type_then_reopen",
+   "sel": 1588,
+   "body": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。",
+   "gap_ms": 0,
+   "profile": "fresh"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "two_tab",
+   "sel": 9482,
+   "same": true,
+   "concurrent": true,
+   "body": "卖盐的女人在没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。",
+   "body2": "修表匠在旧仓库的二楼替别人守了一夜的炉火，谁也没有说话。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6756,
+   "where": "end",
+   "body": "卖盐的女人在堤岸尽头翻出一张褪色的海图，风忽然停了。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "type_then_reopen",
+   "sel": 3823,
+   "body": "船上的少年在堤岸尽头翻出一张褪色的海图，门在身后合上。",
+   "gap_ms": 900,
+   "profile": "same"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 3735
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "潮信"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 7486,
+   "body": "渡口的哑巴在晒网的空场边把一封没有署名的信折了又折，雨点落在铁皮上。",
+   "gap_ms": 100
+  }
+ ],
+ "signature": "45bd8c9df095ff8c",
+ "signature_normalized": "none;none;type45ms;type_then_reopen||empty,p1,c1,nohist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "unconfirmed_loss",
+   "chapter": "C1 第一章",
+   "at_op": 0,
+   "expected_excerpt": "⟦修表匠在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N1@⟧",
+   "actual_excerpt": "⟦⟧",
+   "diff": {
+    "at": 0,
+    "expected_length": 35,
+    "actual_length": 0,
+    "expected_only": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N1@",
+    "actual_only": ""
+   },
+   "context": "reopen_fresh_after_input",
+   "lost_chars": 35,
+   "confirmed_length": 0,
+   "warning_before": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saving",
+    "save_requests_started": 0,
+    "close_dialogs": 1,
+    "profile": "fresh"
+   },
+   "warning_after": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "server_equals_visible": true,
+   "server_equals_expected": false,
+   "dialogs": [
+    {
+     "type": "beforeunload",
+     "message": "",
+     "at_op": 0
+    }
+   ]
+  }
+ ],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_then_reopen",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 612,
+   "ms": 4090,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 0,
+  "ok": 0,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [
+  {
+   "type": "beforeunload",
+   "message": "",
+   "at_op": 0
+  }
+ ],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 4756,
+  "per_op_ms": [
+   4090
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 450,
+    "scale": 0,
+    "seq": "0077"
+   },
+   {
+    "kind": "page_open",
+    "ms": 220,
+    "scale": 35,
+    "seq": "0077",
+    "how": "reopen_fresh"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0077",
+ "started_at": "2026-12-25T14:44:41.609Z",
+ "ended_at": "2026-12-25T14:44:46.365Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 77 --id 77 --profile lifecycle --force",
+ "minimized_ops": [
+  {
+   "op": "type_then_reopen",
+   "sel": 1588,
+   "body": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。",
+   "gap_ms": 0,
+   "profile": "fresh"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 9,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 1,
+   "result": "fail",
+   "invariant": "unconfirmed_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0077.json --minimized"
+}

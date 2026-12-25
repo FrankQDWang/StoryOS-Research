@@ -1,0 +1,533 @@
+{
+ "id": "seq-0015",
+ "seed": 15,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "host_load": {
+  "start": 1.79,
+  "end": 1.64
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在漏雨的候船室里看着雾一寸一寸地退，雨点落在铁皮上。"
+  },
+  {
+   "op": "enter",
+   "sel": 1895,
+   "where": "end"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "punct",
+   "sel": 2206,
+   "body": "‘别动！’他压低声音：“潮，要来了。”"
+  },
+  {
+   "op": "compose",
+   "sel": 2066,
+   "ime": [
+    "ch",
+    "ao",
+    "x",
+    "i",
+    "潮汐"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "type_paused",
+   "sel": 8010,
+   "chunks": [
+    "测绘员在晒网的空场边等一艘迟到了三",
+    "守灯的人在没有路牌的岔口替别",
+    "修表匠在漏雨的候船室里把一封"
+   ],
+   "pause_ms": 796
+  },
+  {
+   "op": "type_fast",
+   "sel": 5052,
+   "where": "start",
+   "body": "渡口的哑巴在挂着铜铃的门廊下替别人守了一夜的炉火，天就亮了。"
+  },
+  {
+   "op": "select_replace",
+   "sel": 6281,
+   "len": 8,
+   "body": "送信的邮差"
+  },
+  {
+   "op": "paste",
+   "sel": 6161,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 395692210
+  },
+  {
+   "op": "enter",
+   "sel": 6872,
+   "where": "end"
+  },
+  {
+   "op": "backspace_join",
+   "sel": 3874
+  },
+  {
+   "op": "backspace",
+   "sel": 4738,
+   "n": 9
+  },
+  {
+   "op": "backspace_first",
+   "sel": 620
+  },
+  {
+   "op": "type_fast",
+   "sel": 4204,
+   "where": "start",
+   "body": "阿禾在灯塔底下的石阶上用粉笔在地上画了一条线，风忽然停了。"
+  }
+ ],
+ "signature": "98ea466aa69d993c",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>reload|settled|small,p2-3,c1,hist,nofault|>punct|end|small,p2-3,c1,nohist,nofault|>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|slow_choice>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>type_fast|start|small,p2-3,c1,hist,nofault|>select_replace|end|small,p2-3,c1,hist,nofault|>paste|1000|small,p2-3,c1,hist,nofault|>enter|end:first_para|mid,p2-3,c1,hist,nofault|>backspace_join|empty_para|mid,p2-3,c1,hist,nofault|>backspace|many|mid,p2-3,c1,hist,nofault|>backspace_first|text_first_line|mid,p2-3,c1,hist,nofault|>type_fast|start|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 337,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在漏雨的候船室里看着雾一寸一寸地退，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 13
+    }
+   },
+   "ms": 923,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1260,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 601,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "reload",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 1862,
+   "variant": "settled",
+   "ms": 220,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "punct",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 2083,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "‘别动！’他压低声音：“潮，要来了。”@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 17
+    }
+   },
+   "ms": 746,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 2830,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "潮汐",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3509,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 6340,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 2812,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9152,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "渡口的哑巴在挂着铜铃的门廊下替别人守了一夜的炉火，天就亮了。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 21
+    }
+   },
+   "ms": 1190,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10343,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "送信的邮差@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 11,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 11
+    }
+   },
+   "ms": 794,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "paste",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 11138,
+   "variant": "1000",
+   "resolved": {
+    "para": 1,
+    "chars": 988
+   },
+   "ms": 602,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "enter",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 11741,
+   "variant": "end:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 692,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "backspace_join",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 12434,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1377,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "backspace",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 13812,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 9
+   },
+   "ms": 857,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "backspace_first",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 14670,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 994,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "type_fast",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 15665,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "阿禾在灯塔底下的石阶上用粉笔在地上画了一条线，风忽然停了。@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 1155,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 10,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 16,
+  "ok": 16,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 17172,
+  "per_op_ms": [
+   923,
+   601,
+   220,
+   746,
+   3509,
+   2812,
+   1190,
+   794,
+   602,
+   692,
+   1377,
+   857,
+   994,
+   1155
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 264,
+    "scale": 0,
+    "seq": "0015"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.5,
+    "scale": 0,
+    "seq": "0015",
+    "dom_ms": 6.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 36,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 37,
+    "seq": "0015"
+   },
+   {
+    "kind": "page_open",
+    "ms": 114,
+    "scale": 37,
+    "seq": "0015",
+    "how": "reload"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.9,
+    "scale": 37,
+    "seq": "0015",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 62,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 64,
+    "seq": "0015"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.9,
+    "scale": 64,
+    "seq": "0015",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 81,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 95,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 115,
+    "seq": "0015"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.5,
+    "scale": 115,
+    "seq": "0015",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.7,
+    "scale": 151,
+    "seq": "0015"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.2,
+    "scale": 151,
+    "seq": "0015",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.6,
+    "scale": 162,
+    "seq": "0015"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 8.8,
+    "scale": 1150,
+    "seq": "0015",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 1150,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 1151,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 1151,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 1151,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 1141,
+    "seq": "0015"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.6,
+    "scale": 1141,
+    "seq": "0015"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.8,
+    "scale": 1141,
+    "seq": "0015",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 1176,
+    "seq": "0015"
+   },
+   {
+    "kind": "page_open",
+    "ms": 114,
+    "scale": 1176,
+    "seq": "0015",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:18:24.386Z",
+ "ended_at": "2026-12-25T14:18:41.558Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 15 --id 15 --profile input --force"
+}

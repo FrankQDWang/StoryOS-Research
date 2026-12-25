@@ -1,0 +1,431 @@
+{
+ "id": "seq-0034",
+ "seed": 34,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 305310,
+ "answers_429": [],
+ "host_load": {
+  "start": 0.87,
+  "end": 1.6
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "阿禾在晒网的空场边把怀表贴在耳朵上，钟敲了四下。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2710
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "夜航"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3389,
+   "where": "start",
+   "body": "修表匠在退潮后的滩涂上看着雾一寸一寸地退，没有回头。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 6650
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 5535
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 72,
+   "body": "守灯的人在退潮后的滩涂上把半截蜡烛按灭在碗里，钟敲了四下。",
+   "gap_ms": 120
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 1528,
+   "body": "修表匠在灯塔底下的石阶上"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 1387,
+   "body": "卖盐的女人在退潮后的滩涂上翻出一张褪色的海图，钟敲了四下。",
+   "gap_ms": 260
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 6433,
+   "body": "她的弟弟在灯塔底下的石阶上听见有人喊自己的小名，水面起了一层细纹。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_fast",
+   "sel": 1601,
+   "where": "end",
+   "body": "修表匠在灯塔底下的石阶上听见有人喊自己的小名，雨点落在铁皮上。"
+  }
+ ],
+ "signature": "4f1326959f556874",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>new_chapter|menu_below|small,p1,c1,hist,nofault|>type_fast|end|empty,p1,c2,hist,nofault|>switch_chapter|other_chapter|small,p1,c2,hist,nofault|>switch_chapter|other_chapter|small,p1,c2,hist,nofault|>type_then_switch|other_chapter|small,p1,c2,hist,nofault|gap120>switch_then_type|input_in_new_chapter|small,p1,c2,hist,nofault|>type_then_switch|other_chapter|small,p1,c2,hist,nofault|gap260>undo|x1:blocked_other_chapter|small,p1,c2,hist,nofault|gap400>type_then_switch|other_chapter|small,p1,c2,hist,nofault|gap0>type_fast|end|small,p1,c2,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 333,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "阿禾在晒网的空场边把怀表贴在耳朵上，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 30,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 754,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1088,
+   "variant": "same_chapter",
+   "ms": 675,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1764,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "夜航2"
+   },
+   "ms": 266,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_fast",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 2031,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在退潮后的滩涂上看着雾一寸一寸地退，没有回头。@C2N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 12
+    }
+   },
+   "ms": 754,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "switch_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 2786,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "第一章"
+   },
+   "ms": 391,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 3181,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "夜航2"
+   },
+   "ms": 136,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_then_switch",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 3317,
+   "variant": "other_chapter",
+   "timing": "gap120",
+   "resolved": {
+    "from": "夜航2",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 870,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_then_type",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 4187,
+   "variant": "input_in_new_chapter",
+   "resolved": {
+    "from": "第一章",
+    "to": "夜航2",
+    "heading_at_click": "夜航2"
+   },
+   "ms": 898,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_then_switch",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 5086,
+   "variant": "other_chapter",
+   "timing": "gap260",
+   "resolved": {
+    "from": "夜航2",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 1046,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "undo",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 6133,
+   "variant": "x1:blocked_other_chapter",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "blocked_other_chapter",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null,
+      "message": "无法撤销：最近的修改在《夜航2》里，请先到那一章撤销。"
+     }
+    ]
+   },
+   "ms": 597,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_then_switch",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 6731,
+   "variant": "other_chapter",
+   "timing": "gap0",
+   "resolved": {
+    "from": "第一章",
+    "to": "夜航2",
+    "para": 0
+   },
+   "ms": 1092,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_fast",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 7824,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在灯塔底下的石阶上听见有人喊自己的小名，雨点落在铁皮上。@C2N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 1076,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 9,
+   "how": "blocked_other_chapter",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null,
+   "message": "无法撤销：最近的修改在《夜航2》里，请先到那一章撤销。"
+  }
+ ],
+ "saves": {
+  "requests": 7,
+  "ok": 7,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 62020,
+  "per_op_ms": [
+   754,
+   675,
+   266,
+   754,
+   391,
+   136,
+   870,
+   898,
+   1046,
+   597,
+   1092,
+   1076
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 260,
+    "scale": 0,
+    "seq": "0034"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9,
+    "scale": 0,
+    "seq": "0034",
+    "dom_ms": 6.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.5,
+    "scale": 30,
+    "seq": "0034"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.5,
+    "scale": 0,
+    "seq": "0034",
+    "dom_ms": 2.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 32,
+    "seq": "0034"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 22,
+    "scale": 30,
+    "seq": "0034"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 39,
+    "scale": 32,
+    "seq": "0034"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 26,
+    "scale": 67,
+    "seq": "0034",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 30,
+    "seq": "0034"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 30,
+    "seq": "0034"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 31,
+    "scale": 120,
+    "seq": "0034",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 30,
+    "seq": "0034"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 45,
+    "scale": 69,
+    "seq": "0034",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.1,
+    "scale": 120,
+    "seq": "0034"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.9,
+    "scale": 120,
+    "seq": "0034",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17,
+    "scale": 157,
+    "seq": "0034"
+   },
+   {
+    "kind": "page_open",
+    "ms": 117,
+    "scale": 157,
+    "seq": "0034",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:31:43.568Z",
+ "ended_at": "2026-12-25T14:32:45.588Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 34 --id 34 --profile structure --force"
+}

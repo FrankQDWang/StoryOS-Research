@@ -1,0 +1,402 @@
+{
+ "id": "seq-0045",
+ "seed": 45,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 240181,
+ "answers_429": [],
+ "host_load": {
+  "start": 9.89,
+  "end": 7.12
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "渡口的哑巴在挂着铜铃的门廊下用粉笔在地上画了一条线，天就亮了。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "铜铃"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3011,
+   "where": "mid",
+   "body": "船上的少年在退潮后的滩涂上数着远处的桅灯，谁也没有说话。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 9569,
+   "body": "阿禾在退潮后的滩涂上等一艘迟到了三天的船，天就亮了。",
+   "gap_ms": 120
+  },
+  {
+   "op": "rename_chapter",
+   "title": "盐路"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "长堤"
+  },
+  {
+   "op": "type_fast",
+   "sel": 4667,
+   "where": "end",
+   "body": "老周在退潮后的滩涂上把怀表贴在耳朵上，钟敲了四下。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 4736,
+   "where": "end",
+   "body": "守灯的人在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "enter",
+   "sel": 7663,
+   "where": "end"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 8506
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 3346,
+   "body": "测绘员在旧仓库的二楼翻出"
+  }
+ ],
+ "signature": "e58c055c960a125a",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>new_chapter|menu_below|small,p1,c1,hist,nofault|>type_fast|end|empty,p1,c2,hist,nofault|>reload|settled|small,p1,c2,hist,nofault|>type_then_switch|other_chapter|small,p1,c2,nohist,nofault|gap120>rename_chapter|current|small,p1,c2,hist,nofault|>new_chapter|top|small,p1,c2,hist,nofault|>type_fast|end|empty,p1,c3+,hist,nofault|>type_fast|end|small,p1,c3+,hist,nofault|>enter|end:only_para|small,p1,c3+,hist,nofault|>delete_chapter|other|small,p2-3,c3+,hist,nofault|>switch_then_type|input_in_new_chapter|small,p2-3,c2,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 457,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在挂着铜铃的门廊下用粉笔在地上画了一条线，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 61
+    }
+   },
+   "ms": 2331,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2789,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "铜铃2"
+   },
+   "ms": 603,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 3393,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在退潮后的滩涂上数着远处的桅灯，谁也没有说话。@C2N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 62
+    }
+   },
+   "ms": 2271,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "reload",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 5667,
+   "variant": "settled",
+   "ms": 372,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_then_switch",
+   "pre": "small,p1,c2,nohist,nofault",
+   "t": 6040,
+   "variant": "other_chapter",
+   "timing": "gap120",
+   "resolved": {
+    "from": "铜铃2",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 2096,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "rename_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 8136,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "盐路改5"
+   },
+   "ms": 339,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "new_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 8476,
+   "variant": "top",
+   "resolved": {
+    "title": "长堤3"
+   },
+   "ms": 264,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 8741,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在退潮后的滩涂上把怀表贴在耳朵上，钟敲了四下。@C3N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 2023,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 10765,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在旧仓库的二楼把一封没有署名的信折了又折，水面起了一层细纹。@C3N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 40,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2680,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "enter",
+   "pre": "small,p1,c3+,hist,nofault",
+   "t": 13446,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 603,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "delete_chapter",
+   "pre": "small,p2-3,c3+,hist,nofault",
+   "t": 14050,
+   "variant": "other",
+   "resolved": {
+    "deleted": "铜铃2",
+    "opened": "长堤3"
+   },
+   "ms": 444,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "switch_then_type",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 14494,
+   "variant": "input_in_new_chapter",
+   "resolved": {
+    "from": "长堤3",
+    "to": "盐路改5",
+    "heading_at_click": "盐路改5"
+   },
+   "ms": 746,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 7,
+  "ok": 7,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 62619,
+  "per_op_ms": [
+   2331,
+   603,
+   2271,
+   372,
+   2096,
+   339,
+   264,
+   2023,
+   2680,
+   603,
+   444,
+   746
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 363,
+    "scale": 0,
+    "seq": "0045"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.4,
+    "scale": 0,
+    "seq": "0045",
+    "dom_ms": 6.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 37,
+    "seq": "0045"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 0,
+    "seq": "0045",
+    "dom_ms": 4.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.3,
+    "scale": 34,
+    "seq": "0045"
+   },
+   {
+    "kind": "page_open",
+    "ms": 251,
+    "scale": 34,
+    "seq": "0045",
+    "how": "reload"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 66,
+    "seq": "0045"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 121,
+    "scale": 66,
+    "seq": "0045",
+    "after_input": true
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.4,
+    "scale": 0,
+    "seq": "0045",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 30.3,
+    "scale": 31,
+    "seq": "0045"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13,
+    "scale": 31,
+    "seq": "0045",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.1,
+    "scale": 71,
+    "seq": "0045"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.1,
+    "scale": 72,
+    "seq": "0045"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24,
+    "scale": 72,
+    "seq": "0045"
+   },
+   {
+    "kind": "page_open",
+    "ms": 445,
+    "scale": 55,
+    "seq": "0045",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:34:31.769Z",
+ "ended_at": "2026-12-25T14:35:34.388Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 45 --id 45 --profile structure --force"
+}

@@ -1,0 +1,451 @@
+{
+ "id": "seq-0004",
+ "seed": 4,
+ "profile": "basic",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 0.98,
+  "end": 0.92
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在晒网的空场边看着雾一寸一寸地退，谁也没有说话。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7674,
+   "where": "end",
+   "body": "测绘员在没有路牌的岔口听见有人喊自己的小名，没有回头。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7278,
+   "where": "end",
+   "body": "修表匠在灯塔底下的石阶上替别人守了一夜的炉火，谁也没有说话。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 4191,
+   "where": "end",
+   "body": "守灯的人在堤岸尽头把一封没有署名的信折了又折，门在身后合上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 9183,
+   "where": "end",
+   "body": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 635,
+   "chunks": [
+    "卖盐的女人在挂着铜铃的门",
+    "船上的少年在堤岸",
+    "卖盐的女人在挂着铜铃的门廊"
+   ],
+   "pause_ms": 888
+  },
+  {
+   "op": "type_paused",
+   "sel": 8221,
+   "chunks": [
+    "船上的少年在没有路牌的岔口",
+    "渡口的哑巴在旧仓库的二楼把怀表贴在",
+    "送信的邮差在堤岸尽头听见有人"
+   ],
+   "pause_ms": 1050
+  },
+  {
+   "op": "type_fast",
+   "sel": 6556,
+   "where": "end",
+   "body": "送信的邮差在挂着铜铃的门廊下看着雾一寸一寸地退，风忽然停了。"
+  },
+  {
+   "op": "enter",
+   "sel": 4664,
+   "where": "end"
+  },
+  {
+   "op": "enter",
+   "sel": 12,
+   "where": "end"
+  }
+ ],
+ "signature": "282d80844cfc44e2",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>enter|end:first_para|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 312,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在晒网的空场边看着雾一寸一寸地退，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2019,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2332,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在没有路牌的岔口听见有人喊自己的小名，没有回头。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2262,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4595,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在灯塔底下的石阶上替别人守了一夜的炉火，谁也没有说话。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2416,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7012,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在堤岸尽头把一封没有署名的信折了又折，门在身后合上。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2401,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9413,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，雨点落在铁皮上。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2403,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 11817,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 4236,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 16054,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 5115,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 21169,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在挂着铜铃的门廊下看着雾一寸一寸地退，风忽然停了。@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2413,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 23583,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 692,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 24276,
+   "variant": "end:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 685,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 14,
+  "ok": 14,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 25353,
+  "per_op_ms": [
+   2019,
+   2262,
+   2416,
+   2401,
+   2403,
+   4236,
+   5115,
+   2413,
+   692,
+   685
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 244,
+    "scale": 0,
+    "seq": "0004"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.8,
+    "scale": 0,
+    "seq": "0004",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.8,
+    "scale": 33,
+    "seq": "0004"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11,
+    "scale": 33,
+    "seq": "0004",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.4,
+    "scale": 66,
+    "seq": "0004"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.5,
+    "scale": 66,
+    "seq": "0004",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 102,
+    "seq": "0004"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.5,
+    "scale": 102,
+    "seq": "0004",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 138,
+    "seq": "0004"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.5,
+    "scale": 138,
+    "seq": "0004",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 174,
+    "seq": "0004"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8,
+    "scale": 174,
+    "seq": "0004",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 186,
+    "seq": "0004"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 194,
+    "seq": "0004"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 213,
+    "seq": "0004"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.6,
+    "scale": 213,
+    "seq": "0004",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 226,
+    "seq": "0004"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 243,
+    "seq": "0004"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 263,
+    "seq": "0004"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.7,
+    "scale": 263,
+    "seq": "0004",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 299,
+    "seq": "0004"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.4,
+    "scale": 300,
+    "seq": "0004"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 301,
+    "seq": "0004"
+   },
+   {
+    "kind": "page_open",
+    "ms": 117,
+    "scale": 301,
+    "seq": "0004",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:16:17.722Z",
+ "ended_at": "2026-12-25T14:16:43.075Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 4 --id 4 --profile basic --force"
+}

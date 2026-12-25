@@ -1,0 +1,504 @@
+{
+ "id": "seq-0052",
+ "seed": 52,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 10.33,
+  "end": 6.84
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在漏雨的候船室里替别人守了一夜的炉火，谁也没有说话。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "type_paused",
+   "sel": 5570,
+   "chunks": [
+    "阿禾在堤岸尽头替别",
+    "老周在漏雨的候船室里替别人守了一夜",
+    "测绘员在漏雨的候船室里"
+   ],
+   "pause_ms": 874
+  },
+  {
+   "op": "enter",
+   "sel": 601,
+   "where": "mid"
+  },
+  {
+   "op": "type_paused",
+   "sel": 8081,
+   "chunks": [
+    "老周在挂着铜铃的门廊下数着远处的",
+    "修表匠在没有路牌的",
+    "修表匠在挂着铜铃的门廊下听见"
+   ],
+   "pause_ms": 809
+  },
+  {
+   "op": "backspace",
+   "sel": 2494,
+   "n": 3
+  },
+  {
+   "op": "backspace",
+   "sel": 1231,
+   "n": 2
+  },
+  {
+   "op": "select_replace",
+   "sel": 2068,
+   "len": 11,
+   "body": "老周在旧仓库的二楼翻出"
+  },
+  {
+   "op": "paste",
+   "sel": 3850,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 397617160
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 3,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 900
+  }
+ ],
+ "signature": "099ab22445e96373",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>undo|x1:page_step|small,p1,c1,hist,nofault|gap120>type_paused|chunks3|empty,p1,c1,nohist,nofault|paused>enter|mid:only_para|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>backspace|many|small,p2-3,c1,hist,nofault|>backspace|many|small,p2-3,c1,hist,nofault|>select_replace|len2-5|small,p2-3,c1,hist,nofault|>paste|1000_multi|small,p2-3,c1,hist,nofault|>redo|ctrl_shift_zx3:nothing_to_redo+nothing_to_redo+nothing_to_redo|mid,p4+,c1,hist,nofault|gap400>redo|ctrl_yx1:nothing_to_redo|mid,p4+,c1,hist,nofault|gap400>undo|x1:page_step|mid,p4+,c1,hist,nofault|gap900",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 548,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在漏雨的候船室里替别人守了一夜的炉火，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 59
+    }
+   },
+   "ms": 2422,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2973,
+   "variant": "x1:page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 783,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_paused",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 3760,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 4363,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8124,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 14
+   },
+   "ms": 685,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8809,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 4424,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 13234,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 3
+   },
+   "ms": 751,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 13986,
+   "variant": "many",
+   "resolved": {
+    "para": 1,
+    "n": 2
+   },
+   "ms": 729,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14715,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 7,
+    "to": 11,
+    "selection": "shift_click"
+   },
+   "ms": 1501,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "paste",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 16217,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 0,
+    "chars": 990
+   },
+   "ms": 706,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "redo",
+   "pre": "mid,p4+,c1,hist,nofault",
+   "t": 16927,
+   "variant": "ctrl_shift_zx3:nothing_to_redo+nothing_to_redo+nothing_to_redo",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 14661,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "redo",
+   "pre": "mid,p4+,c1,hist,nofault",
+   "t": 31589,
+   "variant": "ctrl_yx1:nothing_to_redo",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 4685,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "undo",
+   "pre": "mid,p4+,c1,hist,nofault",
+   "t": 36275,
+   "variant": "x1:page_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "paste",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 606,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "page_step",
+   "exact": true,
+   "target": "paste",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 14,
+  "ok": 14,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 37308,
+  "per_op_ms": [
+   2422,
+   783,
+   4363,
+   685,
+   4424,
+   751,
+   729,
+   1501,
+   706,
+   14661,
+   4685,
+   606
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 454,
+    "scale": 0,
+    "seq": "0052"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11,
+    "scale": 0,
+    "seq": "0052",
+    "dom_ms": 6.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.8,
+    "scale": 37,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 34.5,
+    "scale": 37,
+    "seq": "0052"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.2,
+    "scale": 37,
+    "seq": "0052",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.2,
+    "scale": 0,
+    "seq": "0052",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.6,
+    "scale": 9,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.3,
+    "scale": 26,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.3,
+    "scale": 43,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 44,
+    "seq": "0052"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 17.7,
+    "scale": 44,
+    "seq": "0052",
+    "dom_ms": 1.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19,
+    "scale": 60,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 69,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 89,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.3,
+    "scale": 86,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.5,
+    "scale": 84,
+    "seq": "0052"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 2.8,
+    "scale": 84,
+    "seq": "0052",
+    "dom_ms": 1.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.9,
+    "scale": 97,
+    "seq": "0052"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 15.1,
+    "scale": 1087,
+    "seq": "0052",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.6,
+    "scale": 1087,
+    "seq": "0052"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.7,
+    "scale": 1087,
+    "seq": "0052"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.8,
+    "scale": 1087,
+    "seq": "0052",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 150,
+    "scale": 97,
+    "seq": "0052",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:37:31.057Z",
+ "ended_at": "2026-12-25T14:38:08.365Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 52 --id 52 --profile undo --force"
+}

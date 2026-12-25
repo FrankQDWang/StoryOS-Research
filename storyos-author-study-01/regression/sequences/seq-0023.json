@@ -1,0 +1,451 @@
+{
+ "id": "seq-0023",
+ "seed": 23,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 1.55,
+  "end": 1.69
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "卖盐的女人在退潮后的滩涂上把一封没有署名的信折了又折，风忽然停了。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 1885,
+   "chunks": [
+    "送信的邮差在退潮后的滩涂上看着雾一寸",
+    "守灯的人在漏雨的候"
+   ],
+   "pause_ms": 838
+  },
+  {
+   "op": "paste",
+   "sel": 697,
+   "size": 8000,
+   "multi": false,
+   "text_seed": 632660228
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 6917
+  },
+  {
+   "op": "backspace_first",
+   "sel": 5637
+  },
+  {
+   "op": "select_replace",
+   "sel": 9436,
+   "len": 5,
+   "body": "老周在退"
+  },
+  {
+   "op": "punct",
+   "sel": 4999,
+   "body": "‘别动！’他压低声音：“潮，要来了。”"
+  },
+  {
+   "op": "paste",
+   "sel": 401,
+   "size": 3000,
+   "multi": false,
+   "text_seed": 964369093
+  },
+  {
+   "op": "emoji",
+   "sel": 6466,
+   "body": "夜里只有🌙和⭐️还有🚢"
+  },
+  {
+   "op": "paste",
+   "sel": 1489,
+   "size": 8000,
+   "multi": false,
+   "text_seed": 659191773
+  },
+  {
+   "op": "enter",
+   "sel": 6835,
+   "where": "end"
+  }
+ ],
+ "signature": "26eb83c68cf65973",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_paused|chunks2|small,p1,c1,hist,nofault|paused>paste|8000|small,p1,c1,hist,nofault|>backspace_empty|empty_para|large,p1,c1,hist,nofault|>backspace_first|text_first_line|large,p1,c1,hist,nofault|>select_replace|len2-5|large,p1,c1,hist,nofault|>punct|end|large,p1,c1,hist,nofault|>paste|3000|large,p1,c1,hist,nofault|>emoji|end|large,p1,c1,hist,nofault|>paste|8000|large,p1,c1,hist,nofault|>enter|end:only_para|large,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 333,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在退潮后的滩涂上把一封没有署名的信折了又折，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 39,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2335,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2669,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3061,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5730,
+   "variant": "8000",
+   "resolved": {
+    "para": 0,
+    "chars": 7988
+   },
+   "ms": 701,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace_empty",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 6432,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 2072,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "backspace_first",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 8505,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 999,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "select_replace",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 9505,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 1378,
+    "to": 1383,
+    "selection": "shift_click"
+   },
+   "ms": 1185,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "punct",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 10691,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "‘别动！’他压低声音：“潮，要来了。”@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 1898,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "paste",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 12590,
+   "variant": "3000",
+   "resolved": {
+    "para": 0,
+    "chars": 2988
+   },
+   "ms": 704,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "emoji",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 13295,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "夜里只有🌙和⭐️还有🚢@C1N9@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 17,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 1608,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "paste",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 14904,
+   "variant": "8000",
+   "resolved": {
+    "para": 0,
+    "chars": 7990
+   },
+   "ms": 623,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "enter",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 15528,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 688,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 3,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 14,
+  "ok": 14,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 16577,
+  "per_op_ms": [
+   2335,
+   3061,
+   701,
+   2072,
+   999,
+   1185,
+   1898,
+   704,
+   1608,
+   623,
+   688
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 266,
+    "scale": 0,
+    "seq": "0023"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.8,
+    "scale": 0,
+    "seq": "0023",
+    "dom_ms": 6.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.3,
+    "scale": 39,
+    "seq": "0023"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.9,
+    "scale": 39,
+    "seq": "0023",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 57,
+    "seq": "0023"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 72,
+    "seq": "0023"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 8.6,
+    "scale": 8060,
+    "seq": "0023",
+    "pasted": 7988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 8060,
+    "seq": "0023"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17,
+    "scale": 8061,
+    "seq": "0023"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 8061,
+    "seq": "0023"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 8061,
+    "seq": "0023"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 8060,
+    "seq": "0023"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.5,
+    "scale": 8060,
+    "seq": "0023",
+    "dom_ms": 5.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 8065,
+    "seq": "0023"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.3,
+    "scale": 8065,
+    "seq": "0023",
+    "dom_ms": 2.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.5,
+    "scale": 8090,
+    "seq": "0023"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 14.5,
+    "scale": 11078,
+    "seq": "0023",
+    "pasted": 2988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.6,
+    "scale": 11078,
+    "seq": "0023"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.6,
+    "scale": 11078,
+    "seq": "0023",
+    "dom_ms": 3.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.2,
+    "scale": 11097,
+    "seq": "0023"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 14.9,
+    "scale": 19087,
+    "seq": "0023",
+    "pasted": 7990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.6,
+    "scale": 19087,
+    "seq": "0023"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 19088,
+    "seq": "0023"
+   },
+   {
+    "kind": "page_open",
+    "ms": 126,
+    "scale": 19088,
+    "seq": "0023",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:30:41.355Z",
+ "ended_at": "2026-12-25T14:30:57.932Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 23 --id 23 --profile input --force"
+}

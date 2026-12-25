@@ -1,0 +1,430 @@
+{
+ "id": "seq-0007",
+ "seed": 7,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 0.85,
+  "end": 0.88
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "渡口的哑巴在晒网的空场边翻出一张褪色的海图，没有回头。"
+  },
+  {
+   "op": "backspace",
+   "sel": 6288,
+   "n": 2
+  },
+  {
+   "op": "type_during_save",
+   "sel": 8106,
+   "body": "船上的少年在没有路牌的岔口替别人守了一夜的炉火，雨点落在铁皮上。",
+   "body2": "送信的邮差在灯塔底下的石阶上翻出一张褪色的海图，风忽然停了。",
+   "gap_ms": 300
+  },
+  {
+   "op": "emoji",
+   "sel": 4103,
+   "body": "她笑了😀😂🤣然后哭了"
+  },
+  {
+   "op": "backspace_join",
+   "sel": 1938
+  },
+  {
+   "op": "emoji",
+   "sel": 2715,
+   "body": "雨停了🌧️🌈"
+  },
+  {
+   "op": "compose",
+   "sel": 4087,
+   "ime": [
+    "d",
+    "eng",
+    "t",
+    "a",
+    "灯塔"
+   ],
+   "step_ms": 120
+  },
+  {
+   "op": "type_fast",
+   "sel": 9354,
+   "where": "end",
+   "body": "渡口的哑巴在旧仓库的二楼等一艘迟到了三天的船，门在身后合上。"
+  },
+  {
+   "op": "compose",
+   "sel": 6716,
+   "ime": [
+    "zh",
+    "ong",
+    "w",
+    "en",
+    "中文"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "type_fast",
+   "sel": 3256,
+   "where": "end",
+   "body": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，没有回头。"
+  }
+ ],
+ "signature": "5cd35c8caee9e20c",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>backspace|many|small,p1,c1,hist,nofault|>type_during_save|save_open|small,p1,c1,hist,nofault|gap300>emoji|end|small,p1,c1,hist,nofault|>backspace_join|text_first_line|small,p1,c1,hist,nofault|>emoji|end|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|fast>type_fast|end|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|slow_choice>type_fast|end|small,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 358,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在晒网的空场边翻出一张褪色的海图，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 57
+    }
+   },
+   "ms": 2023,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2383,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 2
+   },
+   "ms": 726,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_during_save",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3109,
+   "variant": "save_open",
+   "timing": "gap300",
+   "resolved": {
+    "para": 0,
+    "saves_started": 2,
+    "save_open_at_second_input": true
+   },
+   "ms": 4952,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "emoji",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8061,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她笑了😀😂🤣然后哭了@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 16,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 1180,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "backspace_join",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9242,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 996,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "emoji",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 10238,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "雨停了🌧️🌈@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 12,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 1244,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 11482,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "灯塔",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1188,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 12671,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在旧仓库的二楼等一艘迟到了三天的船，门在身后合上。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2417,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 15089,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "中文",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3506,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 18596,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在灯塔底下的石阶上看着雾一寸一寸地退，没有回头。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2322,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 13,
+  "ok": 13,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 21261,
+  "per_op_ms": [
+   2023,
+   726,
+   4952,
+   1180,
+   996,
+   1244,
+   1188,
+   2417,
+   3506,
+   2322
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 273,
+    "scale": 0,
+    "seq": "0007"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.8,
+    "scale": 0,
+    "seq": "0007",
+    "dom_ms": 6.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 33,
+    "seq": "0007"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.2,
+    "scale": 31,
+    "seq": "0007"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.6,
+    "scale": 31,
+    "seq": "0007",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.6,
+    "scale": 31,
+    "seq": "0007"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 31,
+    "seq": "0007"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.1,
+    "scale": 105,
+    "seq": "0007"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 105,
+    "seq": "0007"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4,
+    "scale": 105,
+    "seq": "0007",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 124,
+    "seq": "0007"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 124,
+    "seq": "0007"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.7,
+    "scale": 124,
+    "seq": "0007",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 138,
+    "seq": "0007"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.6,
+    "scale": 140,
+    "seq": "0007"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.7,
+    "scale": 140,
+    "seq": "0007",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 176,
+    "seq": "0007"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 178,
+    "seq": "0007"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.8,
+    "scale": 178,
+    "seq": "0007",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.1,
+    "scale": 212,
+    "seq": "0007"
+   },
+   {
+    "kind": "page_open",
+    "ms": 98,
+    "scale": 212,
+    "seq": "0007",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:16:49.994Z",
+ "ended_at": "2026-12-25T14:17:11.255Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 7 --id 7 --profile input --force"
+}

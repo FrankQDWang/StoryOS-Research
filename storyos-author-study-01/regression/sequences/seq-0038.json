@@ -1,0 +1,402 @@
+{
+ "id": "seq-0038",
+ "seed": 38,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 150,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 1.74,
+  "end": 3.2
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在退潮后的滩涂上把半截蜡烛按灭在碗里，钟敲了四下。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 669
+  },
+  {
+   "op": "enter",
+   "sel": 4008,
+   "where": "mid"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 120
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 8763,
+   "body": "卖盐的女人在没有路牌的岔"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 5707
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "铜铃"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 5316,
+   "body": "老周在漏雨的候船室里数着远处的桅灯，门在身后合上。",
+   "gap_ms": 0
+  },
+  {
+   "op": "rename_chapter",
+   "title": "铜铃"
+  }
+ ],
+ "signature": "1752049154ae386f",
+ "signature_normalized": "none;none;type150ms;type_fast|end|empty,p1,c1,nohist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>enter|mid:only_para|small,p1,c1,hist,nofault|>undo|x1:page_step|small,p2-3,c1,hist,nofault|gap400>undo|x2:page_step+nothing|small,p1,c1,hist,nofault|gap120>switch_then_type|end|empty,p1,c1,nohist,nofault|>delete_chapter|skipped_single_chapter|small,p1,c1,hist,nofault|>reload|settled|small,p1,c1,hist,nofault|>new_chapter|top|small,p1,c1,nohist,nofault|>type_then_switch|other_chapter|empty,p1,c2,hist,nofault|gap0>rename_chapter|current|small,p1,c2,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 332,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在退潮后的滩涂上把半截蜡烛按灭在碗里，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 150,
+     "real_ms_per_char": 156,
+     "max_gap_ms": 163
+    }
+   },
+   "ms": 5567,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5899,
+   "variant": "same_chapter",
+   "ms": 680,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6580,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 16
+   },
+   "ms": 431,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7015,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 781,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7797,
+   "variant": "x2:page_step+nothing",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 5229,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_then_type",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 13027,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在没有路牌的岔@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 150,
+     "real_ms_per_char": 157,
+     "max_gap_ms": 163
+    }
+   },
+   "ms": 3340,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "delete_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 16368,
+   "variant": "skipped_single_chapter",
+   "ms": 100,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 16469,
+   "variant": "settled",
+   "ms": 300,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 16770,
+   "variant": "top",
+   "resolved": {
+    "title": "铜铃2"
+   },
+   "ms": 370,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_then_switch",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 17141,
+   "variant": "other_chapter",
+   "timing": "gap0",
+   "resolved": {
+    "from": "铜铃2",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 5304,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "rename_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 22447,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "铜铃改10"
+   },
+   "ms": 417,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  }
+ ],
+ "saves": {
+  "requests": 6,
+  "ok": 6,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 23347,
+  "per_op_ms": [
+   5567,
+   680,
+   431,
+   781,
+   5229,
+   3340,
+   100,
+   300,
+   370,
+   5304,
+   417
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 261,
+    "scale": 0,
+    "seq": "0038"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9,
+    "scale": 0,
+    "seq": "0038",
+    "dom_ms": 6.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.1,
+    "scale": 34,
+    "seq": "0038"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.2,
+    "scale": 35,
+    "seq": "0038"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.8,
+    "scale": 35,
+    "seq": "0038"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.6,
+    "scale": 35,
+    "seq": "0038",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.4,
+    "scale": 34,
+    "seq": "0038"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.8,
+    "scale": 34,
+    "seq": "0038",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.1,
+    "scale": 0,
+    "seq": "0038",
+    "dom_ms": 2.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.5,
+    "scale": 18,
+    "seq": "0038"
+   },
+   {
+    "kind": "page_open",
+    "ms": 171,
+    "scale": 18,
+    "seq": "0038",
+    "how": "reload"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 57,
+    "scale": 31,
+    "seq": "0038",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.3,
+    "scale": 18,
+    "seq": "0038"
+   },
+   {
+    "kind": "page_open",
+    "ms": 190,
+    "scale": 18,
+    "seq": "0038",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:32:39.985Z",
+ "ended_at": "2026-12-25T14:33:03.332Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 38 --id 38 --profile structure --force"
+}

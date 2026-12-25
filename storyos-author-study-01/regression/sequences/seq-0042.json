@@ -1,0 +1,415 @@
+{
+ "id": "seq-0042",
+ "seed": 42,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 6.96,
+  "end": 9.36
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在退潮后的滩涂上等一艘迟到了三天的船，没有回头。"
+  },
+  {
+   "op": "enter",
+   "sel": 6086,
+   "where": "end"
+  },
+  {
+   "op": "enter",
+   "sel": 2291,
+   "where": "end"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 3561,
+   "body": "修表匠在晒网的空场边听见有人喊自己的小名，门在身后合上。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_fast",
+   "sel": 9936,
+   "where": "end",
+   "body": "老周在挂着铜铃的门廊下看着雾一寸一寸地退，风忽然停了。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 3153
+  },
+  {
+   "op": "type_fast",
+   "sel": 1028,
+   "where": "start",
+   "body": "守灯的人在漏雨的候船室里把半截蜡烛按灭在碗里，雨点落在铁皮上。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 9559
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 5551,
+   "body": "渡口的哑巴在挂着铜铃的门"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 6013
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 9682,
+   "body": "阿禾在旧仓库的二楼数着远处的桅灯，风忽然停了。",
+   "gap_ms": 120
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "潮信"
+  }
+ ],
+ "signature": "99c76d8c1a43057d",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>enter|end:last_para|small,p2-3,c1,hist,nofault|>type_then_switch|end|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>switch_chapter|same_chapter|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>switch_chapter|same_chapter|small,p2-3,c1,hist,nofault|>switch_then_type|end|small,p2-3,c1,hist,nofault|>delete_chapter|skipped_single_chapter|small,p2-3,c1,hist,nofault|>type_then_switch|end|small,p2-3,c1,hist,nofault|>new_chapter|menu_below|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 1247,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在退潮后的滩涂上等一艘迟到了三天的船，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 19,
+     "max_gap_ms": 28
+    }
+   },
+   "ms": 1372,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2619,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 477,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3097,
+   "variant": "end:last_para",
+   "resolved": {
+    "para": 1,
+    "at": "end"
+   },
+   "ms": 714,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_then_switch",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3813,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在晒网的空场边听见有人喊自己的小名，门在身后合上。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 22,
+     "max_gap_ms": 43
+    }
+   },
+   "ms": 1934,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5750,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在挂着铜铃的门廊下看着雾一寸一寸地退，风忽然停了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 22,
+     "max_gap_ms": 42
+    }
+   },
+   "ms": 1565,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7317,
+   "variant": "same_chapter",
+   "ms": 429,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7747,
+   "variant": "end",
+   "resolved": {
+    "para": 2,
+    "at": "end",
+    "text": "守灯的人在漏雨的候船室里把半截蜡烛按灭在碗里，雨点落在铁皮上。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 23,
+     "max_gap_ms": 42
+    }
+   },
+   "ms": 1733,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9481,
+   "variant": "same_chapter",
+   "ms": 454,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "switch_then_type",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9937,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "渡口的哑巴在挂着铜铃的门@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 8,
+     "real_ms_per_char": 30,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 1158,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "delete_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 11098,
+   "variant": "skipped_single_chapter",
+   "ms": 103,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_then_switch",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 11202,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "阿禾在旧仓库的二楼数着远处的桅灯，风忽然停了。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 29,
+     "delay_ms": 8,
+     "real_ms_per_char": 18,
+     "max_gap_ms": 27
+    }
+   },
+   "ms": 1307,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12515,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "潮信2"
+   },
+   "ms": 567,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 8,
+  "ok": 8,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 13823,
+  "per_op_ms": [
+   1372,
+   477,
+   714,
+   1934,
+   1565,
+   429,
+   1733,
+   454,
+   1158,
+   103,
+   1307,
+   567
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 899,
+    "scale": 0,
+    "seq": "0042"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 41.6,
+    "scale": 0,
+    "seq": "0042",
+    "dom_ms": 26.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 79.1,
+    "scale": 33,
+    "seq": "0042"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 73.5,
+    "scale": 34,
+    "seq": "0042"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 32.2,
+    "scale": 35,
+    "seq": "0042"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 18.8,
+    "scale": 35,
+    "seq": "0042",
+    "dom_ms": 8.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.5,
+    "scale": 69,
+    "seq": "0042"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 20.7,
+    "scale": 69,
+    "seq": "0042",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.9,
+    "scale": 102,
+    "seq": "0042"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.2,
+    "scale": 102,
+    "seq": "0042",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 38.8,
+    "scale": 139,
+    "seq": "0042"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.3,
+    "scale": 139,
+    "seq": "0042",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 36.3,
+    "scale": 157,
+    "seq": "0042"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.9,
+    "scale": 157,
+    "seq": "0042",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 43.1,
+    "scale": 186,
+    "seq": "0042"
+   },
+   {
+    "kind": "page_open",
+    "ms": 379,
+    "scale": 0,
+    "seq": "0042",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:34:10.239Z",
+ "ended_at": "2026-12-25T14:34:24.062Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 42 --id 42 --profile structure --force"
+}

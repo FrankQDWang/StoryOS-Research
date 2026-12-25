@@ -1,0 +1,188 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_loss",
+   "chapter": "C1 第一章",
+   "at_op": 4,
+   "expected_excerpt": "。@C1N1@阿禾在灯塔底下的石阶上数着远处的桅灯，雨点落在铁皮上。@C1N2@⟦阿禾在晒网的空场边翻出一张褪色的海图，水面起了一层细纹。@C1N3@守灯的人在旧仓库的二楼把怀表贴在耳朵上，雨点落在铁皮上。@C1N4@⟧守灯的人在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N5@",
+   "actual_excerpt": "。@C1N1@阿禾在灯塔底下的石阶上数着远处的桅灯，雨点落在铁皮上。@C1N2@⟦⟧守灯的人在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N5@",
+   "diff": {
+    "at": 63,
+    "expected_length": 167,
+    "actual_length": 99,
+    "expected_only": "阿禾在晒网的空场边翻出一张褪色的海图，水面起了一层细纹。@C1N3@守灯的人在旧仓库的二楼把怀表贴在耳朵上，雨点落在铁皮上。@C1N4@",
+    "actual_only": ""
+   },
+   "same_paragraph": true,
+   "warning_tab_a": {
+    "shown": true,
+    "texts": [
+     "状态行：保存中"
+    ],
+    "save_state": "saving"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   }
+  }
+ ],
+ "page": {
+  "heading": "第一章",
+  "paras": [
+   "老周在没有路牌的岔口把怀表贴在耳朵上，天就亮了。@C1N1@阿禾在灯塔底下的石阶上数着远处的桅灯，雨点落在铁皮上。@C1N2@阿禾在晒网的空场边翻出一张褪色的海图，水面起了一层细纹。@C1N3@守灯的人在旧仓库的二楼把怀表贴在耳朵上，雨点落在铁皮上。@C1N4@"
+  ],
+  "para_ids": [
+   "01a2ada9-7d9e-7f81-8a32-88c675018ce2"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saving",
+   "text": "保存中",
+   "unsettled": "68",
+   "revision": "01a2ada9-86e1-7fb1-93ef-4df08215f4ae",
+   "frontier": "2",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2ada9-7d9c-7810-b90f-38c29d319a2b",
+    "title": "第一章",
+    "current": true
+   }
+  ],
+  "count": "本章 131 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "老周在没有路牌的岔口把怀表贴在耳朵上，天就亮了。@C1N1@阿禾在灯塔底下的石阶上数着远处的桅灯，雨点落在铁皮上。@C1N2@阿禾在晒网的空场边翻出一张褪色的海图，水面起了一层细纹。@C1N3@",
+   "confirmed": "老周在没有路牌的岔口把怀表贴在耳朵上，天就亮了。@C1N1@阿禾在灯塔底下的石阶上数着远处的桅灯，雨点落在铁皮上。@C1N2@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 1047,
+   "ms": 12,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 2604,
+   "ms": 14,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 16621,
+   "ms": 30,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 225,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 235,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 259,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 270,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 1039,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 1739,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 1754,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 2598,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 3667,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 3687,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 4534,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 14
+  },
+  {
+   "t": 14946,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 18
+  },
+  {
+   "t": 14965,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 20
+  },
+  {
+   "t": 16594,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 22
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

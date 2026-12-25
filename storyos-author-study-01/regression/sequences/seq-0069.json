@@ -1,0 +1,759 @@
+{
+ "id": "seq-0069",
+ "seed": 69,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.12,
+  "end": 2.66
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "老周在堤岸尽头翻出一张褪色的海图，天就亮了。"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 9931
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 120
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "backspace_join",
+   "sel": 3355
+  },
+  {
+   "op": "type_paused",
+   "sel": 3573,
+   "chunks": [
+    "守灯的人在退潮后的滩涂上把半截蜡烛",
+    "修表匠在灯塔底下",
+    "守灯的人在挂着铜"
+   ],
+   "pause_ms": 677
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "盐路"
+  },
+  {
+   "op": "undo",
+   "times": 5,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 900
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 900
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 900
+  },
+  {
+   "op": "undo",
+   "times": 5,
+   "gap_ms": 400
+  }
+ ],
+ "signature": "f43a9f995bfc622a",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>delete_chapter|skipped_single_chapter|small,p1,c1,hist,nofault|>undo|x3:page_step+nothing+nothing|small,p1,c1,hist,nofault|gap120>reload|settled|empty,p1,c1,nohist,nofault|>backspace_join|empty_first_line|empty,p1,c1,nohist,nofault|>type_paused|chunks3|empty,p1,c1,hist,nofault|paused>new_chapter|top|small,p1,c1,hist,nofault|>undo|x5:act_create+page_step+page_step+page_step+page_step|empty,p1,c2,hist,nofault|gap400>redo|ctrl_shift_zx1:page_step|empty,p1,c1,nohist,nofault|gap120>undo|x2:page_step+nothing|empty,p1,c1,hist,nofault|gap900>undo|x1:nothing|empty,p1,c1,nohist,nofault|gap900>undo|x2:nothing+nothing|empty,p1,c1,nohist,nofault|gap900>undo|x5:nothing+nothing+nothing+nothing+nothing|empty,p1,c1,nohist,nofault|gap400",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 419,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在堤岸尽头翻出一张褪色的海图，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 28,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 1796,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "delete_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2216,
+   "variant": "skipped_single_chapter",
+   "ms": 98,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2315,
+   "variant": "x3:page_step+nothing+nothing",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 9758,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "reload",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 12073,
+   "variant": "settled",
+   "ms": 234,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "backspace_join",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 12308,
+   "variant": "empty_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 734,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 13044,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3856,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 16900,
+   "variant": "top",
+   "resolved": {
+    "title": "盐路2"
+   },
+   "ms": 586,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "undo",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 17486,
+   "variant": "x5:act_create+page_step+page_step+page_step+page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "act_create",
+      "exact": true,
+      "target": "create",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": false,
+      "target": "first_line_flush",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 3820,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "redo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 21307,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": false,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 691,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "undo",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 21999,
+   "variant": "x2:page_step+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": false,
+      "target": "first_line_flush",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 6014,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "undo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 28014,
+   "variant": "x1:nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 4680,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "undo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 32695,
+   "variant": "x2:nothing+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 10001,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "undo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 42697,
+   "variant": "x5:nothing+nothing+nothing+nothing+nothing",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 23957,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "act_create",
+   "exact": true,
+   "target": "create",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": false,
+   "target": "first_line_flush",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 9,
+   "how": "page_step",
+   "exact": false,
+   "target": "first_line_flush",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 9,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 10,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 12,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 12,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 12,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 12,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 12,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  }
+ ],
+ "saves": {
+  "requests": 12,
+  "ok": 12,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 67126,
+  "per_op_ms": [
+   1796,
+   98,
+   9758,
+   234,
+   734,
+   3856,
+   586,
+   3820,
+   691,
+   6014,
+   4680,
+   10001,
+   23957
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 334,
+    "scale": 0,
+    "seq": "0069"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 18.7,
+    "scale": 0,
+    "seq": "0069",
+    "dom_ms": 15
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 28,
+    "seq": "0069"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.7,
+    "scale": 28,
+    "seq": "0069"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.9,
+    "scale": 28,
+    "seq": "0069",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 130,
+    "scale": 0,
+    "seq": "0069",
+    "how": "reload"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 0,
+    "seq": "0069"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.6,
+    "scale": 0,
+    "seq": "0069",
+    "dom_ms": 3.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 17,
+    "seq": "0069"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 25,
+    "seq": "0069"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 39,
+    "seq": "0069"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.7,
+    "scale": 0,
+    "seq": "0069",
+    "via": "server"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 39,
+    "seq": "0069"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.5,
+    "scale": 39,
+    "seq": "0069",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 25,
+    "seq": "0069"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.5,
+    "scale": 25,
+    "seq": "0069",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 17,
+    "seq": "0069"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.1,
+    "scale": 17,
+    "seq": "0069",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.3,
+    "scale": 0,
+    "seq": "0069"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 0,
+    "seq": "0069"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.8,
+    "scale": 0,
+    "seq": "0069"
+   },
+   {
+    "kind": "page_open",
+    "ms": 185,
+    "scale": 0,
+    "seq": "0069",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:42:14.146Z",
+ "ended_at": "2026-12-25T14:43:21.272Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 69 --id 69 --profile undo --force"
+}

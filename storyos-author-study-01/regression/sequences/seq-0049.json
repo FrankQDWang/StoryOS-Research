@@ -1,0 +1,426 @@
+{
+ "id": "seq-0049",
+ "seed": 49,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 8.58,
+  "end": 8
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。"
+  },
+  {
+   "op": "rename_chapter",
+   "title": "潮信"
+  },
+  {
+   "op": "rename_chapter",
+   "title": "夜航"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "雾灯"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6944,
+   "where": "end",
+   "body": "测绘员在没有路牌的岔口把半截蜡烛按灭在碗里，风忽然停了。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 7684
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 3851
+  },
+  {
+   "op": "type_fast",
+   "sel": 9495,
+   "where": "mid",
+   "body": "测绘员在没有路牌的岔口看着雾一寸一寸地退，没有回头。"
+  },
+  {
+   "op": "enter",
+   "sel": 8787,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 212,
+   "where": "start",
+   "body": "修表匠在堤岸尽头看着雾一寸一寸地退，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3254,
+   "where": "mid",
+   "body": "她的弟弟在挂着铜铃的门廊下等一艘迟到了三天的船，天就亮了。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 4469,
+   "where": "end",
+   "body": "守灯的人在挂着铜铃的门廊下听见有人喊自己的小名，天就亮了。"
+  }
+ ],
+ "signature": "64dbb1c6792f1162",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>rename_chapter|current|small,p1,c1,hist,nofault|>rename_chapter|current|small,p1,c1,hist,nofault|>new_chapter|top|small,p1,c1,hist,nofault|>type_fast|end|empty,p1,c2,hist,nofault|>switch_chapter|other_chapter|small,p1,c2,hist,nofault|>delete_chapter|other|small,p1,c2,hist,nofault|>type_fast|mid|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_fast|start|small,p2-3,c1,hist,nofault|>type_fast|mid|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 517,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在退潮后的滩涂上翻出一张褪色的海图，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 56
+    }
+   },
+   "ms": 2260,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "rename_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2778,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "潮信改1"
+   },
+   "ms": 350,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "rename_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3129,
+   "variant": "current",
+   "resolved": {
+    "from": "潮信改1",
+    "to": "夜航改2"
+   },
+   "ms": 185,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3314,
+   "variant": "top",
+   "resolved": {
+    "title": "雾灯2"
+   },
+   "ms": 350,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 3664,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在没有路牌的岔口把半截蜡烛按灭在碗里，风忽然停了。@C2N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2218,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 5882,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "夜航改2"
+   },
+   "ms": 312,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "delete_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 6195,
+   "variant": "other",
+   "resolved": {
+    "deleted": "雾灯2",
+    "opened": "夜航改2"
+   },
+   "ms": 222,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6423,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 10,
+    "text": "测绘员在没有路牌的岔口看着雾一寸一寸地退，没有回头。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 2099,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8522,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 600,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9122,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "修表匠在堤岸尽头看着雾一寸一寸地退，水面起了一层细纹。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2483,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 11609,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 87,
+    "text": "她的弟弟在挂着铜铃的门廊下等一艘迟到了三天的船，天就亮了。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2402,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14012,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "守灯的人在挂着铜铃的门廊下听见有人喊自己的小名，天就亮了。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2460,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 7,
+  "ok": 7,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 16911,
+  "per_op_ms": [
+   2260,
+   350,
+   185,
+   350,
+   2218,
+   312,
+   222,
+   2099,
+   600,
+   2483,
+   2402,
+   2460
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 427,
+    "scale": 0,
+    "seq": "0049"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.8,
+    "scale": 0,
+    "seq": "0049",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 35,
+    "seq": "0049"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.9,
+    "scale": 0,
+    "seq": "0049",
+    "dom_ms": 6.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.4,
+    "scale": 34,
+    "seq": "0049"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 44,
+    "scale": 35,
+    "seq": "0049"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.1,
+    "scale": 35,
+    "seq": "0049",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.9,
+    "scale": 67,
+    "seq": "0049"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 38.5,
+    "scale": 68,
+    "seq": "0049"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.1,
+    "scale": 68,
+    "seq": "0049",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.2,
+    "scale": 101,
+    "seq": "0049"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.3,
+    "scale": 101,
+    "seq": "0049",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.5,
+    "scale": 136,
+    "seq": "0049"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.1,
+    "scale": 136,
+    "seq": "0049",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 171,
+    "seq": "0049"
+   },
+   {
+    "kind": "page_open",
+    "ms": 172,
+    "scale": 171,
+    "seq": "0049",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:35:51.715Z",
+ "ended_at": "2026-12-25T14:36:08.626Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 49 --id 49 --profile structure --force"
+}

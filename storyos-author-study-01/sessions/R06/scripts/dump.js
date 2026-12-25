@@ -1,0 +1,1 @@
+(() => { const s = window.__r06; if (!s) return 'no poller'; const k = s.keys; const out = { now: Date.now(), n: s.log.length, firstKey: k.length ? k[0] : null, lastKey: k.length ? k[k.length-1] : null, nKeys: k.length, log: s.log.slice(-200) }; return out; })()

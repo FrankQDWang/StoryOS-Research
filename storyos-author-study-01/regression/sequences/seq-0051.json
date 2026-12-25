@@ -1,0 +1,501 @@
+{
+ "id": "seq-0051",
+ "seed": 51,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 10.28,
+  "end": 10.33
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在晒网的空场边替别人守了一夜的炉火，谁也没有说话。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "backspace",
+   "sel": 1819,
+   "n": 1
+  },
+  {
+   "op": "type_fast",
+   "sel": 7391,
+   "where": "end",
+   "body": "老周在堤岸尽头用粉笔在地上画了一条线，门在身后合上。"
+  },
+  {
+   "op": "backspace",
+   "sel": 6158,
+   "n": 4
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 900
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1945
+  },
+  {
+   "op": "enter",
+   "sel": 3322,
+   "where": "end"
+  },
+  {
+   "op": "type_paused",
+   "sel": 6831,
+   "chunks": [
+    "阿禾在旧仓库的二楼把",
+    "送信的邮差在晒网的空场",
+    "渡口的哑巴在晒网的空场边听见有人喊自"
+   ],
+   "pause_ms": 1048
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 900
+  },
+  {
+   "op": "compose",
+   "sel": 4051,
+   "ime": [
+    "d",
+    "eng",
+    "t",
+    "a",
+    "灯塔"
+   ],
+   "step_ms": 30
+  }
+ ],
+ "signature": "a1d0862f6d249799",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>undo|x1:page_step|small,p1,c1,hist,nofault|gap400>backspace|skipped_no_simple_tail|empty,p1,c1,nohist,nofault|>type_fast|end|empty,p1,c1,nohist,nofault|>backspace|many|small,p1,c1,hist,nofault|>undo|x1:page_step|small,p1,c1,hist,nofault|gap400>undo|x1:page_step|small,p1,c1,hist,nofault|gap900>switch_chapter|same_chapter|empty,p1,c1,nohist,nofault|>enter|end:only_para|empty,p1,c1,nohist,nofault|>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>undo|x1:page_step|small,p2-3,c1,hist,nofault|gap900>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|fast",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 1215,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在晒网的空场边替别人守了一夜的炉火，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 59,
+     "max_gap_ms": 76
+    }
+   },
+   "ms": 2533,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3787,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 756,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 4549,
+   "variant": "skipped_no_simple_tail",
+   "ms": 117,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 4667,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在堤岸尽头用粉笔在地上画了一条线，门在身后合上。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 63,
+     "max_gap_ms": 77
+    }
+   },
+   "ms": 2487,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7164,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 4
+   },
+   "ms": 835,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8003,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "backspace",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 780,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8785,
+   "variant": "x1:page_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 722,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 9508,
+   "variant": "same_chapter",
+   "ms": 486,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "enter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 9995,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 459,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10458,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 5149,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 15609,
+   "variant": "x1:page_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 800,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 16410,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 1,
+    "commit": "灯塔",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 646,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "page_step",
+   "exact": true,
+   "target": "backspace",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 10,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 12,
+  "ok": 12,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 17490,
+  "per_op_ms": [
+   2533,
+   756,
+   117,
+   2487,
+   835,
+   780,
+   722,
+   486,
+   459,
+   5149,
+   800,
+   646
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 781,
+    "scale": 0,
+    "seq": "0051"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 18.6,
+    "scale": 0,
+    "seq": "0051",
+    "dom_ms": 13.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 49.7,
+    "scale": 34,
+    "seq": "0051"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 39,
+    "scale": 34,
+    "seq": "0051"
+   },
+   {
+    "kind": "undo",
+    "ms": 14.8,
+    "scale": 34,
+    "seq": "0051",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.2,
+    "scale": 0,
+    "seq": "0051",
+    "dom_ms": 3.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.5,
+    "scale": 32,
+    "seq": "0051"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 50,
+    "scale": 28,
+    "seq": "0051"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.8,
+    "scale": 28,
+    "seq": "0051"
+   },
+   {
+    "kind": "undo",
+    "ms": 10.4,
+    "scale": 28,
+    "seq": "0051",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.4,
+    "scale": 32,
+    "seq": "0051"
+   },
+   {
+    "kind": "undo",
+    "ms": 15.6,
+    "scale": 32,
+    "seq": "0051",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.2,
+    "scale": 1,
+    "seq": "0051"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.5,
+    "scale": 1,
+    "seq": "0051",
+    "dom_ms": 6.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.5,
+    "scale": 11,
+    "seq": "0051"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.2,
+    "scale": 22,
+    "seq": "0051"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.3,
+    "scale": 46,
+    "seq": "0051"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.6,
+    "scale": 46,
+    "seq": "0051"
+   },
+   {
+    "kind": "undo",
+    "ms": 12.9,
+    "scale": 46,
+    "seq": "0051",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 24,
+    "seq": "0051"
+   },
+   {
+    "kind": "page_open",
+    "ms": 169,
+    "scale": 24,
+    "seq": "0051",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:37:13.566Z",
+ "ended_at": "2026-12-25T14:37:31.056Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 51 --id 51 --profile undo --force"
+}

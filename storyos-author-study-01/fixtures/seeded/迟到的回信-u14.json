@@ -1,0 +1,84 @@
+{
+  "title": "迟到的回信",
+  "user_index": 14,
+  "project_id": "01a2ad90-99f4-7f33-b489-377e9b77d12a",
+  "volumes": [
+    {
+      "title": "第一卷",
+      "volume_id": "01a2ad90-99f8-7130-a2c4-81c1323f7694",
+      "chapters": 6
+    }
+  ],
+  "chapters": [
+    {
+      "title": "第一章 启动会",
+      "chapter_id": "01a2ad90-99f8-7130-a2c4-81db9f57d707",
+      "volume": "第一卷",
+      "source_file": "ch01.txt",
+      "paragraphs": 69,
+      "chars": 3162,
+      "verified": true
+    },
+    {
+      "title": "第二章 伸缩缝",
+      "chapter_id": "01a2ad90-9a2b-7470-9209-e882c022c30e",
+      "volume": "第一卷",
+      "source_file": "ch02.txt",
+      "paragraphs": 77,
+      "chars": 3209,
+      "verified": true
+    },
+    {
+      "title": "第三章 守桥人",
+      "chapter_id": "01a2ad90-9a61-7ef3-a74f-07c748905d91",
+      "volume": "第一卷",
+      "source_file": "ch03.txt",
+      "paragraphs": 79,
+      "chars": 3351,
+      "verified": true
+    },
+    {
+      "title": "第四章 板房",
+      "chapter_id": "01a2ad90-9a9b-7170-8f4d-c357d42145a3",
+      "volume": "第一卷",
+      "source_file": "ch04.txt",
+      "paragraphs": 91,
+      "chars": 3320,
+      "verified": true
+    },
+    {
+      "title": "第五章 阳台",
+      "chapter_id": "01a2ad90-9adb-7263-bb7d-7489be717078",
+      "volume": "第一卷",
+      "source_file": "ch05.txt",
+      "paragraphs": 88,
+      "chars": 3467,
+      "verified": true
+    },
+    {
+      "title": "第六章 封桥",
+      "chapter_id": "01a2ad90-9b1f-7440-875a-8f24c6cab971",
+      "volume": "第一卷",
+      "source_file": "ch06.txt",
+      "paragraphs": 107,
+      "chars": 3782,
+      "verified": true
+    }
+  ],
+  "total_chars": 20291,
+  "seeded_at": "2026-12-25T14:18:05.800Z",
+  "method": "public command API",
+  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+  "verified": true,
+  "tree_verified": true,
+  "total_paragraphs": 511,
+  "product_character_count": 20291,
+  "current_chapter_id": "01a2ad90-9b1f-7440-875a-8f24c6cab971",
+  "source": "fixtures/works/medium-yanqing",
+  "count_profile": "storyos.statistics.unicode-16.0.0.v1: Unicode scalar values, and one line feed between two paragraphs",
+  "elapsed_seconds": 76,
+  "author_undo_frontier_chapter_id": "01a2ad90-9b1f-7440-875a-8f24c6cab971",
+  "command_challenges_shared_budget": 11,
+  "author_edits": 112,
+  "budget_wait_seconds": 16
+}

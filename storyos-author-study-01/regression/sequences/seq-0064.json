@@ -1,0 +1,407 @@
+{
+ "id": "seq-0064",
+ "seed": 64,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.01,
+  "end": 4.73
+ },
+ "ops": [
+  {
+   "op": "select_replace",
+   "sel": 9283,
+   "len": 11,
+   "body": "船上的少年在堤岸尽头听见有"
+  },
+  {
+   "op": "select_replace",
+   "sel": 1726,
+   "len": 9,
+   "body": "守灯的人在退潮后的滩"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "盐路"
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "type_fast",
+   "sel": 6015,
+   "where": "end",
+   "body": "船上的少年在晒网的空场边等一艘迟到了三天的船，没有回头。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 3213,
+   "chunks": [
+    "守灯的人在挂着铜铃的门廊下用粉笔在地",
+    "测绘员在旧仓库的"
+   ],
+   "pause_ms": 772
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 120
+  }
+ ],
+ "signature": "d25c85df0da45120",
+ "signature_normalized": "none;none;type45ms;select_replace|end|empty,p1,c1,nohist,nofault|>select_replace|len6+|small,p1,c1,hist,nofault|>new_chapter|menu_below|small,p1,c1,hist,nofault|>redo|ctrl_yx2:nothing_to_redo+nothing_to_redo|empty,p1,c2,hist,nofault|gap400>type_fast|end|empty,p1,c2,hist,nofault|>type_paused|chunks2|small,p1,c2,hist,nofault|paused>undo|x1:page_step|small,p1,c2,hist,nofault|gap120>reload|settled|small,p1,c2,hist,nofault|>undo|x1:server_step|small,p1,c2,nohist,nofault|gap400>redo|ctrl_shift_zx1:nothing_to_redo|small,p1,c2,nohist,nofault|gap120",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "select_replace",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 397,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在堤岸尽头听见有@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 19,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 50
+    }
+   },
+   "ms": 1324,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1722,
+   "variant": "len6+",
+   "resolved": {
+    "para": 0,
+    "from": 9,
+    "to": 18,
+    "selection": "shift_click"
+   },
+   "ms": 1442,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3165,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "盐路2"
+   },
+   "ms": 547,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "redo",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 3713,
+   "variant": "ctrl_yx2:nothing_to_redo+nothing_to_redo",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 9503,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 13219,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在晒网的空场边等一艘迟到了三天的船，没有回头。@C2N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 54,
+     "max_gap_ms": 66
+    }
+   },
+   "ms": 2285,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 15505,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3005,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "undo",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 18511,
+   "variant": "x1:page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 902,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "reload",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 19414,
+   "variant": "settled",
+   "ms": 281,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "undo",
+   "pre": "small,p1,c2,nohist,nofault",
+   "t": 19696,
+   "variant": "x1:server_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "server_step",
+      "exact": false,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 542,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "redo",
+   "pre": "small,p1,c2,nohist,nofault",
+   "t": 20239,
+   "variant": "ctrl_shift_zx1:nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 4752,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 8,
+   "how": "server_step",
+   "exact": false,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 6,
+  "ok": 6,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 25415,
+  "per_op_ms": [
+   1324,
+   1442,
+   547,
+   9503,
+   2285,
+   3005,
+   902,
+   281,
+   542,
+   4752
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 283,
+    "scale": 0,
+    "seq": "0064"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.5,
+    "scale": 0,
+    "seq": "0064",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.4,
+    "scale": 19,
+    "seq": "0064"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.7,
+    "scale": 19,
+    "seq": "0064",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.8,
+    "scale": 26,
+    "seq": "0064"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 0,
+    "seq": "0064",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.9,
+    "scale": 34,
+    "seq": "0064"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.6,
+    "scale": 34,
+    "seq": "0064",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.7,
+    "scale": 52,
+    "seq": "0064"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.6,
+    "scale": 66,
+    "seq": "0064"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 42.4,
+    "scale": 66,
+    "seq": "0064"
+   },
+   {
+    "kind": "undo",
+    "ms": 8.3,
+    "scale": 66,
+    "seq": "0064",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 171,
+    "scale": 52,
+    "seq": "0064",
+    "how": "reload"
+   },
+   {
+    "kind": "undo",
+    "ms": 10,
+    "scale": 52,
+    "seq": "0064",
+    "via": "server"
+   },
+   {
+    "kind": "page_open",
+    "ms": 152,
+    "scale": 34,
+    "seq": "0064",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:40:57.904Z",
+ "ended_at": "2026-12-25T14:41:23.319Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 64 --id 64 --profile undo --force"
+}

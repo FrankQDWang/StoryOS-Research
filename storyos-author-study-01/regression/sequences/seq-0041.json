@@ -1,0 +1,416 @@
+{
+ "id": "seq-0041",
+ "seed": 41,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 251316,
+ "answers_429": [],
+ "host_load": {
+  "start": 3.26,
+  "end": 6.96
+ },
+ "ops": [
+  {
+   "op": "switch_then_type",
+   "sel": 7237,
+   "body": "守灯的人在漏雨的候船室里"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 968,
+   "body": "修表匠在没有路牌的岔口把一封没有署名的信折了又折，没有回头。",
+   "gap_ms": 0
+  },
+  {
+   "op": "enter",
+   "sel": 3079,
+   "where": "end"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 1072,
+   "body": "卖盐的女人在旧仓库的二楼用粉笔在地上画了一条线，天就亮了。",
+   "gap_ms": 0
+  },
+  {
+   "op": "type_fast",
+   "sel": 3989,
+   "where": "end",
+   "body": "阿禾在晒网的空场边把一封没有署名的信折了又折，风忽然停了。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1311
+  },
+  {
+   "op": "rename_chapter",
+   "title": "空舱"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3703,
+   "where": "end",
+   "body": "渡口的哑巴在旧仓库的二楼数着远处的桅灯，门在身后合上。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "铜铃"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 7638
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "雾灯"
+  },
+  {
+   "op": "rename_chapter",
+   "title": "盐路"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 87
+  }
+ ],
+ "signature": "3326ea97e0d3dfc6",
+ "signature_normalized": "none;none;type45ms;switch_then_type|end|empty,p1,c1,nohist,nofault|>type_then_switch|end|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_then_switch|end|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>switch_chapter|same_chapter|small,p2-3,c1,hist,nofault|>rename_chapter|current|small,p2-3,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>new_chapter|menu_below|small,p2-3,c1,hist,nofault|>delete_chapter|other|empty,p1,c2,hist,nofault|>new_chapter|top|empty,p1,c1,hist,nofault|>rename_chapter|current|empty,p1,c2,hist,nofault|>switch_chapter|other_chapter|empty,p1,c2,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "switch_then_type",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 515,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在漏雨的候船室里@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 1337,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_then_switch",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1853,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在没有路牌的岔口把一封没有署名的信折了又折，没有回头。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2520,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4377,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 693,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_then_switch",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5071,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在旧仓库的二楼用粉笔在地上画了一条线，天就亮了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2402,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 7474,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "阿禾在晒网的空场边把一封没有署名的信折了又折，风忽然停了。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 67
+    }
+   },
+   "ms": 2426,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9902,
+   "variant": "same_chapter",
+   "ms": 671,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "rename_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10574,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "空舱改6"
+   },
+   "ms": 219,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10794,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "渡口的哑巴在旧仓库的二楼数着远处的桅灯，门在身后合上。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2012,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12807,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "铜铃2"
+   },
+   "ms": 544,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "delete_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 13352,
+   "variant": "other",
+   "resolved": {
+    "deleted": "空舱改6",
+    "opened": "铜铃2"
+   },
+   "ms": 205,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "new_chapter",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 13558,
+   "variant": "top",
+   "resolved": {
+    "title": "雾灯3"
+   },
+   "ms": 260,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "rename_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 13819,
+   "variant": "current",
+   "resolved": {
+    "from": "雾灯3",
+    "to": "盐路改11"
+   },
+   "ms": 198,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "switch_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 14018,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "铜铃2"
+   },
+   "ms": 136,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 6,
+  "ok": 6,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 62612,
+  "per_op_ms": [
+   1337,
+   2520,
+   693,
+   2402,
+   2426,
+   671,
+   219,
+   2012,
+   544,
+   205,
+   260,
+   198,
+   136
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 408,
+    "scale": 0,
+    "seq": "0041"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.4,
+    "scale": 0,
+    "seq": "0041",
+    "dom_ms": 7.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 18,
+    "seq": "0041"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.2,
+    "scale": 18,
+    "seq": "0041",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 54,
+    "seq": "0041"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.2,
+    "scale": 55,
+    "seq": "0041"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.7,
+    "scale": 55,
+    "seq": "0041",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.3,
+    "scale": 90,
+    "seq": "0041"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.5,
+    "scale": 90,
+    "seq": "0041",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.5,
+    "scale": 125,
+    "seq": "0041"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.4,
+    "scale": 125,
+    "seq": "0041",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.4,
+    "scale": 158,
+    "seq": "0041"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 39,
+    "scale": 0,
+    "seq": "0041"
+   },
+   {
+    "kind": "page_open",
+    "ms": 460,
+    "scale": 0,
+    "seq": "0041",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:33:07.627Z",
+ "ended_at": "2026-12-25T14:34:10.239Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 41 --id 41 --profile structure --force"
+}

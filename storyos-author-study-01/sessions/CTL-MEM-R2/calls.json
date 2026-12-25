@@ -60,6 +60,34 @@
     }
    ],
    "background": null
+  },
+  {
+   "run_id": "01a2ad92-bce5-7bc3-a10b-5ff8e6f84436",
+   "run_kind": "memory_capture",
+   "state": "completed",
+   "time": "2026-12-25T14:20:04.713284Z",
+   "conversation_id": null,
+   "capture_outcome": "no_observation",
+   "task_outcome": "no_observation",
+   "result_kinds": null,
+   "operations": [
+    "record_memory_observations"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "record_memory_observations",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2ad92-ed48-7133-94e2-7166f1383baa"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "no_observation",
+    "run_effect": null
+   }
   }
  ]
 }

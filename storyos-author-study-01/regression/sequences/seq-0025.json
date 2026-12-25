@@ -1,0 +1,517 @@
+{
+ "id": "seq-0025",
+ "seed": 25,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.01,
+  "end": 1.15
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "她的弟弟在漏雨的候船室里用粉笔在地上画了一条线，门在身后合上。"
+  },
+  {
+   "op": "type_during_save",
+   "sel": 9148,
+   "body": "阿禾在旧仓库的二楼翻出一张褪色的海图，雨点落在铁皮上。",
+   "body2": "老周在晒网的空场边用粉笔在地上画了一条线，风忽然停了。",
+   "gap_ms": 270
+  },
+  {
+   "op": "select_replace",
+   "sel": 2068,
+   "len": 5,
+   "body": "守灯的人在"
+  },
+  {
+   "op": "punct",
+   "sel": 597,
+   "body": "‘别动！’他压低声音：“潮，要来了。”"
+  },
+  {
+   "op": "enter",
+   "sel": 2636,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3634,
+   "where": "end",
+   "body": "测绘员在漏雨的候船室里翻出一张褪色的海图，谁也没有说话。"
+  },
+  {
+   "op": "compose",
+   "sel": 4296,
+   "ime": [
+    "y",
+    "u",
+    "y",
+    "e",
+    "雨夜"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "type_fast",
+   "sel": 5753,
+   "where": "end",
+   "body": "守灯的人在没有路牌的岔口等一艘迟到了三天的船，风忽然停了。"
+  },
+  {
+   "op": "punct",
+   "sel": 9359,
+   "body": "“你听见了吗？”她问——没有人回答……"
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 9675
+  },
+  {
+   "op": "type_fast",
+   "sel": 6285,
+   "where": "start",
+   "body": "渡口的哑巴在堤岸尽头翻出一张褪色的海图，钟敲了四下。"
+  },
+  {
+   "op": "backspace",
+   "sel": 1502,
+   "n": 1
+  }
+ ],
+ "signature": "f84bf39b60f6ce23",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_during_save|save_between|small,p1,c1,hist,nofault|gap270>select_replace|len2-5|small,p1,c1,hist,nofault|>punct|end|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|slow_choice>type_fast|end|small,p2-3,c1,hist,nofault|>punct|end|small,p2-3,c1,hist,nofault|>backspace_empty|empty_para|small,p2-3,c1,hist,nofault|>type_fast|start|small,p2-3,c1,hist,nofault|>backspace|one|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 350,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在漏雨的候船室里用粉笔在地上画了一条线，门在身后合上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2230,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_during_save",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2581,
+   "variant": "save_between",
+   "timing": "gap270",
+   "resolved": {
+    "para": 0,
+    "saves_started": 2,
+    "save_open_at_second_input": false
+   },
+   "ms": 4522,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7104,
+   "variant": "len2-5",
+   "resolved": {
+    "para": 0,
+    "from": 48,
+    "to": 53,
+    "selection": "shift_click"
+   },
+   "ms": 947,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "punct",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8052,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "‘别动！’他压低声音：“潮，要来了。”@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 1898,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9951,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 688,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10640,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在漏雨的候船室里翻出一张褪色的海图，谁也没有说话。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2344,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12985,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "雨夜",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3505,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 16491,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "守灯的人在没有路牌的岔口等一艘迟到了三天的船，风忽然停了。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2391,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "punct",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 18883,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "“你听见了吗？”她问——没有人回答……@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 1886,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "backspace_empty",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 20770,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 2,
+    "presses": 2
+   },
+   "ms": 2075,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 22846,
+   "variant": "start",
+   "resolved": {
+    "para": 1,
+    "at": "start",
+    "text": "渡口的哑巴在堤岸尽头翻出一张褪色的海图，钟敲了四下。@C1N9@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2232,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 25079,
+   "variant": "one",
+   "resolved": {
+    "para": 0,
+    "n": 1
+   },
+   "ms": 707,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 9,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 17,
+  "ok": 17,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 26151,
+  "per_op_ms": [
+   2230,
+   4522,
+   947,
+   1898,
+   688,
+   2344,
+   3505,
+   2391,
+   1886,
+   2075,
+   2232,
+   707
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 278,
+    "scale": 0,
+    "seq": "0025"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.4,
+    "scale": 0,
+    "seq": "0025",
+    "dom_ms": 8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.6,
+    "scale": 37,
+    "seq": "0025"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.2,
+    "scale": 37,
+    "seq": "0025",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.2,
+    "scale": 37,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 37,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.3,
+    "scale": 103,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 103,
+    "seq": "0025"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9,
+    "scale": 103,
+    "seq": "0025",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 109,
+    "seq": "0025"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.3,
+    "scale": 109,
+    "seq": "0025",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.5,
+    "scale": 134,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.8,
+    "scale": 135,
+    "seq": "0025"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.6,
+    "scale": 135,
+    "seq": "0025",
+    "dom_ms": 4.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.6,
+    "scale": 169,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.9,
+    "scale": 171,
+    "seq": "0025"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.3,
+    "scale": 171,
+    "seq": "0025",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.3,
+    "scale": 206,
+    "seq": "0025"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.1,
+    "scale": 206,
+    "seq": "0025",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 231,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 232,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.6,
+    "scale": 232,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.1,
+    "scale": 232,
+    "seq": "0025"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.1,
+    "scale": 231,
+    "seq": "0025",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 263,
+    "seq": "0025"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.8,
+    "scale": 262,
+    "seq": "0025"
+   },
+   {
+    "kind": "page_open",
+    "ms": 99,
+    "scale": 262,
+    "seq": "0025",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:20:23.681Z",
+ "ended_at": "2026-12-25T14:20:49.832Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 25 --id 25 --profile input --force"
+}

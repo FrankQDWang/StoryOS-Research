@@ -1,0 +1,81 @@
+seq-0001 已有结果，跳过（--force 重跑）
+seq-0002 已有结果，跳过（--force 重跑）
+seq-0003 已有结果，跳过（--force 重跑）
+seq-0004 已有结果，跳过（--force 重跑）
+seq-0005 已有结果，跳过（--force 重跑）
+seq-0006 已有结果，跳过（--force 重跑）
+seq-0007 已有结果，跳过（--force 重跑）
+seq-0008 已有结果，跳过（--force 重跑）
+seq-0010 已有结果，跳过（--force 重跑）
+seq-0011 已有结果，跳过（--force 重跑）
+seq-0012 已有结果，跳过（--force 重跑）
+seq-0013 已有结果，跳过（--force 重跑）
+seq-0014 已有结果，跳过（--force 重跑）
+seq-0015 已有结果，跳过（--force 重跑）
+seq-0016 已有结果，跳过（--force 重跑）
+seq-0017 已有结果，跳过（--force 重跑）
+seq-0018 已有结果，跳过（--force 重跑）
+seq-0019 input seed=19 → pass 14s sig=3554ba3938c7a868
+seq-0020 已有结果，跳过（--force 重跑）
+seq-0021 已有结果，跳过（--force 重跑）
+seq-0022 已有结果，跳过（--force 重跑）
+seq-0009 input seed=9 → pass 16s sig=7ecd436a81bcf3ed
+seq-0024 已有结果，跳过（--force 重跑）
+seq-0025 已有结果，跳过（--force 重跑）
+seq-0026 已有结果，跳过（--force 重跑）
+seq-0027 已有结果，跳过（--force 重跑）
+seq-0028 已有结果，跳过（--force 重跑）
+seq-0029 已有结果，跳过（--force 重跑）
+seq-0030 已有结果，跳过（--force 重跑）
+seq-0023 input seed=23 → pass 17s sig=26eb83c68cf65973
+seq-0031 structure seed=31 → pass 16s sig=28efeb33296283e6
+seq-0032 structure seed=32 → pass 46s sig=19d845203cd3697a
+seq-0033 structure seed=33 → pass 62s sig=87ed870ed93e4469
+seq-0035 structure seed=35 → pass 15s sig=3246fd9c9fafab65
+seq-0036 structure seed=36 → pass 13s sig=41436f7a40f24b00
+seq-0037 structure seed=37 → pass 10s sig=42802302dc7a3118
+seq-0034 structure seed=34 → pass 62s sig=4f1326959f556874
+seq-0038 structure seed=38 → pass 23s sig=1752049154ae386f
+seq-0039 structure seed=39 → pass 22s sig=03640be0bbb803eb
+seq-0041 structure seed=41 → pass 63s sig=3326ea97e0d3dfc6
+seq-0040 structure seed=40 → pass 72s sig=cba3d4aa01ec9a38
+seq-0042 structure seed=42 → pass 14s sig=99c76d8c1a43057d
+seq-0044 structure seed=44 → pass 8s sig=f4d1b9a7281b7cc4
+seq-0043 structure seed=43 → pass 75s sig=69fe4c4fc1939df7
+seq-0045 structure seed=45 → pass 63s sig=e58c055c960a125a
+seq-0047 structure seed=47 → pass 15s sig=304ce42c0913a2a4
+seq-0046 structure seed=46 → pass 21s sig=928fc7ab1bb9b6dc
+seq-0049 structure seed=49 → pass 17s sig=64dbb1c6792f1162
+seq-0050 structure seed=50 → pass 65s sig=d7cbc877c4c1b3a9
+seq-0051 undo seed=51 → pass 17s sig=a1d0862f6d249799
+seq-0052 undo seed=52 → pass 37s sig=099ab22445e96373
+seq-0048 structure seed=48 → fail [wrong_chapter_shown @op10] 82s sig=1f69d47b5d3ea43e
+seq-0053 undo seed=53 → pass 26s sig=cda49fe34ce6d6f9
+seq-0054 undo seed=54 → pass 25s sig=b08200d217ff2ce6
+seq-0055 undo seed=55 → pass 24s sig=cd4033f2ac46c60b
+seq-0056 undo seed=56 → pass 51s sig=f7da99b6784e0cfd
+seq-0057 undo seed=57 → pass 48s sig=667168e92b10ae6b
+seq-0058 undo seed=58 → pass 25s sig=b4b489ed76a14c16
+seq-0060 undo seed=60 → pass 14s sig=64bdc918ed6ff3e7
+seq-0059 undo seed=59 → pass 28s sig=3e1dc0fff48f0b26
+seq-0062 undo seed=62 → pass 25s sig=f6f2de0aebfb024d
+seq-0061 undo seed=61 → pass 44s sig=6e272519d57a172f
+seq-0063 undo seed=63 → pass 42s sig=2532b116bc52f7f4
+seq-0064 undo seed=64 → pass 25s sig=d25c85df0da45120
+seq-0065 undo seed=65 → pass 22s sig=b07d00b1799b16b0
+seq-0066 undo seed=66 → pass 38s sig=c0afe3882b4567d0
+seq-0067 undo seed=67 → pass 31s sig=736eb1d7093e362d
+seq-0068 undo seed=68 → pass 17s sig=efc670af7a6a338b
+seq-0070 undo seed=70 → pass 25s sig=50c231d63fc9204d
+seq-0071 undo seed=71 → pass 35s sig=89aed24f9a9a410f
+seq-0069 undo seed=69 → pass 67s sig=f43a9f995bfc622a
+seq-0072 undo seed=72 → pass 20s sig=0d7ab619550f3898
+seq-0073 lifecycle seed=73 → pass 21s sig=1533f619331cfa24
+seq-0075 lifecycle seed=75 → fail [two_tab_silent_loss @op11] 35s sig=c0830e3c06838ffd
+seq-0074 lifecycle seed=74 → pass 62s sig=5310eb3bd8a407b9
+seq-0077 lifecycle seed=77 → fail [unconfirmed_loss @op0] 5s sig=45bd8c9df095ff8c
+seq-0078 lifecycle seed=78 → fail [two_tab_loss @op4] 28s sig=1da74e0a5bd4250c
+seq-0079 lifecycle seed=79 → pass 36s sig=3723d1036be68e1b
+seq-0080 lifecycle seed=80 → fail [two_tab_silent_loss @op7] 21s sig=bdbde994e2cebe80
+seq-0076 lifecycle seed=76 → fail [unconfirmed_loss @op8] 41s sig=81b082a35b004478
+seq-0081 lifecycle seed=81 → fail [two_tab_silent_loss @op7] 21s sig=2a478a8c634a3445

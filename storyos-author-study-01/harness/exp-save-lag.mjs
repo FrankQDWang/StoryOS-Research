@@ -85,6 +85,17 @@ const RUNS = [
   { n: 22, delay: 500, chars: 120, leave: 'none' },
   { n: 23, delay: 150, chars: 300, leave: 'fresh', after: 15000 },
   { n: 24, delay: 150, chars: 300, leave: 'fresh', after: 30000 },
+  { n: 25, delay: 330, chars: 180, leave: 'fresh', after: 2000 },
+  { n: 26, delay: 200, chars: 250, leave: 'fresh', after: 2000 },
+  // A held Backspace key (the key repeats about 30 times each second), and then slow typing.
+  { n: 27, hold: 150, delay: 500, chars: 30, leave: 'fresh', after: 2000 },
+  { n: 28, hold: 150, delay: 500, chars: 30, leave: 'same', after: 2000 },
+  { n: 29, delay: 330, chars: 180, leave: 'fresh', after: 10000 },
+  // Fast phrase commits: 2 characters each 400 ms (150 commits in a minute), and 3 characters each 700 ms.
+  { n: 30, burst: 2, every: 400, chars: 300, leave: 'fresh', after: 2000 },
+  { n: 31, burst: 3, every: 700, chars: 260, leave: 'fresh', after: 2000 },
+  { n: 32, delay: 250, chars: 200, leave: 'fresh', after: 2000 },
+  { n: 33, delay: 250, chars: 200, leave: 'same', after: 2000 },
 ];
 
 const browser = await chromium.launch();
@@ -136,6 +147,15 @@ async function run(spec) {
   await page.locator('.ProseMirror').first().waitFor({ state: 'visible', timeout: 20000 });
   await sleep(1500);
   await page.locator('.ProseMirror').first().click();
+  let kept = '';
+  if (spec.hold) {
+    // One paragraph goes in as one step, then Backspace is held, then the author types slowly.
+    const base = SOURCE.slice(0, 8).join('');
+    await page.keyboard.insertText(base);
+    await sleep(4000);
+    for (let i = 0; i < spec.hold; i += 1) { await page.keyboard.press('Backspace'); await sleep(33); }
+    kept = base.slice(0, base.length - spec.hold);
+  }
   const started = Date.now();
   let stopSeenAt = null;
   for (let i = 0; i < expected.length; i += 1) {
@@ -154,7 +174,7 @@ async function run(spec) {
   const lastKey = Date.now();
   if (stopSeenAt === null && await page.getByText('编辑器已停止输入').count() > 0) stopSeenAt = lastKey - started;
   const onScreen = await editorText(page);
-  const record = { run: spec.n, started: new Date(started).toISOString(), delay_ms: spec.delay ?? null, burst: spec.burst ?? null, burst_every_ms: spec.every ?? null, chars: spec.chars, paragraphs: expected.length,
+  const record = { run: spec.n, started: new Date(started).toISOString(), delay_ms: spec.delay ?? null, held_backspaces: spec.hold ?? null, burst: spec.burst ?? null, burst_every_ms: spec.every ?? null, chars: spec.chars, paragraphs: expected.length,
     leave: spec.leave, leave_after_ms: spec.after ?? null, typing_ms: lastKey - started, load1: os.loadavg()[0],
     stop_message_after_ms: stopSeenAt, on_screen_chars_at_last_key: onScreen.join('').length };
   let after;
@@ -205,6 +225,7 @@ async function run(spec) {
     }
   }
   const ok = saves.filter((s) => s.status === 200);
+  if (kept) expected[0] = kept + expected[0];
   const want = expected.join('\n');
   const got = after.join('\n');
   let prefix = 0;

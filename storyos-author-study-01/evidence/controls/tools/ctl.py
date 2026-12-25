@@ -79,12 +79,12 @@ def run_posts(session):
     return out
 
 
-def say(session, text, timeout=480):
+def say(session, text, timeout=480, attempts=3):
     """Sends one message and waits for the end of the Run. The send is accepted only when the request log has a
     new POST of an AgentRun with status 202. After a refusal (422) or no request at all, the helper records the
     notice of the panel, reloads the page, and sends one more time. Returns a record of the send."""
     record = {"session": session, "refusals": []}
-    for attempt in range(3):
+    for attempt in range(attempts):
         before = len(run_posts(session))
         a(session, "click", "--role", "textbox", "--name", "给写作助手的消息", "--quiet")
         if box_text(session).strip():

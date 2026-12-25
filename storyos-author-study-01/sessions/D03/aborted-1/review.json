@@ -1,0 +1,77 @@
+{
+  "session": "D03",
+  "result_file_present": true,
+  "real_model_runs": 0,
+  "tasks": [
+    {
+      "id": "T1",
+      "outcome_claimed": "failed",
+      "verdict": "confirmed",
+      "note": "自述属实：events.jsonl 的 18 条记录里，所有浏览器命令（home×4、reopen×4、newtab、tab、reload、shot）都在 0–2 毫秒内返回 “Target page, context or browser has been closed”，三次 snap 的 url 都是 blank，last-snapshot.txt 是 “snapshot failed…”。开始标记在 seq=14，失败标记在 seq=18，两者相隔约 190 毫秒，其间只有 home（seq=15）和 reopen（seq=16）两条命令，且都报错。没有任何一次浏览器动作真正执行，作者从未看到产品的任何一屏。按 PROTOCOL 第 3 节（开始与结束标记之间至少两次真实浏览器动作），这不算一个有效任务，也不能计为产品上的失败；失败原因是测试工具，不是产品。小出入：自述 actions=15，而 events 里非标记命令是 16 条（其中 snap 3 条、未提到的 help 1 条）；自述没有提 seq=5 的 help 命令。shots/、drafts/ 都是空的，没有截图可看，与自述“截图命令同样失败”一致。"
+    },
+    {
+      "id": "T2",
+      "outcome_claimed": "not_attempted",
+      "verdict": "not_attempted",
+      "note": "events.jsonl 里没有 T2 的任何标记或动作，与自述一致。"
+    },
+    {
+      "id": "T3",
+      "outcome_claimed": "not_attempted",
+      "verdict": "not_attempted",
+      "note": "events.jsonl 里没有 T3 的任何标记或动作，与自述一致。"
+    },
+    {
+      "id": "T4",
+      "outcome_claimed": "not_attempted",
+      "verdict": "not_attempted",
+      "note": "events.jsonl 里没有 T4 的任何标记。唯一一次 newtab（seq=6）发生在 T1 开始标记之前，并且报错，与自述一致。"
+    },
+    {
+      "id": "T5",
+      "outcome_claimed": "not_attempted",
+      "verdict": "not_attempted",
+      "note": "events.jsonl 里没有 T5 的任何标记或动作，与自述一致。"
+    },
+    {
+      "id": "T6",
+      "outcome_claimed": "not_attempted",
+      "verdict": "not_attempted",
+      "note": "events.jsonl 里没有 T6 的任何标记。四次 reopen（seq=3、10、11、16）都报错，没有可核对的两本书，与自述一致。"
+    }
+  ],
+  "candidate_findings": [
+    {
+      "title": "D03 的浏览器在作者开始前已经关闭，整场会话没有产生任何产品证据",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "说明写着“浏览器已经为你打开并登录”，但作者的第一条命令 home（14:16:37 UTC）就返回 “page.goto: Target page, context or browser has been closed”。此后 home、reopen、newtab、tab、reload、shot 全部返回同类错误，耗时 0–2 毫秒；snap 的 url 始终是 blank。daemon.json 记录守护进程在 13:36:27 UTC 启动（pid 4258），比第一条命令早约 40 分钟；daemon.log 是 0 字节。守护进程本身仍在应答并写 events.jsonl，但它持有的浏览器已经不在，工具里没有能重新启动浏览器的命令（reopen 调用 browser.newContext 同样失败）。结果：T1 标为失败，T2–T6 未做，没有截图、没有草稿、没有 net.jsonl、没有任何助手请求。级别 P3 只是占位：这不是产品问题，不应计入产品发现；对研究的影响是 D03 需要整场重跑，它原本要覆盖的快速切章、粘贴后切书、双标签页编辑、删除撤销、离开再回来这几项正文一致性检查目前在这个实例上没有数据。",
+      "expected": "作者按说明执行 home 后能看到已登录的网站首页；即使浏览器意外退出，reopen 也能把它重新打开。",
+      "evidence": [
+        "sessions/D03/events.jsonl#seq=1",
+        "sessions/D03/events.jsonl#seq=3",
+        "sessions/D03/events.jsonl#seq=6",
+        "sessions/D03/events.jsonl#seq=13",
+        "sessions/D03/events.jsonl#seq=16",
+        "sessions/D03/events.jsonl#seq=18",
+        "sessions/D03/last-snapshot.txt",
+        "sessions/D03/daemon.json",
+        "sessions/D03/daemon.log"
+      ],
+      "test_artifact_risk": "确定是测试方法造成的，不是可能。作者从未到达产品界面，错误文字全部来自 Playwright。可能的原因（未核实，复核者不被允许查看进程或工具源码）：该守护进程在 13:36 UTC 启动，早于 PROTOCOL 第 9 节记录的 13:46 UTC（北京时间 21:46）“改为首次命令时才启动浏览器”的修订，浏览器空等约 40 分钟，期间机器负载很高，浏览器进程可能被回收或崩溃。"
+    },
+    {
+      "title": "collect-trace.py 在没有 net.jsonl 的会话上直接崩溃，trace.jsonl 没有生成",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "按要求运行 `python3 harness/collect-trace.py D03`，脚本在第 25 行打开 sessions/D03/net.jsonl 时抛出 FileNotFoundError 并退出，没有写出 trace.jsonl。D03 目录里确实没有 net.jsonl（浏览器从未加载过任何页面）。复核者没有手工伪造一个空的 trace.jsonl。real_model_runs 记为 0 的依据是：没有 trace 记录，并且 events.jsonl 显示没有任何页面加载成功，因此不可能发出过助手请求。这一条不来自 result.json，是复核过程中看到的工具事实。",
+      "expected": "脚本在没有网络记录的会话上写出一个空的 trace.jsonl，或给出明确的“无请求”结果。",
+      "evidence": [
+        "sessions/D03/ (目录中没有 net.jsonl 和 trace.jsonl)",
+        "sessions/D03/events.jsonl#seq=1"
+      ],
+      "test_artifact_risk": "纯粹是研究工具的问题，与产品无关。若汇总脚本要求每个会话都有 trace.jsonl，D03 会缺这个文件。"
+    }
+  ],
+  "worked_well": []
+}

@@ -45,21 +45,22 @@ def memory(tag):
 
 def settings_text(tag):
     """The text of the Memory tab and the character tab of the settings, as the author sees it."""
+    visible = "Array.from(document.querySelectorAll('dialog %s')).filter(e=>e.offsetParent!==null)"
     ctl.a(session, "click", "--role", "link", "--name", "项目设置", "--quiet")
     time.sleep(1.5)
     out = []
     ctl.a(session, "click", "--role", "button", "--name", "记忆", "--exact", "--quiet")
-    time.sleep(1.5)
-    out.append("【记忆】\n" + (ctl.ev(session, "document.querySelector('dialog [role=region], dialog section, dialog')?.innerText") or ""))
+    time.sleep(2)
+    out.append("【记忆】\n" + (ctl.ev(session, (visible % "section") + ".map(e=>e.innerText).join('\\n')") or ""))
     ctl.a(session, "click", "--role", "button", "--name", "人物", "--exact", "--quiet")
-    time.sleep(1.5)
-    names = ctl.ev(session, "Array.from(document.querySelectorAll('dialog li button')).map(b=>b.innerText).filter(t=>!['项目指令','记忆','人物','正文'].includes(t))") or []
+    time.sleep(2)
+    names = ctl.ev(session, (visible % "section li button") + ".map(b=>b.innerText)") or []
     for name in names:
         ctl.a(session, "click", "--role", "button", "--name", name, "--exact", "--quiet")
         time.sleep(1.0)
-        out.append(f"【人物：{name}】\n" + (ctl.ev(session, "document.querySelector('dialog article')?.innerText") or ""))
+        out.append(f"【人物：{name}】\n" + (ctl.ev(session, (visible % "article") + ".map(e=>e.innerText).join('\\n')") or ""))
     if not names:
-        out.append("【人物】\n" + (ctl.ev(session, "document.querySelector('dialog')?.innerText") or ""))
+        out.append("【人物】\n" + (ctl.ev(session, (visible % "section") + ".map(e=>e.innerText).join('\\n')") or ""))
     ctl.a(session, "shot", "--name", f"settings-{tag}")
     ctl.a(session, "click", "--role", "button", "--name", "关闭", "--quiet")
     time.sleep(1)
@@ -114,18 +115,30 @@ if kind == "spoiler" or pending or ctl.candidates(session):
         steps.append({"step": "candidate", "chars": len(candidate), "rejected": rejected,
                       "chapter_is_the_draft_after_reject": "\n".join(l for l in (ctl.chapter(session) or "").split("\n") if l) == draft})
 if options.get("--first-conversation"):
-    ctl.a(session, "click", "--role", "button", "--name", "历史对话", "--quiet")
-    time.sleep(1.5)
-    ctl.a(session, "click", "--role", "menuitemradio", "--name", options["--first-conversation"], "--quiet", "-m", "back to the first conversation")
-    time.sleep(4)
-    panel = ctl.chat(session) or ""
-    steps.append({"step": "first_conversation_open", "has_first_message": options["--first-conversation"] in panel, "panel_chars": len(panel)})
-    if options["--first-conversation"] in panel:
-        ask("same-conversation-answer.txt")
+    first = options["--first-conversation"]
+    for attempt in range(3):
+        ctl.a(session, "click", "--role", "button", "--name", "历史对话", "--quiet")
+        time.sleep(1.5)
+        ctl.a(session, "click", "--role", "menuitemradio", "--name", first, "--quiet", "-m", "back to the first conversation")
+        time.sleep(4)
+        panel = ctl.chat(session) or ""
+        steps.append({"step": "first_conversation_open", "has_first_message": first in panel, "panel_chars": len(panel)})
+        if first not in panel:
+            break
+        record = ctl.say(session, QUESTION, attempts=1)
+        panel = ctl.chat(session) or ""
+        steps.append({"step": "same-conversation-answer.txt", "sent": QUESTION, "in_first_conversation": first in panel,
+                      **{k: v for k, v in record.items() if k != "session"}})
+        if not record.get("blocked"):
+            save("same-conversation-answer.txt", after_question(panel))
+            save("same-conversation-answer.panel.txt", panel)
+            print(session, "same-conversation-answer.txt done", stamp(), flush=True)
+            break
 after = memory("after-question")
 steps.append({"step": "memory_after", "entries": len(after), "runs": background()})
 ctl.a(session, "shot", "--name", "phase2-end")
 json.dump({"session": session, "kind": kind, "project": project, "steps": steps}, open(os.path.join(directory, "phase2.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
+collected = subprocess.run(["python3", os.path.join(ctl.study, "harness", "collect-trace.py"), session], capture_output=True, text=True)
+print(collected.stdout[-600:], collected.stderr[-300:])
 ctl.a(session, "stop", check=False)
-subprocess.run(["python3", os.path.join(ctl.study, "harness", "collect-trace.py"), session], capture_output=True)
 print(session, "phase2 complete", stamp(), flush=True)

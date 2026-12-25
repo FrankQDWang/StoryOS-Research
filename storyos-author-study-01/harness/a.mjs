@@ -53,6 +53,7 @@ function alive() {
   try { process.kill(JSON.parse(fs.readFileSync(daemonFile, 'utf8')).pid, 0); return true; } catch { return false; }
 }
 if (!alive()) {
+  if (cmd === 'stop') process.exit(0);
   const meta = JSON.parse(fs.readFileSync(path.join(dir, 'metadata.json'), 'utf8'));
   fs.rmSync(daemonFile, { force: true });
   const mode = meta.mode === 'strict_blind' || !meta.mode ? 'blind' : meta.daemon_mode ?? 'blind';
@@ -61,7 +62,6 @@ if (!alive()) {
   });
   child.unref();
   for (let i = 0; i < 150 && !fs.existsSync(daemonFile); i += 1) await new Promise((resolve) => setTimeout(resolve, 100));
-  if (cmd === 'stop') process.exit(0);
 }
 const { port } = JSON.parse(fs.readFileSync(daemonFile, 'utf8'));
 const response = await fetch(`http://127.0.0.1:${port}/`, { method: 'POST', body: JSON.stringify(args) });

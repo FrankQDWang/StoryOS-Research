@@ -1,0 +1,578 @@
+{
+ "id": "seq-0071",
+ "seed": 71,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 3.31,
+  "end": 2.66
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在退潮后的滩涂上替别人守了一夜的炉火，天就亮了。"
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 400
+  },
+  {
+   "op": "backspace_join",
+   "sel": 4793
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "type_fast",
+   "sel": 2779,
+   "where": "mid",
+   "body": "卖盐的女人在灯塔底下的石阶上听见有人喊自己的小名，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6242,
+   "where": "mid",
+   "body": "渡口的哑巴在漏雨的候船室里替别人守了一夜的炉火，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3116,
+   "where": "mid",
+   "body": "阿禾在挂着铜铃的门廊下听见有人喊自己的小名，雨点落在铁皮上。"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "雾灯"
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "石阶"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 120
+  }
+ ],
+ "signature": "89aed24f9a9a410f",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>undo|x3:page_step+nothing+nothing|small,p1,c1,hist,nofault|gap400>backspace_join|empty_first_line|empty,p1,c1,nohist,nofault|>undo|x1:page_step|empty,p1,c1,hist,nofault|gap400>type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|mid|small,p1,c1,hist,nofault|>type_fast|mid|small,p1,c1,hist,nofault|>new_chapter|menu_below|small,p1,c1,hist,nofault|>redo|ctrl_yx1:nothing_to_redo|empty,p1,c2,hist,nofault|gap400>undo|x1:act_create|empty,p1,c2,hist,nofault|gap400>redo|ctrl_shift_zx1:nothing_to_redo|small,p1,c1,hist,nofault|gap120>new_chapter|menu_below|small,p1,c1,hist,nofault|>undo|x2:act_create+page_step|empty,p1,c2,hist,nofault|gap120",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 463,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在退潮后的滩涂上替别人守了一夜的炉火，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 59
+    }
+   },
+   "ms": 2151,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2615,
+   "variant": "x3:page_step+nothing+nothing",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 10412,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace_join",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 13028,
+   "variant": "empty_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 905,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "undo",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 13934,
+   "variant": "x1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": false,
+      "target": "first_line_flush",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 790,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 14725,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在灯塔底下的石阶上听见有人喊自己的小名，水面起了一层细纹。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 40,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 2626,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 17352,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 3,
+    "text": "渡口的哑巴在漏雨的候船室里替别人守了一夜的炉火，雨点落在铁皮上。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 62
+    }
+   },
+   "ms": 2581,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 19934,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 37,
+    "text": "阿禾在挂着铜铃的门廊下听见有人喊自己的小名，雨点落在铁皮上。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2460,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 22395,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "雾灯2"
+   },
+   "ms": 458,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "redo",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 22854,
+   "variant": "ctrl_yx1:nothing_to_redo",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 4598,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "undo",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 27452,
+   "variant": "x1:act_create",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "act_create",
+      "exact": true,
+      "target": "create",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 606,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "redo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 28058,
+   "variant": "ctrl_shift_zx1:nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": false,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 4769,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 32828,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "石阶3"
+   },
+   "ms": 400,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "undo",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 33229,
+   "variant": "x2:act_create+page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "act_create",
+      "exact": true,
+      "target": "create",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1180,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": false,
+   "target": "first_line_flush",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 9,
+   "how": "act_create",
+   "exact": true,
+   "target": "create",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 12,
+   "how": "act_create",
+   "exact": true,
+   "target": "create",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 12,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 8,
+  "ok": 8,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 34802,
+  "per_op_ms": [
+   2151,
+   10412,
+   905,
+   790,
+   2626,
+   2581,
+   2460,
+   458,
+   4598,
+   606,
+   4769,
+   400,
+   1180
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 361,
+    "scale": 0,
+    "seq": "0071"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.3,
+    "scale": 0,
+    "seq": "0071",
+    "dom_ms": 9.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.9,
+    "scale": 34,
+    "seq": "0071"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.9,
+    "scale": 34,
+    "seq": "0071"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.3,
+    "scale": 34,
+    "seq": "0071",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.9,
+    "scale": 0,
+    "seq": "0071"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.2,
+    "scale": 0,
+    "seq": "0071"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.4,
+    "scale": 0,
+    "seq": "0071",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.5,
+    "scale": 40,
+    "seq": "0071"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.1,
+    "scale": 40,
+    "seq": "0071",
+    "dom_ms": 3.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.7,
+    "scale": 78,
+    "seq": "0071"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.7,
+    "scale": 78,
+    "seq": "0071",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.9,
+    "scale": 114,
+    "seq": "0071"
+   },
+   {
+    "kind": "undo",
+    "ms": 3.2,
+    "scale": 0,
+    "seq": "0071",
+    "via": "server"
+   },
+   {
+    "kind": "undo",
+    "ms": 3.5,
+    "scale": 0,
+    "seq": "0071",
+    "via": "server"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.6,
+    "scale": 114,
+    "seq": "0071"
+   },
+   {
+    "kind": "undo",
+    "ms": 11.5,
+    "scale": 114,
+    "seq": "0071",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 126,
+    "scale": 78,
+    "seq": "0071",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:42:44.151Z",
+ "ended_at": "2026-12-25T14:43:18.953Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 71 --id 71 --profile undo --force"
+}

@@ -1,0 +1,478 @@
+{
+ "id": "seq-0033",
+ "seed": 33,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 224072,
+ "answers_429": [],
+ "host_load": {
+  "start": 1.69,
+  "end": 0.97
+ },
+ "ops": [
+  {
+   "op": "rename_chapter",
+   "title": "空舱"
+  },
+  {
+   "op": "enter",
+   "sel": 4787,
+   "where": "mid"
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "旧票"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 4333
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 120
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 400
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 2830,
+   "body": "卖盐的女人在退潮后的滩涂上把半截蜡烛按灭在碗里，钟敲了四下。",
+   "gap_ms": 0
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "盐路"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1322,
+   "where": "end",
+   "body": "测绘员在没有路牌的岔口替别人守了一夜的炉火，风忽然停了。"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 2103,
+   "body": "船上的少年在晒网的空场边看着雾一寸一寸地退，水面起了一层细纹。",
+   "gap_ms": 0
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 3333
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 8049
+  }
+ ],
+ "signature": "87ed870ed93e4469",
+ "signature_normalized": "none;none;type8ms;rename_chapter|current|empty,p1,c1,nohist,nofault|>enter|end:only_para|empty,p1,c1,hist,nofault|>new_chapter|top|small,p2-3,c1,hist,nofault|>switch_chapter|other_chapter|empty,p1,c2,hist,nofault|>undo|x2:act_create+page_step|small,p2-3,c2,hist,nofault|gap120>undo|x3:act_rename+nothing+nothing|empty,p1,c1,hist,nofault|gap400>type_then_switch|end|empty,p1,c1,nohist,nofault|>reload|settled|small,p1,c1,hist,nofault|>new_chapter|menu_below|small,p1,c1,nohist,nofault|>type_fast|end|empty,p1,c2,hist,nofault|>type_then_switch|other_chapter|small,p1,c2,hist,nofault|gap0>switch_chapter|other_chapter|small,p1,c2,hist,nofault|>delete_chapter|current|small,p1,c2,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "rename_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 336,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "空舱改0"
+   },
+   "ms": 200,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 537,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 435,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 972,
+   "variant": "top",
+   "resolved": {
+    "title": "旧票2"
+   },
+   "ms": 537,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "switch_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 1510,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "空舱改0"
+   },
+   "ms": 129,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "undo",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 1639,
+   "variant": "x2:act_create+page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "act_create",
+      "exact": true,
+      "target": "create",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1069,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "undo",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 2708,
+   "variant": "x3:act_rename+nothing+nothing",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "act_rename",
+      "exact": true,
+      "target": "rename",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 10323,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_then_switch",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 13032,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在退潮后的滩涂上把半截蜡烛按灭在碗里，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 1079,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 14111,
+   "variant": "settled",
+   "ms": 215,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 14327,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "盐路3"
+   },
+   "ms": 270,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 14598,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "测绘员在没有路牌的岔口替别人守了一夜的炉火，风忽然停了。@C3N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 17
+    }
+   },
+   "ms": 896,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_then_switch",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 15494,
+   "variant": "other_chapter",
+   "timing": "gap0",
+   "resolved": {
+    "from": "盐路3",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 1067,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "switch_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 16562,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "盐路3"
+   },
+   "ms": 302,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "delete_chapter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 16867,
+   "variant": "current",
+   "resolved": {
+    "deleted": "盐路3",
+    "opened": "第一章"
+   },
+   "ms": 45190,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "act_create",
+   "exact": true,
+   "target": "create",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "page_step",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "act_rename",
+   "exact": true,
+   "target": "rename",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  }
+ ],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 62432,
+  "per_op_ms": [
+   200,
+   435,
+   537,
+   129,
+   1069,
+   10323,
+   1079,
+   215,
+   270,
+   896,
+   1067,
+   302,
+   45190
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 270,
+    "scale": 0,
+    "seq": "0033"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.6,
+    "scale": 1,
+    "seq": "0033"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 32,
+    "scale": 1,
+    "seq": "0033"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.5,
+    "scale": 1,
+    "seq": "0033"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.2,
+    "scale": 1,
+    "seq": "0033",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.5,
+    "scale": 0,
+    "seq": "0033",
+    "dom_ms": 5.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.3,
+    "scale": 36,
+    "seq": "0033"
+   },
+   {
+    "kind": "page_open",
+    "ms": 108,
+    "scale": 36,
+    "seq": "0033",
+    "how": "reload"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10,
+    "scale": 0,
+    "seq": "0033",
+    "dom_ms": 3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 34,
+    "seq": "0033"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 48,
+    "scale": 71,
+    "seq": "0033",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.5,
+    "scale": 36,
+    "seq": "0033"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 30,
+    "scale": 71,
+    "seq": "0033"
+   },
+   {
+    "kind": "page_open",
+    "ms": 121,
+    "scale": 36,
+    "seq": "0033",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:30:59.249Z",
+ "ended_at": "2026-12-25T14:32:01.681Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 33 --id 33 --profile structure --force"
+}

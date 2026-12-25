@@ -1,0 +1,397 @@
+{
+ "id": "seq-0072",
+ "seed": 72,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.66,
+  "end": 2.43
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "她的弟弟在旧仓库的二楼把一封没有署名的信折了又折，风忽然停了。"
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 2,
+   "gap_ms": 120
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 8807
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "enter",
+   "sel": 6474,
+   "where": "end"
+  },
+  {
+   "op": "select_replace",
+   "sel": 3325,
+   "len": 10,
+   "body": "测绘员在挂着铜铃的"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 3846
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "enter",
+   "sel": 9488,
+   "where": "mid"
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "旧票"
+  }
+ ],
+ "signature": "0d7ab619550f3898",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>redo|ctrl_shift_zx2:nothing_to_redo+nothing_to_redo|small,p1,c1,hist,nofault|gap120>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>reload|settled|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,nohist,nofault|>select_replace|end|small,p2-3,c1,hist,nofault|>delete_chapter|skipped_single_chapter|small,p2-3,c1,hist,nofault|>undo|x1:page_step|small,p2-3,c1,hist,nofault|gap120>redo|ctrl_shift_zx1:page_step|small,p2-3,c1,hist,nofault|gap400>enter|mid:first_para|small,p2-3,c1,hist,nofault|>redo|ctrl_yx1:nothing_to_redo|small,p2-3,c1,hist,nofault|gap120>new_chapter|top|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 377,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在旧仓库的二楼把一封没有署名的信折了又折，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 23
+    }
+   },
+   "ms": 1001,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "redo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1378,
+   "variant": "ctrl_shift_zx2:nothing_to_redo+nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 9373,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 10752,
+   "variant": "same_chapter",
+   "ms": 498,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 11250,
+   "variant": "settled",
+   "ms": 218,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 11469,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 429,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 11899,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "测绘员在挂着铜铃的@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 15,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 12
+    }
+   },
+   "ms": 940,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "delete_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12839,
+   "variant": "skipped_single_chapter",
+   "ms": 97,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 12937,
+   "variant": "x1:page_step",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 596,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "redo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 13534,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 698,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14235,
+   "variant": "mid:first_para",
+   "resolved": {
+    "para": 0,
+    "at": 21
+   },
+   "ms": 598,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "redo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14834,
+   "variant": "ctrl_yx1:nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 4855,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 19690,
+   "variant": "top",
+   "resolved": {
+    "title": "旧票2"
+   },
+   "ms": 384,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 6,
+  "ok": 6,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 20453,
+  "per_op_ms": [
+   1001,
+   9373,
+   498,
+   218,
+   429,
+   940,
+   97,
+   596,
+   698,
+   598,
+   4855,
+   384
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 291,
+    "scale": 0,
+    "seq": "0072"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.7,
+    "scale": 0,
+    "seq": "0072",
+    "dom_ms": 7.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.4,
+    "scale": 37,
+    "seq": "0072"
+   },
+   {
+    "kind": "page_open",
+    "ms": 115,
+    "scale": 37,
+    "seq": "0072",
+    "how": "reload"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.8,
+    "scale": 38,
+    "seq": "0072"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.5,
+    "scale": 38,
+    "seq": "0072",
+    "dom_ms": 3.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 53,
+    "seq": "0072"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.8,
+    "scale": 53,
+    "seq": "0072"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.8,
+    "scale": 53,
+    "seq": "0072",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 38,
+    "seq": "0072"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25,
+    "scale": 54,
+    "seq": "0072"
+   },
+   {
+    "kind": "page_open",
+    "ms": 123,
+    "scale": 0,
+    "seq": "0072",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:43:18.953Z",
+ "ended_at": "2026-12-25T14:43:39.406Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 72 --id 72 --profile undo --force"
+}

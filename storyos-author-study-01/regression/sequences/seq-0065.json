@@ -1,0 +1,356 @@
+{
+ "id": "seq-0065",
+ "seed": 65,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.05,
+  "end": 4.73
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在堤岸尽头听见有人喊自己的小名，天就亮了。"
+  },
+  {
+   "op": "enter",
+   "sel": 9490,
+   "where": "end"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "潮信"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 9113
+  },
+  {
+   "op": "compose",
+   "sel": 9674,
+   "ime": [
+    "w",
+    "u",
+    "g",
+    "ang",
+    "雾港"
+   ],
+   "step_ms": 30
+  },
+  {
+   "op": "type_paused",
+   "sel": 8893,
+   "chunks": [
+    "船上的少年在没有路牌的岔口用粉笔",
+    "老周在堤岸尽头听见有人喊自己",
+    "渡口的哑巴在没有路牌"
+   ],
+   "pause_ms": 710
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "rename_chapter",
+   "title": "回声"
+  },
+  {
+   "op": "type_paused",
+   "sel": 8225,
+   "chunks": [
+    "送信的邮差在灯塔底下的",
+    "送信的邮差在挂着铜铃的门廊"
+   ],
+   "pause_ms": 1023
+  }
+ ],
+ "signature": "b07d00b1799b16b0",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>reload|settled|small,p2-3,c1,hist,nofault|>new_chapter|menu_below|small,p2-3,c1,nohist,nofault|>delete_chapter|current|empty,p1,c2,hist,nofault|>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|fast>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>redo|ctrl_yx2:nothing_to_redo+nothing_to_redo|small,p2-3,c1,hist,nofault|gap400>rename_chapter|current|small,p2-3,c1,hist,nofault|>type_paused|chunks2|small,p2-3,c1,hist,nofault|paused",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 447,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在堤岸尽头听见有人喊自己的小名，天就亮了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 56
+    }
+   },
+   "ms": 2120,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2569,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 610,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "reload",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3180,
+   "variant": "settled",
+   "ms": 276,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 3456,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "潮信2"
+   },
+   "ms": 373,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "delete_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 3830,
+   "variant": "current",
+   "resolved": {
+    "deleted": "潮信2",
+    "opened": "第一章"
+   },
+   "ms": 312,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 4143,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "雾港",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 571,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 4715,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 4346,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "redo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9061,
+   "variant": "ctrl_yx2:nothing_to_redo+nothing_to_redo",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 9765,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "rename_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 18828,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "回声改8"
+   },
+   "ms": 298,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 19126,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 2967,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 8,
+  "ok": 8,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 22476,
+  "per_op_ms": [
+   2120,
+   610,
+   276,
+   373,
+   312,
+   571,
+   4346,
+   9765,
+   298,
+   2967
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 343,
+    "scale": 0,
+    "seq": "0065"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.7,
+    "scale": 0,
+    "seq": "0065",
+    "dom_ms": 6.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.4,
+    "scale": 32,
+    "seq": "0065"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.1,
+    "scale": 33,
+    "seq": "0065"
+   },
+   {
+    "kind": "page_open",
+    "ms": 159,
+    "scale": 33,
+    "seq": "0065",
+    "how": "reload"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.7,
+    "scale": 35,
+    "seq": "0065"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.4,
+    "scale": 35,
+    "seq": "0065",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.5,
+    "scale": 51,
+    "seq": "0065"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.5,
+    "scale": 65,
+    "seq": "0065"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.9,
+    "scale": 81,
+    "seq": "0065"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.1,
+    "scale": 81,
+    "seq": "0065",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.1,
+    "scale": 92,
+    "seq": "0065"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.5,
+    "scale": 111,
+    "seq": "0065"
+   },
+   {
+    "kind": "page_open",
+    "ms": 139,
+    "scale": 111,
+    "seq": "0065",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:41:20.600Z",
+ "ended_at": "2026-12-25T14:41:43.076Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 65 --id 65 --profile undo --force"
+}

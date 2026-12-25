@@ -1,0 +1,133 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "unconfirmed_loss",
+   "chapter": "C1 第一章",
+   "at_op": 0,
+   "expected_excerpt": "⟦修表匠在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N1@⟧",
+   "actual_excerpt": "⟦⟧",
+   "diff": {
+    "at": 0,
+    "expected_length": 35,
+    "actual_length": 0,
+    "expected_only": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N1@",
+    "actual_only": ""
+   },
+   "context": "reopen_fresh_after_input",
+   "lost_chars": 35,
+   "confirmed_length": 0,
+   "warning_before": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saving",
+    "save_requests_started": 0,
+    "close_dialogs": 1,
+    "profile": "fresh"
+   },
+   "warning_after": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "server_equals_visible": true,
+   "server_equals_expected": false,
+   "dialogs": [
+    {
+     "type": "beforeunload",
+     "message": "",
+     "at_op": 0
+    }
+   ]
+  }
+ ],
+ "page": {
+  "heading": "第一章",
+  "paras": [
+   ""
+  ],
+  "para_ids": [
+   "01a2ada9-47b4-7a50-b3b9-be46620b3899"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2ada9-47b2-7732-bcc2-12176c477bc9",
+   "frontier": "",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2ada9-47b0-78f3-acd1-96f92c96390a",
+    "title": "第一章",
+    "current": true
+   }
+  ],
+  "count": "本章 0 字",
+  "focus": "BODY"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "修表匠在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N1@",
+   "confirmed": ""
+  }
+ ],
+ "saves": [],
+ "other_writes": [
+  {
+   "t": 399,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 417,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 41
+  },
+  {
+   "t": 484,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 499,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 12
+  },
+  {
+   "t": 2885,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 2913,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 10
+  }
+ ],
+ "dialogs": [
+  {
+   "type": "beforeunload",
+   "message": "",
+   "at_op": 0
+  }
+ ],
+ "page_errors": []
+}

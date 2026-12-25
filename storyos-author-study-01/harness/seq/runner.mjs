@@ -28,7 +28,7 @@ const CATEGORY = {
   new_chapter: 'structure', switch_chapter: 'structure', type_then_switch: 'structure', switch_then_type: 'structure', rename_chapter: 'structure', delete_chapter: 'structure',
   undo: 'undo_redo', redo: 'undo_redo',
   reload: 'lifecycle', type_then_reload: 'lifecycle', reopen: 'lifecycle', type_then_reopen: 'lifecycle', two_tab: 'lifecycle',
-  fault_on: 'fault', fault_off: 'fault', select_keys: 'input', lag_run: 'lifecycle',
+  fault_on: 'fault', fault_off: 'fault', select_keys: 'input', lag_run: 'lifecycle', rapid_switches: 'structure',
   ai_request: 'ai_candidate', ai_wait: 'ai_candidate', ai_type_while_running: 'ai_candidate', ai_edit_other: 'ai_candidate', ai_type_in_target: 'ai_candidate',
   ai_switch_while_running: 'ai_candidate', ai_accept: 'ai_candidate', ai_reject: 'ai_candidate', __tamper: 'selfcheck',
 };
@@ -38,7 +38,14 @@ async function createProject(run, title) {
   await run.page.goto(ORIGIN + '/', { waitUntil: 'load' });
   await run.page.getByLabel('项目标题').fill(title, { timeout: 15000 });
   await run.page.getByRole('button', { name: '创建项目' }).click();
-  await run.page.waitForURL(/\/projects\/[0-9a-f-]{36}$/, { timeout: 15000 });
+  // The creation of a Project can get a 503 answer from the Server. An author then clicks again.
+  for (let attempt = 0; ; attempt += 1) {
+    try { await run.page.waitForURL(/\/projects\/[0-9a-f-]{36}$/, { timeout: 6000 }); break; } catch (error) {
+      if (attempt >= 3) throw new Stop('blocked', '新建作品四次都没有成功');
+      run.observe('project_create_retry', { attempt: attempt + 1, page_text: (await run.page.locator('main').innerText().catch(() => '')).slice(0, 120) });
+      await run.page.getByRole('button', { name: '创建项目' }).click().catch(() => {});
+    }
+  }
   if (!await run.waitReady(null, 15000)) throw new Stop('blocked', '新作品的第一章没有打开');
   run.projectId = run.page.url().split('/').pop();
   const state = await run.read();
@@ -50,11 +57,12 @@ async function createProject(run, title) {
 }
 
 /** Runs one list of operations in a new Project. */
-export async function execute({ id, seed, profile, ops, fault, link, typeDelay = 45, verbose = false, tag = '', noLatency = false, timeoutMs }) {
+export async function execute({ id, seed, profile, ops, fault, link, typeDelay = 45, noPace = false, verbose = false, tag = '', noLatency = false, timeoutMs }) {
   const run = new Run({ id, seed, userIndex: 33 + (id % 8), link, verbose, noLatency, typeDelay });
   const loadStart = hostLoad();
+  run.noPace = noPace || process.argv.includes('--no-pace');
   const started = new Date();
-  const limit = timeoutMs ?? (link === 'real_model' ? 420000 : ops.some((o) => o.op === 'lag_run') ? 300000 : 180000);
+  const limit = timeoutMs ?? (link === 'real_model' ? 420000 : ops.some((o) => o.op === 'lag_run' || o.op === 'rapid_switches') ? 300000 : 240000);
   let result = 'pass';
   let blocked = null;
   let finalState = null;
@@ -116,11 +124,11 @@ export async function execute({ id, seed, profile, ops, fault, link, typeDelay =
   const sig = signature(run.records.length ? run.records : ops.map((o) => ({ op: o.op })), fault, link, typeDelay);
   const ended = new Date();
   return {
-    id: `seq-${run.label}`, seed, profile, link, injected_fault: fault, type_delay_ms: typeDelay, host_load: { start: loadStart, end: hostLoad() }, ops,
+    id: `seq-${run.label}`, seed, profile, link, injected_fault: fault, type_delay_ms: typeDelay, paced_wait_ms: run.pacedMs, answers_429: run.rateLimited, host_load: { start: loadStart, end: hostLoad() }, ops,
     signature: sig.key, signature_normalized: sig.normalized,
     result, blocked_reason: blocked, failures: run.failures,
     executed: run.records, observations: run.observations,
-    saves: { requests: run.saves.length, ok: run.saves.filter((s) => s.status >= 200 && s.status < 300 && !s.faulted).length, faulted: run.saves.filter((s) => s.faulted).length, failed: run.saves.filter((s) => !s.faulted && !(s.status >= 200 && s.status < 300)).length },
+    saves: { requests: run.saves.length, ok: run.saves.filter((s) => s.status >= 200 && s.status < 300 && !s.faulted).length, faulted: run.saves.filter((s) => s.faulted).length, failed: run.saves.filter((s) => !s.faulted && !(s.status >= 200 && s.status < 300)).length, natural_503: run.saves.filter((s) => !s.faulted && s.status === 503).length, outcome_query_polls: run.outcomePolls ?? 0 },
     dialogs: run.dialogs, page_errors: run.pageErrors.slice(0, 10),
     timings: { total_ms: ended - started, per_op_ms: run.records.map((r) => r.ms), samples: run.latency },
     evidence, started_at: started.toISOString(), ended_at: ended.toISOString(), sha: SHA,
@@ -134,10 +142,10 @@ async function minimize(seq, { verbose }) {
   const at = seq.failures[0]?.at_op ?? seq.ops.length - 1;
   let ops = seq.ops.slice(0, Math.min(seq.ops.length, at + 1));
   const trials = [];
-  const budgetEnd = Date.now() + 300000;
+  const budgetEnd = Date.now() + 150000;
   const idNumber = Number(seq.id.slice(4));
   const attempt = async (candidate, note) => {
-    const out = await execute({ id: idNumber, seed: seq.seed, profile: seq.profile, ops: candidate, fault: seq.injected_fault, link: seq.link, typeDelay: seq.type_delay_ms, verbose, tag: `-缩减${trials.length + 1}`, noLatency: true });
+    const out = await execute({ id: idNumber, seed: seq.seed, profile: seq.profile, ops: candidate, fault: seq.injected_fault, link: seq.link, typeDelay: seq.type_delay_ms, noPace: !!seq.no_pace, verbose, tag: `-缩减${trials.length + 1}`, noLatency: true });
     const same = sameFailure(out, seq);
     trials.push({ note, ops: candidate.length, result: out.result, invariant: out.failures[0]?.invariant ?? null, same });
     return same;
@@ -147,7 +155,9 @@ async function minimize(seq, { verbose }) {
   // A failure that a second run of the same operations does not give is not stable. It gets no reduction.
   if (!await attempt(seq.ops, 'same_sequence_again')) return { minimized_ops: seq.ops, minimize_trials: trials, minimized_verified: false, flaky: true };
   if (ops.length < seq.ops.length && !await attempt(ops, 'truncate_after_failure')) ops = [...seq.ops];
-  for (let i = 0; i < ops.length - 1 && trials.length < 14 && Date.now() < budgetEnd;) {
+  // A stuck save needs a long wait in each trial, so its reduction stops at the cut after the failing operation.
+  if (seq.failures[0]?.invariant === 'save_stuck') return { minimized_ops: ops, minimize_trials: trials, minimized_verified: true, flaky: false };
+  for (let i = 0; i < ops.length - 1 && trials.length < 7 && Date.now() < budgetEnd;) {
     if (ops[i].op === 'fault_on' || ops[i].op === 'fault_off') { i += 1; continue; }
     const candidate = [...ops.slice(0, i), ...ops.slice(i + 1)];
     if (await attempt(candidate, `remove ${i}:${ops[i].op}`)) ops = candidate; else i += 1;
@@ -159,7 +169,8 @@ async function runOne({ id, seed, profile, count, force, verbose }) {
   const file = seqFile(id);
   if (fs.existsSync(file) && !force) { console.log(`seq-${label(id)} 已有结果，跳过（--force 重跑）`); return JSON.parse(fs.readFileSync(file, 'utf8')); }
   const plan = generate(seed, profile, count);
-  let seq = await execute({ id, seed, profile, ops: plan.ops, fault: plan.fault, link: plan.link, typeDelay: plan.type_delay_ms, verbose });
+  let seq = await execute({ id, seed, profile, ops: plan.ops, fault: plan.fault, link: plan.link, typeDelay: plan.type_delay_ms, noPace: !!plan.no_pace, verbose });
+  seq.no_pace = !!plan.no_pace;
   seq.rerun = `node harness/seq/runner.mjs --seed ${seed} --id ${id} --profile ${profile}${count ? ` --ops ${count}` : ''} --force`;
   if (seq.result === 'fail') {
     Object.assign(seq, await minimize(seq, { verbose }));
@@ -273,7 +284,7 @@ async function main() {
     const file = path.resolve(STUDY, value('replay'));
     const seq = JSON.parse(fs.readFileSync(fs.existsSync(file) ? file : value('replay'), 'utf8'));
     const ops = flag('minimized') && seq.minimized_ops ? seq.minimized_ops : seq.ops;
-    const out = await execute({ id: Number(seq.id.slice(4)), seed: seq.seed, profile: seq.profile, ops, fault: seq.injected_fault, link: seq.link, typeDelay: seq.type_delay_ms, verbose, tag: '-复跑', noLatency: true });
+    const out = await execute({ id: Number(seq.id.slice(4)), seed: seq.seed, profile: seq.profile, ops, fault: seq.injected_fault, link: seq.link, typeDelay: seq.type_delay_ms, noPace: !!seq.no_pace, verbose, tag: '-复跑', noLatency: true });
     console.log(JSON.stringify({ id: seq.id, replayed_ops: ops.length, result: out.result, blocked_reason: out.blocked_reason, failures: out.failures, original_result: seq.result, original_invariant: seq.failures[0]?.invariant ?? null }, null, 1));
     process.exit(out.result === 'pass' ? 0 : 1);
   }
@@ -301,4 +312,4 @@ async function main() {
   process.exit(2);
 }
 
-await main();
+if (process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(new URL(import.meta.url).pathname)) await main();

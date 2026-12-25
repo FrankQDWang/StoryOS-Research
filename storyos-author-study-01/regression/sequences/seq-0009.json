@@ -1,0 +1,560 @@
+{
+ "id": "seq-0009",
+ "seed": 9,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 1.83,
+  "end": 1.5
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在堤岸尽头用粉笔在地上画了一条线，风忽然停了。"
+  },
+  {
+   "op": "paste",
+   "sel": 1156,
+   "size": 3000,
+   "multi": false,
+   "text_seed": 946683702
+  },
+  {
+   "op": "punct",
+   "sel": 668,
+   "body": "——啊？——嗯。——哦……好吧；就这样、就这样。"
+  },
+  {
+   "op": "backspace",
+   "sel": 7571,
+   "n": 3
+  },
+  {
+   "op": "enter",
+   "sel": 2734,
+   "where": "mid"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6876,
+   "where": "end",
+   "body": "卖盐的女人在灯塔底下的石阶上用粉笔在地上画了一条线，钟敲了四下。"
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 9619
+  },
+  {
+   "op": "compose",
+   "sel": 6803,
+   "ime": [
+    "y",
+    "u",
+    "y",
+    "e",
+    "雨夜"
+   ],
+   "step_ms": 30
+  },
+  {
+   "op": "type_fast",
+   "sel": 9870,
+   "where": "end",
+   "body": "守灯的人在堤岸尽头把一封没有署名的信折了又折，没有回头。"
+  },
+  {
+   "op": "compose",
+   "sel": 4447,
+   "ime": [
+    "d",
+    "eng",
+    "t",
+    "a",
+    "灯塔"
+   ],
+   "step_ms": 30
+  },
+  {
+   "op": "backspace_join",
+   "sel": 8558
+  },
+  {
+   "op": "backspace_join",
+   "sel": 8926
+  },
+  {
+   "op": "type_fast",
+   "sel": 4964,
+   "where": "mid",
+   "body": "送信的邮差在堤岸尽头数着远处的桅灯，门在身后合上。"
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 2286
+  }
+ ],
+ "signature": "7ecd436a81bcf3ed",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>paste|3000|small,p1,c1,hist,nofault|>punct|end|large,p1,c1,hist,nofault|>backspace|many|large,p1,c1,hist,nofault|>enter|mid:only_para|large,p1,c1,hist,nofault|>type_fast|end|large,p2-3,c1,hist,nofault|>backspace_empty|empty_para|large,p2-3,c1,hist,nofault|>compose|linux_synthetic_composition|large,p2-3,c1,hist,nofault|fast>type_fast|end|large,p2-3,c1,hist,nofault|>compose|linux_synthetic_composition|large,p2-3,c1,hist,nofault|fast>backspace_join|text_para|large,p2-3,c1,hist,nofault|>backspace_join|text_first_line|large,p1,c1,hist,nofault|>type_fast|mid|large,p1,c1,hist,nofault|>backspace_empty|empty_para|large,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 432,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在堤岸尽头用粉笔在地上画了一条线，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 19
+    }
+   },
+   "ms": 913,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1347,
+   "variant": "3000",
+   "resolved": {
+    "para": 0,
+    "chars": 2988
+   },
+   "ms": 601,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "punct",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 1949,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "——啊？——嗯。——哦……好吧；就这样、就这样。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 30,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 1119,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 3069,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 3
+   },
+   "ms": 649,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 3719,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 2735
+   },
+   "ms": 689,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 4409,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在灯塔底下的石阶上用粉笔在地上画了一条线，钟敲了四下。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 22
+    }
+   },
+   "ms": 1202,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "backspace_empty",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 5612,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 2,
+    "presses": 2
+   },
+   "ms": 1974,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "compose",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 7587,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 1,
+    "commit": "雨夜",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 835,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 8423,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在堤岸尽头把一封没有署名的信折了又折，没有回头。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 1157,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "compose",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 9580,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 1,
+    "commit": "灯塔",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 738,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "backspace_join",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 10319,
+   "variant": "text_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1378,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "backspace_join",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 11698,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 991,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "type_fast",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 12690,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 1842,
+    "text": "送信的邮差在堤岸尽头数着远处的桅灯，门在身后合上。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 13
+    }
+   },
+   "ms": 1114,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "backspace_empty",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 13805,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1976,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 6,
+   "presses": 2,
+   "empty_paragraph": true
+  },
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 10,
+   "presses": 2,
+   "empty_paragraph": false
+  },
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 13,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 19,
+  "ok": 19,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 16124,
+  "per_op_ms": [
+   913,
+   601,
+   1119,
+   649,
+   689,
+   1202,
+   1974,
+   835,
+   1157,
+   738,
+   1378,
+   991,
+   1114,
+   1976
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 323,
+    "scale": 0,
+    "seq": "0009"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.8,
+    "scale": 0,
+    "seq": "0009",
+    "dom_ms": 6.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 33,
+    "scale": 33,
+    "seq": "0009"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 7.3,
+    "scale": 3021,
+    "seq": "0009",
+    "pasted": 2988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.8,
+    "scale": 3021,
+    "seq": "0009"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.3,
+    "scale": 3021,
+    "seq": "0009",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19,
+    "scale": 3051,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 23.3,
+    "scale": 3048,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.5,
+    "scale": 3049,
+    "seq": "0009"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.9,
+    "scale": 3049,
+    "seq": "0009",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 3087,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.5,
+    "scale": 3088,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.3,
+    "scale": 3088,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 3088,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 3089,
+    "seq": "0009"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.8,
+    "scale": 3089,
+    "seq": "0009",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 3123,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 3125,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 3125,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 3125,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.3,
+    "scale": 3124,
+    "seq": "0009"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5,
+    "scale": 3124,
+    "seq": "0009",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 3155,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 3156,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 3156,
+    "seq": "0009"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 3156,
+    "seq": "0009"
+   },
+   {
+    "kind": "page_open",
+    "ms": 105,
+    "scale": 3155,
+    "seq": "0009",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:30:27.470Z",
+ "ended_at": "2026-12-25T14:30:43.594Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 9 --id 9 --profile input --force"
+}

@@ -1,0 +1,607 @@
+{
+ "id": "seq-0011",
+ "seed": 11,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 150,
+ "host_load": {
+  "start": 0.89,
+  "end": 1.59
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "卖盐的女人在旧仓库的二楼替别人守了一夜的炉火，没有回头。"
+  },
+  {
+   "op": "enter",
+   "sel": 2775,
+   "where": "end"
+  },
+  {
+   "op": "compose",
+   "sel": 5033,
+   "ime": [
+    "zh",
+    "ong",
+    "w",
+    "en",
+    "中文"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "backspace_join",
+   "sel": 8526
+  },
+  {
+   "op": "type_during_save",
+   "sel": 2335,
+   "body": "她的弟弟在堤岸尽头把半截蜡烛按灭在碗里，没有回头。",
+   "body2": "她的弟弟在没有路牌的岔口用粉笔在地上画了一条线，没有回头。",
+   "gap_ms": 255
+  },
+  {
+   "op": "compose",
+   "sel": 2726,
+   "ime": [
+    "ni",
+    "h",
+    "ao",
+    "你好"
+   ],
+   "step_ms": 700
+  },
+  {
+   "op": "emoji",
+   "sel": 909,
+   "body": "她笑了😀😂🤣然后哭了"
+  },
+  {
+   "op": "type_paused",
+   "sel": 1720,
+   "chunks": [
+    "她的弟弟在晒网的空场边把一封",
+    "测绘员在晒网的空场边翻出一张褪"
+   ],
+   "pause_ms": 810
+  },
+  {
+   "op": "type_paused",
+   "sel": 9195,
+   "chunks": [
+    "阿禾在漏雨的候船室",
+    "送信的邮差在退潮后的滩涂上等一艘迟"
+   ],
+   "pause_ms": 973
+  },
+  {
+   "op": "type_paused",
+   "sel": 7550,
+   "chunks": [
+    "老周在晒网的空场边",
+    "测绘员在漏雨的候船室里替别人守了一",
+    "船上的少年在没有路牌的岔口用"
+   ],
+   "pause_ms": 700
+  },
+  {
+   "op": "backspace_empty",
+   "sel": 3801
+  },
+  {
+   "op": "type_during_save",
+   "sel": 3182,
+   "body": "渡口的哑巴在漏雨的候船室里把一封没有署名的信折了又折，风忽然停了。",
+   "body2": "阿禾在漏雨的候船室里替别人守了一夜的炉火，没有回头。",
+   "gap_ms": 300
+  },
+  {
+   "op": "paste",
+   "sel": 4335,
+   "size": 3000,
+   "multi": false,
+   "text_seed": 56202593
+  },
+  {
+   "op": "type_fast",
+   "sel": 2492,
+   "where": "end",
+   "body": "船上的少年在退潮后的滩涂上听见有人喊自己的小名，天就亮了。"
+  }
+ ],
+ "signature": "e674ad445b4ad726",
+ "signature_normalized": "none;none;type150ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|slow_choice>backspace_join|text_para|small,p2-3,c1,hist,nofault|>type_during_save|save_between|small,p1,c1,hist,nofault|gap255>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|slow_choice>emoji|end|small,p1,c1,hist,nofault|>type_paused|chunks2|small,p1,c1,hist,nofault|paused>type_paused|chunks2|small,p1,c1,hist,nofault|paused>type_paused|chunks3|small,p1,c1,hist,nofault|paused>backspace_empty|empty_para|small,p1,c1,hist,nofault|>type_during_save|save_between|small,p1,c1,hist,nofault|gap300>paste|3000|small,p1,c1,hist,nofault|>type_fast|end|large,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 334,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在旧仓库的二楼替别人守了一夜的炉火，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 159
+    }
+   },
+   "ms": 5548,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5882,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 689,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 6572,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 1,
+    "commit": "中文",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3511,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace_join",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10083,
+   "variant": "text_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1379,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_during_save",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 11463,
+   "variant": "save_between",
+   "timing": "gap255",
+   "resolved": {
+    "para": 0,
+    "saves_started": 1,
+    "save_open_at_second_input": false
+   },
+   "ms": 11197,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 22660,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "你好",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 2543,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "emoji",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 25204,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她笑了😀😂🤣然后哭了@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 16,
+     "delay_ms": 150,
+     "real_ms_per_char": 156,
+     "max_gap_ms": 157
+    }
+   },
+   "ms": 3111,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 28316,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 6499,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 34816,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 6327,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 41144,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 8820,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "backspace_empty",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 49965,
+   "variant": "empty_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1973,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "type_during_save",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 51939,
+   "variant": "save_between",
+   "timing": "gap300",
+   "resolved": {
+    "para": 0,
+    "saves_started": 1,
+    "save_open_at_second_input": false
+   },
+   "ms": 11634,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 63574,
+   "variant": "3000",
+   "resolved": {
+    "para": 0,
+    "chars": 2990
+   },
+   "ms": 697,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "type_fast",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 64271,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在退潮后的滩涂上听见有人喊自己的小名，天就亮了。@C1N12@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 150,
+     "real_ms_per_char": 155,
+     "max_gap_ms": 157
+    }
+   },
+   "ms": 6158,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 3,
+   "presses": 2,
+   "empty_paragraph": false
+  },
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 10,
+   "presses": 2,
+   "empty_paragraph": true
+  }
+ ],
+ "saves": {
+  "requests": 24,
+  "ok": 24,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 70803,
+  "per_op_ms": [
+   5548,
+   689,
+   3511,
+   1379,
+   11197,
+   2543,
+   3111,
+   6499,
+   6327,
+   8820,
+   1973,
+   11634,
+   697,
+   6158
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 259,
+    "scale": 0,
+    "seq": "0011"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.8,
+    "scale": 0,
+    "seq": "0011",
+    "dom_ms": 5.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 34,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.1,
+    "scale": 35,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 37,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.5,
+    "scale": 37,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 37,
+    "seq": "0011"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3,
+    "scale": 36,
+    "seq": "0011",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 36,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 102,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 102,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.3,
+    "scale": 104,
+    "seq": "0011"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.2,
+    "scale": 104,
+    "seq": "0011",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.1,
+    "scale": 123,
+    "seq": "0011"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.9,
+    "scale": 123,
+    "seq": "0011",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.6,
+    "scale": 137,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17,
+    "scale": 158,
+    "seq": "0011"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.6,
+    "scale": 158,
+    "seq": "0011",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.9,
+    "scale": 167,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 190,
+    "seq": "0011"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.8,
+    "scale": 190,
+    "seq": "0011",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.1,
+    "scale": 199,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 216,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 236,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 237,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.4,
+    "scale": 237,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.9,
+    "scale": 237,
+    "seq": "0011"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 236,
+    "seq": "0011",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 236,
+    "seq": "0011"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 307,
+    "seq": "0011"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 6.3,
+    "scale": 3297,
+    "seq": "0011",
+    "pasted": 2990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 3297,
+    "seq": "0011"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 3297,
+    "seq": "0011",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 3333,
+    "seq": "0011"
+   },
+   {
+    "kind": "page_open",
+    "ms": 121,
+    "scale": 3333,
+    "seq": "0011",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:17:23.327Z",
+ "ended_at": "2026-12-25T14:18:34.130Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 11 --id 11 --profile input --force"
+}

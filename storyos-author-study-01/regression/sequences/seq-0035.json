@@ -1,0 +1,462 @@
+{
+ "id": "seq-0035",
+ "seed": 35,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 0.97,
+  "end": 0.82
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在退潮后的滩涂上把怀表贴在耳朵上，没有回头。"
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 9967,
+   "body": "卖盐的女人在没有路牌的岔"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2717
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 9094
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 9270
+  },
+  {
+   "op": "enter",
+   "sel": 433,
+   "where": "end"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 6584,
+   "body": "渡口的哑巴在漏雨的候船室里把一封没有署名的信折了又折，门在身后合上。",
+   "gap_ms": 120
+  },
+  {
+   "op": "rename_chapter",
+   "title": "长堤"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 2796
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 9307
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 525,
+   "body": "测绘员在漏雨的候船室里数"
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 900
+  },
+  {
+   "op": "rename_chapter",
+   "title": "长堤"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 3956
+  }
+ ],
+ "signature": "3246fd9c9fafab65",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>switch_then_type|end|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>delete_chapter|skipped_single_chapter|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_then_switch|end|small,p2-3,c1,hist,nofault|>rename_chapter|current|small,p2-3,c1,hist,nofault|>switch_chapter|same_chapter|small,p2-3,c1,hist,nofault|>delete_chapter|skipped_single_chapter|small,p2-3,c1,hist,nofault|>switch_then_type|end|small,p2-3,c1,hist,nofault|>undo|x3:page_step+act_rename+page_step|small,p2-3,c1,hist,nofault|gap900>rename_chapter|current|small,p2-3,c1,hist,nofault|>switch_chapter|same_chapter|small,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 323,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在退潮后的滩涂上把怀表贴在耳朵上，没有回头。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2019,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "switch_then_type",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2343,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在没有路牌的岔@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 50
+    }
+   },
+   "ms": 1523,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3867,
+   "variant": "same_chapter",
+   "ms": 682,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "delete_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4549,
+   "variant": "skipped_single_chapter",
+   "ms": 97,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4647,
+   "variant": "same_chapter",
+   "ms": 416,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5063,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 427,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_then_switch",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5491,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在漏雨的候船室里把一封没有署名的信折了又折，门在身后合上。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 40,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 2608,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "rename_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8099,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "长堤改7"
+   },
+   "ms": 450,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8550,
+   "variant": "same_chapter",
+   "ms": 414,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "delete_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8965,
+   "variant": "skipped_single_chapter",
+   "ms": 98,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "switch_then_type",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9063,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "测绘员在漏雨的候船室里数@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 1274,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10338,
+   "variant": "x3:page_step+act_rename+page_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "act_rename",
+      "exact": true,
+      "target": "rename",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 3436,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "rename_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 13775,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "长堤改12"
+   },
+   "ms": 360,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 14135,
+   "variant": "same_chapter",
+   "ms": 411,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "act_rename",
+   "exact": true,
+   "target": "rename",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 7,
+  "ok": 7,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 14870,
+  "per_op_ms": [
+   2019,
+   1523,
+   682,
+   97,
+   416,
+   427,
+   2608,
+   450,
+   414,
+   98,
+   1274,
+   3436,
+   360,
+   411
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 257,
+    "scale": 0,
+    "seq": "0035"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.7,
+    "scale": 0,
+    "seq": "0035",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.7,
+    "scale": 33,
+    "seq": "0035"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.9,
+    "scale": 33,
+    "seq": "0035",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 51,
+    "seq": "0035"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 52,
+    "seq": "0035"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.8,
+    "scale": 52,
+    "seq": "0035",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 92,
+    "seq": "0035"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9,
+    "scale": 92,
+    "seq": "0035",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 110,
+    "seq": "0035"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 110,
+    "seq": "0035"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.6,
+    "scale": 110,
+    "seq": "0035",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 92,
+    "seq": "0035"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.3,
+    "scale": 92,
+    "seq": "0035",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 96,
+    "scale": 52,
+    "seq": "0035",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:32:01.682Z",
+ "ended_at": "2026-12-25T14:32:16.552Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 35 --id 35 --profile structure --force"
+}

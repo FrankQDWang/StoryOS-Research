@@ -1,0 +1,631 @@
+{
+ "id": "seq-0057",
+ "seed": 57,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 5.74,
+  "end": 5.5
+ },
+ "ops": [
+  {
+   "op": "enter",
+   "sel": 6689,
+   "where": "end"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 900
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "select_replace",
+   "sel": 890,
+   "len": 5,
+   "body": "守灯的人在晒网的空"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 900
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "enter",
+   "sel": 1088,
+   "where": "end"
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 2,
+   "gap_ms": 120
+  },
+  {
+   "op": "paste",
+   "sel": 3315,
+   "size": 1000,
+   "multi": true,
+   "text_seed": 422153795
+  },
+  {
+   "op": "select_replace",
+   "sel": 3972,
+   "len": 4,
+   "body": "守灯的人在晒"
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 900
+  }
+ ],
+ "signature": "667168e92b10ae6b",
+ "signature_normalized": "none;none;type8ms;enter|end:only_para|empty,p1,c1,nohist,nofault|>undo|x2:page_step+nothing|small,p2-3,c1,hist,nofault|gap900>undo|x1:nothing|empty,p1,c1,nohist,nofault|gap120>select_replace|end|empty,p1,c1,nohist,nofault|>undo|x2:page_step+nothing|small,p1,c1,hist,nofault|gap900>undo|x1:nothing|empty,p1,c1,nohist,nofault|gap120>undo|x2:nothing+nothing|empty,p1,c1,nohist,nofault|gap400>enter|end:only_para|empty,p1,c1,nohist,nofault|>redo|ctrl_yx2:nothing_to_redo+nothing_to_redo|small,p2-3,c1,hist,nofault|gap120>paste|1000_multi|small,p2-3,c1,hist,nofault|>select_replace|end|mid,p4+,c1,hist,nofault|>undo|x3:page_step+page_step+page_step|mid,p4+,c1,hist,nofault|gap900",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "enter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 492,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 452,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 945,
+   "variant": "x2:page_step+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 6113,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "undo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 7059,
+   "variant": "x1:nothing",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 4683,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "select_replace",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 11743,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在晒网的空@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 15,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 772,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 12516,
+   "variant": "x2:page_step+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 6097,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "undo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 18613,
+   "variant": "x1:nothing",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 4686,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "undo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 23306,
+   "variant": "x2:nothing+nothing",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 9490,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "enter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 32797,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 622,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "redo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 33420,
+   "variant": "ctrl_yx2:nothing_to_redo+nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 9467,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "paste",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 42888,
+   "variant": "1000_multi",
+   "resolved": {
+    "para": 1,
+    "chars": 990
+   },
+   "ms": 522,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "select_replace",
+   "pre": "mid,p4+,c1,hist,nofault",
+   "t": 43411,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在晒@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 12,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 14
+    }
+   },
+   "ms": 821,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "undo",
+   "pre": "mid,p4+,c1,hist,nofault",
+   "t": 44233,
+   "variant": "x3:page_step+page_step+page_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "paste",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "enter",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 3430,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "page_step",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 2,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 4,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 6,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "page_step",
+   "exact": true,
+   "target": "paste",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "page_step",
+   "exact": true,
+   "target": "enter",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 10,
+  "ok": 10,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 48014,
+  "per_op_ms": [
+   452,
+   6113,
+   4683,
+   772,
+   6097,
+   4686,
+   9490,
+   622,
+   9467,
+   522,
+   821,
+   3430
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 407,
+    "scale": 0,
+    "seq": "0057"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.1,
+    "scale": 1,
+    "seq": "0057"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 29.7,
+    "scale": 1,
+    "seq": "0057"
+   },
+   {
+    "kind": "undo",
+    "ms": 12.4,
+    "scale": 1,
+    "seq": "0057",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.8,
+    "scale": 0,
+    "seq": "0057",
+    "dom_ms": 4.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.2,
+    "scale": 15,
+    "seq": "0057"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.4,
+    "scale": 15,
+    "seq": "0057"
+   },
+   {
+    "kind": "undo",
+    "ms": 8.2,
+    "scale": 15,
+    "seq": "0057",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 28.8,
+    "scale": 1,
+    "seq": "0057"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 9.8,
+    "scale": 991,
+    "seq": "0057",
+    "pasted": 990
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.7,
+    "scale": 991,
+    "seq": "0057"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.6,
+    "scale": 991,
+    "seq": "0057",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.2,
+    "scale": 1003,
+    "seq": "0057"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.5,
+    "scale": 1003,
+    "seq": "0057"
+   },
+   {
+    "kind": "undo",
+    "ms": 4,
+    "scale": 1003,
+    "seq": "0057",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.8,
+    "scale": 991,
+    "seq": "0057"
+   },
+   {
+    "kind": "undo",
+    "ms": 4.8,
+    "scale": 991,
+    "seq": "0057",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.1,
+    "scale": 1,
+    "seq": "0057"
+   },
+   {
+    "kind": "undo",
+    "ms": 3.8,
+    "scale": 1,
+    "seq": "0057",
+    "via": "page"
+   },
+   {
+    "kind": "page_open",
+    "ms": 114,
+    "scale": 0,
+    "seq": "0057",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:38:58.116Z",
+ "ended_at": "2026-12-25T14:39:46.130Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 57 --id 57 --profile undo --force"
+}

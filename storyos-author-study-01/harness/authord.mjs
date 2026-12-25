@@ -30,6 +30,8 @@ const log = (file, record) => fs.appendFileSync(file, JSON.stringify(record) + '
 let seq = fs.existsSync(eventsPath) ? fs.readFileSync(eventsPath, 'utf8').split('\n').filter(Boolean).length : 0;
 
 const browser = await chromium.launch();
+// A daemon without its browser is of no use: it stops, and the next command of the session starts a new one.
+browser.on('disconnected', () => { try { fs.rmSync(path.join(dir, 'daemon.json'), { force: true }); } catch {} process.exit(1); });
 let context;
 let pages = [];
 let page;

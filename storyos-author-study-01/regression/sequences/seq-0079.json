@@ -1,0 +1,486 @@
+{
+ "id": "seq-0079",
+ "seed": 79,
+ "profile": "lifecycle",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 7.01,
+  "end": 6.43
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "渡口的哑巴在挂着铜铃的门廊下数着远处的桅灯，钟敲了四下。"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "type_fast",
+   "sel": 9211,
+   "where": "start",
+   "body": "老周在灯塔底下的石阶上等一艘迟到了三天的船，风忽然停了。"
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 3405,
+   "body": "船上的少年在漏雨的候船室里翻出一张褪色的海图，门在身后合上。",
+   "gap_ms": 100
+  },
+  {
+   "op": "undo",
+   "times": 5,
+   "gap_ms": 900
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 6830
+  },
+  {
+   "op": "paste",
+   "sel": 6351,
+   "size": 8000,
+   "multi": false,
+   "text_seed": 419761604
+  },
+  {
+   "op": "type_fast",
+   "sel": 8074,
+   "where": "end",
+   "body": "修表匠在挂着铜铃的门廊下看着雾一寸一寸地退，门在身后合上。"
+  },
+  {
+   "op": "reopen",
+   "profile": "fresh"
+  }
+ ],
+ "signature": "3723d1036be68e1b",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>reload|settled|small,p1,c1,hist,nofault|>reload|settled|small,p1,c1,nohist,nofault|>type_fast|start|small,p1,c1,nohist,nofault|>type_then_reload|no_save_started|small,p1,c1,hist,nofault|gap100>undo|x5:server_step+nothing+nothing+nothing+nothing|small,p1,c1,nohist,nofault|gap900>reopen|same|empty,p1,c1,nohist,nofault|>switch_chapter|same_chapter|empty,p1,c1,nohist,nofault|>paste|8000|empty,p1,c1,nohist,nofault|>type_fast|end|large,p1,c1,hist,nofault|>reopen|fresh|large,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 1227,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在挂着铜铃的门廊下数着远处的桅灯，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 56,
+     "max_gap_ms": 67
+    }
+   },
+   "ms": 2378,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3606,
+   "variant": "settled",
+   "ms": 233,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "reload",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 3840,
+   "variant": "settled",
+   "ms": 243,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "type_fast",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 4086,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "老周在灯塔底下的石阶上等一艘迟到了三天的船，风忽然停了。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 54,
+     "max_gap_ms": 63
+    }
+   },
+   "ms": 2295,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6381,
+   "variant": "no_save_started",
+   "timing": "gap100",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 0,
+    "save_state_before": "saving"
+   },
+   "ms": 2600,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "undo",
+   "pre": "small,p1,c1,nohist,nofault",
+   "t": 8982,
+   "variant": "x5:server_step+nothing+nothing+nothing+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "server_step",
+      "exact": false,
+      "target": "type",
+      "announcement": null,
+      "status": null,
+      "actual": "other_history_state"
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "actual": "other_history_state"
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 20781,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "reopen",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 29764,
+   "variant": "same",
+   "ms": 889,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "switch_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 30654,
+   "variant": "same_chapter",
+   "ms": 444,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "paste",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 31099,
+   "variant": "8000",
+   "resolved": {
+    "para": 0,
+    "chars": 7988
+   },
+   "ms": 473,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 31573,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在挂着铜铃的门廊下看着雾一寸一寸地退，门在身后合上。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 53,
+     "max_gap_ms": 65
+    }
+   },
+   "ms": 2595,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "reopen",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 34169,
+   "variant": "fresh",
+   "ms": 944,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo_grouping",
+   "at_op": 5,
+   "how": "server_step",
+   "exact": false,
+   "target": "type",
+   "announcement": null,
+   "status": null,
+   "actual": "other_history_state",
+   "expected_length": 34,
+   "actual_length": 68,
+   "restored_text": false
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo_grouping",
+   "at_op": 5,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "actual": "other_history_state",
+   "expected_length": 68,
+   "actual_length": 0,
+   "restored_text": false
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  }
+ ],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 35571,
+  "per_op_ms": [
+   2378,
+   233,
+   243,
+   2295,
+   2600,
+   20781,
+   889,
+   444,
+   473,
+   2595,
+   944
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 927,
+    "scale": 0,
+    "seq": "0079"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.3,
+    "scale": 0,
+    "seq": "0079",
+    "dom_ms": 9.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.6,
+    "scale": 34,
+    "seq": "0079"
+   },
+   {
+    "kind": "page_open",
+    "ms": 125,
+    "scale": 34,
+    "seq": "0079",
+    "how": "reload"
+   },
+   {
+    "kind": "page_open",
+    "ms": 139,
+    "scale": 34,
+    "seq": "0079",
+    "how": "reload"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.5,
+    "scale": 34,
+    "seq": "0079",
+    "dom_ms": 3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.9,
+    "scale": 68,
+    "seq": "0079"
+   },
+   {
+    "kind": "page_open",
+    "ms": 112,
+    "scale": 104,
+    "seq": "0079",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.4,
+    "scale": 104,
+    "seq": "0079"
+   },
+   {
+    "kind": "undo",
+    "ms": 6.3,
+    "scale": 104,
+    "seq": "0079",
+    "via": "server"
+   },
+   {
+    "kind": "undo",
+    "ms": 2.1,
+    "scale": 68,
+    "seq": "0079",
+    "via": "server"
+   },
+   {
+    "kind": "undo",
+    "ms": 6.2,
+    "scale": 68,
+    "seq": "0079",
+    "via": "server"
+   },
+   {
+    "kind": "page_open",
+    "ms": 337,
+    "scale": 0,
+    "seq": "0079",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 17.2,
+    "scale": 7988,
+    "seq": "0079",
+    "pasted": 7988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.2,
+    "scale": 7988,
+    "seq": "0079"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16,
+    "scale": 7988,
+    "seq": "0079",
+    "dom_ms": 8.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 8023,
+    "seq": "0079"
+   },
+   {
+    "kind": "page_open",
+    "ms": 343,
+    "scale": 8023,
+    "seq": "0079",
+    "how": "reopen_fresh"
+   },
+   {
+    "kind": "page_open",
+    "ms": 184,
+    "scale": 8023,
+    "seq": "0079",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:45:33.601Z",
+ "ended_at": "2026-12-25T14:46:09.172Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 79 --id 79 --profile lifecycle --force"
+}

@@ -1,0 +1,14 @@
+{"seq":1,"ts":"2026-12-25T14:16:36.468Z","ctx":1,"note":"看首页","cmd":"home","result":{"ok":false,"ms":1,"error":"page.goto: Target page, context or browser has been closed"}}
+{"seq":2,"ts":"2026-12-25T14:16:38.368Z","ctx":2,"note":"浏览器似乎已关闭，重新打开","cmd":"reopen","result":{"ok":false,"ms":1,"error":"browser.newContext: Target page, context or browser has been closed"}}
+{"seq":3,"ts":"2026-12-25T14:16:44.152Z","ctx":2,"cmd":"snap","result":{"ok":true,"ms":1,"url":"blank"},"snapshot_chars":90}
+{"seq":4,"ts":"2026-12-25T14:16:44.198Z","ctx":2,"cmd":"newtab","result":{"ok":false,"ms":0,"error":"browserContext.newPage: Target page, context or browser has been closed"}}
+{"seq":5,"ts":"2026-12-25T14:16:44.246Z","ctx":2,"cmd":"reload","result":{"ok":false,"ms":0,"error":"page.reload: Target page, context or browser has been closed"}}
+{"seq":6,"ts":"2026-12-25T14:16:48.940Z","ctx":2,"cmd":"help","result":{"ok":false,"ms":0,"error":"unknown command help"}}
+{"seq":7,"ts":"2026-12-25T14:16:48.990Z","ctx":3,"cmd":"reopen","result":{"ok":false,"ms":0,"error":"browser.newContext: Target page, context or browser has been closed"}}
+{"seq":8,"ts":"2026-12-25T14:16:49.044Z","ctx":3,"cmd":"home","result":{"ok":false,"ms":1,"error":"page.goto: Target page, context or browser has been closed"}}
+{"seq":9,"ts":"2026-12-25T14:17:35.883Z","ctx":4,"note":"第三次尝试重新打开浏览器","cmd":"reopen","result":{"ok":false,"ms":1,"error":"browser.newContext: Target page, context or browser has been closed"}}
+{"seq":10,"ts":"2026-12-25T14:17:35.930Z","ctx":4,"cmd":"tab","index":0,"result":{"ok":false,"ms":0,"error":"page.bringToFront: Target page, context or browser has been closed"}}
+{"seq":11,"ts":"2026-12-25T14:17:35.976Z","ctx":4,"cmd":"shot","name":"00-browser-closed","result":{"ok":false,"ms":0,"error":"page.screenshot: Target page, context or browser has been closed"}}
+{"seq":12,"ts":"2026-12-25T14:17:54.337Z","ctx":4,"cmd":"mark","task":"T1","state":"start","result":{"ok":true,"ms":0,"url":"blank","task":"T1","state":"start"}}
+{"seq":13,"ts":"2026-12-25T14:17:54.383Z","ctx":4,"note":"T1 开始前最后一次尝试打开首页","cmd":"home","result":{"ok":false,"ms":0,"error":"page.goto: Target page, context or browser has been closed"}}
+{"seq":14,"ts":"2026-12-25T14:17:54.429Z","ctx":4,"note":"浏览器进程已关闭，home/reopen/newtab/reload/snap/shot 全部报错 Target page, context or browser has been closed，从未看到网站","cmd":"mark","task":"T1","state":"abandoned","result":{"ok":true,"ms":0,"url":"blank","task":"T1","state":"abandoned"}}

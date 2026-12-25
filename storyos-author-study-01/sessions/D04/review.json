@@ -1,0 +1,206 @@
+{
+  "session": "D04",
+  "result_file_present": true,
+  "real_model_runs": 1,
+  "tasks": [
+    {
+      "id": "T1",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "开始/结束标记齐全（seq 9、27），其间 10 次真实动作全是 press/type，全会话没有任何 click 命令，“不用鼠标”成立。seq 25、26 的屏幕读取与 drafts/p1+p2+p3（14:17:57 写好，早于输入）逐字相等，267 字 3 段；截图 0022 显示三段和“本章 269 字”。“本章 83/188 字”和“保存中”这两处中间反馈没有截图，只有网络记录里对应的保存请求。"
+    },
+    {
+      "id": "T2",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq 28、37，5 次键盘动作。我用 p1/p2/p3 独立推出“移句之后”的预期文本，与 seq 35 的屏幕读取逐字相等；左移 98 次、选中 19 字的数目也与草稿算出的一致。截图 0031 显示选区和“选中文字”浮层（19 字），0036 显示那句话在第三段末尾。“剪切后本章 250 字”没有截图。注意 drafts/expected-ch1-after-T2.txt 与读取在同一秒写出，不能单独当作事前预期，所以我另行推算了一遍。"
+    },
+    {
+      "id": "T3",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq 38、83，22 次键盘动作。每个按键的结果可由三处互证：事件里的行数变化、网络记录里一键一次的保存请求、截图。段首第 1 次退格只去缩进（0042，字数仍 269，有 1 次保存）；第 2 次并段；回车重新分段后缩进恢复（0048）。空段落第 1 次退格后字数仍是 270（0053）。章首退格去掉第一段缩进（0070），第 2、3 次无变化（0076 与 0070 文件大小相同，且无保存请求），Ctrl+Z 恢复（0079）。5 次读取（seq 47、65、74、78、82）都与预期逐字相等。文字核对比的是纯文本，缩进有无只靠截图。"
+    },
+    {
+      "id": "T4",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq 84、160；5 次输入之间各有 2 秒等待，29 次 Ctrl+Z、29 次 Ctrl+Y 都是单独的命令。撤销区间内正好 26 次保存请求，第 27–29 次没有请求也没有变化；重做同样是 26 次。第 9、15、19 次撤销页面行数不变但各有一次保存请求。截图 0128 显示“本章 0 字”，0159 显示四段都有缩进、“本章 329 字”；seq 98（撤销前）与 seq 158（重做后）的读取都与预期逐字相等。逐次的字数序列（329→320→…→270）事件文件没有保存（只记了变化行数），它与五句的字数 9、14、14、8、14 自洽，但只能算作者自述。"
+    },
+    {
+      "id": "T5",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq 161、188，13 次键盘动作，没有 click。网络记录有新建章请求（200）和三次切章。截图 0178 显示提示“无法撤销：最近的修改在《第二章》里，请先到那一章撤销。”和目录“第一章”上的焦点框。两次 Ctrl+Z（seq 176、181）之后都没有任何保存请求；seq 182、187 的读取显示第一章 326 字、第二章 61 字与预期逐字相等。第二次 Ctrl+Z 时焦点是否真的在第一章正文里没有截图，但 Tab 7 次的落点与 last-snapshot.txt 里的焦点顺序一致。"
+    },
+    {
+      "id": "T6",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq 189、210。Tab 两次后输入并回车发送，网络记录有一次助手请求（202），trace.jsonl 里该请求已完成，两次模型调用都有服务端上报用量。idle 等了 36.2 秒，截图 0209 显示“用时 32 秒 · 做了 1 步”“用了技能：局部去机器腔”。回到正文后输入的“马还拴着，”落在“人已经凉了。”之前（seq 208 读取与预期逐字相等），光标位置保留成立；助手没有改正文（发送到回正文之间无保存请求）。小出入：自述说回复 158 字，seq 201 读到的是 134 字；自述动作数 11，按协议口径是 10（idle 不算）。没有 quotes/ 目录，回复原文只在 seq 201 里。32 秒的等待作者没有记成摩擦；当时有多个实例同时重启，可能含排队。"
+    },
+    {
+      "id": "T7",
+      "outcome_claimed": "success",
+      "verdict": "confirmed",
+      "note": "标记 seq 211、226，7 次动作。两次 Ctrl+Z 各有一次保存请求，随后输入新句。刷新前（seq 220）与刷新后（seq 224）的读取逐字相等，都是 83 字；截图 0221、0225 正文相同、都是“本章 83 字”，被撤掉的两句没有回来。三点保留：（1）最后一次保存请求在 14:24:23.5 完成，刷新在约 14:24:27.5 才开始，间隔约 4 秒，所以这次没有测到“刚打完字还没保存就刷新”；（2）刷新后读的是第一段那个节点，刷新后的页面结构里它后面还有一个空段落节点，字数仍是 83，性质未核实；（3）“刷新后第一章也逐字一致”没有读取记录，只有标记之后的截图 0231，我逐句对照 drafts/expected-ch1.txt 没有看到差异，字数 329。"
+    }
+  ],
+  "candidate_findings": [
+    {
+      "title": "换章之后，在第一章按撤销被整体拒绝，第一章自己更早的修改也撤不了",
+      "category": "MENTAL-MODEL",
+      "severity_guess": "P2",
+      "what_happened": "作者在第二章输入一段后用键盘回到第一章按 Ctrl+Z，页面顶部出现一行灰色小字“无法撤销：最近的修改在《第二章》里，请先到那一章撤销。”。把焦点移进第一章正文再按一次，页面无变化、提示仍在。两次按键之后都没有保存请求，两章正文未变。",
+      "expected": "作者预期撤销作用在当前打开的这一章（撤掉第一章最近的修改），或者至少能在第一章里继续撤销它自己的修改。",
+      "evidence": [
+        "sessions/D04/shots/0178-t5-undo-cross-chapter-alert.png",
+        "sessions/D04/events.jsonl#seq=176",
+        "sessions/D04/events.jsonl#seq=181",
+        "sessions/D04/events.jsonl#seq=182",
+        "sessions/D04/events.jsonl#seq=187"
+      ],
+      "test_artifact_risk": "低。提示文字是产品自己给的，行为可重复。但本次没有继续验证“到第二章撤销之后第一章能否再撤”，也没有验证是否必须先撤掉第二章的新内容才行，所以代价有多大还不确定；严重度按“撤销的控制权受限但有说明、无内容丢失”估计。"
+    },
+    {
+      "title": "段落开头按退格，第一次只去掉首行缩进，没有任何提示；这次改动会被保存",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "在第三段开头按退格，第 1 次文字和字数（269）都不变，只是该段变成顶格，同时发出一次保存请求；第 2 次才与上一段合并。在章节第一行开头按退格，第一段的首行缩进同样被去掉，再按两次无变化；Ctrl+Z 一次可以恢复。",
+      "expected": "作者预期段首退格直接并段（或在章首什么也不发生），而不是静悄悄改掉段落格式。",
+      "evidence": [
+        "sessions/D04/shots/0042-t3-backspace-at-para-start.png",
+        "sessions/D04/shots/0070-t3-ch-start-backspace1.png",
+        "sessions/D04/shots/0079-t3-after-undo-indent.png",
+        "sessions/D04/events.jsonl#seq=40",
+        "sessions/D04/events.jsonl#seq=43",
+        "sessions/D04/events.jsonl#seq=69",
+        "sessions/D04/events.jsonl#seq=77"
+      ],
+      "test_artifact_risk": "低。截图直接可见。这是不少文字处理软件的常见做法，可能是有意设计；只有格式变化，没有文字丢失。"
+    },
+    {
+      "title": "删除空段落需要的退格次数不一致：单个空段落 2 次，连续两个空段落共 3 次",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "文末回车得到一个空段落，第 1 次退格页面无变化（字数仍 270，但有一次保存请求），第 2 次空段落才消失。连续两个空段落时，退格 2 次少一个，再退格 1 次另一个也消失。",
+      "expected": "作者预期每个空段落需要的退格次数相同（一次）。",
+      "evidence": [
+        "sessions/D04/shots/0053-t3-empty-para-backspace1.png",
+        "sessions/D04/events.jsonl#seq=51",
+        "sessions/D04/events.jsonl#seq=54",
+        "sessions/D04/events.jsonl#seq=61",
+        "sessions/D04/events.jsonl#seq=63"
+      ],
+      "test_artifact_risk": "低。行数变化和保存请求数都与自述一致。很可能与上一条同源（空段落的第一次退格去掉的是看不见的首行缩进），合并统计时不要重复计数。"
+    },
+    {
+      "title": "用 Shift+方向键选中文字也会弹出“选中文字”浮层，盖住选区下方的正文",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "键盘选中第二段的一句话后，选区下方弹出浮层（19 字、添加到对话、三个技能、“让助手怎么改这段…”），遮住第三段前两行的一部分。随后的 Ctrl+X 正常生效，浮层没有妨碍剪切。",
+      "expected": "作者只是想选中后剪切，预期选区附近的正文保持可见。",
+      "evidence": [
+        "sessions/D04/shots/0031-t2-selection.png",
+        "sessions/D04/events.jsonl#seq=30",
+        "sessions/D04/events.jsonl#seq=32"
+      ],
+      "test_artifact_risk": "低。截图直接可见；只有一次观察，没有测试浮层是否会抢走键盘焦点。"
+    },
+    {
+      "title": "键盘在目录、正文、助手之间只能靠多次 Tab 往返，屏幕上没有快捷键说明",
+      "category": "DISCOVERABILITY",
+      "severity_guess": "P3",
+      "what_happened": "正文到侧栏“新建”要 Shift+Tab 8 次，到目录“第一章”7 次；在目录回车打开一章后焦点留在目录按钮上，要再 Tab 5–7 次才进正文（新建章之后正文会自动获得焦点，切换章不会）。正文到助手输入框 Tab 2 次，助手回复后回程变成 Shift+Tab 7 次，作者按来路退 2 次只到“重新生成”（记为 1 次误操作）。所有操作都有键盘路径，没有用鼠标。",
+      "expected": "作者预期有直达三个区域的快捷键或可见提示，并且用键盘打开一章后可以直接打字。",
+      "evidence": [
+        "sessions/D04/events.jsonl#seq=162",
+        "sessions/D04/events.jsonl#seq=172",
+        "sessions/D04/events.jsonl#seq=179",
+        "sessions/D04/events.jsonl#seq=190",
+        "sessions/D04/events.jsonl#seq=203",
+        "sessions/D04/events.jsonl#seq=205",
+        "sessions/D04/shots/0209-t6-after-return-typing.png"
+      ],
+      "test_artifact_risk": "中。按键次数有原始记录；但“没有快捷键”只是作者没在屏幕上看到，本次没有试过任何组合键，快捷键可能存在而未被发现。对纯键盘作者，这一条的影响可能高于 P3。"
+    },
+    {
+      "title": "“本章 N 字”把分段也算进去，比实际字数多（段数减一）",
+      "category": "BUG",
+      "severity_guess": "P3",
+      "what_happened": "三段共 267 个字显示“本章 269 字”；四段 326 个字显示“本章 329 字”；多一个空段落再加 1（270）；单段的第二章 66 字、83 字则显示准确。",
+      "expected": "作者预期字数等于正文里的字符数，与本地预期稿的 267、326 一致。",
+      "evidence": [
+        "sessions/D04/shots/0022-t1-three-paragraphs.png",
+        "sessions/D04/shots/0053-t3-empty-para-backspace1.png",
+        "sessions/D04/shots/0159-t4-after-redo.png",
+        "sessions/D04/shots/0221-t7-before-reload.png",
+        "sessions/D04/events.jsonl#seq=25",
+        "sessions/D04/events.jsonl#seq=158"
+      ],
+      "test_artifact_risk": "低。多处截图与读取的字符数对得上。是否有意把换行计入没有核对设计文档，若是有意则应改归“概念与作者理解不一致”。"
+    },
+    {
+      "title": "连续撤销没有边界和提示：一路撤到整章为空，有几次按键看不出撤了什么，一次不停顿的输入整段算一步",
+      "category": "UX",
+      "severity_guess": "P3",
+      "what_happened": "连按 Ctrl+Z 共 26 次有效，越过当前任务一直撤到“本章 0 字”，全程没有“已撤销什么”的提示；第 9、15、19 次页面文字不变但各有一次保存请求（看起来是首行缩进的切换）。停顿 2 秒的五句话每次正好撤一句；而不停顿打完的整段（80–104 字）一次撤销就整段消失。Ctrl+Y 26 次可以全部重做回来，正文逐字一致。",
+      "expected": "作者预期每次撤销都有可见变化或说明；任务书要求记录撤销粒度，作者没有表达对“撤到整章为空”的明确反对。",
+      "evidence": [
+        "sessions/D04/shots/0128-t4-undone-to-empty.png",
+        "sessions/D04/shots/0159-t4-after-redo.png",
+        "sessions/D04/events.jsonl#seq=107",
+        "sessions/D04/events.jsonl#seq=113",
+        "sessions/D04/events.jsonl#seq=117",
+        "sessions/D04/events.jsonl#seq=120",
+        "sessions/D04/events.jsonl#seq=124",
+        "sessions/D04/events.jsonl#seq=158"
+      ],
+      "test_artifact_risk": "中高。“整段算一步”来自自动化以约每秒 22 字不停顿地输入，真人打字有停顿和输入法上屏，粒度会不同，不能直接当成真人会遇到的问题。撤到整章为空是多数编辑器的常规行为，且能完整重做。逐次的字数序列只在工具输出里，事件文件没有保存。"
+    },
+    {
+      "title": "会话开始时研究工具的浏览器已关闭，作者自己另起了浏览器进程",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "前 7 条命令都返回“Target page, context or browser has been closed”。作者没有等协调者处理，而是用相同参数另起了一个浏览器后台进程（daemon.json 的启动时间变为 14:17:22，旧文件另存为 daemon.json.orig-dead-browser），之后工具正常。PROTOCOL 第 9 节把同一时段的 D01、D02、D03、D05、E04 首次尝试作废重跑，D04 没有列入。",
+      "expected": "说明里写“浏览器已经为你打开并登录”，作者预期第一条命令就能看到网站。",
+      "evidence": [
+        "sessions/D04/events.jsonl#seq=1",
+        "sessions/D04/events.jsonl#seq=2",
+        "sessions/D04/events.jsonl#seq=6",
+        "sessions/D04/events.jsonl#seq=8",
+        "sessions/D04/daemon.json",
+        "sessions/D04/daemon.json.orig-dead-browser"
+      ],
+      "test_artifact_risk": "这是测试环境问题，不是产品问题。它还带来一个盲测口径的疑点：作者要另起进程，就得查看工具自身的启动方式，超出了“只用浏览器工具”的约定（工具不是产品源码，未见读产品源码的迹象，但需在作者的工具调用记录里核实）。重启后的浏览器是否与原设置完全相同（无痕上下文、同一合成用户）只有 daemon.json 里的 user 26、mode blind 可佐证。"
+    },
+    {
+      "title": "“逐字一致”的核对有三处覆盖不到：格式、未保存就刷新、刷新后的第一章",
+      "category": "TEST-LIMITATION",
+      "severity_guess": "P3",
+      "what_happened": "作者的核对脚本只比纯文本，并把空行压成单个换行，所以首行缩进之类的格式差异比不出来，缩进只能靠截图。T7 的刷新发生在最后一次保存请求完成约 4 秒之后，没有测到“输入后立即刷新”。刷新后对第一章没有做读取，只有一张截图。",
+      "expected": "任务目标是每次操作后正文与预期逐字一致，并在刷新后等于最后看到的正文。",
+      "evidence": [
+        "sessions/D04/verify.sh",
+        "sessions/D04/events.jsonl#seq=219",
+        "sessions/D04/events.jsonl#seq=222",
+        "sessions/D04/events.jsonl#seq=224",
+        "sessions/D04/events.jsonl#seq=231",
+        "sessions/D04/net.jsonl",
+        "sessions/D04/shots/0231-final-ch1-after-reload.png"
+      ],
+      "test_artifact_risk": "这是方法上的限制，不是产品问题。本次 15 次读取我独立复算全部与预期逐字相等，没有发现正文丢失或串写；但“撤销后输入再刷新不丢字”只对“已保存”的情形成立，未保存窗口需另做对照实验。"
+    }
+  ],
+  "worked_well": [
+    "七个任务都有开始和结束标记，其间都有两次以上真实键盘动作；全会话 116 条按键命令、18 条输入命令，没有一次鼠标点击。",
+    "15 次屏幕读取与我从草稿独立推出的预期文本全部逐字相等（第一章 267 字和 326 字，第二章 61、66、83 字），没有发现正文丢失、串写或意外改动。",
+    "新建作品和新建章之后正文自动获得焦点，可以直接打字（seq 17、170 的输入直接落进正文）。",
+    "Shift+方向键选中、Ctrl+X、Ctrl+End、Ctrl+V 的结果与预期逐字一致（seq 35，截图 0036）。",
+    "26 次撤销之后 26 次重做完整回到撤销前的正文，四段首行缩进都在（seq 158，截图 0159）；每次有效撤销和重做都对应一次成功的保存请求。",
+    "焦点去过助手输入框再回来，正文光标位置保留（seq 208）。",
+    "助手按要求只给了一条局部建议，没有改动正文；该请求在 trace.jsonl 里是已完成状态，两次模型调用都有服务端上报用量。",
+    "撤销两步后输入新内容再刷新，第二章正文与刷新前逐字相等，被撤掉的句子没有回来（seq 220 与 224）；助手面板里的问答刷新后还在（截图 0225）。",
+    "网络记录 528 条，除助手等待连接在回复完成时正常断开一次外，没有失败请求和 4xx/5xx，也没有控制台错误记录。"
+  ]
+}

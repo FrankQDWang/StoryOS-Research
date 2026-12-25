@@ -1,0 +1,529 @@
+{
+ "id": "seq-0012",
+ "seed": 12,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.35,
+  "end": 1.44
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在堤岸尽头替别人守了一夜的炉火，钟敲了四下。"
+  },
+  {
+   "op": "enter",
+   "sel": 88,
+   "where": "end"
+  },
+  {
+   "op": "backspace",
+   "sel": 1276,
+   "n": 7
+  },
+  {
+   "op": "backspace",
+   "sel": 4255,
+   "n": 2
+  },
+  {
+   "op": "paste",
+   "sel": 2239,
+   "size": 1000,
+   "multi": false,
+   "text_seed": 513818760
+  },
+  {
+   "op": "select_replace",
+   "sel": 6702,
+   "len": 8,
+   "body": "送信的邮差在漏"
+  },
+  {
+   "op": "compose",
+   "sel": 535,
+   "ime": [
+    "ch",
+    "ao",
+    "x",
+    "i",
+    "潮汐"
+   ],
+   "step_ms": 120
+  },
+  {
+   "op": "enter",
+   "sel": 7003,
+   "where": "end"
+  },
+  {
+   "op": "type_fast",
+   "sel": 4003,
+   "where": "end",
+   "body": "守灯的人在漏雨的候船室里数着远处的桅灯，风忽然停了。"
+  },
+  {
+   "op": "emoji",
+   "sel": 1133,
+   "body": "夜里只有🌙和⭐️还有🚢"
+  },
+  {
+   "op": "punct",
+   "sel": 4999,
+   "body": "“你听见了吗？”她问——没有人回答……"
+  },
+  {
+   "op": "emoji",
+   "sel": 4499,
+   "body": "一家人👨‍👩‍👧‍👦站在岸上"
+  },
+  {
+   "op": "backspace_join",
+   "sel": 7798
+  },
+  {
+   "op": "punct",
+   "sel": 8804,
+   "body": "「灯」「绳」「盐」——三样东西，一样也不能少！"
+  }
+ ],
+ "signature": "32bc25c767df5ae5",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>backspace|many|small,p2-3,c1,hist,nofault|>backspace|skipped_no_simple_tail|small,p2-3,c1,hist,nofault|>paste|1000|small,p2-3,c1,hist,nofault|>select_replace|len6+|mid,p2-3,c1,hist,nofault|>compose|linux_synthetic_composition|mid,p2-3,c1,hist,nofault|fast>enter|end:last_para|mid,p2-3,c1,hist,nofault|>type_fast|end|mid,p2-3,c1,hist,nofault|>emoji|end|mid,p2-3,c1,hist,nofault|>punct|end|mid,p2-3,c1,hist,nofault|>emoji|end|mid,p2-3,c1,hist,nofault|>backspace_join|text_para|mid,p2-3,c1,hist,nofault|>punct|end|mid,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 301,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在堤岸尽头替别人守了一夜的炉火，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2012,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2314,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 688,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3002,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 7
+   },
+   "ms": 817,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3820,
+   "variant": "skipped_no_simple_tail",
+   "ms": 96,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "paste",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 3917,
+   "variant": "1000",
+   "resolved": {
+    "para": 1,
+    "chars": 988
+   },
+   "ms": 603,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "select_replace",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 4521,
+   "variant": "len6+",
+   "resolved": {
+    "para": 0,
+    "from": 6,
+    "to": 14,
+    "selection": "shift_click"
+   },
+   "ms": 1290,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "compose",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 5811,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 1,
+    "commit": "潮汐",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1226,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "enter",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 7037,
+   "variant": "end:last_para",
+   "resolved": {
+    "para": 1,
+    "at": "end"
+   },
+   "ms": 726,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 7763,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "守灯的人在漏雨的候船室里数着远处的桅灯，风忽然停了。@C1N5@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 50
+    }
+   },
+   "ms": 2244,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "emoji",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 10007,
+   "variant": "end",
+   "resolved": {
+    "para": 2,
+    "at": "end",
+    "text": "夜里只有🌙和⭐️还有🚢@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 17,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 1486,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "punct",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 11494,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "“你听见了吗？”她问——没有人回答……@C1N7@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 1989,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "emoji",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 13484,
+   "variant": "end",
+   "resolved": {
+    "para": 2,
+    "at": "end",
+    "text": "一家人👨‍👩‍👧‍👦站在岸上@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 20,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 50
+    }
+   },
+   "ms": 1536,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "backspace_join",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 15021,
+   "variant": "text_para",
+   "resolved": {
+    "para": 1,
+    "presses": 2
+   },
+   "ms": 1376,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 13,
+   "op": "punct",
+   "pre": "mid,p2-3,c1,hist,nofault",
+   "t": 16398,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "「灯」「绳」「盐」——三样东西，一样也不能少！@C1N9@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 29,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 50
+    }
+   },
+   "ms": 2100,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "backspace_join_presses",
+   "at_op": 12,
+   "presses": 2,
+   "empty_paragraph": false
+  }
+ ],
+ "saves": {
+  "requests": 14,
+  "ok": 14,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 18843,
+  "per_op_ms": [
+   2012,
+   688,
+   817,
+   96,
+   603,
+   1290,
+   1226,
+   726,
+   2244,
+   1486,
+   1989,
+   1536,
+   1376,
+   2100
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 239,
+    "scale": 0,
+    "seq": "0012"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12,
+    "scale": 0,
+    "seq": "0012",
+    "dom_ms": 6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 33,
+    "seq": "0012"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 10.9,
+    "scale": 34,
+    "seq": "0012"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.4,
+    "scale": 27,
+    "seq": "0012"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 16.2,
+    "scale": 1015,
+    "seq": "0012",
+    "pasted": 988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.3,
+    "scale": 1015,
+    "seq": "0012"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 1015,
+    "seq": "0012",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.7,
+    "scale": 1020,
+    "seq": "0012"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.4,
+    "scale": 1022,
+    "seq": "0012"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.6,
+    "scale": 1023,
+    "seq": "0012"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.7,
+    "scale": 1023,
+    "seq": "0012",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 1055,
+    "seq": "0012"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.5,
+    "scale": 1055,
+    "seq": "0012",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.8,
+    "scale": 1074,
+    "seq": "0012"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.4,
+    "scale": 1074,
+    "seq": "0012",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18,
+    "scale": 1099,
+    "seq": "0012"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.8,
+    "scale": 1099,
+    "seq": "0012",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 1123,
+    "seq": "0012"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 1123,
+    "seq": "0012"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 1123,
+    "seq": "0012"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4,
+    "scale": 1122,
+    "seq": "0012",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 1151,
+    "seq": "0012"
+   },
+   {
+    "kind": "page_open",
+    "ms": 106,
+    "scale": 1151,
+    "seq": "0012",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:17:38.974Z",
+ "ended_at": "2026-12-25T14:17:57.817Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 12 --id 12 --profile input --force"
+}

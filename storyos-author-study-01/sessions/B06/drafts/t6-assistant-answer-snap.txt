@@ -1,0 +1,58 @@
+              - paragraph [ref=f1e1941]: 按现在七章的稿子，两位主角的称呼分三层：
+              - list [ref=f1e1942]:
+                - listitem [ref=f1e1943]:
+                  - paragraph [ref=f1e1944]:
+                    - strong [ref=f1e1945]: 少年时的私密称呼
+                  - list [ref=f1e1946]:
+                    - listitem [ref=f1e1947]:
+                      - text: 纪青禾叫程屿：
+                      - strong [ref=f1e1948]: 阿屿
+                      - text: 。
+                    - listitem [ref=f1e1949]:
+                      - text: 程屿叫纪青禾：
+                      - strong [ref=f1e1950]: 禾苗
+                      - text: 。
+                    - listitem [ref=f1e1951]: 这两个称呼只有彼此用，带有初恋和少年时代的亲密感。
+                - listitem [ref=f1e1952]:
+                  - paragraph [ref=f1e1953]:
+                    - strong [ref=f1e1954]: 重逢后的职场称呼
+                  - list [ref=f1e1955]:
+                    - listitem [ref=f1e1956]:
+                      - text: 刚重逢时，纪青禾叫他：
+                      - strong [ref=f1e1957]: 程工
+                      - text: 。
+                    - listitem [ref=f1e1958]:
+                      - text: 程屿叫她：
+                      - strong [ref=f1e1959]: 纪老师
+                      - text: 。
+                    - listitem [ref=f1e1960]: 这是一层刻意保持距离的客气称呼。第二章里程屿差点叫出“青——”，又立刻改口成“纪老师”，说明旧称呼已经冲到嘴边，但他收住了。
+                - listitem [ref=f1e1961]:
+                  - paragraph [ref=f1e1962]:
+                    - strong [ref=f1e1963]: 现在的日常称呼
+                  - list [ref=f1e1964]:
+                    - listitem [ref=f1e1965]: 第四章板房夜谈后，两人说好不再用“程工”“纪老师”，改回普通名字。
+                    - listitem [ref=f1e1966]:
+                      - text: 所以截至第七章：
+                      - list [ref=f1e1967]:
+                        - listitem [ref=f1e1968]:
+                          - text: 程屿叫她：
+                          - strong [ref=f1e1969]: 青禾
+                          - text: 。
+                        - listitem [ref=f1e1970]:
+                          - text: 纪青禾叫他：
+                          - strong [ref=f1e1971]: 程屿
+                          - text: 。
+                    - listitem [ref=f1e1972]: 少年时的“阿屿”和“禾苗”还没有正式恢复。第六章封桥夜，程屿情急之下失口叫了一声“禾苗”，随后马上改口并道歉；纪青禾说“还没到时候”。第七章里他叫的仍是“青禾”。
+              - paragraph [ref=f1e1973]:
+                - text: 关系阶段可以概括为：
+                - strong [ref=f1e1974]: 少年恋人／同桌重逢，十年误会开始解开，已经恢复信任和亲近，正在重新走向彼此，但还没有正式重新在一起。
+              - paragraph [ref=f1e1975]: 更细一点：
+              - list [ref=f1e1976]:
+                - listitem [ref=f1e1977]: 第一至三章：生疏、克制，用职业称谓隔开。
+                - listitem [ref=f1e1978]: 第四章：当年的失联和信件误会说开，两人重新叫名字，是关系破冰的关键。
+                - listitem [ref=f1e1979]: 第五章：纪青禾重新确认自己旧情未断，也主动邀请程屿来封桥夜。
+                - listitem [ref=f1e1980]: 第六章：封桥夜共同听见桥的声音，程屿失口叫出“禾苗”，旧情几乎浮到表面；但纪青禾说“还没到时候”，所以关系仍停在将明未明。
+                - listitem [ref=f1e1981]: 第七章：两人已经能自然地叫“青禾”“程屿”，也有不必说破的默契。纪青禾保留录音里程屿的人声，程屿为此说“谢谢”“没剪”，说明他明白这份保留的分量。但两人还没有表白、确认关系，也没有恢复“阿屿／禾苗”的私密昵称。
+              - paragraph [ref=f1e1982]:
+                - text: 一句话：
+                - strong [ref=f1e1983]: 现在是“旧情复燃、误会已解、默契很深，但尚未正式复合”的阶段。

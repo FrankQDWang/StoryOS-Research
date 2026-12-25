@@ -1,0 +1,3 @@
+#!/bin/bash
+# helper: a.sh <cmd> ...
+cd /home/user/storyos-research/storyos-author-study-01 && node harness/a.mjs R01 "$@"

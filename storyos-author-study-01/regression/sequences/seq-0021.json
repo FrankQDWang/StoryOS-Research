@@ -1,0 +1,443 @@
+{
+ "id": "seq-0021",
+ "seed": 21,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.05,
+  "end": 1.21
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "卖盐的女人在堤岸尽头替别人守了一夜的炉火，谁也没有说话。"
+  },
+  {
+   "op": "compose",
+   "sel": 5217,
+   "ime": [
+    "ch",
+    "ao",
+    "x",
+    "i",
+    "潮汐"
+   ],
+   "step_ms": 120
+  },
+  {
+   "op": "backspace_first",
+   "sel": 8234
+  },
+  {
+   "op": "backspace_first",
+   "sel": 1312
+  },
+  {
+   "op": "punct",
+   "sel": 6509,
+   "body": "‘别动！’他压低声音：“潮，要来了。”"
+  },
+  {
+   "op": "type_fast",
+   "sel": 878,
+   "where": "end",
+   "body": "渡口的哑巴在没有路牌的岔口替别人守了一夜的炉火，水面起了一层细纹。"
+  },
+  {
+   "op": "paste",
+   "sel": 1143,
+   "size": 8000,
+   "multi": false,
+   "text_seed": 735526705
+  },
+  {
+   "op": "enter",
+   "sel": 1318,
+   "where": "end"
+  },
+  {
+   "op": "type_paused",
+   "sel": 1947,
+   "chunks": [
+    "测绘员在晒网的空场",
+    "她的弟弟在挂着铜铃的门廊下把怀表",
+    "船上的少年在没有路牌的岔口翻出一张"
+   ],
+   "pause_ms": 741
+  },
+  {
+   "op": "type_fast",
+   "sel": 109,
+   "where": "end",
+   "body": "送信的邮差在没有路牌的岔口替别人守了一夜的炉火，没有回头。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6952,
+   "where": "mid",
+   "body": "送信的邮差在灯塔底下的石阶上把半截蜡烛按灭在碗里，雨点落在铁皮上。"
+  }
+ ],
+ "signature": "d3df7bdb63569648",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>compose|linux_synthetic_composition|small,p1,c1,hist,nofault|fast>backspace_first|text_first_line|small,p1,c1,hist,nofault|>backspace_first|text_first_line|small,p1,c1,hist,nofault|>punct|end|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>paste|8000|small,p1,c1,hist,nofault|>enter|end:only_para|large,p1,c1,hist,nofault|>type_paused|chunks3|large,p2-3,c1,hist,nofault|paused>type_fast|end|large,p2-3,c1,hist,nofault|>type_fast|mid|large,p2-3,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 336,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "卖盐的女人在堤岸尽头替别人守了一夜的炉火，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 2073,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "compose",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2410,
+   "variant": "linux_synthetic_composition",
+   "timing": "fast",
+   "resolved": {
+    "para": 0,
+    "commit": "潮汐",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 1202,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace_first",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3613,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 987,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "backspace_first",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4600,
+   "variant": "text_first_line",
+   "resolved": {
+    "note": "章节首行行首退格，预期正文不变"
+   },
+   "ms": 991,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "punct",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5592,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "‘别动！’他压低声音：“潮，要来了。”@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 25,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 50
+    }
+   },
+   "ms": 1865,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7458,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在没有路牌的岔口替别人守了一夜的炉火，水面起了一层细纹。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 39,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2551,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 10009,
+   "variant": "8000",
+   "resolved": {
+    "para": 0,
+    "chars": 7988
+   },
+   "ms": 702,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "enter",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 10712,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 723,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_paused",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 11436,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 4505,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 15942,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "送信的邮差在没有路牌的岔口替别人守了一夜的炉火，没有回头。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 49,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2266,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "large,p2-3,c1,hist,nofault",
+   "t": 18209,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 6953,
+    "text": "送信的邮差在灯塔底下的石阶上把半截蜡烛按灭在碗里，雨点落在铁皮上。@C1N8@",
+    "caret": "selection_api",
+    "typed": {
+     "chars": 39,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2647,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 12,
+  "ok": 12,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 21203,
+  "per_op_ms": [
+   2073,
+   1202,
+   987,
+   991,
+   1865,
+   2551,
+   702,
+   723,
+   4505,
+   2266,
+   2647
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 265,
+    "scale": 0,
+    "seq": "0021"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.7,
+    "scale": 0,
+    "seq": "0021",
+    "dom_ms": 5.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.1,
+    "scale": 34,
+    "seq": "0021"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 36,
+    "seq": "0021"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 36,
+    "seq": "0021"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.4,
+    "scale": 36,
+    "seq": "0021",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.3,
+    "scale": 61,
+    "seq": "0021"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.4,
+    "scale": 61,
+    "seq": "0021",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 100,
+    "seq": "0021"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 7.7,
+    "scale": 8088,
+    "seq": "0021",
+    "pasted": 7988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.2,
+    "scale": 8088,
+    "seq": "0021"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 8089,
+    "seq": "0021"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.8,
+    "scale": 8089,
+    "seq": "0021",
+    "dom_ms": 2.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 8098,
+    "seq": "0021"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 8114,
+    "seq": "0021"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.6,
+    "scale": 8137,
+    "seq": "0021"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 12.8,
+    "scale": 8137,
+    "seq": "0021",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 8172,
+    "seq": "0021"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.3,
+    "scale": 8172,
+    "seq": "0021",
+    "dom_ms": 3.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.8,
+    "scale": 8211,
+    "seq": "0021"
+   },
+   {
+    "kind": "page_open",
+    "ms": 105,
+    "scale": 8211,
+    "seq": "0021",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:19:45.443Z",
+ "ended_at": "2026-12-25T14:20:06.646Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 21 --id 21 --profile input --force"
+}

@@ -1,0 +1,358 @@
+{
+ "id": "seq-0037",
+ "seed": 37,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 1.27,
+  "end": 1.74
+ },
+ "ops": [
+  {
+   "op": "switch_chapter",
+   "sel": 3740
+  },
+  {
+   "op": "type_fast",
+   "sel": 1753,
+   "where": "mid",
+   "body": "送信的邮差在晒网的空场边等一艘迟到了三天的船，雨点落在铁皮上。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 8174
+  },
+  {
+   "op": "rename_chapter",
+   "title": "盐路"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 9705
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "潮信"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 4546
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 900
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 120
+  },
+  {
+   "op": "switch_then_type",
+   "sel": 5803,
+   "body": "守灯的人在旧仓库的二楼用"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7430,
+   "where": "start",
+   "body": "老周在退潮后的滩涂上等一艘迟到了三天的船，天就亮了。"
+  }
+ ],
+ "signature": "42802302dc7a3118",
+ "signature_normalized": "none;none;type45ms;switch_chapter|same_chapter|empty,p1,c1,nohist,nofault|>type_fast|end|empty,p1,c1,nohist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>rename_chapter|current|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>new_chapter|menu_below|small,p1,c1,hist,nofault|>delete_chapter|other|empty,p1,c2,hist,nofault|>undo|x1:act_delete|empty,p1,c1,hist,nofault|gap900>undo|x1:act_create|empty,p1,c2,hist,nofault|gap120>switch_then_type|end|small,p1,c1,hist,nofault|>type_fast|start|small,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "switch_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 353,
+   "variant": "same_chapter",
+   "ms": 445,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 799,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在晒网的空场边等一艘迟到了三天的船，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 58
+    }
+   },
+   "ms": 2266,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3065,
+   "variant": "same_chapter",
+   "ms": 679,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "rename_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3745,
+   "variant": "current",
+   "resolved": {
+    "from": "第一章",
+    "to": "盐路改3"
+   },
+   "ms": 210,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3956,
+   "variant": "same_chapter",
+   "ms": 422,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4379,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "潮信2"
+   },
+   "ms": 284,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "delete_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 4664,
+   "variant": "other",
+   "resolved": {
+    "deleted": "盐路改3",
+    "opened": "潮信2"
+   },
+   "ms": 187,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "undo",
+   "pre": "empty,p1,c1,hist,nofault",
+   "t": 4852,
+   "variant": "x1:act_delete",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "act_delete",
+      "exact": true,
+      "target": "delete",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 523,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "undo",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 5376,
+   "variant": "x1:act_create",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "act_create",
+      "exact": true,
+      "target": "create",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 687,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "switch_then_type",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6064,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在旧仓库的二楼用@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 1469,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7533,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "老周在退潮后的滩涂上等一艘迟到了三天的船，天就亮了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2261,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "act_delete",
+   "exact": true,
+   "target": "delete",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 8,
+   "how": "act_create",
+   "exact": true,
+   "target": "create",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 3,
+  "ok": 3,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 10168,
+  "per_op_ms": [
+   445,
+   2266,
+   679,
+   210,
+   422,
+   284,
+   187,
+   523,
+   687,
+   1469,
+   2261
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 281,
+    "scale": 0,
+    "seq": "0037"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.3,
+    "scale": 0,
+    "seq": "0037",
+    "dom_ms": 7.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 37,
+    "seq": "0037"
+   },
+   {
+    "kind": "undo",
+    "ms": 2.5,
+    "scale": 0,
+    "seq": "0037",
+    "via": "server"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.9,
+    "scale": 37,
+    "seq": "0037",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 55,
+    "seq": "0037"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.6,
+    "scale": 55,
+    "seq": "0037",
+    "dom_ms": 2.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18,
+    "scale": 87,
+    "seq": "0037"
+   },
+   {
+    "kind": "page_open",
+    "ms": 115,
+    "scale": 87,
+    "seq": "0037",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:32:29.817Z",
+ "ended_at": "2026-12-25T14:32:39.985Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 37 --id 37 --profile structure --force"
+}

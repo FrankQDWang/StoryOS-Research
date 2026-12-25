@@ -1,0 +1,421 @@
+{
+ "id": "seq-0046",
+ "seed": 46,
+ "profile": "structure",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 6.08,
+  "end": 8.58
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在没有路牌的岔口看着雾一寸一寸地退，雨点落在铁皮上。"
+  },
+  {
+   "op": "undo",
+   "times": 1,
+   "gap_ms": 900
+  },
+  {
+   "op": "type_fast",
+   "sel": 5229,
+   "where": "end",
+   "body": "船上的少年在退潮后的滩涂上等一艘迟到了三天的船，水面起了一层细纹。"
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 900
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 5446
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 1455,
+   "body": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，钟敲了四下。",
+   "gap_ms": 120
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "旧票"
+  },
+  {
+   "op": "rename_chapter",
+   "title": "石阶"
+  },
+  {
+   "op": "new_chapter",
+   "via": "menu_below",
+   "title": "潮信"
+  },
+  {
+   "op": "type_then_switch",
+   "sel": 454,
+   "body": "老周在晒网的空场边替别人守了一夜的炉火，谁也没有说话。",
+   "gap_ms": 0
+  }
+ ],
+ "signature": "928fc7ab1bb9b6dc",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>undo|x1:page_step|small,p1,c1,hist,nofault|gap900>type_fast|end|empty,p1,c1,nohist,nofault|>undo|x3:page_step+nothing+nothing|small,p1,c1,hist,nofault|gap900>delete_chapter|skipped_single_chapter|empty,p1,c1,nohist,nofault|>type_then_switch|end|empty,p1,c1,nohist,nofault|>new_chapter|top|small,p1,c1,hist,nofault|>rename_chapter|current|empty,p1,c2,hist,nofault|>new_chapter|menu_below|empty,p1,c2,hist,nofault|>type_then_switch|other_chapter|empty,p1,c3+,hist,nofault|gap0",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 996,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在没有路牌的岔口看着雾一寸一寸地退，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 19,
+     "max_gap_ms": 28
+    }
+   },
+   "ms": 1487,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2487,
+   "variant": "x1:page_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 656,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 3147,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在退潮后的滩涂上等一艘迟到了三天的船，水面起了一层细纹。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 39,
+     "delay_ms": 8,
+     "real_ms_per_char": 23,
+     "max_gap_ms": 88
+    }
+   },
+   "ms": 1946,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5094,
+   "variant": "x3:page_step+nothing+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 11399,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "delete_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 16494,
+   "variant": "skipped_single_chapter",
+   "ms": 105,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_then_switch",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 16602,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，钟敲了四下。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 8,
+     "real_ms_per_char": 17,
+     "max_gap_ms": 37
+    }
+   },
+   "ms": 1461,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "new_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 18070,
+   "variant": "top",
+   "resolved": {
+    "title": "旧票2"
+   },
+   "ms": 465,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "rename_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 18538,
+   "variant": "current",
+   "resolved": {
+    "from": "旧票2",
+    "to": "石阶改7"
+   },
+   "ms": 265,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "new_chapter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 18811,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "潮信3"
+   },
+   "ms": 479,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_then_switch",
+   "pre": "empty,p1,c3+,hist,nofault",
+   "t": 19293,
+   "variant": "other_chapter",
+   "timing": "gap0",
+   "resolved": {
+    "from": "潮信3",
+    "to": "第一章",
+    "para": 0
+   },
+   "ms": 1127,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  }
+ ],
+ "saves": {
+  "requests": 6,
+  "ok": 6,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 20910,
+  "per_op_ms": [
+   1487,
+   656,
+   1946,
+   11399,
+   105,
+   1461,
+   465,
+   265,
+   479,
+   1127
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 693,
+    "scale": 0,
+    "seq": "0046"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 37.3,
+    "scale": 0,
+    "seq": "0046",
+    "dom_ms": 19.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 33.9,
+    "scale": 35,
+    "seq": "0046"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 36.6,
+    "scale": 35,
+    "seq": "0046"
+   },
+   {
+    "kind": "undo",
+    "ms": 15.8,
+    "scale": 35,
+    "seq": "0046",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 17.4,
+    "scale": 0,
+    "seq": "0046",
+    "dom_ms": 4.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 60.2,
+    "scale": 39,
+    "seq": "0046"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 60.5,
+    "scale": 39,
+    "seq": "0046"
+   },
+   {
+    "kind": "undo",
+    "ms": 19.9,
+    "scale": 39,
+    "seq": "0046",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6.5,
+    "scale": 0,
+    "seq": "0046",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 43.6,
+    "scale": 35,
+    "seq": "0046"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 55,
+    "scale": 33,
+    "seq": "0046",
+    "after_input": true
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21,
+    "scale": 35,
+    "seq": "0046"
+   },
+   {
+    "kind": "page_open",
+    "ms": 194,
+    "scale": 35,
+    "seq": "0046",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:35:30.805Z",
+ "ended_at": "2026-12-25T14:35:51.715Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 46 --id 46 --profile structure --force"
+}

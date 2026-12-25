@@ -1,0 +1,555 @@
+{
+ "id": "seq-0070",
+ "seed": 70,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.71,
+  "end": 3.31
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，门在身后合上。"
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 100
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 2525
+  },
+  {
+   "op": "select_replace",
+   "sel": 7066,
+   "len": 9,
+   "body": "阿禾在堤岸尽头"
+  },
+  {
+   "op": "type_paused",
+   "sel": 9223,
+   "chunks": [
+    "渡口的哑巴在退潮后的滩涂上把半截蜡烛",
+    "老周在晒网的空场边把半截蜡"
+   ],
+   "pause_ms": 733
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 9303
+  },
+  {
+   "op": "type_fast",
+   "sel": 8708,
+   "where": "start",
+   "body": "阿禾在退潮后的滩涂上等一艘迟到了三天的船，雨点落在铁皮上。"
+  },
+  {
+   "op": "undo",
+   "times": 3,
+   "gap_ms": 400
+  },
+  {
+   "op": "type_fast",
+   "sel": 9544,
+   "where": "mid",
+   "body": "测绘员在漏雨的候船室里听见有人喊自己的小名，谁也没有说话。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 9754,
+   "chunks": [
+    "守灯的人在退潮后的滩涂",
+    "修表匠在退潮后的滩涂上翻出一张褪色",
+    "守灯的人在漏雨的候船室里等一艘"
+   ],
+   "pause_ms": 986
+  },
+  {
+   "op": "type_fast",
+   "sel": 2968,
+   "where": "end",
+   "body": "守灯的人在堤岸尽头把半截蜡烛按灭在碗里，天就亮了。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 222
+  },
+  {
+   "op": "type_fast",
+   "sel": 4151,
+   "where": "end",
+   "body": "渡口的哑巴在漏雨的候船室里听见有人喊自己的小名，水面起了一层细纹。"
+  }
+ ],
+ "signature": "50c231d63fc9204d",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>delete_chapter|skipped_single_chapter|small,p1,c1,hist,nofault|>delete_chapter|skipped_single_chapter|small,p1,c1,hist,nofault|>select_replace|len6+|small,p1,c1,hist,nofault|>type_paused|chunks2|small,p1,c1,hist,nofault|paused>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>type_fast|start|small,p1,c1,hist,nofault|>undo|x3:page_step+page_step+page_step|small,p1,c1,hist,nofault|gap400>type_fast|mid|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>switch_chapter|same_chapter|small,p1,c1,hist,nofault|>type_fast|end|small,p1,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 323,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在挂着铜铃的门廊下替别人守了一夜的炉火，门在身后合上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 57
+    }
+   },
+   "ms": 2217,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "delete_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2541,
+   "variant": "skipped_single_chapter",
+   "ms": 98,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "delete_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2640,
+   "variant": "skipped_single_chapter",
+   "ms": 98,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2739,
+   "variant": "len6+",
+   "resolved": {
+    "para": 0,
+    "from": 28,
+    "to": 36,
+    "selection": "shift_click"
+   },
+   "ms": 1118,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 3858,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3275,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7139,
+   "variant": "same_chapter",
+   "ms": 580,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7720,
+   "variant": "start",
+   "resolved": {
+    "para": 0,
+    "at": "start",
+    "text": "阿禾在退潮后的滩涂上等一艘迟到了三天的船，雨点落在铁皮上。@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2144,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9865,
+   "variant": "x3:page_step+page_step+page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 2433,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 12299,
+   "variant": "mid",
+   "resolved": {
+    "para": 0,
+    "at": 25,
+    "text": "测绘员在漏雨的候船室里听见有人喊自己的小名，谁也没有说话。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2383,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 14684,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 4851,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 19536,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在堤岸尽头把半截蜡烛按灭在碗里，天就亮了。@C1N7@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2204,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "switch_chapter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 21741,
+   "variant": "same_chapter",
+   "ms": 676,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 22418,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在漏雨的候船室里听见有人喊自己的小名，水面起了一层细纹。@C1N8@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 39,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2436,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 7,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 14,
+  "ok": 14,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 25261,
+  "per_op_ms": [
+   2217,
+   98,
+   98,
+   1118,
+   3275,
+   580,
+   2144,
+   2433,
+   2383,
+   4851,
+   2204,
+   676,
+   2436
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 250,
+    "scale": 0,
+    "seq": "0070"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.2,
+    "scale": 0,
+    "seq": "0070",
+    "dom_ms": 7.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 36,
+    "seq": "0070"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.5,
+    "scale": 36,
+    "seq": "0070",
+    "dom_ms": 2.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.9,
+    "scale": 41,
+    "seq": "0070"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.7,
+    "scale": 41,
+    "seq": "0070",
+    "dom_ms": 2.4
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 59,
+    "seq": "0070"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.1,
+    "scale": 78,
+    "seq": "0070"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5,
+    "scale": 78,
+    "seq": "0070",
+    "dom_ms": 2.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.7,
+    "scale": 113,
+    "seq": "0070"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16,
+    "scale": 113,
+    "seq": "0070"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.3,
+    "scale": 113,
+    "seq": "0070",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.3,
+    "scale": 78,
+    "seq": "0070"
+   },
+   {
+    "kind": "undo",
+    "ms": 11.8,
+    "scale": 78,
+    "seq": "0070",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.4,
+    "scale": 59,
+    "seq": "0070"
+   },
+   {
+    "kind": "undo",
+    "ms": 4,
+    "scale": 59,
+    "seq": "0070",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9,
+    "scale": 41,
+    "seq": "0070",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.4,
+    "scale": 76,
+    "seq": "0070"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8,
+    "scale": 76,
+    "seq": "0070",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26.1,
+    "scale": 87,
+    "seq": "0070"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 104,
+    "seq": "0070"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.5,
+    "scale": 125,
+    "seq": "0070"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.4,
+    "scale": 125,
+    "seq": "0070",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.2,
+    "scale": 156,
+    "seq": "0070"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.5,
+    "scale": 156,
+    "seq": "0070",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.7,
+    "scale": 195,
+    "seq": "0070"
+   },
+   {
+    "kind": "page_open",
+    "ms": 129,
+    "scale": 195,
+    "seq": "0070",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:42:18.889Z",
+ "ended_at": "2026-12-25T14:42:44.150Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 70 --id 70 --profile undo --force"
+}

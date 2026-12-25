@@ -1,0 +1,88 @@
+{"ok":true,"ms":14,"url":"/projects/01a2ad95-8660-7e20-9a93-990172e5603c"}
+- main [ref=f14e2]:
+  - generic [ref=f14e3]:
+    - separator "调整目录宽度" [ref=f14e4]
+    - separator "调整写作助手宽度" [ref=f14e5]
+    - complementary [ref=f14e6]:
+      - generic [ref=f14e8]:
+        - heading [level=1] [ref=f14e10]:
+          - button "退潮线" [ref=f14e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f14e15] [cursor=pointer]
+        - button "新建" [ref=f14e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f14e23]:
+        - list [ref=f14e24]:
+          - listitem [ref=f14e25]:
+            - generic [ref=f14e26]:
+              - button "折叠卷" [expanded] [ref=f14e27] [cursor=pointer]
+              - generic [ref=f14e30]:
+                - generic "第一卷" [ref=f14e31]
+                - button "卷菜单" [ref=f14e32] [cursor=pointer]
+            - list [ref=f14e37]:
+              - listitem [ref=f14e38]:
+                - button "第一章" [ref=f14e39] [cursor=pointer]
+                - button "章菜单" [ref=f14e40] [cursor=pointer]
+      - generic [ref=f14e45]:
+        - link "项目设置" [ref=f14e46] [cursor=pointer]:
+          - /url: /projects/01a2ad95-8660-7e20-9a93-990172e5603c/settings
+        - button "导出稿件" [ref=f14e52] [cursor=pointer]
+    - generic [ref=f14e55]:
+      - button "更多" [ref=f14e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=f14e62]
+      - generic [aria-hidden] [ref=f14e64] [cursor=pointer]
+      - generic [ref=f14e72]:
+        - paragraph [ref=f14e73]: 十月二十六日下午，方既白拖着箱子走进盐仓街四十三号。阿婆的老屋锁了一个多月，门一推开，潮气和旧纸的味道一齐扑到脸上。她没有开灯，先把朝海的那扇窗撑起来，退潮的滩涂一直铺到灰白的天边。
+        - paragraph [ref=f14e74]: 四十一本蓝色硬壳的潮汐记录本码在五斗橱里，一年一本，脊背上的年份是阿婆用钢笔写的。方既白只打算用一个周末把它们装箱带走。她抽出第二十一本，还没翻开，院门就被人敲响了。
+        - paragraph [ref=f14e75]: 门外站着一个穿灰色开衫的女人，手里捏着一把没撑开的伞。“既白姐，我是林晚，镇中心小学教语文的。”她停了一下，“二十年前灯塔上失踪的骆承海，是我父亲。我想求你看一看兰贞婆的本子，十一月十七日那一夜，她记了什么。”
+        - paragraph [ref=f14e76]: 方既白没有立刻让开门。她看了看林晚的鞋，鞋帮上沾着北滩才有的黑泥，那是一路走过来的，没有骑车。“进来说吧，”她说，“本子我也是刚打开。”
+        - paragraph [ref=f14e77]: 第二十一本摊在八仙桌上。十一月十六日那页记着潮高和风向，字迹一丝不乱；再往后翻，就是十一月十八日。中间那一页不见了，撕口平直，是裁纸刀贴着装订线裁下来的。
+        - paragraph [ref=f14e78]: 林晚的手指停在撕口上，没有碰下去。“阿婆从来不撕本子，”方既白说，“写错了她只划一道线，在旁边重写。”屋后的船棚里，不知什么东西被风吹得响了一声。
+      - paragraph [ref=f14e79]
+      - generic [ref=f14e80]: 本章 502 字
+    - complementary "写作助手对话" [ref=f14e84]:
+      - generic [ref=f14e85]:
+        - generic [ref=f14e86]:
+          - strong [ref=f14e87]: 写作助手
+          - button "新对话" [ref=f14e88] [cursor=pointer]
+          - button "历史对话" [ref=f14e91] [cursor=pointer]
+        - generic [ref=f14e95]:
+          - paragraph [ref=f14e133]:
+            - generic [ref=f14e134]: 林晚是谁？她和主角什么关系？
+          - generic [ref=f14e96]:
+            - paragraph [ref=f14e98]: 林晚是谁？她和主角什么关系？
+            - generic [ref=f14e99]:
+              - paragraph [ref=f14e100]: 根据第一章的内容：
+              - paragraph [ref=f14e101]:
+                - strong [ref=f14e102]: 林晚
+                - text: 是镇中心小学的语文老师。她的父亲叫
+                - strong [ref=f14e103]: 骆承海
+                - text: ，二十年前在灯塔上失踪。
+              - paragraph [ref=f14e104]:
+                - text: 她和主角
+                - strong [ref=f14e105]: 方既白
+                - text: 在本章之前并不相识——方既白开门时她先自报姓名，方既白也没有立刻让她进门，而是先观察她鞋上的泥，说明两人是初次见面。林晚称方既白一声“既白姐”，是晚辈对前辈、有求于人时的称呼，并非亲姐妹。
+              - paragraph [ref=f14e106]:
+                - text: 她找上门，是因为方既白的阿婆（
+                - strong [ref=f14e107]: 兰贞婆
+                - text: ）留下了四十一年的潮汐记录本，而她父亲失踪的十一月十七日那一夜，恰好缺了一页。所以两人目前的关系是：
+                - strong [ref=f14e108]: 因二十年前骆承海失踪一案而产生联系的求助者与被求助者
+                - text: ——林晚想请方既白借助阿婆的记录本，查清父亲失踪那夜发生了什么。
+            - generic [ref=f14e109]:
+              - button "复制" [ref=f14e110] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f14e135] [cursor=pointer]
+              - time [ref=f14e114]: 1 分钟前
+          - generic [ref=f14e115]:
+            - paragraph [ref=f14e117]: 请试写一小段，一百字左右：林晚看见第二十一本里那道撕口之后，对方既白说起她父亲失踪那一夜灯塔的灯亮了一整夜。
+            - generic [ref=f14e138]:
+              - paragraph [ref=f14e139]: 试写如下，接在本章末尾方既白那句话之后：
+              - paragraph [ref=f14e140]: 林晚把手收回来，按在膝盖上。“那夜我发烧，我妈去卫生所拿药，我一个人躺在床上，看灯塔的光从窗上扫过去。”她声音压得很平，“扫了一整夜。第二天早上灯还亮着，塔上没有人。”
+              - paragraph [ref=f14e141]: 几处理由：用“发烧”“一个人”交代她为什么会整夜盯着灯塔，避免凭空目击；“光从窗上扫过去”是灯塔该有的样子，而“扫了一整夜”“塔上没有人”把异常留给事实，不直接写她的悲伤。如果这一段合用，我可以把它接到第一章结尾。
+            - generic [ref=f14e143]:
+              - button "复制" [ref=f14e144] [cursor=pointer]
+              - button "重新生成" [ref=f14e148] [cursor=pointer]
+              - button "从这里分出新对话" [ref=f14e152] [cursor=pointer]
+              - time [ref=f14e155]: 刚刚
+        - generic [ref=f14e121]:
+          - textbox "给写作助手的消息" [ref=f14e122]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f14e124] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f14e128] [cursor=pointer]

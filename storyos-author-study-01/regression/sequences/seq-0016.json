@@ -1,0 +1,443 @@
+{
+ "id": "seq-0016",
+ "seed": 16,
+ "profile": "input",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "host_load": {
+  "start": 1.59,
+  "end": 1.47
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "老周在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 7197,
+   "chunks": [
+    "她的弟弟在漏雨的",
+    "送信的邮差在退潮后",
+    "送信的邮差在漏雨的候船室里"
+   ],
+   "pause_ms": 689
+  },
+  {
+   "op": "emoji",
+   "sel": 7754,
+   "body": "他比了个👍🏽就走了"
+  },
+  {
+   "op": "select_replace",
+   "sel": 9637,
+   "len": 7,
+   "body": "守灯的人在"
+  },
+  {
+   "op": "backspace",
+   "sel": 310,
+   "n": 8
+  },
+  {
+   "op": "enter",
+   "sel": 1377,
+   "where": "end"
+  },
+  {
+   "op": "type_during_save",
+   "sel": 5585,
+   "body": "修表匠在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。",
+   "body2": "老周在晒网的空场边看着雾一寸一寸地退，门在身后合上。",
+   "gap_ms": 270
+  },
+  {
+   "op": "compose_cancel",
+   "sel": 8908,
+   "ime": [
+    "w",
+    "u",
+    "g",
+    "ang",
+    "雾港"
+   ]
+  },
+  {
+   "op": "select_replace",
+   "sel": 2927,
+   "len": 7,
+   "body": "送信的邮差在没有路牌的岔"
+  },
+  {
+   "op": "compose",
+   "sel": 6974,
+   "ime": [
+    "y",
+    "u",
+    "y",
+    "e",
+    "雨夜"
+   ],
+   "step_ms": 700
+  }
+ ],
+ "signature": "3bf0f78b131d0fd6",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>emoji|end|small,p1,c1,hist,nofault|>select_replace|end|small,p1,c1,hist,nofault|>backspace|many|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_during_save|save_between|small,p2-3,c1,hist,nofault|gap270>compose_cancel|linux_synthetic_composition|small,p2-3,c1,hist,nofault|>select_replace|len6+|small,p2-3,c1,hist,nofault|>compose|linux_synthetic_composition|small,p2-3,c1,hist,nofault|slow_choice",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 332,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在灯塔底下的石阶上把一封没有署名的信折了又折，水面起了一层细纹。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 40,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 56
+    }
+   },
+   "ms": 2373,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2706,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3803,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "emoji",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6509,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "他比了个👍🏽就走了@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 15,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 1298,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "select_replace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7808,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在@C1N4@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 11,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 51
+    }
+   },
+   "ms": 1177,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8986,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 8
+   },
+   "ms": 838,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9825,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 687,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_during_save",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10512,
+   "variant": "save_between",
+   "timing": "gap270",
+   "resolved": {
+    "para": 1,
+    "saves_started": 2,
+    "save_open_at_second_input": false
+   },
+   "ms": 4509,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "compose_cancel",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 15022,
+   "variant": "linux_synthetic_composition",
+   "resolved": {
+    "para": 0,
+    "note": "Linux 合成，非真实输入法；取消组合，预期正文不变"
+   },
+   "ms": 10162,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 8,
+   "op": "select_replace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 25185,
+   "variant": "len6+",
+   "resolved": {
+    "para": 1,
+    "from": 47,
+    "to": 54,
+    "selection": "shift_click"
+   },
+   "ms": 1267,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "compose",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 26453,
+   "variant": "linux_synthetic_composition",
+   "timing": "slow_choice",
+   "resolved": {
+    "para": 0,
+    "commit": "雨夜",
+    "note": "Linux 合成，非真实输入法"
+   },
+   "ms": 3502,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "not_settled",
+   "at_op": 7,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "0",
+    "revision": "01a2ad91-950c-7a42-9cc2-6a99fa8aa657",
+    "frontier": "12",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": null,
+   "waited_ms": 10025
+  }
+ ],
+ "saves": {
+  "requests": 14,
+  "ok": 14,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 30314,
+  "per_op_ms": [
+   2373,
+   3803,
+   1298,
+   1177,
+   838,
+   687,
+   4509,
+   10162,
+   1267,
+   3502
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 260,
+    "scale": 0,
+    "seq": "0016"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.8,
+    "scale": 0,
+    "seq": "0016",
+    "dom_ms": 6.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 40,
+    "seq": "0016"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.5,
+    "scale": 40,
+    "seq": "0016",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.9,
+    "scale": 48,
+    "seq": "0016"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 57,
+    "seq": "0016"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.7,
+    "scale": 76,
+    "seq": "0016"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.9,
+    "scale": 76,
+    "seq": "0016",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.7,
+    "scale": 93,
+    "seq": "0016"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.8,
+    "scale": 93,
+    "seq": "0016",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24,
+    "scale": 104,
+    "seq": "0016"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12,
+    "scale": 96,
+    "seq": "0016"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 97,
+    "seq": "0016"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.5,
+    "scale": 97,
+    "seq": "0016",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.9,
+    "scale": 97,
+    "seq": "0016"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 97,
+    "seq": "0016"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 163,
+    "seq": "0016"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 163,
+    "seq": "0016"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 2.5,
+    "scale": 163,
+    "seq": "0016",
+    "dom_ms": 1.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.7,
+    "scale": 174,
+    "seq": "0016"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.9,
+    "scale": 176,
+    "seq": "0016"
+   },
+   {
+    "kind": "page_open",
+    "ms": 104,
+    "scale": 176,
+    "seq": "0016",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:18:34.130Z",
+ "ended_at": "2026-12-25T14:19:04.444Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 16 --id 16 --profile input --force"
+}

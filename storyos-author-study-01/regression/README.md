@@ -1,0 +1,148 @@
+# 固定种子的编辑与持久化可靠性序列
+
+被测版本 `b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a`，隔离实例 `http://127.0.0.1:38100`，只含合成用户（本组序列使用第 33–40 号用户）。所有正文是脚本合成的原创句子。结果、计数和结论见文末“结果”一节和 `metrics/sequences-summary.json`。
+
+## 文件
+
+| 路径 | 内容 |
+|---|---|
+| `harness/seq/runner.mjs` | 命令行：单条、整批、复跑、自检、汇总 |
+| `harness/seq/gen.mjs` | 种子 → 操作序列；序号 → 默认类别；签名 |
+| `harness/seq/engine.mjs` | 浏览器、应用外的预言机、每步检查、失败归类 |
+| `harness/seq/ops.mjs` | 每种操作的界面动作和预期 |
+| `regression/sequences/seq-NNNN.json` | 每条序列的完整操作、执行记录、结果 |
+| `regression/selfcheck.json` | 预言机自检结果 |
+| `evidence/sequences/seq-NNNN/` | 失败、阻塞或超时时的截图、预期全文、实际全文、页面状态、保存请求记录 |
+| `metrics/sequences-summary.json` | 总数、签名数、结果、分布、失败描述、延迟分位数 |
+| `metrics/latency.jsonl` | 每个延迟样本一行（由各序列文件重新生成） |
+
+## 复跑
+
+在研究目录 `storyos-author-study-01` 下执行。实例必须在运行（`sh harness/stack.sh status`）。
+
+单条（序号 42，用它的默认种子和类别）：
+
+```bash
+node harness/seq/runner.mjs --seed 42 --force
+```
+
+指定类别和操作数：
+
+```bash
+node harness/seq/runner.mjs --seed 42 --profile undo --ops 12 --force
+```
+
+故障序列的六条共用一个种子（同一组操作，只换注入），所以要同时给序号和种子：
+
+```bash
+node harness/seq/runner.mjs --id 99 --seed 9700 --profile fault_abort --force
+```
+
+整批（同一时间最多两个浏览器；已有结果文件的序号跳过，`--force` 重跑）：
+
+```bash
+node harness/seq/runner.mjs --batch 1 126 --workers 2
+```
+
+按原序列或缩减后的最小序列复跑一条失败（每次新建作品，不改结果文件）：
+
+```bash
+node harness/seq/runner.mjs --replay regression/sequences/seq-0233.json --minimized
+```
+
+自检和汇总：
+
+```bash
+node harness/seq/runner.mjs --selfcheck
+```
+
+```bash
+node harness/seq/runner.mjs --summary
+```
+
+每条序列的超时：普通 180 秒，保存落后矩阵 300 秒，真实模型 420 秒。停止条件：第一条不变量失败即停；没有注入时连续三次检查都没保存完且 30 秒内没有新的保存请求即判 `save_stuck`。失败后先原样重跑一次（不再失败则标 `flaky`，不缩减），再截断到失败步，再逐步删除操作重跑；`save_stuck` 和单步序列只做到截断。
+
+## 序号、种子、类别
+
+| 序号 | 类别 | 说明 |
+|---|---|---|
+| 1–5 | `basic` | 输入、回车、退格 |
+| 6–30 | `input` | 快速/带停顿输入、长粘贴（1k/3k/8k，单段或多段）、全角标点、emoji、合成 composition、回车、各种退格、选区替换、保存中继续输入 |
+| 31–50 | `structure` | 新建章、切章、输入后立即切章、点章后立即输入、改章名、删章、撤销 |
+| 51–72 | `undo` | Ctrl+Z / Ctrl+Y / Ctrl+Shift+Z 单次与连续、跨章、撤销后再编辑、刷新后撤销 |
+| 73–88 | `lifecycle` | 刷新、输入后立即刷新、关页重开（同一浏览器环境 / 全新环境）、双标签页 |
+| 89–96 | `twotab` | 双标签页同一章：不同段、同一段；先后或并发 |
+| 97–126 | `fault_*` | 5 个基础种子 × {对照, 延迟 3–8 秒, 中断连接, 503, 响应丢失, 离线}，六条操作完全相同 |
+| 127–144 | `ai_*` | 真实模型，6 个场景 × 3 个变体 |
+| 145–146 | `ai_reject_fault` | 真实模型；拒绝请求注入一次 503 / 一次响应丢失 |
+| 147–200 | `lag_*` | 保存落后矩阵：间隔 {8,45,150}ms × 长度 {100,300,600} × {单作者, 另一作者并发} × {刷新, 同环境重开, 全新环境} |
+| 201–218、231–245 | `selkeys_*` | 键盘/三击/拖选/Ctrl+A 选区 × 段内/跨段 × 打字/粘贴/退格/打两行 |
+| 219–230 | `enterundo_*` | 回车拆段后 Ctrl+Z：位置 × 段落 × 是否再输入/重做 |
+
+种子经确定性伪随机数（mulberry32）生成操作列表。操作不依赖页面状态：目标用选择数表示，执行时按预言机当前状态取模解析，所以删掉任一操作后其余仍可执行。每条序列文件里 `ops` 是生成的完整序列，`executed` 是解析后的执行记录，`type_delay_ms` 是这条序列的逐字间隔（普通序列按种子取 45ms 六成、8ms 三成、150ms 一成；`lag_*` 按矩阵；其余 45ms），每次输入的实测间隔和最大按键间隙在 `executed[].resolved.typed`。`host_load` 是开始和结束时的 1 分钟负载。
+
+## 签名
+
+签名 = `link`、注入类型、逐字间隔，加上每个已执行操作的「动作类型 | 变体 | 前置状态类 | 时序类」，取 SHA-1 前 16 位。前置状态类：本章字数档（空 / <400 / <2500 / 更多）、段数档、章数档、本页是否已有可撤销历史、是否有注入。时序类：停顿、间隔、延迟档等。`signature_normalized` 保留可读的原文。签名相同的序列在汇总里只计一条。
+
+## 预言机和不变量
+
+预言机在应用之外：每章维护“作者预期文本”（段落数组）和“已确认保存的文本”。只有当页面状态为已保存、没有未结输入、没有未返回的保存请求，并且公开读取接口（同源 `GET /api/v1/projects/{id}/chapters/{id}`）返回的正文与预期逐字相同，才把预期记为已确认。每句输入带 `@C章号N序号@` 标记。除公开读取接口外不读写数据库。
+
+| 不变量 | 含义 |
+|---|---|
+| `silent_overwrite` | 可见正文 ≠ 预期（包括输入没有生效、被替换、被改写） |
+| `cross_chapter_write` | 某章的可见正文或服务端正文里有别章的标记 |
+| `unconfirmed_loss` | 刷新/重开后少了文字，但少的只是未确认的输入。记录少了多少字、离开前后界面有没有提示、是否弹出离开确认 |
+| `confirmed_loss` | 已确认保存的内容在刷新/重开后不在，或被覆盖（最严重） |
+| `false_saved_indication` | 页面显示已保存且无任何提示，但公开读取接口返回的正文不同 |
+| `save_stuck` | 页面一直停在保存未完成的状态；“实际”是服务端正文，差额只存在于这个浏览器里 |
+| `input_stopped` | 输入没有进入编辑器（编辑器停止接收输入） |
+| `undo_semantics` / `redo_semantics` | 撤销/重做后的文本是本章历史上的另一个状态，不是冻结语义推出的状态 |
+| `undo_invariant` / `redo_invariant` | 撤销/重做后的文本不是本章历史上出现过的任何状态 |
+| `two_tab_loss` / `two_tab_silent_loss` | 双标签页后服务端缺字；同一段后写者胜出但没有任何提示 |
+| `candidate_in_wrong_chapter`、`candidate_input_rule`、`reject_undo_no_card` | 候选出现在别的章；有未决候选的段落接受了输入；撤销拒绝后卡片没有回来 |
+| `wrong_chapter_shown`、`chapter_title`、`deleted_chapter_in_tree`、`chapter_missing_in_tree` | 结构类检查 |
+
+每个操作后都做：等保存落定 → 可见正文对比 → 串写检查 → 公开接口对比。序列结束时对所有章做公开接口对比、目录对比，再刷新一次重新对比。
+
+### Author Undo 的预期（按冻结文档）
+
+依据 ADR 0150–0153、0105、0125 和 `docs/glossary/proposal-and-acceptance.md`：
+
+- 一次不间断的输入（间隔不超过 500ms）是一步；粘贴、回车各是一步；合成 composition 是一次输入；新输入清掉重做。
+- Ctrl+Z 先撤本章本页最近的一步；目录操作（建章、改名、删章）和采纳/拒绝由服务端撤销，和文字步按先后排在一起；刷新后本页的步清空，Ctrl+Z 变成服务端的 Author Undo（粒度是一次保存）。
+- 最近的未撤销操作在别的章时，Ctrl+Z 不改任何东西（应有提示）。
+- 采纳没有重做；撤销采纳后卡片回来。撤销拒绝后卡片回来。
+- 分组不能从文档确定的操作（段首退格的首行缩进变化、点章后立即输入、保存中继续输入、刷新后的服务端粒度、主机卡顿超过 450ms 的输入）只用不变量“撤销后的文本必须是本章历史上出现过的状态”，实际分组记为观测 `undo_grouping`。
+- 刚切章或刚做完目录操作时第一次 Ctrl+Z 可能不生效（文档：页面拿到最新读取之前按键不改任何东西）。执行器等 1.5 秒再按一次，并记观测 `undo_first_press_ignored`。
+
+## 自检
+
+`--selfcheck` 用六条小序列验证预言机会报错：不改预言机的对照必须通过；把预期改错一个字必须报 `silent_overwrite`；输入带别章标记的文字必须报 `cross_chapter_write`；把一段不存在的文字记成已确认后刷新必须报 `confirmed_loss`；只记为未确认必须报 `unconfirmed_loss`；把撤销目标改成从未出现的状态必须报 `undo_semantics`。结果在 `regression/selfcheck.json`。
+
+## 延迟样本
+
+`metrics/latency.jsonl` 每行 `{kind, ms, scale, seq, …}`，`scale` 是当时本章字数。都是浏览器事件计时，不含执行器的等待。
+
+| kind | 起点 → 终点 |
+|---|---|
+| `project_create_and_open` | 打开首页 → 新作品第一章可编辑 |
+| `page_open` | 发起导航（刷新 / 重开 / 第二标签页）→ 当前章可编辑 |
+| `switch_chapter` | 点章 → 该章可编辑 |
+| `input_echo` | 页面内第一个输入事件 → 正文 DOM 变化后的下一帧 |
+| `paste_echo` | Ctrl+V → 正文 DOM 变化后的下一帧 |
+| `save_confirm` | `author-edits` 请求发出 → 响应收完（不含注入故障的请求） |
+| `undo` | Ctrl+Z → 页面变化后的下一帧（`via` 区分本页一步和服务端撤销） |
+| `ai_first_feedback` / `ai_first_work` / `ai_first_candidate` / `ai_done` | 发送消息的回车 → 面板首次变化 / 首条过程或回答 / 首个候选或修改位置 / 回答结束 |
+
+## 已知局限
+
+- **合成 composition ≠ 真实输入法。** 用 CDP `Input.imeSetComposition` / `Input.insertText` 走浏览器的输入法路径，是 Linux 无头 Chromium 的合成事件。真实 macOS 中文输入法（候选窗、标点自动配对、长句预编辑）未测。
+- **无头浏览器、本机回环、本机数据库。** 延迟不代表线上；多个实验共用 4 核，负载见每条序列的 `host_load` 和 `metrics/host-load.jsonl`。
+- **“全新浏览器环境重开”** 是新的用户数据目录，本机日志（IndexedDB）不在；“同一浏览器环境” 是同一用户数据目录关页再开。关页用 `page.close({runBeforeUnload:true})` 并监听对话框。
+- **光标定位** 用鼠标点击计算出的字符位置；点击落点不准时退回 Selection API（记录在 `resolved.caret`）。
+- **撤销的精确分组** 只对文档写明的操作断言，其余只断言历史状态不变量。
+- **故障只注入保存请求**（`POST …/manuscript/author-edits`），每条序列一种，且只在本序列的浏览器上下文里；服务端自己返回的 503 不是注入，单独计为 `natural_503`。
+- **真实模型的候选文字** 由模型决定，预言机以卡片上显示的候选文字为准推算采纳后的正文；模型没有给出候选时记 `blocked`。真实模型序列的缩减只截断，不重跑。
+- **去重** 只看签名；两条签名不同的序列可能触发同一个产品问题，汇总里按不变量另行归并。

@@ -1,0 +1,410 @@
+{
+ "id": "seq-0005",
+ "seed": 5,
+ "profile": "basic",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "host_load": {
+  "start": 0.91,
+  "end": 0.85
+ },
+ "ops": [
+  {
+   "op": "backspace",
+   "sel": 2503,
+   "n": 9
+  },
+  {
+   "op": "type_fast",
+   "sel": 8529,
+   "where": "end",
+   "body": "修表匠在退潮后的滩涂上看着雾一寸一寸地退，门在身后合上。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 8638,
+   "chunks": [
+    "她的弟弟在退潮后的滩涂上把怀表贴",
+    "她的弟弟在挂着铜铃的门廊下把一封没有",
+    "老周在灯塔底下的石阶上用粉"
+   ],
+   "pause_ms": 925
+  },
+  {
+   "op": "enter",
+   "sel": 2386,
+   "where": "start"
+  },
+  {
+   "op": "enter",
+   "sel": 8302,
+   "where": "mid"
+  },
+  {
+   "op": "type_paused",
+   "sel": 1366,
+   "chunks": [
+    "卖盐的女人在旧仓库的二",
+    "她的弟弟在挂着铜",
+    "守灯的人在灯塔底下的石阶上用粉笔在"
+   ],
+   "pause_ms": 740
+  },
+  {
+   "op": "enter",
+   "sel": 3568,
+   "where": "end"
+  },
+  {
+   "op": "type_paused",
+   "sel": 4271,
+   "chunks": [
+    "卖盐的女人在灯塔底下",
+    "老周在旧仓库的二楼数着远"
+   ],
+   "pause_ms": 757
+  },
+  {
+   "op": "type_fast",
+   "sel": 2195,
+   "where": "end",
+   "body": "老周在旧仓库的二楼翻出一张褪色的海图，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 7738,
+   "where": "end",
+   "body": "老周在漏雨的候船室里听见有人喊自己的小名，风忽然停了。"
+  }
+ ],
+ "signature": "6a2ede782abbf47a",
+ "signature_normalized": "none;none;type8ms;backspace|skipped_no_simple_tail|empty,p1,c1,nohist,nofault|>type_fast|end|empty,p1,c1,nohist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>enter|start:only_para|small,p1,c1,hist,nofault|>enter|end:first_para|small,p2-3,c1,hist,nofault|>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>enter|end:middle_para|small,p2-3,c1,hist,nofault|>type_paused|chunks2|small,p4+,c1,hist,nofault|paused>type_fast|end|small,p4+,c1,hist,nofault|>type_fast|end|small,p4+,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "backspace",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 310,
+   "variant": "skipped_no_simple_tail",
+   "ms": 98,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 408,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "修表匠在退潮后的滩涂上看着雾一寸一寸地退，门在身后合上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 19
+    }
+   },
+   "ms": 912,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1321,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 3106,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4429,
+   "variant": "start:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "start"
+   },
+   "ms": 598,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5028,
+   "variant": "end:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 691,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 5719,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 2710,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 8429,
+   "variant": "end:middle_para",
+   "resolved": {
+    "para": 1,
+    "at": "end"
+   },
+   "ms": 600,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_paused",
+   "pre": "small,p4+,c1,hist,nofault",
+   "t": 9029,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 3
+   },
+   "ms": 1759,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "small,p4+,c1,hist,nofault",
+   "t": 10789,
+   "variant": "end",
+   "resolved": {
+    "para": 3,
+    "at": "end",
+    "text": "老周在旧仓库的二楼翻出一张褪色的海图，雨点落在铁皮上。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 16
+    }
+   },
+   "ms": 1141,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "small,p4+,c1,hist,nofault",
+   "t": 11931,
+   "variant": "end",
+   "resolved": {
+    "para": 2,
+    "at": "end",
+    "text": "老周在漏雨的候船室里听见有人喊自己的小名，风忽然停了。@C1N6@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 33,
+     "delay_ms": 8,
+     "real_ms_per_char": 11,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 949,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 14,
+  "ok": 14,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 13226,
+  "per_op_ms": [
+   98,
+   912,
+   3106,
+   598,
+   691,
+   2710,
+   600,
+   1759,
+   1141,
+   949
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 245,
+    "scale": 0,
+    "seq": "0005"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.4,
+    "scale": 0,
+    "seq": "0005",
+    "dom_ms": 6.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.4,
+    "scale": 34,
+    "seq": "0005"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.8,
+    "scale": 34,
+    "seq": "0005",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 50,
+    "seq": "0005"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 68,
+    "seq": "0005"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 87,
+    "seq": "0005"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 88,
+    "seq": "0005"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 89,
+    "seq": "0005"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.9,
+    "scale": 89,
+    "seq": "0005",
+    "dom_ms": 2.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.2,
+    "scale": 100,
+    "seq": "0005"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.3,
+    "scale": 108,
+    "seq": "0005"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.3,
+    "scale": 131,
+    "seq": "0005"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 132,
+    "seq": "0005"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 14.2,
+    "scale": 132,
+    "seq": "0005",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 142,
+    "seq": "0005"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.9,
+    "scale": 160,
+    "seq": "0005"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 4.8,
+    "scale": 160,
+    "seq": "0005",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 193,
+    "seq": "0005"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.5,
+    "scale": 193,
+    "seq": "0005",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 226,
+    "seq": "0005"
+   },
+   {
+    "kind": "page_open",
+    "ms": 111,
+    "scale": 226,
+    "seq": "0005",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:16:36.768Z",
+ "ended_at": "2026-12-25T14:16:49.994Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "rerun": "node harness/seq/runner.mjs --seed 5 --id 5 --profile basic --force"
+}

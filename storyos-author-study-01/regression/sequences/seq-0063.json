@@ -1,0 +1,506 @@
+{
+ "id": "seq-0063",
+ "seed": 63,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 3.91,
+  "end": 5.05
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "送信的邮差在灯塔底下的石阶上把怀表贴在耳朵上，水面起了一层细纹。"
+  },
+  {
+   "op": "type_fast",
+   "sel": 6379,
+   "where": "end",
+   "body": "老周在没有路牌的岔口听见有人喊自己的小名，雨点落在铁皮上。"
+  },
+  {
+   "op": "backspace",
+   "sel": 7404,
+   "n": 8
+  },
+  {
+   "op": "undo",
+   "times": 5,
+   "gap_ms": 900
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 14
+  },
+  {
+   "op": "enter",
+   "sel": 8346,
+   "where": "end"
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 1,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+Shift+z",
+   "times": 2,
+   "gap_ms": 120
+  }
+ ],
+ "signature": "2532b116bc52f7f4",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>backspace|many|small,p1,c1,hist,nofault|>undo|x5:page_step+page_step+page_step+nothing+nothing|small,p1,c1,hist,nofault|gap900>redo|ctrl_shift_zx1:page_step|empty,p1,c1,nohist,nofault|gap400>undo|x2:page_step+nothing|small,p1,c1,hist,nofault|gap400>delete_chapter|skipped_single_chapter|empty,p1,c1,nohist,nofault|>enter|end:only_para|empty,p1,c1,nohist,nofault|>redo|ctrl_yx1:nothing_to_redo|small,p2-3,c1,hist,nofault|gap400>redo|ctrl_shift_zx2:nothing_to_redo+nothing_to_redo|small,p2-3,c1,hist,nofault|gap120",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 437,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "送信的邮差在灯塔底下的石阶上把怀表贴在耳朵上，水面起了一层细纹。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 64
+    }
+   },
+   "ms": 2370,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2808,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "老周在没有路牌的岔口听见有人喊自己的小名，雨点落在铁皮上。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 63
+    }
+   },
+   "ms": 2540,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "backspace",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 5349,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 8
+   },
+   "ms": 841,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 6191,
+   "variant": "x5:page_step+page_step+page_step+nothing+nothing",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "backspace",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 14008,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "redo",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 20200,
+   "variant": "ctrl_shift_zx1:page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 690,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 20891,
+   "variant": "x2:page_step+nothing",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 5504,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "delete_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 26396,
+   "variant": "skipped_single_chapter",
+   "ms": 96,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "enter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 26493,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 496,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "redo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 26990,
+   "variant": "ctrl_yx1:nothing_to_redo",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 4874,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "redo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 31865,
+   "variant": "ctrl_shift_zx2:nothing_to_redo+nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 9308,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "backspace",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 3,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  }
+ ],
+ "saves": {
+  "requests": 9,
+  "ok": 9,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 41652,
+  "per_op_ms": [
+   2370,
+   2540,
+   841,
+   14008,
+   690,
+   5504,
+   96,
+   496,
+   4874,
+   9308
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 351,
+    "scale": 0,
+    "seq": "0063"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.2,
+    "scale": 0,
+    "seq": "0063",
+    "dom_ms": 10.3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.8,
+    "scale": 38,
+    "seq": "0063"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.5,
+    "scale": 38,
+    "seq": "0063",
+    "dom_ms": 1.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.8,
+    "scale": 73,
+    "seq": "0063"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.7,
+    "scale": 65,
+    "seq": "0063"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 65,
+    "seq": "0063"
+   },
+   {
+    "kind": "undo",
+    "ms": 10.8,
+    "scale": 65,
+    "seq": "0063",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 73,
+    "seq": "0063"
+   },
+   {
+    "kind": "undo",
+    "ms": 12.3,
+    "scale": 73,
+    "seq": "0063",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 26,
+    "scale": 38,
+    "seq": "0063"
+   },
+   {
+    "kind": "undo",
+    "ms": 3.9,
+    "scale": 38,
+    "seq": "0063",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.5,
+    "scale": 0,
+    "seq": "0063"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.2,
+    "scale": 38,
+    "seq": "0063"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.7,
+    "scale": 38,
+    "seq": "0063",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 1,
+    "seq": "0063"
+   },
+   {
+    "kind": "page_open",
+    "ms": 196,
+    "scale": 1,
+    "seq": "0063",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:40:38.947Z",
+ "ended_at": "2026-12-25T14:41:20.599Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 63 --id 63 --profile undo --force"
+}

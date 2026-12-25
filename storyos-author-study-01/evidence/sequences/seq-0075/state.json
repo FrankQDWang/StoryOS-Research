@@ -1,0 +1,387 @@
+{
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 夜航2",
+   "at_op": 11,
+   "expected_excerpt": "⟦阿禾在灯塔底下的石阶上把半截蜡烛按灭在碗里，钟敲了四下。@C2N9@⟧测绘员在挂着铜铃的门廊下看着雾一寸一寸地退，天就亮了。@C2N10@",
+   "actual_excerpt": "⟦⟧测绘员在挂着铜铃的门廊下看着雾一寸一寸地退，天就亮了。@C2N10@",
+   "diff": {
+    "at": 0,
+    "expected_length": 68,
+    "actual_length": 34,
+    "expected_only": "阿禾在灯塔底下的石阶上把半截蜡烛按灭在碗里，钟敲了四下。@C2N9@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2ada8-d572-7ed1-8534-12d3acde66ee",
+    "frontier": "11",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "夜航2",
+  "paras": [
+   "阿禾在灯塔底下的石阶上把半截蜡烛按灭在碗里，钟敲了四下。@C2N9@"
+  ],
+  "para_ids": [
+   "01a2ada8-ca16-7e82-989b-ef4beb051c9b"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2ada8-d572-7ed1-8534-12d3acde66ee",
+   "frontier": "11",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2ada8-618a-7a73-9878-6107e440b561",
+    "title": "第一章",
+    "current": false
+   },
+   {
+    "id": "01a2ada8-ca0a-7192-a630-7969f14db49b",
+    "title": "夜航2",
+    "current": true
+   }
+  ],
+  "count": "本章 34 字",
+  "focus": "editor"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "修表匠在漏雨的候船室里把怀表贴在耳朵上，风忽然停了。@C1N1@渡口的哑巴在旧仓库的二楼把怀表贴在耳朵上，天就亮了。@C1N2@修表匠在退潮后的滩涂上用粉笔在地上画了一条线，天就亮了。@C1N3@船上的少年在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。@C1N4@修表匠在灯塔底下的石阶上用粉笔在地上画了一条线，风忽然停了。@C1N5@@C1N6@船上的少年在退潮后的滩涂上把怀表贴在耳朵上，风忽然停了。老周在挂着铜铃的门廊下等一艘迟到了三天的船，天就亮了。测绘员在没有路牌的岔口用粉笔在地上画了一条线，门在身后合上。阿禾在晒网的空场边把半截蜡烛按灭在碗里，没有回头。修表匠在没有路牌的岔口数着远处的桅灯，水面起了一层细纹。船上的少年在漏雨的候船室里用粉笔在地上画了一条线，门在身后合上。她的弟弟在挂着铜铃的门廊下把怀表贴在耳朵上，天就亮了。送信的邮差在灯塔底下的石阶上听见有人喊自己的小名，钟敲了四下。守灯的人在灯塔底下的石阶上数着远处的桅灯，风忽然停了。她的弟弟在漏雨的候船室里把怀表贴在耳朵上，天就亮了。卖盐的女人在灯塔底下的石阶上替别人守了一夜的炉火，钟敲了四下。送信的邮差在堤岸尽头翻出一张褪色的海图，没有回头。渡口的哑巴在退潮后的滩涂上把一封没有署名的信折了又折，谁也没有说话。阿禾在退潮后的滩涂上看着雾一寸一寸地退，门在身后合上。阿禾在灯塔底下的石阶上替别人守了一夜的炉火，没有回头。船上的少年在漏雨的候船室里听见有人喊自己的小名，风忽然停了。渡口的哑巴在挂着铜铃的门廊下把一封没有署名的信折了又折，水面起了一层细纹。阿禾在退潮后的滩涂上把一封没有署名的信折了又折，水面起了一层细纹。修表匠在挂着铜铃的门廊下等一艘迟到了三天的船，水面起了一层细纹。卖盐的女人在挂着铜铃的门廊下替别人守了一夜的炉火，风忽然停了。老周在挂着铜铃的门廊下用粉笔在地上画了一条线，谁也没有说话。渡口的哑巴在没有路牌的岔口把一封没有署名的信折了又折，没有回头。渡口的哑巴在没有路牌的岔口数着远处的桅灯，谁也没有说话。老周在挂着铜铃的门廊下用粉笔在地上画了一条线，雨点落在铁皮上。守灯的人在灯塔底下的石阶上替别人守了一夜的炉火，谁也没有说话。她的弟弟在漏雨的候船室里看着雾一寸一寸地退，门在身后合上。测绘员在旧仓库的二楼看着雾一寸一寸地退，没有回头。船上的少年在晒网的空场边用粉笔在地上画了一条线，风忽然停了。卖盐的女人在灯塔底下的石阶上数着远处的桅灯，水面起了一层细纹。阿禾在退潮后的滩涂上用粉笔在地上画了一条线，没有回头。船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。卖盐的女人在漏雨的候船室里把一封没有署名的信折了又折，风忽然停了。渡口的哑巴在退潮后的滩涂上用粉笔在地上画了一条线，天就亮了。老@C1N7@",
+   "confirmed": "修表匠在漏雨的候船室里把怀表贴在耳朵上，风忽然停了。@C1N1@渡口的哑巴在旧仓库的二楼把怀表贴在耳朵上，天就亮了。@C1N2@修表匠在退潮后的滩涂上用粉笔在地上画了一条线，天就亮了。@C1N3@船上的少年在堤岸尽头把半截蜡烛按灭在碗里，门在身后合上。@C1N4@修表匠在灯塔底下的石阶上用粉笔在地上画了一条线，风忽然停了。@C1N5@@C1N6@船上的少年在退潮后的滩涂上把怀表贴在耳朵上，风忽然停了。老周在挂着铜铃的门廊下等一艘迟到了三天的船，天就亮了。测绘员在没有路牌的岔口用粉笔在地上画了一条线，门在身后合上。阿禾在晒网的空场边把半截蜡烛按灭在碗里，没有回头。修表匠在没有路牌的岔口数着远处的桅灯，水面起了一层细纹。船上的少年在漏雨的候船室里用粉笔在地上画了一条线，门在身后合上。她的弟弟在挂着铜铃的门廊下把怀表贴在耳朵上，天就亮了。送信的邮差在灯塔底下的石阶上听见有人喊自己的小名，钟敲了四下。守灯的人在灯塔底下的石阶上数着远处的桅灯，风忽然停了。她的弟弟在漏雨的候船室里把怀表贴在耳朵上，天就亮了。卖盐的女人在灯塔底下的石阶上替别人守了一夜的炉火，钟敲了四下。送信的邮差在堤岸尽头翻出一张褪色的海图，没有回头。渡口的哑巴在退潮后的滩涂上把一封没有署名的信折了又折，谁也没有说话。阿禾在退潮后的滩涂上看着雾一寸一寸地退，门在身后合上。阿禾在灯塔底下的石阶上替别人守了一夜的炉火，没有回头。船上的少年在漏雨的候船室里听见有人喊自己的小名，风忽然停了。渡口的哑巴在挂着铜铃的门廊下把一封没有署名的信折了又折，水面起了一层细纹。阿禾在退潮后的滩涂上把一封没有署名的信折了又折，水面起了一层细纹。修表匠在挂着铜铃的门廊下等一艘迟到了三天的船，水面起了一层细纹。卖盐的女人在挂着铜铃的门廊下替别人守了一夜的炉火，风忽然停了。老周在挂着铜铃的门廊下用粉笔在地上画了一条线，谁也没有说话。渡口的哑巴在没有路牌的岔口把一封没有署名的信折了又折，没有回头。渡口的哑巴在没有路牌的岔口数着远处的桅灯，谁也没有说话。老周在挂着铜铃的门廊下用粉笔在地上画了一条线，雨点落在铁皮上。守灯的人在灯塔底下的石阶上替别人守了一夜的炉火，谁也没有说话。她的弟弟在漏雨的候船室里看着雾一寸一寸地退，门在身后合上。测绘员在旧仓库的二楼看着雾一寸一寸地退，没有回头。船上的少年在晒网的空场边用粉笔在地上画了一条线，风忽然停了。卖盐的女人在灯塔底下的石阶上数着远处的桅灯，水面起了一层细纹。阿禾在退潮后的滩涂上用粉笔在地上画了一条线，没有回头。船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。卖盐的女人在漏雨的候船室里把一封没有署名的信折了又折，风忽然停了。渡口的哑巴在退潮后的滩涂上用粉笔在地上画了一条线，天就亮了。老@C1N7@"
+  },
+  {
+   "chapter": "C2",
+   "title": "夜航2",
+   "deleted": false,
+   "expected": "",
+   "confirmed": ""
+  }
+ ],
+ "saves": [
+  {
+   "t": 2544,
+   "ms": 32,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 6035,
+   "ms": 53,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 8383,
+   "ms": 36,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 11766,
+   "ms": 24,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 14249,
+   "ms": 21,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 15300,
+   "ms": 35,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 18167,
+   "ms": 44,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 30139,
+   "ms": 38,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 32639,
+   "ms": 30,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 33111,
+   "ms": 56,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 465,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 481,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 20
+  },
+  {
+   "t": 512,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 526,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 2530,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 3516,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 30
+  },
+  {
+   "t": 3583,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 20
+  },
+  {
+   "t": 6021,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 8364,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 15
+  },
+  {
+   "t": 11359,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 31
+  },
+  {
+   "t": 11747,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 14240,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 15001,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 25
+  },
+  {
+   "t": 15032,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 15294,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 4
+  },
+  {
+   "t": 18151,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 19145,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 25
+  },
+  {
+   "t": 19269,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 16
+  },
+  {
+   "t": 20311,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 29
+  },
+  {
+   "t": 20350,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 45
+  },
+  {
+   "t": 20792,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 13
+  },
+  {
+   "t": 20805,
+   "kind": "/api/v1/projects/:id/author-actions/undo",
+   "status": 200,
+   "ms": 42
+  },
+  {
+   "t": 27218,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 27226,
+   "kind": "/api/v1/projects/:id/volumes/:id/chapters",
+   "status": 200,
+   "ms": 44
+  },
+  {
+   "t": 27326,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 27332,
+   "kind": "/api/v1/projects/:id/current-chapter",
+   "status": 200,
+   "ms": 26
+  },
+  {
+   "t": 27769,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 32
+  },
+  {
+   "t": 27804,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 30115,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 11
+  },
+  {
+   "t": 32610,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 22
+  },
+  {
+   "t": 32786,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 32795,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 17
+  },
+  {
+   "t": 33083,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 21
+  }
+ ],
+ "dialogs": [
+  {
+   "type": "beforeunload",
+   "message": "",
+   "at_op": 2
+  }
+ ],
+ "page_errors": []
+}

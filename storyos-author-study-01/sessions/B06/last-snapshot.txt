@@ -1,0 +1,84 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "迟到的回信" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章 启动会" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第二章 伸缩缝" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+              - listitem [ref=e67]:
+                - button "第三章 听锤的人" [ref=e68] [cursor=pointer]
+                - button "章菜单" [ref=e69] [cursor=pointer]
+              - listitem [ref=e74]:
+                - button "第四章 板房" [ref=e75] [cursor=pointer]
+                - button "章菜单" [ref=e76] [cursor=pointer]
+              - listitem [ref=e81]:
+                - button "第五章 阳台" [ref=e82] [cursor=pointer]
+                - button "章菜单" [ref=e83] [cursor=pointer]
+              - listitem [ref=e88]:
+                - button "第六章 封桥" [ref=e89] [cursor=pointer]
+                - button "章菜单" [ref=e90] [cursor=pointer]
+              - listitem [ref=e95]:
+                - button "第七章 礼拜天的枇杷" [active] [ref=e96] [cursor=pointer]
+                - button "章菜单" [ref=e97] [cursor=pointer]
+              - listitem [ref=e102]:
+                - button "第八章 第三孔" [ref=e103] [cursor=pointer]
+                - button "章菜单" [ref=e104] [cursor=pointer]
+      - generic [ref=e109]:
+        - link "项目设置" [ref=e110] [cursor=pointer]:
+          - /url: /projects/01a2ad90-99f4-7f33-b489-377e9b77d12a/settings
+        - button "导出稿件" [ref=e116] [cursor=pointer]
+    - generic [ref=e119]:
+      - button "更多" [ref=e120] [cursor=pointer]
+      - heading "第七章 礼拜天的枇杷" [level=2] [ref=e320]
+      - generic [aria-hidden] [ref=e322] [cursor=pointer]
+      - generic [ref=e343]:
+        - paragraph [ref=e344]: 五月二十六日，星期日，中午。
+        - paragraph [ref=e345]: 封桥过去一个礼拜了。纪青禾提着一袋枇杷，上了老房子的四楼。冯佩云已经把菜摆好了，三菜一汤，汤是冬瓜排骨。
+        - paragraph [ref=e346]: “青禾，洗手。”
+        - paragraph [ref=e347]: “妈，桥封了，您去看了没有？”
+        - paragraph [ref=e348]: “有什么好看的，一座旧桥。”冯佩云给她盛汤，“你那个节目，还要做多久？”
+        - paragraph [ref=e349]: “做到新桥通车。下个礼拜一开始拆，设计院那边通知我去录第三孔。”
+        - paragraph [ref=e350]: “谁通知你？”
+        - paragraph [ref=e351]: “项目上的结构负责人。”纪青禾顿了一下，“姓程。”
+        - paragraph [ref=e352]: 冯佩云的勺子在汤碗边上磕了一声。
+        - paragraph [ref=e353]: “排骨多吃两块，你又瘦了。”她说，“枇杷哪里买的？酸不酸？”
+        - paragraph [ref=e354]: 纪青禾看着母亲。上一回在阳台上问起那封信，母亲也是这样，把话拐到别的地方去了。她听了二十九年母亲的声音，知道这一声“酸不酸”比平常高了半个调。
+        - paragraph [ref=e355]: 她没有追问，低头喝汤。冬瓜炖得很烂，排骨的骨头一抿就脱了。
+        - paragraph [ref=e356]: 手机在桌上亮了一下。是程屿的消息：
+        - paragraph [ref=e357]: 青禾，拱石定在六月三日上午切，九点前到南岸。安全帽我给你和小阮各留了一顶。
+        - paragraph [ref=e358]: 她回了两个字：收到。想了想，又补了一行：程屿，谢谢。
+        - paragraph [ref=e359]: 冯佩云在对面剥枇杷，眼睛没有往这边看，手上的那条皮却撕断了。
+        - paragraph [ref=e360]: “酸的。”老太太尝了一口，说，“下回别买了。”
+        - paragraph [ref=e361]: 纪青禾把手机扣在桌上，屏幕朝下。窗外，栎江上没有了过桥的车声，安静得让人不习惯。
+        - paragraph [ref=e362]: 她忽然想到，六月三日那天，要把那支深绿色的录音笔也带上。
+      - paragraph [ref=e363]
+      - generic [ref=e364]: 本章 554 字
+    - complementary "写作助手对话" [ref=e184]:
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - strong [ref=e187]: 写作助手
+          - button "新对话" [disabled] [ref=e188]
+          - button "历史对话" [ref=e191] [cursor=pointer]
+        - generic [ref=e197]:
+          - textbox "给写作助手的消息" [ref=e198]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e200] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e201] [cursor=pointer]

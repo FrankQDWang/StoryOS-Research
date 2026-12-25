@@ -1,0 +1,510 @@
+{
+ "id": "seq-0055",
+ "seed": 55,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 6.52,
+  "end": 5.74
+ },
+ "ops": [
+  {
+   "op": "backspace",
+   "sel": 9348,
+   "n": 2
+  },
+  {
+   "op": "select_replace",
+   "sel": 9824,
+   "len": 5,
+   "body": "渡口的哑巴在灯塔底下的石阶"
+  },
+  {
+   "op": "type_fast",
+   "sel": 1033,
+   "where": "end",
+   "body": "她的弟弟在堤岸尽头把怀表贴在耳朵上，谁也没有说话。"
+  },
+  {
+   "op": "enter",
+   "sel": 1028,
+   "where": "end"
+  },
+  {
+   "op": "type_paused",
+   "sel": 5304,
+   "chunks": [
+    "测绘员在旧仓库的二楼把",
+    "渡口的哑巴在没有",
+    "测绘员在堤岸尽头把怀表贴在"
+   ],
+   "pause_ms": 1093
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 6294
+  },
+  {
+   "op": "backspace",
+   "sel": 2564,
+   "n": 8
+  },
+  {
+   "op": "enter",
+   "sel": 9694,
+   "where": "mid"
+  },
+  {
+   "op": "backspace",
+   "sel": 2263,
+   "n": 7
+  },
+  {
+   "op": "type_paused",
+   "sel": 3412,
+   "chunks": [
+    "渡口的哑巴在灯塔底",
+    "渡口的哑巴在灯塔底",
+    "守灯的人在旧仓库的二楼听见"
+   ],
+   "pause_ms": 905
+  },
+  {
+   "op": "delete_chapter",
+   "sel": 9378
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "redo",
+   "key": "Control+y",
+   "times": 3,
+   "gap_ms": 120
+  }
+ ],
+ "signature": "cd4033f2ac46c60b",
+ "signature_normalized": "none;none;type45ms;backspace|skipped_no_simple_tail|empty,p1,c1,nohist,nofault|>select_replace|end|empty,p1,c1,nohist,nofault|>type_fast|end|small,p1,c1,hist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>delete_chapter|skipped_single_chapter|small,p2-3,c1,hist,nofault|>backspace|many|small,p2-3,c1,hist,nofault|>enter|mid:first_para|small,p2-3,c1,hist,nofault|>backspace|many|small,p2-3,c1,hist,nofault|>type_paused|chunks3|small,p2-3,c1,hist,nofault|paused>delete_chapter|skipped_single_chapter|small,p2-3,c1,hist,nofault|>undo|x2:page_step+page_step|small,p2-3,c1,hist,nofault|gap400>redo|ctrl_yx3:page_step+page_step+nothing_to_redo|small,p2-3,c1,hist,nofault|gap120",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "backspace",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 383,
+   "variant": "skipped_no_simple_tail",
+   "ms": 104,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "select_replace",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 488,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在灯塔底下的石阶@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 19,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 1451,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1943,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在堤岸尽头把怀表贴在耳朵上，谁也没有说话。@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 31,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 52
+    }
+   },
+   "ms": 2073,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 4017,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 704,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 4722,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 4638,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "delete_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9362,
+   "variant": "skipped_single_chapter",
+   "ms": 101,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 9463,
+   "variant": "many",
+   "resolved": {
+    "para": 0,
+    "n": 8
+   },
+   "ms": 732,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10195,
+   "variant": "mid:first_para",
+   "resolved": {
+    "para": 0,
+    "at": 57
+   },
+   "ms": 688,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "backspace",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 10883,
+   "variant": "many",
+   "resolved": {
+    "para": 1,
+    "n": 7
+   },
+   "ms": 816,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_paused",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 11699,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 4319,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "delete_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 16020,
+   "variant": "skipped_single_chapter",
+   "ms": 99,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 11,
+   "op": "undo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 16119,
+   "variant": "x2:page_step+page_step",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type_chunk",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1454,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 12,
+   "op": "redo",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 17573,
+   "variant": "ctrl_yx3:page_step+page_step+nothing_to_redo",
+   "timing": "gap120",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "page_step",
+      "exact": true,
+      "announcement": null
+     },
+     {
+      "how": "nothing_to_redo",
+      "exact": true,
+      "announcement": null
+     }
+    ]
+   },
+   "ms": 5871,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 11,
+   "how": "page_step",
+   "exact": true,
+   "target": "type_chunk",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 16,
+  "ok": 16,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 23834,
+  "per_op_ms": [
+   104,
+   1451,
+   2073,
+   704,
+   4638,
+   101,
+   732,
+   688,
+   816,
+   4319,
+   99,
+   1454,
+   5871
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 306,
+    "scale": 0,
+    "seq": "0055"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10,
+    "scale": 0,
+    "seq": "0055",
+    "dom_ms": 7.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.5,
+    "scale": 19,
+    "seq": "0055"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.6,
+    "scale": 19,
+    "seq": "0055",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.4,
+    "scale": 50,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14,
+    "scale": 51,
+    "seq": "0055"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6,
+    "scale": 51,
+    "seq": "0055",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.6,
+    "scale": 62,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13,
+    "scale": 70,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.9,
+    "scale": 89,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.9,
+    "scale": 81,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.2,
+    "scale": 82,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.7,
+    "scale": 75,
+    "seq": "0055"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.2,
+    "scale": 75,
+    "seq": "0055",
+    "dom_ms": 1.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.3,
+    "scale": 84,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 11.5,
+    "scale": 93,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.9,
+    "scale": 112,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.8,
+    "scale": 112,
+    "seq": "0055"
+   },
+   {
+    "kind": "undo",
+    "ms": 10.4,
+    "scale": 112,
+    "seq": "0055",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 32.1,
+    "scale": 93,
+    "seq": "0055"
+   },
+   {
+    "kind": "undo",
+    "ms": 5.7,
+    "scale": 93,
+    "seq": "0055",
+    "via": "page"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.7,
+    "scale": 84,
+    "seq": "0055"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.3,
+    "scale": 93,
+    "seq": "0055"
+   },
+   {
+    "kind": "page_open",
+    "ms": 143,
+    "scale": 112,
+    "seq": "0055",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:38:34.282Z",
+ "ended_at": "2026-12-25T14:38:58.116Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 55 --id 55 --profile undo --force"
+}

@@ -6,3 +6,6 @@ seq-0201 selkeys_shift_arrows_within_type seed=201 → pass 6s sig=c21aeeea97647
 汇总：45 条，45 个不同签名，{"pass":43,"fail":2}
 seq-0097 fault_control seed=9700 → pass 13s sig=9adc2750e5eee95b
 seq-0098 fault_delay seed=9700 → pass 26s sig=1468ecdda60ceb88
+seq-0100 fault_status503 seed=9700 → fail [save_stuck @op9] 151s sig=0f9c7a83c4ec6cb0
+seq-0099 fault_abort seed=9700 → fail [save_stuck @op9] 151s sig=67cc4d3c6b520a5a
+seq-0102 fault_offline seed=9700 → blocked (执行器错误：keyboard.type: Target page, context or browser has been closed) 1s sig=dcfe1551d3b3ec67

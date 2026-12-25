@@ -1,0 +1,437 @@
+{
+ "id": "seq-0060",
+ "seed": 60,
+ "profile": "undo",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 4.58,
+  "end": 4.24
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "守灯的人在灯塔底下的石阶上等一艘迟到了三天的船，谁也没有说话。"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 400
+  },
+  {
+   "op": "select_replace",
+   "sel": 5515,
+   "len": 2,
+   "body": "渡口的哑巴在退潮后的滩涂"
+  },
+  {
+   "op": "paste",
+   "sel": 4635,
+   "size": 3000,
+   "multi": false,
+   "text_seed": 442513175
+  },
+  {
+   "op": "reload"
+  },
+  {
+   "op": "undo",
+   "times": 2,
+   "gap_ms": 900
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "回声"
+  },
+  {
+   "op": "select_replace",
+   "sel": 6337,
+   "len": 9,
+   "body": "船上的少年在堤岸尽头数着"
+  },
+  {
+   "op": "enter",
+   "sel": 5813,
+   "where": "mid"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 5882
+  }
+ ],
+ "signature": "64bdc918ed6ff3e7",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>undo|x2:page_step+nothing|small,p1,c1,hist,nofault|gap400>select_replace|end|empty,p1,c1,nohist,nofault|>paste|3000|small,p1,c1,hist,nofault|>reload|settled|large,p1,c1,hist,nofault|>undo|x2:server_step+server_step|large,p1,c1,nohist,nofault|gap900>new_chapter|top|empty,p1,c1,nohist,nofault|>select_replace|end|empty,p1,c2,hist,nofault|>enter|mid:only_para|small,p1,c2,hist,nofault|>switch_chapter|other_chapter|small,p2-3,c2,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 508,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "守灯的人在灯塔底下的石阶上等一艘迟到了三天的船，谁也没有说话。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 37,
+     "delay_ms": 8,
+     "real_ms_per_char": 15,
+     "max_gap_ms": 21
+    }
+   },
+   "ms": 1050,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "undo",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1559,
+   "variant": "x2:page_step+nothing",
+   "timing": "gap400",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "page_step",
+      "exact": true,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "nothing",
+      "exact": false,
+      "target": null,
+      "announcement": null,
+      "status": null,
+      "message": null
+     }
+    ]
+   },
+   "ms": 5615,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "select_replace",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 7175,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在退潮后的滩涂@C1N2@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 8,
+     "real_ms_per_char": 15,
+     "max_gap_ms": 19
+    }
+   },
+   "ms": 942,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "paste",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 8118,
+   "variant": "3000",
+   "resolved": {
+    "para": 0,
+    "chars": 2988
+   },
+   "ms": 627,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "reload",
+   "pre": "large,p1,c1,hist,nofault",
+   "t": 8745,
+   "variant": "settled",
+   "ms": 260,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "undo",
+   "pre": "large,p1,c1,nohist,nofault",
+   "t": 9006,
+   "variant": "x2:server_step+server_step",
+   "timing": "gap900",
+   "resolved": {
+    "outcomes": [
+     {
+      "how": "server_step",
+      "exact": false,
+      "target": "paste",
+      "announcement": null,
+      "status": null
+     },
+     {
+      "how": "server_step",
+      "exact": false,
+      "target": "type",
+      "announcement": null,
+      "status": null
+     }
+    ]
+   },
+   "ms": 1848,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "new_chapter",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 10854,
+   "variant": "top",
+   "resolved": {
+    "title": "回声2"
+   },
+   "ms": 538,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "select_replace",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 11392,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在堤岸尽头数着@C2N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 18,
+     "delay_ms": 8,
+     "real_ms_per_char": 12,
+     "max_gap_ms": 15
+    }
+   },
+   "ms": 712,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "enter",
+   "pre": "small,p1,c2,hist,nofault",
+   "t": 12105,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 17
+   },
+   "ms": 604,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 12709,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "第一章"
+   },
+   "ms": 384,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "page_step",
+   "exact": true,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 1,
+   "how": "nothing",
+   "exact": false,
+   "target": null,
+   "announcement": null,
+   "status": null,
+   "message": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "server_step",
+   "exact": false,
+   "target": "paste",
+   "announcement": null,
+   "status": null
+  },
+  {
+   "kind": "undo",
+   "at_op": 5,
+   "how": "server_step",
+   "exact": false,
+   "target": "type",
+   "announcement": null,
+   "status": null
+  }
+ ],
+ "saves": {
+  "requests": 6,
+  "ok": 6,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 13518,
+  "per_op_ms": [
+   1050,
+   5615,
+   942,
+   627,
+   260,
+   1848,
+   538,
+   712,
+   604,
+   384
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 409,
+    "scale": 0,
+    "seq": "0060"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 15.3,
+    "scale": 0,
+    "seq": "0060",
+    "dom_ms": 8.6
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 20.9,
+    "scale": 37,
+    "seq": "0060"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.4,
+    "scale": 37,
+    "seq": "0060"
+   },
+   {
+    "kind": "undo",
+    "ms": 7.5,
+    "scale": 37,
+    "seq": "0060",
+    "via": "page"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 11.3,
+    "scale": 0,
+    "seq": "0060",
+    "dom_ms": 2.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.9,
+    "scale": 18,
+    "seq": "0060"
+   },
+   {
+    "kind": "paste_echo",
+    "ms": 17.1,
+    "scale": 3006,
+    "seq": "0060",
+    "pasted": 2988
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.1,
+    "scale": 3006,
+    "seq": "0060"
+   },
+   {
+    "kind": "page_open",
+    "ms": 140,
+    "scale": 3006,
+    "seq": "0060",
+    "how": "reload"
+   },
+   {
+    "kind": "undo",
+    "ms": 3,
+    "scale": 3006,
+    "seq": "0060",
+    "via": "server"
+   },
+   {
+    "kind": "undo",
+    "ms": 3.1,
+    "scale": 18,
+    "seq": "0060",
+    "via": "server"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 6,
+    "scale": 0,
+    "seq": "0060",
+    "dom_ms": 3.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.6,
+    "scale": 18,
+    "seq": "0060"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.2,
+    "scale": 19,
+    "seq": "0060"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 27,
+    "scale": 0,
+    "seq": "0060"
+   },
+   {
+    "kind": "page_open",
+    "ms": 125,
+    "scale": 0,
+    "seq": "0060",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T14:40:00.006Z",
+ "ended_at": "2026-12-25T14:40:13.524Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 60 --id 60 --profile undo --force"
+}

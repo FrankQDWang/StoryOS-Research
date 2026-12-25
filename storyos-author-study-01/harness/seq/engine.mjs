@@ -90,6 +90,9 @@ export class Run {
     if (!this.handle) throw new Error(`no synthetic user ${userIndex}`);
     this.profileDir = null;
     this.pages = [];
+    this.sharedAt = [];        // the start of each command of the shared challenge class
+    this.rateLimited = [];     // each answer 429
+    this.pacedMs = 0;
     this.saves = [];           // each author-edits request: start, end, status, fault
     this.net = [];             // each other write request: method, path class, status
     this.inflight = 0;
@@ -140,7 +143,7 @@ export class Run {
   watch(page) {
     const started = new Map();
     page.on('request', (request) => {
-      if (request.method() === 'GET') return;
+      if (request.method() === 'GET') { if (request.url().includes('/author-edit-outcomes/')) { this.outcomePolls = (this.outcomePolls ?? 0) + 1; this.lastOutcomePollAt = Date.now(); } return; }
       const pathName = new URL(request.url()).pathname;
       const entry = { t0: Date.now(), kind: pathName.replace(/[0-9a-f]{8}-[0-9a-f-]{27}/g, ':id'), tab: this.pages.indexOf(page) };
       started.set(request, entry);
@@ -148,7 +151,11 @@ export class Run {
         entry.save = true;
         this.inflight += 1;
         this.saves.push(entry);
-      } else this.net.push(entry);
+      } else {
+        this.net.push(entry);
+        // A command of the shared class: the Server gives 10 challenges of this class in 60 seconds for one Project.
+        if (!/anti-forgery-challenges$|author-actions\/undo$/.test(pathName) && /\/projects\/[0-9a-f-]{36}\//.test(pathName)) this.sharedAt.push(entry.t0);
+      }
     });
     const done = async (request, failure) => {
       const entry = started.get(request);
@@ -158,6 +165,7 @@ export class Run {
       entry.ms = Date.now() - entry.t0;
       entry.status = response ? response.status() : null;
       entry.failure = failure;
+      if (entry.status === 429) { this.rateLimited.push({ t: Date.now(), kind: entry.kind, at_op: this.records.length }); }
       if (entry.save) {
         this.inflight -= 1;
         const faulted = this.saveFaulted.has(request);
@@ -246,6 +254,25 @@ export class Run {
     return { settled: false, ms: Date.now() - started, state };
   }
 
+  /**
+   * Waits until `need` more commands of the shared class fit in the limit of the Server: 10 challenges in 60 seconds
+   * for one Project (`challenge_rate_class.rs`). A chapter switch, a new chapter, a rename, a removal, a decision on
+   * a candidate, and the start of an Editor Session are of this class. Without the wait, a fast sequence gets 429
+   * and tests the limit, and not the text. `--no-pace` and the `ratelimit_*` profiles run without it.
+   */
+  async pace(need = 1) {
+    if (this.noPace) return;
+    for (;;) {
+      const now = Date.now();
+      this.sharedAt = this.sharedAt.filter((t) => now - t < 61000);
+      if (this.sharedAt.length + need <= 9) return;
+      const wait = Math.max(500, this.sharedAt[0] + 61500 - now);
+      const nap = Math.min(wait, 5000);
+      this.pacedMs += nap;
+      await sleep(nap);
+    }
+  }
+
   // A pause of more than 500 ms ends a run of typing (ADR 0151, rule 1), so each operation is a step of its own.
   async gap(ms = 680) {
     const since = Date.now() - this.lastInputAt;
@@ -304,7 +331,10 @@ export class Run {
 
   /** The checks after an operation: the visible text, the marks, and the Server when the page says that it saved. */
   async checkpoint({ settleTimeout, context = 'after_op', skipApi = false } = {}) {
-    const settled = await this.settle({ timeout: settleTimeout ?? (this.fault ? 20000 : 10000) });
+    const lastSave = this.saves[this.saves.length - 1];
+    // After a save request that failed, with no request open, the page is probably stuck. The wait is then short.
+    const suspect = !this.fault && !!lastSave && lastSave.ms !== undefined && !(lastSave.status >= 200 && lastSave.status < 300) && this.inflight === 0;
+    const settled = await this.settle({ timeout: suspect && context !== 'final' ? 4000 : settleTimeout ?? (this.fault ? 20000 : 10000) });
     const state = await this.read();
     const chapter = this.current;
     if (this.tamper?.kind === 'wrong_char' && chapter.paras.some((p) => p.length > 3)) {
@@ -333,7 +363,8 @@ export class Run {
     }
     // Stop condition: with no fault active, three checks in a row with open saves mean that the page does not catch up.
     this.unsettledStreak = settled.settled ? 0 : (this.fault ? 0 : (this.unsettledStreak ?? 0) + 1);
-    if (this.unsettledStreak >= 3 && context !== 'final') await this.failUnsaved(context);
+    const quietFor = lastSave ? Date.now() - lastSave.t0 : 0;
+    if (context !== 'final' && ((this.unsettledStreak >= 3 && quietFor >= 30000) || this.unsettledStreak >= 8)) await this.failUnsaved(context);
     return { settled, state };
   }
 
@@ -353,6 +384,7 @@ export class Run {
       save_requests: this.saves.length, save_statuses_tail: this.saves.slice(-8).map((x) => (x.faulted ? `fault:${x.status ?? x.failure}` : x.status ?? x.failure)),
       natural_503: this.saves.filter((x) => !x.faulted && x.status === 503).length,
       seconds_since_last_save_request: last ? Math.round((Date.now() - last.t0) / 1000) : null,
+      outcome_query_polls: this.outcomePolls ?? 0, outcome_query_still_polling: !!this.lastOutcomePollAt && Date.now() - this.lastOutcomePollAt < 2000,
       injected_fault_earlier: this.faultLog.length > 0 ? this.faultLog[0].kind : null,
     });
   }
@@ -431,6 +463,7 @@ export class Run {
       }
     }
     const warned = await this.warnings();
+    await this.pace(1);
     const t0 = Date.now();
     await this.page.reload({ waitUntil: 'commit' });
     await this.waitReady(null, 20000);
@@ -455,6 +488,14 @@ export class Run {
       range.collapse(true);
       if (useApi) { ed.focus(); const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range); return { api: true }; }
       let rect = range.getBoundingClientRect();
+      // A long paragraph can put the place outside the window. Scroll the place itself to the middle.
+      if (found && (rect.top < 90 || rect.bottom > window.innerHeight - 90)) {
+        let scroller = p.parentElement;
+        while (scroller && scroller !== document.body && !/(auto|scroll)/.test(getComputedStyle(scroller).overflowY)) scroller = scroller.parentElement;
+        const delta = rect.top - window.innerHeight / 2;
+        if (scroller && scroller !== document.body) scroller.scrollTop += delta; else window.scrollBy(0, delta);
+        rect = range.getBoundingClientRect();
+      }
       if (!found || (rect.width === 0 && rect.height === 0)) { const pr = p.getBoundingClientRect(); return { x: pr.left + 40, y: pr.top + pr.height / 2, empty: true }; }
       return { x: rect.left, y: rect.top + rect.height / 2 };
     }, { k, offset, useApi });

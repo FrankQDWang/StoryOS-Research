@@ -1,0 +1,24 @@
+{
+ "session": "R21-B",
+ "kind": "reproduction",
+ "mode": "guided",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T15:58:18.115Z",
+ "last_event_at": "2026-12-25T16:22:09.733Z",
+ "events": 286,
+ "browser_contexts": 1,
+ "browser": "Chromium via Playwright, private context, zh-CN; headless",
+ "link_type": "no_assistant_request",
+ "assistant_requests_in_trace": 0,
+ "assistant_requests_in_net": 0,
+ "usage_recorded": false,
+ "model": null,
+ "findings_that_name_this_session": [
+  "F-02"
+ ],
+ "context_independence": "an AI reproducer that did not take part in the first session; it had the description of the finding and the manual of the browser tool, and it used a new Project for each attempt",
+ "verdict": null,
+ "second_reader_record": null,
+ "counts_as_author_instance": false,
+ "written_by": "harness/write-repro-metadata.py"
+}

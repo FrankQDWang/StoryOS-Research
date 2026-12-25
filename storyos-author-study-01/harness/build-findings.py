@@ -51,6 +51,13 @@ def exists(path):
     return os.path.exists(os.path.join(STUDY, path.split("#")[0]))
 
 
+def ref_name(ref):
+    """A decision record shows as ADR NNNN, a GitHub issue or pull request as #N."""
+    if str(ref.get("kind", "")).lower().startswith("adr"):
+        return f"ADR {int(ref['number']):04d}" if str(ref.get("number", "")).isdigit() else f"ADR {ref.get('number')}"
+    return f"#{ref['number']}"
+
+
 def text(value):
     if isinstance(value, list):
         return "\n".join(str(x) for x in value)
@@ -145,13 +152,15 @@ def main():
             "limits": source.get("limits"),
             "acceptance": source.get("acceptance") or [],
             "regression": ((f"可重跑的脚本：`{note['regression_script']}`（在被测版本上运行的结果是“问题存在”，退出码 1；"
-                            f"说明见 `evidence/regression-scripts/{os.path.basename(note['regression_script'])[:-4]}.md`）。此前的记录：")
+                            f"说明见 `evidence/regression-scripts/{os.path.basename(note['regression_script'])[:-4]}.md`）。序列记录和脚本说明：")
                            if note.get("regression_script") else "") + text(source.get("regression")),
             "regression_script": note.get("regression_script", ""),
             "author_decision": source.get("author_decision", ""),
             "handoff": note.get("handoff", ""),
             "brief": brief, "brief_checked": brief_checked,
-            "known": {"status": known.get("status", ""), "label": KNOWN_TEXT.get(known.get("status"), ""), "note": known.get("note_zh", ""),
+            "known": {"status": known.get("status", ""),
+                      "label": known.get("label_zh") or KNOWN_TEXT.get(known.get("status"), ""), "note": known.get("note_zh", ""),
+                      "plain": known.get("plain_zh", ""), "limits": known.get("limits_zh", ""),
                       "refs": known.get("refs", []), "commits": known.get("commits", [])} if known else None,
             "full_record": f"findings/{fid}.md",
         }
@@ -177,12 +186,16 @@ def main():
     lines = ["# 发现清单", "",
              "本文件由 `harness/build-findings.py` 生成，不要手改。每条发现先由一位写作者对照原始证据起草，再由一位立场相反的核对者逐句核对并改正；"
              "这里列的是每条的短卡片，完整记录（含逐项口径、限制和全部证据路径）在 `findings/<编号>.md`。", "",
+             f"**等您决定的事项：{sum(1 for r in records if r.get('author_decision') or (r.get('brief') or {}).get('decision'))} 项。** "
+             "每项是对应卡片里“等作者决定”的那一行；按主题合并后的清单在 `REPORT.md` 和 `PRODUCT-INSIGHTS.md` 的开头。", "",
              "**怎么读**", "",
              "- 级别：P0 已确认保存的劳动成果丢失或严重串写；P1 核心流程阻塞或控制权严重受损；P2 可绕过但明显损害效率或信任；P3 局部摩擦；“—” 不是产品问题（测试限制或待验证的假设），不定级。",
              "- 类别：BUG 程序缺陷；DATA 文字丢失或写错；UX 使用体验；DISCOVERABILITY 功能难以发现；MENTAL-MODEL 作者的预期与产品的规则不一致；"
              "PERFORMANCE 速度与等待；AI-QUALITY 助手回答质量；MEMORY 记忆；CAPABILITY-GAP 缺少的能力；RESEARCH-HYPOTHESIS 待验证的研究假设；TEST-LIMITATION 测试本身的限制。",
              "- 出现：" + str(author_sessions) + " 个模拟作者会话里，有几个会话的独立复核记录了这一现象。这是合成作者的次数，不代表真实作者的发生率。",
              "- 复现：第二轮由没有参与原会话的复现者在新作品、新浏览器环境里重做的结果，再由第二位读者核对复现记录。",
+             "- 产品仓库里是否已知：实验结束后对产品仓库公开的任务单、合并请求和决定记录做的只读文字检索，再由核对者逐条打开核对；不是证明。全表在 `evidence/notes/known-issues.md`。",
+             "- 回归入口里的“脚本”是可以重跑的自动检查；“退出码 1”表示脚本在被测版本上看到了这个问题。",
              "- 可信度说的是证据，级别说的是后果，出现次数说的是频率，三者分开看。模拟作者不能代表真实作者的留存或付费意愿。", "",
              "## 总表", "", "| 编号 | 级别 | 类别 | 发现 | 出现 | 独立复现 | 可信度 |", "|---|---|---|---|---|---|---|"]
     for r in records:
@@ -213,9 +226,10 @@ def main():
                 card.append(f"- **定级备注**：{r['severity_note']}")
             if r["known"]:
                 k = r["known"]
-                refs = "；".join(f"#{x['number']}（{x['kind']}，{x['state']}）{x['relation']}" for x in k["refs"])
-                card.append(f"- **产品仓库里是否已知**：{k['label']}。{k['note']}" + (f" 相关记录：{refs}" if refs else "")
-                            + (f" 相关提交：{'、'.join(k['commits'])}" if k["commits"] else ""))
+                numbers = "、".join(ref_name(x) for x in k["refs"][:4])
+                card.append(f"- **产品仓库里是否已知**：{k['label'].replace('产品仓库里', '')}。{k['plain'] or k['note']}"
+                            + (f"（最相关的记录：{numbers}；逐条依据见完整记录）" if numbers else "")
+                            + " 这是文字检索，不是证明。")
             if b.get("decision"):
                 card.append(f"- **等作者决定**：{text(b.get('decision'))}")
             card += ["", "最短步骤："] + [f"{i}. {x}" for i, x in enumerate(b.get("steps") or [], start=1)]
@@ -248,9 +262,10 @@ def main():
             full.append(f"- **定级备注（协调者）**：{r['severity_note']}")
         if r["known"]:
             k = r["known"]
-            refs = "；".join(f"#{x['number']}（{x['kind']}，{x['state']}）{x['relation']}" for x in k["refs"])
-            full.append(f"- **产品仓库里是否已知**：{k['label']}。{k['note']}" + (f" 相关记录：{refs}" if refs else "")
-                    + (f" 相关提交：{'、'.join(k['commits'])}" if k["commits"] else ""))
+            refs = "；".join(f"{ref_name(x)}（{x['state']}）{x['relation']}" for x in k["refs"])
+            full.append(f"- **产品仓库里是否已知**：{k['label']}。{k['note']}" + (f" 检索的限度：{k['limits']}。" if k["limits"] else "")
+                        + (f" 相关记录（英文说明是核对者读原文后写的）：{refs}" if refs else "")
+                        + (f" 相关提交：{'、'.join(k['commits'])}" if k["commits"] else ""))
         full += [f"- **可信度理由**：{text(r['confidence_reason'])}", "",
                  "## 前置条件", "", text(r["preconditions"]), "", "## 最短步骤", ""]
         full += [f"{i}. {x}" for i, x in enumerate(r["steps"], start=1)]

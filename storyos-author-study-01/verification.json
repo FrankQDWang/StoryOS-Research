@@ -1,5 +1,5 @@
 {
- "status": "COMPLETE",
+ "status": "PARTIAL",
  "minimum_valid_study_reached": true,
  "checks": [
   {
@@ -80,7 +80,7 @@
   {
    "check": "report_numbers_consistent",
    "pass": true,
-   "detail": "7 main numbers of REPORT.md equal the fresh count; 67 marked numbers in the report files equal the computed values"
+   "detail": "7 main numbers of REPORT.md equal the fresh count; 75 marked numbers in the report files equal the computed values"
   },
   {
    "check": "regression_selfcheck",
@@ -93,12 +93,28 @@
    "detail": "embedded data, no external resource; browser open: {\"ok\":true,\"file\":\"/home/user/storyos-research/storyos-author-study-01/dashboard/index.html\",\"checks\":{\"study_data\":true,\"instances_match\":true,\"filter_changes_list\":true,\"evidence_on_disk\":true,\"sect"
   },
   {
+   "check": "regression_rerun_agrees",
+   "pass": true,
+   "detail": "8 samples ran again at 2026-12-25T18:12:50+00:00; each result equals the recorded result"
+  },
+  {
    "check": "deliverables_present",
    "pass": true,
    "detail": "all present"
+  },
+  {
+   "check": "package_current",
+   "pass": false,
+   "detail": "NEXT.md in the package is older than the file; README.md in the package is older than the file"
   }
  ],
- "shortfall": [],
+ "shortfall": [
+  {
+   "check": "package_current",
+   "pass": false,
+   "detail": "NEXT.md in the package is older than the file; README.md in the package is older than the file"
+  }
+ ],
  "measured": {
   "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
   "instances": {

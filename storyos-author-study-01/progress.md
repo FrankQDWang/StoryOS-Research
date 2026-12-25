@@ -1,6 +1,6 @@
 # 进度
 
-**等待作者处理的事项：0 项。**
+**等待作者处理的事项：16 项，清单在 `REPORT.md` 开头。** 下面每个检查点记录当时的状态，最新的在最后。
 
 ## 检查点 0 · 北京时间 2026-12-25 21:23 · PILOT PASS
 
@@ -99,7 +99,7 @@ Pilot 中看到、留待正式实验验证的现象（还不是结论）：
 
 下批动作：发现短卡片、`REPORT.md`、`PRODUCT-INSIGHTS.md`、`NEXT.md`、`handoff/` 交接草稿、Dashboard、`python3 harness/verify.py`、结果包。
 
-## 检查点 4 · 北京时间 12 月 26 日 02:30
+## 检查点 4 · 北京时间 12 月 26 日 01:55
 
 `python3 harness/verify.py` 的结果：COMPLETE，退出码 0，19 项检查全部通过。COMPLETE 只表示数量、字段和文件齐全，不表示结论已被验证。
 

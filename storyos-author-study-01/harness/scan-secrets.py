@@ -30,13 +30,20 @@ patterns = [re.compile(p) for p in [
 files = subprocess.run(["git", "ls-files", "-co", "--exclude-standard", study], capture_output=True, text=True,
                        cwd=study).stdout.split("\n")
 bad = []
+scanned = binary = 0
+# An image or an archive has no text to search. Each other file is searched, also when it is not valid UTF-8.
+BINARY = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".zip", ".gz", ".woff2", ".ico")
 for name in filter(None, files):
     path = os.path.join(study, os.path.relpath(name, ".")) if not os.path.isabs(name) else name
     path = os.path.join(study, name) if not os.path.exists(path) else path
-    try:
-        text = open(path, encoding="utf-8").read()
-    except (UnicodeDecodeError, FileNotFoundError, IsADirectoryError):
+    if name.lower().endswith(BINARY):
+        binary += 1
         continue
+    try:
+        text = open(path, "rb").read().decode("utf-8", errors="replace")
+    except (FileNotFoundError, IsADirectoryError):
+        continue
+    scanned += 1
     if os.path.abspath(path) == os.path.abspath(__file__):
         continue
     for needle in needles:
@@ -47,5 +54,6 @@ for name in filter(None, files):
             bad.append((name, pattern.pattern[:40]))
 for name, why in bad:
     print(f"SECRET-SHAPED TEXT: {name}: {why}")
+print(f"text files searched: {scanned}; images and archives not searched: {binary}")
 print(f"scanned {len(files)} files, {len(bad)} hits")
 sys.exit(1 if bad else 0)

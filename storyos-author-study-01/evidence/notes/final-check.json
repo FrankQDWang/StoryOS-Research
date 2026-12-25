@@ -1,0 +1,423 @@
+[
+ {
+  "problems": [
+   {
+    "file": "regression/README.md",
+    "severity": "wrong",
+    "quote": "撤掉故障后再写一句，等 20 秒，从另一个浏览器环境读服务器上的正文",
+    "problem": "等待时间写错。现在的脚本最多等 40 秒（`const WAIT_AFTER_FAULT_MS = 40000;`，文件头：\"waits 40 seconds at most. The wait stops when the Server has the full text.\"）。20 秒是核对者改之前的版本；说明文件 evidence/regression-scripts/f03-failed-save-not-sent-again.md 第 49 行写明“等待 20 秒…以本节为准”，第 73 行写“现在最多等 40 秒”。另外结论读的是全新浏览器环境里页面显示的正文，直接读服务器只用来计时（脚本注释：\"The script uses it for the times only. The verdict uses the new context.\"）。",
+    "fix": "改成“撤掉故障后再写一句，最多等 40 秒（服务器一有全文就提前结束），再用一个全新的浏览器环境打开作品读正文”。"
+   },
+   {
+    "file": "regression/README.md",
+    "severity": "wrong",
+    "quote": "固定种子序列只覆盖得到“纯文字输入与编辑”这一类操作。三条严重发现没有对应的失败序列，各写了一个独立的脚本",
+    "problem": "对 F-03 不成立：同一份 README 的失败表里 0099、0100、0105 就是 F-03 的失败序列（第 200–202 行），REPORT.md 第 13 项也写“失败的操作序列对应 F-02、F-03、F-27”。前半句也与本文件的类别表矛盾（序列还覆盖建章删章、撤销、刷新重开、双标签页、保存故障）；F-01 有 9 条序列走到同一行为，只是按现有设计记录判为通过（findings/F-01.md 第 78 行）。",
+    "fix": "改成按条说明：F-28 没有序列（序列的粘贴只放纯文字）；F-01 有 9 条序列走到同一行为但都通过（预期按现有设计写）；F-03 已有失败序列 0099、0100、0105，脚本另外用“全新浏览器环境里的正文是否与原页面一致”来判定。"
+   },
+   {
+    "file": "REPORT.md",
+    "severity": "misleading",
+    "quote": "另外在主分支的新版本上重跑 F-03 的脚本，确认当天合并的改动（#2616）修掉了哪一部分。",
+    "problem": "F-03 脚本确认不了 #2616 改了什么。#2616 只改满 5 分钟之后的结局（evidence/notes/known-issues.md 第 67 行：\"it changes the end state after the Challenge ends (5 minutes), not the wait before it\"），而脚本最多等 40 秒，文件头写明 \"The script does not wait 5 minutes. The lock of the chapter after 5 minutes (\\\"需要处理\\\") is ... not in this script\"。在只含 #2616 的主分支上，脚本的结果预计仍是“问题存在”，对 #2616 没有任何信息；它能看的是 5 分钟以内是否重发，那是未合并的 #2618 的范围。同样的说法还有第 129 行“`regression/scripts/f03-failed-save-not-sent-again.mjs` 可以直接在新版本上重跑”（还需要先按 BASELINE.md 用新版本重建实例，不是“直接”）。",
+    "fix": "改成：F-03 的脚本只检查失败后 40 秒以内文字有没有补存上（#2618 要处理的部分），#2618 合并后可用它重跑；#2616 改的“满 5 分钟后”那一段脚本不检查，要另按 `sessions/R10/repro.json` 的步骤等满 5 分钟来看。重跑前要用新版本重建测试实例。"
+   },
+   {
+    "file": "NEXT.md",
+    "severity": "misleading",
+    "quote": "建议先在新版本上重跑 `regression/scripts/f03-failed-save-not-sent-again.mjs`，再决定 H-03 还剩什么要做。",
+    "problem": "同上一条：这句话紧跟在“#2616…满 5 分钟后不再锁成‘需要处理’”之后，但脚本不等 5 分钟（最多 40 秒），看不到 #2616 改的那一段；在只合并了 #2616 的版本上重跑，结果预计与被测版本相同，帮不了“H-03 还剩什么”的判断。",
+    "fix": "写明脚本只覆盖“5 分钟以内是否重发”（#2618 的范围）；#2616 的部分要等满 5 分钟手工或另写脚本核对。"
+   },
+   {
+    "file": "handoff/H-11-regression-suite.md",
+    "severity": "gap",
+    "quote": "At `b0cbd8b` each script gave exit code 1 in the run of the engineer, the run of the checker, and one more run.",
+    "problem": "“one more run” 在研究目录里没有记录：三个脚本名只出现在脚本、三份说明、报告和生成物里，logs/ 为空，progress.md 只有一句“都报告问题存在”。说明文件里记录的次数也不是各一次：起草者各 3 次（用户 47），核对者 F-28 4 次、F-01 5 次、F-03 默认故障 5 次（用户 48）。并且起草者的 3 次和核对者的前 2 次跑的是核对者修改之前的脚本（F-28 当时没有 Case C，只有 12 项检查；F-03 当时等 20 秒、判定规则不同）；现在这份文件的运行只有核对者改后的 F-28 2 次、F-01 3 次、F-03 3 次。\"engineer\" 和 \"checker\" 也不在本文件的 Terms 一行里。",
+    "fix": "把协调者那次运行（时间、用户序号、三个退出码、作品标题）补进 `evidence/regression-scripts/` 的说明，或把句子改成只引用有记录的运行，例如：\"At `b0cbd8b`, each recorded run with the default settings gave exit code 1. The notes in `evidence/regression-scripts/` give each run. The last runs used the scripts as they are now.\""
+   },
+   {
+    "file": "handoff/H-11-regression-suite.md",
+    "severity": "gap",
+    "quote": "The F-01 script reports a recorded design, and the author decides (H-02).",
+    "problem": "没有说 F-01 脚本的退出码 1 到底指什么，README 也只写“脚本把各项事实分开报告”。脚本的判定是：（正文被撤掉 或 章消失）并且 重做无效 并且 再重开也没回来，才是 problem_present（`const present = (!a || !b) && !c && !d;`）。它只认三种找回办法（两个重做键、“更多→重做”、再重开一次），文件头写明 \"If a repair adds a different way back (a recycle bin, a version history, a button in a notice), the script does not use it, and it reports \\\"problem_present\\\"\"。所以作者若选“维持现状”或 H-02 的选项 A、B（只加说明），退出码仍是 1；用回收站一类入口修好也仍是 1。读者会把“1 = 没修好、0 = 修好”当成对所有决定都成立。",
+    "fix": "H-11 加两三句，例如：\"For F-01, exit code 1 means: the undo removed saved text or the Chapter, and no redo key, no 重做 row, and no second reopen brought it back. With option A or B of H-02 the exit code stays 1. If a repair adds a different way back, add it to step 9 of the script.\" README 表格 F-01 一行加同样意思的中文一句。"
+   },
+   {
+    "file": "handoff/H-02-undo-after-reopen.md",
+    "severity": "wrong",
+    "quote": "No automated check fails today because of this problem.",
+    "problem": "已过时：`regression/scripts/f01-undo-after-reopen.mjs` 在被测版本上退出码是 1（evidence/regression-scripts/f01-undo-after-reopen.md，改后 3 次）。同一节第 112 行还把脚本已经做了的事写成待办：\"A new sequence can start from 0064 and 0071. It must put text in two Chapters, wait for the save, and reopen in a new browser context. It then presses Undo until the second Chapter is not in the tree\"。",
+    "fix": "改成 \"No fixed-seed sequence fails today because of this problem.\"，并加上脚本的命令、退出码含义和它不检查的验收项（说出章名的说明、同一次打开里越过“创建章”的撤销、导出前后对比、别的输入框里的保护）。"
+   },
+   {
+    "file": "handoff/H-05-paste-and-select-all.md",
+    "severity": "misleading",
+    "quote": "F-28: no automated sequence exists, because the sequence runner writes plain text only. Do the shortest steps of `sessions/R23/repro.json` by hand on a page that the server supplies.",
+    "problem": "已过时：字面上“没有序列”仍对，但它让读者手工做，而现在有 `regression/scripts/f28-formatted-paste.mjs`（产品内复制两段再粘贴、带格式三段贴到空白章和第二段末尾，被测版本上退出码 1）。",
+    "fix": "加一句指向脚本和命令，并保留脚本没有覆盖的手工项：Word 式内容、12 段长文、有选区时粘贴、真实 Word 和真实网页。"
+   },
+   {
+    "file": "handoff/H-03-failed-save-not-sent-again.md",
+    "severity": "minor",
+    "quote": "No automated check covers the lock at 5 minutes, the reload, or the assistant message.",
+    "problem": "这句话本身仍然成立，但 “Regression entry” 一节没有提 F-03 的脚本，而 NEXT.md 第 82 行让读者重跑这个脚本后“再决定 H-03 还剩什么要做”。H-03 的读者找不到它。",
+    "fix": "在该节加一句脚本的命令和它的范围（一次注入的失败、最多等 40 秒、全新浏览器环境里的正文与原页面逐字一致）。"
+   },
+   {
+    "file": "findings-src/F-01.json",
+    "severity": "minor",
+    "quote": "尚无会因本问题失败的自动化回归；建议的回归入口见本段末。",
+    "problem": "`regression` 字段没有改，生成程序只在前面加了“可重跑的脚本：…。此前的记录：”（harness/build-findings.py 第 147–149 行）。结果 FINDINGS.md 第 128 行的卡片是“回归入口：可重跑的脚本：`regression/scripts/f01-undo-after-reopen.mjs`（…退出码 1；…）。此前的记录：尚无会因本问题失败的自动化回归…”，findings/F-01.md 第 78 行同样。同一段里既说有脚本又说“尚无”，而且“此前的记录”管到哪里不清楚：后面仍然有效的序列复跑命令和已经由脚本完成的“建议的回归入口：以 0064 和 0071 为基础加一条序列…”都落在它名下。",
+    "fix": "改源字段：把“尚无会因本问题失败的自动化回归”改成“固定种子序列里没有因本问题失败的”，把“建议的回归入口”改成脚本还没覆盖的部分（说明文字、导出对比、同一次打开里越过建章的撤销）；生成程序的标签改成“固定种子序列：”一类不含“此前”的说法。然后重新生成。"
+   },
+   {
+    "file": "findings-src/F-28.json",
+    "severity": "minor",
+    "quote": "尚无自动化回归：固定种子序列的粘贴操作只往剪贴板写纯文字，现有失败分组里没有本条",
+    "problem": "同上：FINDINGS.md 第 203 行卡片和 findings/F-28.md 第 75 行在“可重跑的脚本…”之后仍原样带着“此前的记录：尚无自动化回归”。后面“建议的回归入口”第（2）条（打三段 → Ctrl+Home、Shift+↓、Shift+End、Ctrl+C → 新建一章 → Ctrl+V）正是脚本的情形 A，第（1）条里“在空白章和三段正文第二段末尾各贴一次”是情形 B、C，仍写成建议。",
+    "fix": "改源字段为“固定种子序列没有覆盖带格式粘贴；脚本覆盖产品内复制两段、带格式三段贴到空白章和第二段末尾”，建议项只留脚本没有的（R23 的 Word 式 12 段素材、有选区时粘贴、真机 Word）。然后重新生成。"
+   },
+   {
+    "file": "regression/README.md",
+    "severity": "minor",
+    "quote": "产品里复制两段再粘贴；带格式的三段粘贴到空白章和段尾；是否抛出页面错误",
+    "problem": "“是否抛出页面错误”列在“查什么”里，但它只是记录，不影响结论（脚本文件头：\"Check no_page_error records each page error that names TrustedTypePolicy. It does not change the result.\"）。同节末尾的“限制”也没有提 F-28 最要紧的一条：带格式内容是页面脚本写进剪贴板的三个段落，不是真实网页或 Word（文件头 \"Case B uses a clipboard that a page script wrote, and not a real web page or a real Word document\"）。",
+    "fix": "改成“…；另记录是否抛出页面错误（只记录，不影响结论）”，并在“限制”里加“F-28 的带格式内容由页面脚本写入剪贴板，不是真实网页或 Word”。"
+   },
+   {
+    "file": "evidence/regression-scripts/f28-formatted-paste.md",
+    "severity": "minor",
+    "quote": "只贴到空白章；每段十几个字。",
+    "problem": "README 让读者到这份说明里看“步骤…和限制”，但说明的前半（“它一步步做什么”“限制”）是核对者改之前的脚本：写“用四章”“情形 A 或 B”，限制里写“贴到已有正文的段尾，都没有覆盖”“只贴到空白章”。现在的脚本有情形 C（第二段末尾），README 也写“和段尾”。说明第 98 行只声明“它一步步做什么”一节是改之前的，没有声明“限制”一节。F-03 的说明前半同样还写“再等 20 秒”（第 49 行有声明）。",
+    "fix": "在三份说明的开头各加一行“前半部分写的是核对前的版本，现在的脚本以‘核对’一节和脚本文件头为准”，或直接把前半更新到现在的版本。"
+   },
+   {
+    "file": "handoff/H-11-regression-suite.md",
+    "severity": "minor",
+    "quote": "node regression/scripts/f28-formatted-paste.mjs 48",
+    "problem": "H-11 没有说明参数 48 是什么（合成用户的序号，默认 47；`STUDY_USERS` 默认 48 个），只说“`regression/README.md` gives all commands, in Chinese”。\"positive control\" 也不在 Terms 一行里。",
+    "fix": "加一句：\"The argument is the number of the synthetic user (default 47). A positive control is a step that must pass before the script gives a result.\""
+   },
+   {
+    "file": "NEXT.md",
+    "severity": "minor",
+    "quote": "针对单条发现的回归脚本（F-28、F-01、F-03）：例如 `node regression/scripts/f28-formatted-paste.mjs 48`，退出码 1 表示问题存在",
+    "problem": "“回归脚本”“退出码”没有一行解释，“怎么读这份清单”里也没有（那里解释了固定种子序列、注入故障等）。REPORT.md 第 176 行的“回归序列和…回归脚本”、FINDINGS.md 三张卡片里新加的“退出码 1”同样没有解释。另外第 8 行决定事项“是否把固定种子序列并入产品仓库的检查”没有提三个脚本，而 REPORT.md 第 13 项提了，两处说是同一项。",
+    "fix": "在“怎么读这份清单”加一行：“回归脚本：修好之后用来确认问题没有再回来的自动检查程序；它结束时给一个数字（退出码）：1 是问题还在，0 是不在，2 是这次没测成”。第 8 行改成“固定种子序列和三个回归脚本”。"
+   },
+   {
+    "file": "README.md",
+    "severity": "minor",
+    "quote": "| `regression/` | 152 条固定种子操作序列（由一个编号决定、可以原样重跑的一串编辑操作）、失败清单、比对程序的自检 |",
+    "problem": "研究目录首页的目录表和“重跑”一节（“固定种子序列见 regression/README.md”）都没有提 `regression/scripts/` 的三个脚本和 `evidence/regression-scripts/` 的说明；`evidence/` 一行列的子目录里也没有它。",
+    "fix": "`regression/` 一行加“三个针对单条发现的回归脚本（`scripts/`）”，`evidence/` 一行加“回归脚本的运行记录（`regression-scripts/`）”。"
+   },
+   {
+    "file": "PACKAGE.md",
+    "severity": "gap",
+    "quote": "| `regression` | 156 |",
+    "problem": "当前提交（bcfad39）里的结果包 StoryOS-Study-Results.zip 仍是 17:05 UTC 生成的旧包：包内 `regression/` 156 个文件，`regression/scripts/` 和 `evidence/regression-scripts/` 下 0 个。REPORT.md“怎样取得成果”让读者解压这个包，并写“回归序列和三个针对单条发现的回归脚本见 `regression/README.md`”；拿包的人看得到 README 的命令，却没有脚本文件。",
+    "fix": "报告定稿后重新运行 `python3 harness/build-zip.py`（它按已入库文件打包，脚本现在已入库），提交新的包和 PACKAGE.md，再核对包内有三个 .mjs 和三份说明。"
+   }
+  ],
+  "checked": [
+   "命令行：三个脚本的参数都是合成用户的序号，默认 47（f28 和 f01 取第一个纯数字参数，f03 取 process.argv[2]）；文档里的三条命令（参数 48）写法正确；harness/stack.sh 默认建 48 个合成用户（STUDY_USERS 默认 48），所以 47 和 48 都存在；`sh harness/stack.sh up` 和 `status` 两个子命令存在。",
+   "退出码：三个脚本都是 problem_present→1、problem_absent→0、其余（blocked）→2，与 regression/README.md、H-11、NEXT.md 写的一致。",
+   "每个脚本新建标题以“回归-”开头的作品、不发模型请求、先做阳性对照、输出一行 JSON：三个脚本的代码和文件头都如此。",
+   "“被测版本上退出码 1”：三份说明里，现在这版脚本的运行是 F-28 2 次、F-01 3 次、F-03 默认故障 3 次，全部 problem_present、退出码 1（核对者，用户 48）；改之前的版本另有起草者各 3 次、核对者各 2 次，也都是 1。协调者自己的那次运行在研究目录里没有记录（见问题清单）。脚本文件的修改时间早于各自最后一次有记录的运行或与之同批，没有发现最后一次运行之后又改脚本的迹象。",
+   "README 表格里 F-28、F-01 两行“查什么”与现在的脚本一致（F-28 情形 A/B/C；F-01 写两段、刷新对照、全新浏览器环境重开、连续撤销、重做、再重开）；F-03 一行除等待时间外一致（恰好一次注入失败、不等 5 分钟、“需要处理”不在脚本里）。",
+   "REPORT.md 第 13 项“失败的操作序列对应 F-02、F-03、F-27；另为 F-01、F-03、F-28 各写了一个独立脚本…都报告‘问题存在’”与记录一致；“怎样取得成果”一行指向 regression/README.md，路径存在。",
+   "过时说法的检索范围：研究目录下 sessions/ 和 evidence/ 之外的全部 *.md，以及 findings-src/*.json 里进入 FINDINGS.md 的字段（F-01、F-28、F-03 的 regression 字段和 brief）。命中的只有问题清单里列的 H-02 第 106 行、H-05 第 165 行、findings-src/F-01.json 和 F-28.json 的 regression 字段（经生成程序带进 FINDINGS.md 第 128、203 行和 findings/F-01.md、findings/F-28.md）。H-11 第 38、39、99 行（\"no sequence fails\" / \"F-28 has no sequence\"）说的是序列，仍然成立；BLOCKED.md 的 BL-07（“固定种子序列仍没有覆盖带格式的粘贴”）、PRODUCT-INSIGHTS.md、regression/failures.md、RESULTS.md、protocol/ 没有过时说法。F-03 记录里“这三点尚无自动化回归”（满 5 分钟、刷新后被锁、助手消息）仍然成立。",
+   "密钥：三个脚本里没有写死的会话凭据（没有 20 位以上的十六进制串、没有 UUID，24 位以上的长串全部是检查名、路径和选择器）；三个脚本都在运行时从 run/sessions.json 读取，只放进浏览器 cookie，写出的错误文字先做替换。三份说明文件里也没有这类长串。我没有读 run/ 目录，也没有运行 scan-secrets.py（它会读 run/），所以这是按字面形态检查的结论，不是与真实凭据逐个比对的结论。",
+   "没有运行任何脚本，没有改任何文件。检查期间协调者提交了 bcfad39，问题清单里的每句引文在提交后都重新核对过仍在原处。dashboard/index.html 不在本次范围内，没有检查。"
+  ]
+ },
+ {
+  "problems": [
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+    "severity": "wrong",
+    "quote": "没有系统核查这些问题在产品仓库里是否已经有任务单或已在修：只有保存链路的原因核对查过本地提交历史，GitHub 上的任务单没有查看（`BLOCKED.md` 的 BL-10）。",
+    "problem": "Line 75 (section 没有做的事) says the GitHub tickets were not read. Three lines below, the new section 产品仓库里已经在动的部分 reports the result of that read. The two statements contradict each other in one file. BLOCKED.md line 24 (BL-10) has the same stale statement.",
+    "fix": "Delete the line 75 bullet, or replace it with: 「产品仓库里是否已知：实验结束后补做了一次只读的文字检索（见下一节和 `evidence/notes/known-issues.md`）；它不是证明，部分条目没有检索合并请求（PR）的正文。」 Update BL-10 in BLOCKED.md to say the step was done after the experiments."
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+    "severity": "misleading",
+    "quote": "旧页面更新后光标离开正文、接着打的字进不了稿件，很可能是缺陷，产品仓库已有未关闭的任务单（#2601）",
+    "problem": "Number and state are right (#2601 is open, read live). The relation is overstated. The body of #2601 describes a narrower case: \"The author has the card of a selection open in the manuscript and types in it. Another tab changes the text of the same Chapter. This page takes the new text, the card closes, and the caret leaves the manuscript. The typed text is not lost: it goes into the input of the assistant.\" F-02 step 7 has no open card, and the typed text did not enter the manuscript. Only the first Done-when line of #2601 (the caret stays at the same place after the page takes a change of another tab) could cover F-02; the ticket does not describe the F-02 behaviour.",
+    "fix": "「产品仓库有一张未关闭的任务单（#2601）写的是相近的情形：作者开着“选中文字的卡片”时另一处改了这一章，卡片关闭、光标离开正文。它的完成条件要求页面更新后光标留在原处，可能一并覆盖这里的现象；但它没有写不开卡片时的情形，并写明那种情形下不丢字。是否并进 #2601 一起修请确认。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+    "severity": "misleading",
+    "quote": "F-02 里“光标离开正文”一项已有未关闭的任务单 #2601",
+    "problem": "Same overstatement as in REPORT.md: #2601 (open) is about an open selection card that closes when another tab changes the Chapter, and it says that no text is lost. It does not describe the F-02 case (no card, typed text does not enter the manuscript).",
+    "fix": "「F-02 里“光标离开正文”一项有一张相近的未关闭任务单 #2601（写的是开着选中文字卡片时的情形；它的完成条件可能覆盖本项，没有验证）。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/evidence/notes/known-issues.md",
+    "severity": "misleading",
+    "quote": "光标离开正文这一部分有开放的 #2601 在跟（它写明不丢字，不涉及被盖掉的句子）",
+    "problem": "The F-02 note (the same text is in the F-02 card of FINDINGS.md line 72 and in known-issues.json) and the relation of #2601 leave out the condition of the ticket: the author has the card of a selection open and types in it. \"不丢字\" in #2601 refers to text typed in that card (\"it goes into the input of the assistant\"), not to text typed in the manuscript as in F-02. The F-09 entry of the same data file records the condition correctly (\"while the card of a selection is open\"), so the data file contradicts itself.",
+    "fix": "In known-issues.json (then regenerate): 「光标离开正文这一部分只有一张相近的开放任务单 #2601：它写的是作者开着选中文字的卡片时另一标签页改了这一章，卡片关闭、光标离开正文，卡片里打的字转到助手输入框、不丢；它的完成条件（页面更新后光标留在原处）可能覆盖本条，但它没有描述不开卡片时接着打的字进不了正文。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+    "severity": "misleading",
+    "quote": "“同一段后写的赢、不显示提示”是您在 2026 年 11 月选定的做法（产品仓库任务单 #1932、#1945）；这次的新情况是它会让另一处已保存的句子无提示地消失。",
+    "problem": "Two overstatements, read live. (1) #1932 records as the decision of the author of 2026-11-27 only that \"the author rejected the writer lock and the takeover, and selected that each tab writes\". The rule \"the later edit of the same block wins\" and \"It shows no sentence and no button\" is the text of ADR 0107 section 2 and of ticket #1945; no record says that the author selected it. The note_zh says the same (选了“每个标签页都能写”). (2) It is not a new case: the acceptance criterion of #1945 is \"both pages type in the same block; after a new load, the stored block has the text of the later edit\", so the replaced sentence with no notice is the literal rule. What the note supports is that no record treats it as a problem and that no record names two windows that are both visible. Numbers, states (both closed 2026-11-28) and the month are right.",
+    "fix": "「您在 2026-11-27 选的是“每个标签页都能写、不要写作锁”（任务单 #1932）；“同一段后写的赢、不显示提示”是随后的决定记录 ADR 0107 和任务单 #1945 写下的做法。另一处已保存的句子被替换且没有提示，正是这条规则的字面结果；记录里没有的是把它当作问题来讨论，也没有单独写两个窗口同时可见、旧页面一直不更新的情形。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+    "severity": "misleading",
+    "quote": "这些条目里，规则本身是定过的；本研究补充的是当时没有被讨论的后果，例如 F-02 里另一处已保存的句子无提示地消失，F-01 里整章连同正文在界面里找不回，F-13 里整次修改被拒时作者这边看不到任何一行说明。",
+    "problem": "Claims more than the notes support. (a) For several of the 16 findings only a part is decided: F-23 note: “工单里定下的做法”只对其中两件成立 (of seven or eight items; F-19 was moved to 只有相关 for the same reason, so the count of 16 uses two criteria); F-20: the move to another Volume 算不上专门的决定 and no ticket names a version history; F-24 part 2 只是记录在案的观察和一次删句; F-25: the half-covered answer line is against the criterion of #2320. (b) The three examples are not consequences that the records left out: #1945 specifies that the later edit of the same block is the stored text with no sentence; the state table of PR #2588 says that ⌘Z after a new Chapter makes it go away, and #2603 treated exactly that as a problem for the first Chapter of a new Project; the case table of PR #2532 says that a call refused as a whole gives no row to the author. The records state these behaviours; they do not treat them as problems.",
+    "fix": "「这些条目里，核心规则是定过的，但 F-20、F-23、F-24、F-25 只有一部分小项定过（F-23 的七八件里只有两件），其余小项没有找到记录，F-25 里“固定的提问压住半行回复”还与任务单 #2320 的验收条件不符。F-02、F-01、F-13 的后果在记录里是写明的行为（同一段留后写的一版且不提示；撤销“新建章”会让这一章消失；整次修改被拒时作者这边没有任何一行），只是没有被当作问题讨论。只有一个窄情形被当作问题修过：新作品自带的第一章不再能被撤销键撤掉（#2603，已在被测版本里）。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+    "severity": "misleading",
+    "quote": "5 分钟以内停在“保存中”、不重发、助手消息挂着的部分还没有修，由未合并的 #2618 处理。",
+    "problem": "State is right (#2618 open, not merged; #2616 merged 2026-12-25T13:49:41Z, after the tested commit of 09:39 UTC, both read live). The scope of #2618 is overstated. Its body has no word about a message of the assistant that waits behind a save, and it says \"There is no new sign, sentence, or button\": the page still shows 保存中 during the wait. It changes that the stored request goes again and that the author can type on. The same overstatement is in the F-03 note of known-issues.md and in the F-03 card of FINDINGS.md (line 147): 这些由开放的 #2618（合并时关闭 #2579）处理. The reader needs this for decision item 4 (what the screen tells the author during the wait). Item 4 at the top also gives \"满 5 分钟后不再锁成“需要处理”\" with no condition; #2616 does it only when the Server confirms that it did not take the save, and its Limits say that a page whose Command Challenge request failed stays at 需要处理.",
+    "fix": "「5 分钟以内不重发的部分还没有修：未合并的 #2618 让页面在等待时自动重发、作者可以继续打字，但它写明不增加任何新的提示、句子或按钮（等待时屏幕上仍只有“保存中”），正文里也没有提到助手消息挂着这一点——保存恢复后消息能否自己发出是推断，没有验证。」 Correct the note_zh of F-03 in known-issues.json in the same way and regenerate."
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+    "severity": "gap",
+    "quote": "**已有未关闭的任务单（1 条）**：F-06（#2579，写的是同一句停止输入的提示和 240 次的上限；修复 #2618 还没合并）。",
+    "problem": "Number and state are right (#2579 open with 0 comments, #2618 open, read live). The line leaves out the limit that the note states: the condition in #2579 is \"While one save gets no answer\" (slow or lost network). It does not name fast input or the rate limit, which are two of the three paths of F-06 and the paths of the 18 author sessions. Row 2 of #2618 keeps the 429 wait with no change. The note also lists three parts with no ticket (说明文字会滚出可见区、“需要处理”点不开、刷新后不指出少了哪些字).",
+    "fix": "Add: 「#2579 写的起因是“保存一直没有回应”，没有提到本研究里输入过快、超过每分钟额度这两条路，撞上的是同一个 240 次上限；#2618 合并后要在本研究的条件下重测。提示文字滚出可见区、“需要处理”点不开、刷新后不指出少了哪些字，没有找到任务单。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+    "severity": "misleading",
+    "quote": "**F-06 已有未关闭的任务单**（#2579，修复 #2618 未合并），H-04 里这一项可以并到那里。",
+    "problem": "The advice to fold the H-04 item into #2579 goes beyond the note. #2579 names only a save with no answer as the cause; the note says 没有提到本研究里“输入很快、超过每分钟额度”这条路, and three parts of F-06 have no ticket. A reader who follows the advice drops those parts.",
+    "fix": "「F-06 已有未关闭的任务单（#2579，修复 #2618 未合并）：它写的起因是保存没有回应，不是输入过快；H-04 里“240 次上限”一项可以并过去并注明这条触发路径，其余三点（提示滚出可见区、“需要处理”点不开、刷新后不指出少了哪些字）仍留在 H-04。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/NEXT.md",
+    "severity": "misleading",
+    "quote": "**F-28、F-27 没有找到已有记录**，很可能是新问题",
+    "problem": "\"没有找到已有记录\" contradicts the status of both findings (只找到相关但不同的记录). For F-27 the related record is close: #2015 and #1914 repaired Backspace after select-all, and the body of PR #2017 says \"Enter, paste, cut, and Backspace or Delete on each other selection keep their earlier rule\". A developer must know this. \"很可能是新问题\" is an inference that the notes do not make; they say only 没有找到 and 不是证明.",
+    "fix": "「F-28、F-27 没有找到描述同一问题的记录（文字检索，不是证明）。F-27 有一条很近的旧记录：#2015 和合并请求 #2017 只修了全选后的退格和 Delete，并写明回车、粘贴、剪切保持原来的处理。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+    "severity": "minor",
+    "quote": "其中两条缺陷 F-28（多段带格式粘贴）和 F-27（全选后粘贴）没有找到描述同一问题的条目，很可能是新问题。",
+    "problem": "\"两条缺陷\" is stated as certain, while decision item 5 says 很可能是缺陷（原因只读源码得出，没有运行验证）. \"很可能是新问题\" is a probability that the notes do not give. The close earlier record of F-27 (PR #2017 left Enter, paste and cut out on purpose) is not named.",
+    "fix": "「其中 F-28（多段带格式粘贴）和 F-27（全选后粘贴）很可能是缺陷，没有找到描述同一问题的条目；F-27 最近的旧记录是 #2015／合并请求 #2017，只修了全选后的退格和 Delete。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/evidence/notes/known-issues.md",
+    "severity": "misleading",
+    "quote": "| F-14 记忆把助手自己展开的内容记成“作者已定”，来源标为“… | P2 | 已按有意设计决定过 |",
+    "problem": "The label contradicts the note of the same finding: 所以“没被要求就写、写进没说过的话”属于修过一次、仍会出现的已知限制，不是被认定为设计如此. The F-14 card in FINDINGS.md starts with the same label (产品仓库里已按有意设计决定过。). REPORT.md corrects it in one sentence; the table and the card do not.",
+    "fix": "Give F-14 its own status in known-issues.json (for example known_limit_repaired_once, label 「当作缺陷修过一次，仍会出现的已知限制；相邻的几项是有意设计」) and regenerate the table and the card. For F-20, F-23, F-24 and F-25 use the label 「部分小项已按有意设计决定过」."
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/evidence/notes/known-issues.md",
+    "severity": "misleading",
+    "quote": "#38（accepted）",
+    "problem": "In the rows of F-04 and F-21 (and in the two cards of FINDINGS.md) the decision record ADR 0038 shows as \"#38\", in the form of a GitHub number. It is not issue #38; it is docs/adr/0038-separate-author-edit-challenge-admission-from-shared-command-admission.md (read in the checkout). The state \"accepted\" is English. In the same table each merged PR shows as 已关闭 (for example #2616 in the rows of F-03 and F-06, #2584 in F-01), which hides that it merged. The column 最相关的编号 has the first four refs in file order, so the row of F-02 does not show the only open ticket (#2601), and the rows of F-05, F-12, F-18 and F-23 do not show their open tickets.",
+    "fix": "Render an ADR as 「ADR 0038（决定记录）」, a merged PR as 「已合并」 (with 「被测版本之后」 where it applies), and put the open tickets first in the column, or name the column 「前四个编号」."
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/evidence/notes/known-issues.md",
+    "severity": "gap",
+    "quote": "每条产品发现由一位只读的检索者在产品仓库（公开）的任务单（Issue）、合并请求（PR）和被测版本之后的提交里查找",
+    "problem": "The generated file and the cards drop the fields \"searched\" and the limit lines of the data file. Six findings record \"limit: the body text of pull requests was not searched\" (F-04, F-05, F-06, F-19, F-20, F-26; for F-04 the checker searched PR bodies for one term only), and five record \"not repeated: the first reader's local regex over the bodies\". The header and the 方法摘要 bullet of REPORT.md (line 164: 对产品仓库公开的任务单（Issue）、合并请求（PR）和被测版本之后的提交做了只读检索) read as if PRs were searched in full for each finding. The 方法摘要 bullet also has no sentence that a text search is not a proof.",
+    "fix": "Add to the header of known-issues.md and to REPORT.md line 164: 「其中 6 条（F-04、F-05、F-06、F-19、F-20、F-26）没有检索合并请求的正文；这是文字检索，不是证明。」 Optionally render the limit lines of the data file under each finding."
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/FINDINGS.md",
+    "severity": "gap",
+    "quote": "相关记录：#1945（issue，closed）Checked: decided on purpose (ADR 0107 section 2). Item 1: at a stale save the tab reads the current Chapter and sends its input again, and 'It shows no sentence and no button'.",
+    "problem": "Checked on the cards of F-02, F-03, F-06, F-28, F-14 and F-01. Each card line is the label, the note_zh and the refs of the data file, word for word (program compare: no difference for all 28). For the novelist reader: (1) the part 相关记录 is English with internal terms that have no explanation (Author Edit, Admission, Challenge, Journal, Run, Proposal), and a merged PR shows as \"pull_request，closed\"; (2) the Chinese notes use four words for one thing (工单 50 times, 问题, 条目, and 任务单 in REPORT.md) and two for another (拉取请求, PR, and 合并请求 in REPORT.md); 怎么读 at the top of FINDINGS.md explains none of them, nor ADR, 校验凭证 (F-03 card), 对比列表, 追平; (3) the notes keep process words that the reader cannot use (F-06: 但去掉了原结果列出的两个提交; F-01: 一处更正：上一位读者把…).",
+    "fix": "Add one line each to 怎么读: 任务单（Issue，产品仓库里的一条待办或问题记录；卡片里也写作“工单”）、合并请求（PR，一次代码改动；“已合并”表示已进入主分支）、ADR（产品的决定记录）、校验凭证（页面每次保存前向服务器领的一次性许可，5 分钟内有效）. Use one word in the notes (任务单、合并请求). Move the English text to known-issues.md and keep on the card only 编号＋状态（未关闭／已关闭／已合并）. Remove the process sentences from note_zh."
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+    "severity": "minor",
+    "quote": "重开后仍能撤销、没有重做，是有记录的有意设计（任务单 #2577）；“整章连同正文在界面里找不回”这个后果没有找到讨论它的记录。",
+    "problem": "The data file corrects this source: \"the line that ⌘Z after a reload goes to Author Undo on the Server is in PR #2584, not in the comments of this issue\". #2577 gives the redo part (history in memory; ADR 0151 rule 9 \"A reload ends them\", and the rejected option \"A durable redo at the Server\", read in the checkout). \"没有找到讨论它的记录\" leaves out #2603, which did treat \"⌘Z takes a Chapter away, and there is no redo\" as a problem for one narrow case and repaired it (ADR 0156 in the tested commit: \"One ⌘Z in a Project that the author did not touch took 第一章 away (#2603)\").",
+    "fix": "「…是有记录的有意设计（任务单 #2577 和它的合并请求 #2584）；“整章连同正文在界面里找不回”只在一个窄情形下被当作问题修过（新作品自带的第一章，#2603），对作者自己建的章没有找到讨论它的记录。」"
+   },
+   {
+    "file": "/home/user/storyos-research/storyos-author-study-01/REPORT.md",
+    "severity": "gap",
+    "quote": "三份产品规则文档不一致（同步合同规定页面只查询结果、不重发；决定记录 ADR 0150 和存储合同按“会重试”写）。请决定以哪一边为准",
+    "problem": "The item asks the author to select between documents as they are at the tested commit. The body of #2616 (merged after it) says \"The sentence of #1972 is corrected in the foundation document and in ADR 0158\", and the data file lists \"one foundation document on editor recovery\" among the changed files; the open #2618 adds ADR 0159 with the rule that the stored request goes again. The item does not say that the difference between the documents was not read again on main, so a part of the question can be out of date.",
+    "fix": "Add: 「这处不一致是在被测版本上读到的；#2616 改过其中的同步语义文档，未合并的 #2618（ADR 0159）已按“自动重发”写，新版本上三份文档是否仍不一致没有核对。」"
+   }
+  ],
+  "checked": [
+   "Live, read-only (6 numbers, GET repos/frankqdwang/storyos/issues/<n>): #2616 is a PR, closed, merged_at 2026-12-25T13:49:41Z, title matches; #2618 is a PR, open, not merged, body starts with 'Closes .../issues/2579', title matches; #2601 open issue, title matches; #2579 open issue, 0 comments, title matches; #1945 closed (completed) 2026-11-28, title matches; #1932 closed (completed) 2026-11-28, title matches.",
+   "Tested commit in /home/user/StoryOS (read only): b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a, commit time 2026-12-25T17:39:02+08:00 = 09:39 UTC. The texts give this time correctly. #2616 (created 10:58 UTC, merged 13:49 UTC) and #2618 (created 15:18 UTC) are after it; 3280d9cfe is not in the checkout.",
+   "Ancestry in the checkout: the merges e81ab36 (#2584), 6f7bd59 (#2588), e66cca6 (#2610), 1371af4 (#2532) are ancestors of b0cbd8b7. Merge dates from git log agree with the data file for #2383 and #2388 (2026-12-18, F-28), #2614 (2026-12-24T23:38Z, F-06), #2554, #2564, #2585.",
+   "Body of #2616 against the data file and REPORT.md: the summary diff (no Admission -> before 需要处理 with no way out, now the page opens again), row 11, 'Only the answer challenge_expired_unconsumed', rows 13-16 'input above the memory bound: No change', and the Limits line on a failed Command Challenge request (belongs to #2579) all agree. The description of #2616 in REPORT.md line 129 is correct and says that the study did not test the new version.",
+   "Body of #2618 against the data file: rows 1, 2, 4, 12, 13, 14, 15, 'There is no new sign, sentence, or button', head 0a8d7f32 all agree. No word on a message of the assistant behind a save (reported as a problem).",
+   "Body of #2579: the same sentence 等待保存时输入过多，编辑器已停止输入, the bound of 240, the condition 'While one save gets no answer'; no word on the rate limit. Agrees with the F-06 note.",
+   "Bodies of #1945 and #1932: the quotes of the data file are exact ('It shows no sentence and no button', 'the later edit of the same block wins', the two out-of-scope lines, the author decision of 2026-11-27). ADR 0107 in the checkout agrees.",
+   "ADR 0151 (rule 9 'A reload ends them', rejected option 'A durable redo at the Server'), ADR 0156 (#2603) and the file of ADR 0038 read in the checkout; they agree with the F-01, F-04 and F-21 entries.",
+   "Counts in REPORT.md 产品仓库里是否已经知道 against the status field: 1 repair after the tested commit (F-03), 1 known open (F-06), 16 known as designed, 10 related only; each list of finding numbers agrees with the data file.",
+   "known-issues.md and the 28 lines 产品仓库里是否已知 in FINDINGS.md compared with the data file by a program: each note_zh, each ref title, state and relation, and each commit is there word for word. So the generated texts add no claim; their problems come from the labels, the table and the data file.",
+   "Cards chosen in FINDINGS.md: F-02, F-03, F-06, F-28, F-14, F-01. F-28 and F-01 have no problem of content beyond the language items; F-28 says 文字检索，不是证明 and does not say 'new problem'.",
+   "Honesty about limits: the section in REPORT.md, the header of known-issues.md, the new section of NEXT.md and each note_zh say that a text search is not a proof; REPORT.md line 129, NEXT.md line 82 and the header of known-issues.md say that the newer version was not tested. Missing: the limit that PR bodies were not searched for six findings.",
+   "Not verified live (limit of 6 numbers): #2577 and its comments, #2584, #2588, #2603, #2532, #2017, #1700 and the other refs; the four commit ids of F-03; the count of 11 commits and 36 files after the tested commit. For these I compared the texts only with the data file and, where possible, with the checkout.",
+   "No file was edited. The directory run/ was not read."
+  ]
+ },
+ {
+  "problems": [
+   {
+    "file": "NEXT.md；BLOCKED.md",
+    "severity": "wrong",
+    "quote": "NEXT.md 第 75 行：「没有系统核查这些问题在产品仓库里是否已经有任务单或已在修：只有保存链路的原因核对查过本地提交历史，GitHub 上的任务单没有查看（`BLOCKED.md` 的 BL-10）。」 BLOCKED.md BL-10：「部分做了：保存链路的原因核对查过本地提交历史…；GitHub 上的任务单没有查看」",
+    "problem": "“只读核查 Git 历史与公开的 PR、Issue”这条规则其实已经做了，但两份文件还写着没做，互相矛盾。REPORT.md「产品仓库里是否已经知道」写「实验全部结束后做了一次只读检索」，NEXT.md 自己后面的「产品仓库里已经在动的部分」也引用了 #2616、#2618、#2579、#2601，evidence/notes/known-issues.md 有 28 条发现的逐条核对。作者读到 NEXT.md 会以为没有查过。",
+    "fix": "删掉 NEXT.md「没有做的事」里这一条。把 BLOCKED.md 的 BL-10 状态改成「已补做：实验结束后对公开的任务单、合并请求和被测版本之后的提交做了只读检索，结果在 evidence/notes/known-issues.md；这是文字检索，不是证明」。改完重跑 fill-report.py 和 verify.py。"
+   },
+   {
+    "file": "harness/build-zip.py",
+    "severity": "wrong",
+    "quote": "SHOT = re.compile(r\"(?:sessions|evidence)/[A-Za-z0-9_\\-./]+?\\.png\")\nLOCAL_SHOT = re.compile(r\"shots/[A-Za-z0-9_\\-.]+?\\.png\")",
+    "problem": "打包程序只认英文字母的截图文件名，中文名的截图全部被当成“没人引用”而丢掉。我用它自己的函数做了不写文件的演算：仓库里有 51 张中文名截图，保留 0 张；其中 24 张是被引用的（都在 sessions/R03/shots/），例如 findings.json 里 F-11 的证据 `sessions/R03/shots/0044-a1-更多菜单.png`、F-12 的 `sessions/R03/shots/0191-a3-待确认段打字.png`，findings/F-11.md、findings/F-12.md、handoff/H-02、handoff/H-07 也引用它们。现有的结果包里 R03 的截图是 0 张。结果包里这两条发现和两份交接草稿的证据链接会打不开，PACKAGE.md 那句「没有放进包里的截图…没有被任何发现、复现记录、复核、交接草稿或 Dashboard 引用」也就不属实。程序打包后只做了压缩包完整性检查和禁放文件名检查，没有检查“证据路径在包里都存在”（任务书第 9 节要求）。",
+    "fix": "把两个正则里的字符集改成排除空白和引号括号的写法，例如 `[^\\s`\"'<>()\\[\\],;，；]+?\\.png`。在 main() 生成压缩包后加一步：把 findings.json 每条的 evidence 路径和各会话 result.json 的 evidence 路径（去掉 # 之后的部分）对照 namelist，有缺失就退出 1 并列出。重新打包后确认 R03 的 24 张在包里。约 10 分钟。"
+   },
+   {
+    "file": "harness/build-zip.py；harness/verify.py；harness/scan-secrets.py；REPORT.md",
+    "severity": "gap",
+    "quote": "REPORT.md：「已脱敏，不含凭据、依赖缓存和数据库；文件清单见 `PACKAGE.md`」",
+    "problem": "打包规则本身已实现（见 checked），但有四个小缺口。（1）PACKAGE.md 只有各目录的文件数，没有逐个文件的清单，REPORT.md 却说「文件清单见 PACKAGE.md」。（2）verify.py 的 deliverables_present 只看压缩包文件在不在：现在这个 17:05 UTC 的旧包里没有 PRODUCT-INSIGHTS.md，检查照样通过。（3）scan-secrets.py 遇到不是 UTF-8 的文件直接跳过、不报告；现在有 4 个（sessions/R23/out-04-06.txt、out-08-10.txt、out-11-13.txt、out-18-19.txt）。我用它的几条正则另查了这 4 个文件，0 处命中；本次会话句柄在 run/ 里，我按规定没有读，所以这一项没有核对。（4）后台还有一个记录机器负载的循环在往已入库的 metrics/host-load.jsonl 追加，包和仓库会一直不一致。",
+    "fix": "（1）在 build-zip.py 里把包内每个文件的路径和字节数写进 PACKAGE.md 末尾（或另写 MANIFEST.txt 放进包），否则把 REPORT.md 那句改成「各目录的文件数见 PACKAGE.md」。（2）最后的顺序定为：停掉负载记录循环 → metrics.py → build-findings.py → fill-report.py → verify.py → build-dashboard.py → build-zip.py，之后不再改文件；打包后用 `python3 -c` 列一次 namelist，确认 REPORT.md、PRODUCT-INSIGHTS.md、verification.json、dashboard/index.html 都在。（3）scan-secrets.py 读文件改用 errors=\"replace\"，不再跳过。"
+   },
+   {
+    "file": "progress.md；queue.jsonl",
+    "severity": "gap",
+    "quote": "progress.md 第 3 行：「**等待作者处理的事项：0 项。**」 检查点 3：「下批动作：发现短卡片、`REPORT.md`、`PRODUCT-INSIGHTS.md`、`NEXT.md`、`handoff/` 交接草稿、Dashboard、`python3 harness/verify.py`、结果包。」 queue.jsonl：「\"id\": \"Q-080\" … \"status\": \"running\"」",
+    "problem": "进度文件停在检查点 3（北京时间 01:00）。开头写等待事项 0 项，而 REPORT.md 开头是 16 项；“下批动作”列的事都已做完；没有最后一个检查点、最新完成的任务编号和剩余工作。任务书要求 progress.md 有状态、断点和下一批动作。",
+    "fix": "加「检查点 4」：写明发现 36 条、已知问题核对完成、verify.py 结果 COMPLETE、结果包生成时间、剩余工作（无，或列出）、恢复入口。把第 3 行改成「等待作者处理的事项：16 项，清单在 REPORT.md 开头」。打包完成后把 Q-080 改成 done 并写上证据路径。"
+   },
+   {
+    "file": "REPORT.md；PRODUCT-INSIGHTS.md",
+    "severity": "gap",
+    "quote": "（全文检索「暂缓」「副作用」：REPORT.md 0 处，PRODUCT-INSIGHTS.md 0 处，NEXT.md 0 处）",
+    "problem": "任务书的交付表要求这两份报告列出「暂缓项」和「副作用」，两份报告都没有这两部分。可以暂缓的内容散在决定事项第 16 项和 NEXT.md 的“优先 3”里，没有一处明说。研究本身留下的影响也没有写：我检查时本次的私有服务还在运行（storyos-server、6 个 storyos-worker、model-forwarder.py、数据库容器 storyos-study01-pg，/etc/hosts 里还有模型域名那一行）。",
+    "fix": "在 REPORT.md「下一步」前加两小节。「可以暂缓的事」：第一批四条之外的 24 条产品发现、H-09 和 H-10、没有跑的 96 条序列、证据标签归档，各一句说明为什么可以等。「这次研究留下的影响」：没有改产品仓库、没有发任务单；研究仓库是公开的并已推送；测试机上改过 /etc/hosts、起过本机 443 转发和一个数据库容器，写明现在是否已用 `sh harness/stack.sh down` 清掉；另写一句“建议的修法各自的风险见 NEXT.md 表格的‘风险’一栏”。PRODUCT-INSIGHTS.md 加一句指向这两节即可。"
+   },
+   {
+    "file": "REPORT.md",
+    "severity": "gap",
+    "quote": "「每条的完整口径、限制和证据在 `FINDINGS.md` 和 `findings/<编号>.md`。」",
+    "problem": "任务书要求报告「列出最值得看的证据」。REPORT.md 全文没有一条具体的会话证据路径（出现的路径只有 `sessions/<编号>/trace.jsonl` 这种通用写法和 handoff/、regression/ 等目录），作者不知道先打开哪几个文件。",
+    "fix": "在「最重要的发现」后加「最值得先看的证据」6 行左右，都是我确认存在的文件：F-02 `sessions/R20/shots/t8-desktop-B-after-one-key.png` 和 `sessions/R20/repro-check.json`；F-01 `sessions/R13/repro.json`、`sessions/R19/repro.json`；F-03 `sessions/R10/repro.json`；F-28 `sessions/R23/repro.json`；助手取舍 `evidence/controls/README.md`；失败序列 `regression/failures.md`；真实模型跑通 `sessions/pilot-00/`。每行一句说明看什么。"
+   },
+   {
+    "file": "REPORT.md；PRODUCT-INSIGHTS.md",
+    "severity": "gap",
+    "quote": "REPORT.md：「<!--n:real_multi_turn-->14<!--/n--> 个（共同发现剧情组 6 个，对照实验 8 个），10 个情境全部覆盖」",
+    "problem": "任务书第 6 节把“共同发现剧情”的 10 个情境定为最高优先级实验，报告只有一句“全部覆盖”，没有每个情境各由谁做、结果如何。metrics/summary.json 里其实有这些数：共同发现剧情组 37 个有效任务里只有 1 个失败（C06 的 S7b）。",
+    "fix": "在 REPORT.md「覆盖与差额」后加一张 10 行的表（数字取自 metrics/summary.json 的 sessions）：1 没有下一步 C01、C02、C04 共 3/3；2 模糊不满 C01、C05 共 2/2；3 否决主方向 C03 共 4/4；4 局部采纳 C02 共 2/2；5 分支并存 C01、C04、C06 共 5/5；6 推翻设定 C04、C05 共 6/6；7 悬念边界 C06 共 2/3（S7b 失败）；8 参与边界 C02、C05、C06 共 6/6；9 中断恢复 C03、C06 共 2/2；10 主动性 C01、C04 共 4/4。加一句：情境 3、4、7 各只有一位模拟作者做过，另有对照实验补充。最好让 fill-report.py 生成这张表。"
+   },
+   {
+    "file": "metrics/summary.json；REPORT.md",
+    "severity": "gap",
+    "quote": "metrics/summary.json 的 tasks 只有：reported、valid、by_outcome、by_group、autonomous_success_rate、rescued、misoperations；latency 只有：input_echo、page_open、paste_echo、project_create_and_open、save_confirm、switch_chapter、undo",
+    "problem": "任务书第 8 节点名的度量里，统计文件和报告只给了一部分。没有单列的有：救援后完成率、放弃数、创作中断、讨论到写入的步骤数、作者纠正、旧设定回流、越权修改、错误保存、串写、撤销异常、恢复成功率，以及“真实请求到首次可见反馈”的延迟；延迟也没有按作品规模和实验组分层。误操作 71 次算出来了，但四份报告里都没有出现（检索「误操作」：REPORT.md 0 处）。这些内容多数散在各条发现里，没有一张表。",
+    "fix": "在 REPORT.md 加「度量一览」表，一行一个任务书点名的度量，三栏：数值、来源、说明。现成的直接填：有效任务 227、自主成功率 93.8%、救援 0、放弃 0、误操作 71、首段正文所用操作数（首次使用组第 5–6 个）、旧设定回流 0/6（对照实验）、串写 1 次（F-21）、未采纳内容进正文（越权修改）填 F-16 和 C06 的那 1 次。没有单独统计的写「N/A（没有单独统计，见 F-xx）」。延迟一栏写明：页面、切章、输入、保存、撤销只在小作品的固定种子序列上测得；真实请求的等待只有 Dashboard「助手等待时间」里到回复完成的时长，首次可见反馈没有单独统计。不要现编数字。"
+   },
+   {
+    "file": "REPORT.md（「真实模型是否跑通」）",
+    "severity": "gap",
+    "quote": "「作者会话里共有 <!--n:agent_runs-->161<!--/n--> 次带用量记录的真实助手请求」",
+    "problem": "任务书第 2 节要求记录模型的成功次数、可观察的延迟和用量，观测不到的写 N/A。报告只有 161 这一个数，没有失败和取消的次数、没有用量合计、没有延迟，也没有一处写 N/A。我从 32 个作者会话的 trace.jsonl 数出：共 162 次助手请求，160 次“已完成并记录了回答”，1 次被取消，1 次完成但结果标为 unknown；全部 281 次模型调用的 cost 和 duration_us 都是空值，也就是费用和模型侧用时在记录里观测不到。",
+    "fix": "在这一节加三句：「162 次助手请求里 160 次完成并记录了回答，1 次被取消，1 次结果不明；用量（输入、输出的 token 数，即模型处理的文字量单位）合计为 X 和 Y（由 fill-report.py 从 trace.jsonl 求和填入）；费用和模型侧用时在产品的链路记录里是空值，记为 N/A；作者等待回复的时长见 Dashboard 的“助手等待时间”和 F-18。」"
+   },
+   {
+    "file": "sessions/R01–R23、sessions/R21-B、sessions/pilot-00；protocol/PROTOCOL.md",
+    "severity": "gap",
+    "quote": "PROTOCOL.md 第 2 节：「受提示探索 | …复现者拿到现象描述 | 任务 `rescued: true`，或会话 `mode: guided`」；第 1 节：「复核者 | … | `evidence/review/`」",
+    "problem": "任务书第 8 节要求每个 sessions/<编号>/ 都有 metadata.json，记录版本号、时间、浏览器、模型与链路类型、上下文独立性等。23 个复现会话、R21-B 和 pilot-00 都没有 metadata.json；repro.json 的字段只有 id、verdict、attempts、reproduced_count、shortest_steps、conditions、expected、actual、data_loss、workaround、evidence、severity_view、notes，没有上述各项，也没有方法文件说的 `mode: guided` 标记。方法文件说复核者写到 `evidence/review/`，这个目录不存在（复核实际在各会话的 review.json）。",
+    "fix": "写一个十几行的脚本给 R01–R23、R21-B、pilot-00 各生成一份 metadata.json：session、sha（b0cbd8b7…）、created_at（取 events.jsonl 第一条的时间）、mode（复现会话填 guided，pilot 填 pilot）、link_type（是否调用真实模型，按有没有 trace.jsonl 填）、browser（R20 等有界面的按 PROTOCOL 第 9 节填）、对应的发现编号、context_independence（“没有参与原会话，只拿到现象描述”）。确认 metrics.py 不会把它们算成作者实例（它只认 group 为 A–E 的）。把 PROTOCOL.md 的 `evidence/review/` 改成 `sessions/<编号>/review.json` 和 `repro-check.json`。"
+   },
+   {
+    "file": "REPORT.md；regression/README.md",
+    "severity": "gap",
+    "quote": "REPORT.md：「没有任何实验用假模型代替真实模型；152 条操作序列完全不调用模型，也没有计入真实模型的目标。」 harness/seq/engine.mjs 第 198 行：`if (fault.kind === 'status503') return await route.fulfill({ status: 503, body: '' });`",
+    "problem": "任务书要求受控替身的结果“独立标记 MOCK”。整个研究目录里没有出现过「MOCK」这个标记（报告、方法文件、Dashboard 说明都是 0 处）。没有用模型替身这一点写了；但“注入故障”是由测试工具代替服务器回一个失败或掐断连接，属于任务书说的用于时序实验的受控替身，现在只叫“注入故障”，没有按任务书的标记标出。",
+    "fix": "在 REPORT.md「怎么读这份报告」的“注入故障”一条后加一句：「这就是任务书说的受控替身（MOCK）：由测试工具代替服务器给出一次失败。带这个标记的结果有 F-03 的 15 次、F-18 的各 1 次和 8 条故障序列（延迟 2、掐断 2、503 1、丢回信 2、断网 1），都不计入真实模型的目标；本研究没有用过模型替身。」在 regression/README.md 的故障类别一行加同样的标记。"
+   },
+   {
+    "file": "handoff/H-03-failed-save-not-sent-again.md；handoff/H-04-save-lag-and-saved-state.md；handoff/H-01-two-pages-one-chapter.md",
+    "severity": "gap",
+    "quote": "H-03 标题：「A save that fails is not sent again, and the Chapter locks after 5 minutes」；检索 `#2616|#2618|#2579|#2601`：handoff/ 下 11 份草稿都是 0 处",
+    "problem": "交接草稿写在已知问题核对之前（草稿 17:09–17:17 UTC，known-issues.md 17:52 UTC），没有带上核对结果。H-03 仍按“满 5 分钟锁成需要处理”描述，而主分支在被测版本之后已合并 #2616 改掉了这一段，剩下的由未合并的 #2618 处理；H-04 没有写 F-06 已有未关闭的 #2579；H-01 没有写光标离开正文已有未关闭的 #2601。草稿如果原样发布，会和已有任务单重复。",
+    "fix": "在这三份草稿的 Problem 前各加一段「Known in the product repository」（英文，照 evidence/notes/known-issues.md 的结论写 2–3 句）：H-03 写 #2616 merged after the tested commit, #2618 open, the study did not test the new version, run regression/scripts/f03-failed-save-not-sent-again.mjs on main first；H-04 写 #2579 open and #2618 would close it；H-01 写 #2601 open for the caret part。其余 8 份各加一行指向 evidence/notes/known-issues.md 的对应条目。"
+   },
+   {
+    "file": "REPORT.md；personas/instances.json",
+    "severity": "minor",
+    "quote": "REPORT.md：「独立作者实例 | 32 个… | <!--n:instances-->32<!--/n--> 个…全部是不给任何提示的盲测」",
+    "problem": "任务书要求每个实例独立定义创作经验、工具习惯、AI 态度、目标、可接受帮助、放弃条件和素材，换名重跑不算新作者。instances.json 里每个实例只有 id、group、persona、user_index、material/seed、tasks、goal 等字段，经验、习惯、态度这些都只定义在画像一级。有三对实例画像相同、任务清单逐字相同，只有素材不同：A01/A02（P07）、A03/A04（P16）、B02/B03（P03）。报告没有说明这一点。",
+    "fix": "这个缺口现在补不了，在「覆盖与差额」表下加一句：「16 种画像各用了 2 次；经验、习惯和对 AI 的态度定义在画像上，同一画像的两个实例只有素材、作品和（多数情况下的）任务不同。A01/A02、A03/A04、B02/B03 三对连任务也相同，只有素材不同；按最严的口径把每对只算 1 个，独立实例是 29 个。」"
+   },
+   {
+    "file": "REPORT.md；PRODUCT-INSIGHTS.md",
+    "severity": "minor",
+    "quote": "PRODUCT-INSIGHTS.md：「**持续创作（B，8 位）** 目标是连写几章，改章名、调顺序、推翻剧情、回来接着写。」",
+    "problem": "任务书给持续创作组定了每人的量：3–5 章、3000–8000 个连贯原创中文字、20 次有意义的编辑决策。两份报告都没有说达到没有（检索「编辑决策」「3000」「8000」都是 0 处）。metrics/summary.json 里每个会话有 edit_decisions：B01 27、B02 24、B03 25、B04 26、B05 28、B07 28，B06 和 B08 各只有 7；每人写了多少字没有统计。",
+    "fix": "在 PRODUCT-INSIGHTS.md 持续创作组一段加一句：「8 位里 6 位记录了 24–28 次编辑决策；B06、B08 是在预置作品上接着写，各记录了 7 次，没有达到每人 20 次；每人实际写入的字数没有单独统计。」若有 15 分钟，可让 metrics.py 按各会话 type/ime/paste 事件的文字长度求和补上字数。"
+   },
+   {
+    "file": "FINDINGS.md；REPORT.md",
+    "severity": "minor",
+    "quote": "FINDINGS.md 开头：「# 发现清单\n\n本文件由 `harness/build-findings.py` 生成，不要手改。」",
+    "problem": "规则是给作者的报告先写等待作者处理的事项数，再每项一行。FINDINGS.md 是给作者读的中文清单，开头没有这个数（文内有 28 处「等作者决定」）。另外 REPORT.md 开头 16 项里第 2、4、5、6 项各有 177–250 字、4–7 个分句，不是“一行”。",
+    "fix": "在 build-findings.py 生成的 FINDINGS.md 标题下加一行：「等您决定的事项：28 项（每条发现卡片里的“等作者决定”一行）；按主题合并的 12 项在 PRODUCT-INSIGHTS.md 开头，全部 16 项在 REPORT.md 开头。」REPORT.md 第 2、4、5、6 项各压成一句问题，背景移到「最重要的发现」对应段落或 findings/<编号>.md 的“等作者决定”。"
+   },
+   {
+    "file": "harness/verify.py；REPORT.md（「验证结果」）",
+    "severity": "gap",
+    "quote": "verify.py：`check(checks, \"regression_selfcheck\", bool(selfcheck) and selfcheck.get(\"detected_all_planted_failures\") is True, …)`",
+    "problem": "任务书要求验证程序检查“回归样例可复跑”。verify.py 没有重跑任何序列或脚本，只读 regression/selfcheck.json 里的一个标记（该文件生成于 15:07 UTC）。REPORT.md「验证结果」列了检查范围，但没有说明这一项没有实际重跑。",
+    "fix": "二选一。（甲）服务还开着时，在 verify.py 加一个可选检查：重放一条通过的序列和一条已知失败的缩减序列（`node harness/seq/runner.mjs --replay regression/sequences/seq-0090.json --minimized`），结果与记录一致才通过；服务没开时该项记为未检查并保持非零退出。（乙）不改程序，在 REPORT.md「验证结果」加一句：「验证程序没有重跑回归样例，只读取比对程序自检的结果；三个回归脚本最近一次实际运行的输出在 evidence/regression-scripts/。」"
+   },
+   {
+    "file": "BASELINE.md",
+    "severity": "minor",
+    "quote": "「8. **多位合成作者共用一个实例。**…」「8. **真实 macOS 中文输入法未测。**…」；「7. **六个 Worker 进程。**」；重建步骤：「sh /home/user/storyos-research/storyos-author-study-01/harness/stack.sh up」",
+    "problem": "配置差异清单有两个第 8 项。另外重建命令按 stack.sh 的默认值（`${STUDY_WORKERS:-4}`）只起 4 个助手处理进程，和第 7 项说的 6 个不一致，照着重建得不到同样的环境。",
+    "fix": "把第二个 8 改成 9。重建命令改成 `STUDY_WORKERS=6 sh …/harness/stack.sh up`，或加一句「默认起 4 个处理进程，本研究后半段用的是 6 个」。"
+   }
+  ],
+  "checked": [
+   "README.md：齐全。开头有等待事项数（1 项，指向 REPORT.md）；有目录说明、数字来源、重跑命令；清理方法指向 BASELINE.md 的 stack.sh down",
+   "BASELINE.md：齐全（除编号和处理进程数的小问题）。有来源分支、完整 SHA、工作区状态、绝对路径、机器与工具链、浏览器、数据库、真实模型标识、配置项只列名称、与线上的 8 处差异、重建与清理命令",
+   "BLOCKED.md：有（BL-01 至 BL-11，各有原因、状态、影响；开头有等待事项 3 项）。BL-10 已过期，见 problems",
+   "REPORT.md：开头有 16 项等待事项；回答了三个研究问题；有覆盖与差额、真实模型是否跑通、最重要的发现、独立复现结果、产品仓库是否已知、做得好的地方、证据可信度与测试限制、方法摘要、怎样取得成果、下一步、验证结果；区分了 COMPLETE；写明模拟作者不能代表真实留存或付费意愿；级别、可信度、出现次数分开写",
+   "PRODUCT-INSIGHTS.md：开头有 12 项等待事项；有三个研究问题的回答、五组经历、预期与规则不一致处、做得好的地方、缺少的能力、3 条真人待验假设（RH-01 至 RH-03）、5 条测试限制",
+   "FINDINGS.md 与 findings.json：36 条，已去重并按级别排序；findings.json 每条都有任务书要求的全部字段（id、title、affected、category、severity、confidence、preconditions、steps、expected、actual、evidence、occurrences、reproduction、workaround、possible_cause、acceptance、regression），另有 frequency、confidence_reason、known、author_decision；类别标签在 FINDINGS.md 开头逐个解释；频率、级别、可信度分开；原因凡是只读源码得出的都标了“未运行验证”",
+   "已知问题核对：已做。evidence/notes/known-issues.md 和 known-issues.json 对 28 条产品发现逐条给出四种结论之一（被测版本之后有相关改动、已有未关闭记录、已按有意设计决定过、只找到相关但不同的记录）；REPORT.md 的四组条数（1、1、16、10）与清单相加为 28，核对无误；FINDINGS.md 每张卡片有“产品仓库里是否已知”一行",
+   "NEXT.md：有等待事项 6 项、避开四种情形的办法、11 份草稿的优先级/影响/代价/风险表、真人补测清单、没有做的事、怎样重跑",
+   "handoff/：11 份英文草稿，每份都有 Items that wait for the author、Problem、Evidence、Intended design or defect、Impact、Options（含代价和风险）、Acceptance criteria、Regression entry、Priority",
+   "protocol/PROTOCOL.md：有角色与隔离、三种统计口径（严格盲测、受提示探索、脚本回放）、实例和有效任务的定义、证据文件说明、类别与级别解释、第二轮复核、压缩时间说明、工具修订记录",
+   "personas/：personas.json 16 种画像（经验、工具习惯、AI 态度、可接受帮助、放弃条件、约束）；instances.json 32 个实例，每种画像 2 个",
+   "scenarios/TASKS.md：每个实例的任务是“意图＋完成条件”，不含界面路径",
+   "fixtures/：六种题材的素材包（作者素材＋隐藏参考表）、两部约 1.6 万字的中等作品、一部约 10 万字的长篇（MANIFEST.md 标明 8 章手写、28 章机械扩充）、检查脚本",
+   "sessions/：32 个作者会话（A01–E04）每个都有 metadata.json、events.jsonl、net.jsonl、trace.jsonl、result.json、review.json、截图；metadata.json 有 SHA、时间、画像、浏览器、模型、链路类型、盲测模式、上下文独立性、自动注入的上下文、目标、放弃条件、任务定义。R01–R23 都有 repro.json 和 repro-check.json（缺 metadata.json，见 problems）",
+   "evidence/：对照实验（记忆、分支、悬念，各条件 3 次，写明分子分母）、设计意图核对 7 个主题、失败序列的现场（预期全文与实际全文）、三个回归脚本的运行输出",
+   "metrics/：summary.json 由 harness/metrics.py 从会话记录、序列文件和 findings.json 重新计算，不是手填；sequences-summary.json、latency.jsonl、host-load.jsonl 在。缺的度量见 problems",
+   "harness/verify.py 与 verification.json：有 --selftest（用故意做坏的小样本确认检查器会报错）；阈值是完整目标（32、16、200、6、100、各组实例数、10 个情境）没有降低；检查无重复编号、证据路径存在、发现字段齐全、报告数字一致、Dashboard 能打开、交付物都在；verification.json 状态 COMPLETE，19 项通过",
+   "regression/：152 个序列文件各带种子、完整操作和结果；README.md 有单条、整批、按原序列或缩减序列重放的命令；failures.md 把 24 条失败归类；selfcheck.json 记录 5 个故意种下的错误都被发现；另有 F-01、F-03、F-28 三个独立脚本",
+   "dashboard/index.html：离线单文件，数据内嵌、无外部资源；按 dashboard/README.md 和 verification.json 的浏览器自检，有分组概览、旅程与卡点、画像关联、发现（类别×级别，可筛选）、实例明细、证据链接。生成时间在 verification.json 之后",
+   "Pilot：progress.md 检查点 0 写明 PILOT PASS，有 SHA、浏览器、独立存储、真实模型用量、重开比对、证据路径 sessions/pilot-00/",
+   "真实模型证据的 Git 标签：未做，已如实写在 BLOCKED.md 的 BL-04 和 REPORT.md 等待事项第 15 项（待归档）",
+   "打包规则（harness/build-zip.py）：已实现。文件来自 `git ls-files --cached --others --exclude-standard`，.gitignore 排除 run/、logs/raw/、*.env、node_modules/、__pycache__/；程序另有 NEVER 名单和 .env 过滤；打包前必须通过 scan-secrets.py（查本次会话句柄、挑战密钥、密钥/Cookie/认证头/带口令数据库地址的常见形状），不通过就不打包；打包后做压缩包完整性测试，并在包名里出现 /run/、.env、sessions.json 时删除包并退出 1。我做了不写文件的演算：会保留 3447 个文件，后缀只有 txt、png、json、jsonl、log、md、sh、mjs、js、py、html，没有数据库文件、转储、依赖缓存或 run/ 下的文件；我另在已入库文件里检索带口令的数据库地址、Cookie 和认证头形状，0 处。缺口见 problems 的两条",
+   "我没有读 run/ 目录，没有改动任何文件；演算脚本放在会话临时目录 /tmp/claude-0/s/251886641984/scratchpad/"
+  ]
+ }
+]

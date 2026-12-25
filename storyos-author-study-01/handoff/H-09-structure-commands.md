@@ -16,6 +16,14 @@ Terms: a "unit" is one new Command Challenge in the `shared` Challenge Rate Clas
 6. F-19: for a change of one name in the full book, keep "replace one match only" or not. Decide if a request to the assistant is the official path.
 7. F-19: for the stale search list, keep it, mark it as stale, or update it.
 
+## Known in the product repository
+
+Source: `evidence/notes/known-issues.md`, entries F-21, F-20, and F-19. The known-issue check is a text search, not proof. For F-20 and F-19, it did not search the bodies of the pull requests. The study did not test commits after `b0cbd8b7`. The section "Intended design or defect" comes from a different check. That check read only documents and source, thus its "no record" does not include the Issues.
+
+- **F-21: the limit is decided, some of its effects are not.** ADR 0038 and Issue #880 (closed) keep 10 units for each minute. The author selected the sentence of the Chapter switch on 2026-11-18 (Issue #1689, closed). That ticket adds "no control, no count of seconds", thus a wait time on the page (option B) goes past that decision. Issues #1679 and #2188 (closed) give the automatic wait to other commands, and they do not name create, rename, or move. The check found no record for three points: create, rename, and move with no wait, the late delete with no sentence, and the input that is lost during the wait.
+- **F-20: one part is decided.** Issue #257 (closed) says "Do not move a Chapter between Volumes", but only as the scope of that ticket. No later Issue adds or refuses the move. By two decisions of 2026-12-12, the author adds no Memory Entry by hand, and a place for an outline or notes is "not now" (Issues #1873 and #2223, closed). No Issue names a version history or a recycle bin.
+- **F-19: related records only.** Issue #270 (closed) refuses a change of many matches in one step. Issue #2092 (closed) puts "a replace function" out of its scope. It knows that the result list can be old, but it does not ask for an update of the list. The check found no Issue for the absent notice about later text.
+
 ## Problem
 
 **F-21 (P2, PERFORMANCE).** In one clock minute, a Project accepts 10 units. The network records show two requests for a new Chapter, thus a new Chapter uses 2 units. The Server refuses the next command until the next minute starts. No sentence gives the wait time. Each command shows a different result:
@@ -61,11 +69,11 @@ Limits:
 The design-intent check read the documents and the source of version `b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a`. The check ran no build, no test, and no new experiment. Each cause below is a result of reading, not of a test. For F-21, the R12 network records agree with the reading. See `evidence/diagnosis/design-intent/candidates.md` (items 5, 6a, 6b, 8a, 8b) and `evidence/diagnosis/design-intent/memory.md` (item 7).
 
 - F-21, the limit: recorded design. ADR 0038 and the protocol document §5.2 give the `shared` class 10 units in each UTC-aligned minute, then `429` with `Retry-After` (`crates/storyos-application/src/challenge_rate_class.rs:18-23`). By the source, a decision on a candidate, a message to the assistant, and an export also use this budget. No session measured a refusal of these commands.
-- F-21, the Chapter switch: the sentence and the automatic wait are intended in code. The UI standards have no sentence for the limit.
+- F-21, the Chapter switch: the sentence and the automatic wait are intended in code. The UI standards have no sentence for the limit. Issue #1689 records this sentence.
 - F-21, create, rename, and move: likely defect. They have no wait step (`apps/web/src/owned-command.ts:87-108`), so the immediate second try gets a refusal. "未确认" is not accurate, because the Web Client did not send the command.
 - F-21, the delete: the check did not judge the delete with no sentence.
 - F-21, the input during the wait: the check did not examine it. The finding record has only time agreement from 1 attempt each.
-- F-20, the move: intended in code, with no specific record. `UpdateChapterInput` has `title`, `order`, and `expected_tree_revision`, and no Volume field (`crates/storyos-contracts/src/release1_update_chapter.rs:42-49`). The check found no record that says "do not" or "planned".
+- F-20, the move: intended in code, with no specific record. `UpdateChapterInput` has `title`, `order`, and `expected_tree_revision`, and no Volume field (`crates/storyos-contracts/src/release1_update_chapter.rs:42-49`). The check found no record that says "do not" or "planned". The known-issue check found the scope line of Issue #257.
 - F-19, no prompt: the check found no code that compares later Chapters with changed earlier text. It found no record and no plan for this case.
 - F-19, no replace: recorded design. Baseline S2-REQ-006 requires a direct replace of one visible match only.
 - F-19, the stale list: intended in code, with no record. The search runs again only when the text in the search field changes or an IME composition ends there (`apps/web/src/manuscript-search.tsx:111-139`).
@@ -83,7 +91,7 @@ The design-intent check read the documents and the source of version `b0cbd8b71d
 No option is decided. The sizes (S, M, L) and the risks are estimates of this draft. No study record gives them.
 
 - A (S): give create, rename, and move the wait of the Chapter switch. Risk: a command that waits can complete while the author types. In R12, a late delete ran and the manuscript lost focus (1 time, tool input).
-- B (S to M): show the wait time from `Retry-After`, and a waiting state for a late delete. Risk: the product rules require a decision of the author for each new UI value.
+- B (S to M): show the wait time from `Retry-After`, and a waiting state for a late delete. Risk: Issue #1689 adds "no count of seconds", and the product rules require a decision of the author for each new UI value.
 - C (M): change the budget, for example 1 unit for a new Chapter. Risk: this changes a decision that ADR 0038 and the protocol document record.
 - D (M to L): add the move to another Volume. Risk: a contract change. If this is a new Forward command kind, the product rules require its Author Undo Disposition.
 

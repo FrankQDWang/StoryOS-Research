@@ -1,0 +1,25 @@
+{
+ "session": "R09",
+ "kind": "reproduction",
+ "mode": "guided",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T14:57:41.874Z",
+ "last_event_at": "2026-12-25T15:22:07.328Z",
+ "events": 255,
+ "browser_contexts": 4,
+ "browser": "Chromium via Playwright, private context, zh-CN; headless",
+ "link_type": "real_model",
+ "assistant_requests_in_trace": 0,
+ "assistant_requests_in_net": 25,
+ "usage_recorded": false,
+ "model": "app default (see BASELINE.md)",
+ "findings_that_name_this_session": [
+  "F-12",
+  "F-13"
+ ],
+ "context_independence": "an AI reproducer that did not take part in the first session; it had the description of the finding and the manual of the browser tool, and it used a new Project for each attempt",
+ "verdict": "reproduced",
+ "second_reader_record": "repro-check.json",
+ "counts_as_author_instance": false,
+ "written_by": "harness/write-repro-metadata.py"
+}

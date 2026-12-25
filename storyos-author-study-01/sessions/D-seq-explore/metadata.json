@@ -1,0 +1,24 @@
+{
+ "session": "D-seq-explore",
+ "kind": "sequence_run_logs",
+ "mode": "fixed_seed_sequences",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:31:39.808Z",
+ "last_event_at": "2026-12-25T13:38:47.881Z",
+ "events": 67,
+ "browser_contexts": 1,
+ "browser": "Chromium via Playwright, private context, zh-CN; headless",
+ "link_type": "real_model",
+ "assistant_requests_in_trace": 0,
+ "assistant_requests_in_net": 1,
+ "usage_recorded": false,
+ "model": "app default (see BASELINE.md)",
+ "findings_that_name_this_session": [
+  "F-26"
+ ],
+ "context_independence": null,
+ "verdict": null,
+ "second_reader_record": null,
+ "counts_as_author_instance": false,
+ "written_by": "harness/write-repro-metadata.py"
+}

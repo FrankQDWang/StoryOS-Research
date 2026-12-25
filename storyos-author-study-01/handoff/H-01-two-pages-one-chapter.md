@@ -15,7 +15,15 @@ Terms:
 
 1. Severity: the record gives P0. Is a silent loss that one "撤销" recovers P0 or P1? If P0 is only a loss that the author cannot recover, this finding is P1.
 2. Design: select the behavior for two pages that change the same Block (options A to D).
-3. Caret loss after a catch-up: repair it with this ticket, or in a separate ticket?
+3. Caret loss after a catch-up: repair it with this ticket, in a separate ticket, or with the open Issue #2601? See "Known in the product repository".
+
+## Known in the product repository
+
+Source: `evidence/notes/known-issues.md`, entry F-02. The known-issue check is a text search of the Issues and the pull requests of the product repository, and of the commits after `b0cbd8b7`. A second AI program opened each cited record. The check is not proof. The study did not test commits after `b0cbd8b7`.
+
+- **Replaced text: decided as intended design.** Issue #1945 (closed) says that "the later edit of the same block wins" and that the tab "shows no sentence and no button". Issue #1932 (closed) records that the author rejected a writer lock on 2026-11-27 and selected that each tab writes. Issue #1953 (closed) gives one read when a tab comes to the front, and "no polling". No cited record names two windows that are visible at the same time. No cited record gives the lost saved sentence of the other page as a problem.
+- **Caret loss: Issue #2601 (open) describes a related case, not this case.** In #2601, the author has the card of a selection open and types in it. A different tab changes the Chapter, the card closes, and the caret leaves the manuscript. The ticket says that the text typed in the card is not lost. Its first "Done when" line says that the caret stays at the same place after the page takes a change of a different tab. That line can cover the caret part of F-02. The study did not verify this.
+- **Pull request #2616** merged on 2026-12-25 at 13:49 UTC, after the tested commit (09:39 UTC). Row 1 of its table says that this catch-up stays "as before". The check found no change to the Block rule or to the caret in its changes.
 
 ## Problem
 

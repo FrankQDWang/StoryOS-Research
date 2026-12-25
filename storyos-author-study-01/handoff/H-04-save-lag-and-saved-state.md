@@ -21,6 +21,19 @@ Terms:
 5. Stopped editor: change only the message, remove the loss after the reload, or keep the behavior.
 6. Measurement: measure a real person with a real IME before items 1 and 5, or decide now.
 
+## Known in the product repository
+
+Source: `evidence/notes/known-issues.md`, entries F-04, F-05, and F-06. The known-issue check is a text search of the Issues and the pull requests of the product repository, and of the commits after `b0cbd8b7`. A second AI program opened each cited record. The check is not proof. For these three findings, the search of the pull request bodies is not complete: no search for F-05, one word only for F-04, and no words of the finding for F-06. The study did not test commits after `b0cbd8b7`.
+
+- **F-06: Issue #2579 (open) describes the same stop**, with the same sentence and the bound of 240. It names only a save with no answer as the cause. It does not name input above the limit of 120, which is a different path to the same bound.
+- **F-06: pull request #2618 ("Closes #2579", ADR 0159) was open and not merged at the time of the check.** By its body, input in the Local Edit Journal does not count toward 240, and the inputs that wait go as one save. The wait after a "too many requests" answer does not change. An AI program of the study read the body of #2618 again on 2026-12-25, after the check. The body gives a new sentence for the stop, and it says that the author decided this sentence on 2026-12-25: “等待保存时输入过多，编辑器暂停输入。保存恢复后会自动继续，请不要刷新页面。” This is related to item 5.
+- **F-06: no record found** for three parts: the message that goes out of view, “需要处理” that does not open, and no list of the missing characters after the reload.
+- **F-05: decided as intended design.** Issue #2314 (closed) says that the author sees no “已保存”, because the save is the usual state. Issue #2322 (closed) removed the text, and its resolution comment gives the 5 s rule for “保存中”. The check found no record that discusses input that waits during these saves. It found no Ctrl+S record in the titles, and its search of the bodies for this key gave no usable result.
+- **F-04: related records only.** Each part is a decided rule in a closed record: the limit of 120 (Issue #880, ADR 0038), the send after the wait (Issues #1222 and #1231), and the leave prompt (Issue #2260). No cited record describes the loss after a fast leave to a different browser or device.
+- **Pull request #2616** merged on 2026-12-25 at 13:49 UTC, after the tested commit (09:39 UTC). The check found no change to the limit of 120, the bound of 240, the leave prompt, or the status line in its changes.
+
+If the author puts the stop of F-06 in #2579, record this second path there. The three parts with no record stay in this draft.
+
 ## Problem
 
 **F-04 · P2 · DATA · evidence confidence: medium.** The simulated author makes more than 120 composition confirmations in one clock minute, stops, and leaves in seconds. Then a fresh browser environment opens the Project. The last characters of the Chapter are not there, and the Server does not have them. No message shows before the leave or after the return. “本章 N 字” shows the smaller count.

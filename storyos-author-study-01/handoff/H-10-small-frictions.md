@@ -10,10 +10,18 @@ Labels (`protocol/PROTOCOL.md`, section 6): P3 means local friction. UX means th
 
 1. F-22: select the count rule of "本章 N 字": keep it and explain it on the page, omit the paragraph separators, or use the research profile that counts only letters and numbers. The study examined no count rule of a publication platform.
 2. F-22: decide if the selection popover and the paragraph menu use the same rule.
-3. F-25: decide if the writing assistant can use a Skill that the author did not select, and what the page then tells the author.
-4. F-25: answer "change" or "keep" for these three: the empty message box shows no "发送"; the panel keeps the current question at its top; "N 分钟前" refers to the time of the message or to the time of the answer.
+3. F-25: decide if the writing assistant can use a Skill that the author did not select, and what the page then tells the author. Issues #1533 and #1986 record the present rule.
+4. F-25: answer "change" or "keep" for these three: the empty message box shows no "发送"; the panel keeps the current question at its top; "N 分钟前" refers to the time of the message or to the time of the answer. Issues #2318 and #2320 and pull request #2339 record the present rules.
 5. F-26: decide these three: "重命名" selects the old title; a reopen goes to the last writing position; a move in a Volume has a faster method than "上移" and "下移".
 6. F-25 and F-26: answer "change" or "keep" for each other item of the two finding records.
+
+## Known in the product repository
+
+Source: `evidence/notes/known-issues.md`, entries F-22, F-25, and F-26. The known-issue check is a text search, not proof. For F-26, it did not search the bodies of the pull requests. For F-22, the second AI program made no new search. The study did not test commits after `b0cbd8b7`. The section "Intended design or defect" comes from a different check. That check read only documents and source, thus its "no record" does not include the Issues.
+
+- **F-22: decided as intended design.** Issue #1988 (closed) adds one for each boundary between two Blocks, and it says "Spaces and the line feeds count". Pull request #2000 (merged on 2026-11-29) has the tests of this rule. The check found no open Issue that changes the count or explains it on the page.
+- **F-25: decided in part.** An empty message box shows no "发送" (Issue #2318). The question stays at the top (Issue #2320). "N 分钟前" starts at the time of the message (pull request #2339). The assistant can load a Skill, and the panel gives its name with no reason (Issues #1533 and #1986). All are closed. The check found no record for these points: a change card with no rejected state after "拒绝", "做了 N 步" with no explanation, an assistant that does not know the controls of the product, and an answer that does not say which Chapters it used. Also, the question at the top hides a part of a line of the answer. That does not agree with a criterion of Issue #2320, and the check found no Issue for it.
+- **F-26: related records only.** The check found no Issue for these ten small items. It did not search for three of them by their own words: the export message, the change of Project, and the message after the delete of a Chapter.
 
 ## Problem
 
@@ -37,7 +45,7 @@ Limits: no real person did these tests. In the author sessions, the tool put eac
 
 The design-intent check read the documents and the source of version `b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a`. No run verified a cause.
 
-- F-22: recorded design, in a research record and not in an ADR. `docs/research/chinese-long-form-baseline/WORD-COUNT.md` (Conclusions 2 and 4) says that the label reports Unicode scalar values with line feeds, and that the author owns the selection of a different profile. Source: `apps/web/src/chapter-character-count.ts:3-13`, `crates/storyos-core/src/statistics_profile.rs:57-60`. See item 13 of `evidence/diagnosis/design-intent/save.md`. The check gives this cause high confidence, from the source reading only. The check did not examine the popover and the paragraph menu.
+- F-22: recorded design, in a research record and in Issue #1988, and not in an ADR. `docs/research/chinese-long-form-baseline/WORD-COUNT.md` (Conclusions 2 and 4) says that the label reports Unicode scalar values with line feeds, and that the author owns the selection of a different profile. Source: `apps/web/src/chapter-character-count.ts:3-13`, `crates/storyos-core/src/statistics_profile.rs:57-60`. See item 13 of `evidence/diagnosis/design-intent/save.md`. The check gives this cause high confidence, from the source reading only. The check did not examine the popover and the paragraph menu.
 - F-25: the check did not examine these items. The finding record has only clues from adjacent checks, with low to medium confidence. Related record: ADR 0111 and ADR 0142 say that the system does not change an assistant answer. The finding record calls the card without a rejected state a likely omission, with low confidence.
 - F-26: the check classified no item as a defect. Recorded design: the menu rows of the manuscript tree (UI standards, "Manuscript tree"; `apps/web/src/tree-item-actions.tsx:151-160`), the first-line indent of a paragraph (ADR 0126), and the recovery of a deleted Chapter by undo (ADR 0155, ADR 0030). The check did not examine the rename selection, the empty title, the click on the Chapter title, the export message, the empty Chapter, or the change of Project. See `evidence/diagnosis/design-intent/candidates.md` and `evidence/diagnosis/design-intent/multitab.md`.
 

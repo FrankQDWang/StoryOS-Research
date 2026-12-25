@@ -20,6 +20,16 @@ Terms:
 5. F-23: keep or change the first Backspace at a paragraph start and Ctrl+↑/Ctrl+↓.
 6. F-23: after a change to a different Chapter, does the manuscript show the Chapter start or the last position in that Chapter? No record gives a rule.
 
+## Known in the product repository
+
+Source: `evidence/notes/known-issues.md`, entries F-28, F-27, F-08, F-09, and F-23. The known-issue check is a text search of the Issues and the pull requests of the product repository, and of the commits after `b0cbd8b7`. A second AI program opened each cited record. The check is not proof. The study did not test commits after `b0cbd8b7`.
+
+- **F-28: related records only.** The check found no record of a formatted paste of two or more paragraphs that has no effect. Issues #2382 and #2385 (closed) are about a paste of plain text, and their repairs merged before the tested commit.
+- **F-27: related records only.** Pull request #2017 (merged on 2026-11-30) repaired Backspace and Delete after select-all. Its body says that Enter, paste, and cut keep their earlier rule. The check found no record of a paste, a letter, Enter, or a cut that has no effect after Ctrl+A.
+- **F-08 and F-09: related records only.** The check found no record of the same behavior.
+- **F-23: decided as intended design for two items only.** They are the first Backspace at a paragraph start (Issue #2365, closed) and the paragraph move with Ctrl+↑ and Ctrl+↓ (pull request #2350, merged). The ⌘Z and ⇧⌘Z labels come from a decision in a comment of Issue #2577 (closed). No cited record gives the labels for a system that is not from Apple. The check found no record for the other items.
+- In the commits after `b0cbd8b7`, the check found no change to the paste handling of the manuscript, to the security policy of the server page, or to the select-all handling.
+
 ## Problem
 
 **F-28 (P1, BUG).** The clipboard has formatted text with two or more paragraphs or blocks. The author presses Ctrl+V in the manuscript. The manuscript and "本章 N 字" do not change. The caret or the selection stays. The page shows no notice.
@@ -64,7 +74,7 @@ Terms:
   - Second reader (`sessions/R23/repro-check.json`): reproduced, record partly supported, low risk that the core effect comes from the test tool.
   - The record gives 25 page errors. The second reader counted 46, one for each formatted Ctrl+V. This includes each Ctrl+V that pasted.
   - R22 saw the same effect: formatted text with two paragraphs had no effect at a caret. Its 22 page errors agree with its 22 formatted Ctrl+V (`sessions/R22/repro-check.json`).
-  - F-28 has no checked record in `findings.json` at the time of this draft.
+  - The record of F-28 is `findings/F-28.md`, and `findings.json` has it.
 - F-27: `sessions/R22/repro.json`, 11 new Projects in one browser context.
   - 9 Projects did Ctrl+A and then a paste: 9 did not change. 8 used Ctrl+V of plain text. The ninth counts because of Ctrl+Shift+V (second reader).
   - 2 Projects are not in the count. One did select-all, copy, and paste in the same position. That paste had an effect, but its clipboard was formatted text, which uses a different path. The other Project tested only the other keys.
@@ -81,13 +91,13 @@ Terms:
   - R16: 11 of 19 attempts discarded real key events of the tool. This count excludes tool injection, a speed faster than a person, and an injected delay.
   - R02: 11 of 23 tests discarded the input.
 - F-23: 16 of 32 author sessions, 26 review entries. No reproduction has this finding as its subject.
-- Records: `findings/F-27.md`, `findings/F-08.md`, `findings/F-09.md`, `findings/F-23.md`.
+- Records: `findings/F-28.md`, `findings/F-27.md`, `findings/F-08.md`, `findings/F-09.md`, `findings/F-23.md`.
 
 Limits:
 
 - No real person, no real keyboard, and no real IME took part (`BLOCKED.md`, BL-03). The tool sent each key event.
 - All runs used automated Chromium on Linux. R23 names Chromium 159. The study did not test Windows, macOS, Firefox, Safari, or the paste item of the browser menu.
-- F-28: the reproducer wrote the Word-style and chat-style content by hand. No run used real Word. The "web page" was a second tab of the product home page. A script put the paragraphs there and selected them. Ctrl+C was a key event of the tool. The largest formatted paste had 12 paragraphs.
+- F-28: the reproducer wrote the Word-style and chat-style content as HTML text. No run used real Word. The "web page" was a second tab of the product home page. A script put the paragraphs there and selected them. Ctrl+C was a key event of the tool. The largest formatted paste had 12 paragraphs.
 - F-27: a page script wrote the clipboard. No run copied text from a different program. No run reloaded the page directly after a failed paste.
 - 0 of 32 author sessions found F-27 or F-28. The tool paste writes plain text only (BL-07), and no author session pressed Ctrl+A in the manuscript.
 - The R22 and R23 folders have no environment record. The black-box evidence cannot show that the tested policy is the production policy.
@@ -162,7 +172,14 @@ Recommendation of this draft: A and B, because they do not change the security p
 
 - F-27: `regression/sequences/seq-0233.json` and `regression/sequences/seq-0244.json` fail today. Start the test instance. In the study folder, run `node harness/seq/runner.mjs --replay regression/sequences/seq-0233.json --minimized`. Do the same for `seq-0244.json`. The two sequences cover only Ctrl+V of plain text after Ctrl+A, with 3 paragraphs.
 - F-27, other keys: no automated sequence exists for a letter, Enter, or Ctrl+X after Ctrl+A. Sequences 0231, 0232, and 0245 use direct insert and pass.
-- F-28: no automated sequence exists, because the sequence runner writes plain text only. Do the shortest steps of `sessions/R23/repro.json` by hand on a page that the server supplies. For a new sequence, `sessions/R23/clips/a-web.json` and `sessions/R23/clips/b-word-12.json` have the clipboard content.
+- F-28: no fixed-seed sequence exists, because the sequence runner writes plain text only. One self-contained script covers three cases. Start the test instance. In the study folder, run `node regression/scripts/f28-formatted-paste.mjs 48`. The argument is the number of the synthetic user (default 47).
+  - The script makes a new Project. Its positive control is a Ctrl+V of plain text with two paragraphs. A positive control is a step that must pass before the script gives a result. When Ctrl+V changes nothing in a case, the script presses Ctrl+Shift+V in the same place as a second control.
+  - Case A: Ctrl+C of two paragraphs in the manuscript, then Ctrl+V in an empty Chapter. Case B: three formatted paragraphs that a page script put in the clipboard, then Ctrl+V in an empty Chapter. Case C: the same clipboard, then Ctrl+V at the end of the second paragraph of a Chapter with three paragraphs.
+  - Exit code 1 means that the problem is present: Case A, B, or C did not put the paragraphs in the manuscript, or the Server did not keep them. Exit code 0 means that the problem is absent. Exit code 2 means that the run is blocked: the instance is down, a step of the page failed, or a positive control did not pass.
+  - At `b0cbd8b`, each recorded run with the default settings gave exit code 1. The note `evidence/regression-scripts/f28-formatted-paste.md` (Chinese) gives the first runs, and `regression/rerun-check.json` gives the latest run.
+  - The check `no_page_error` records each page error that names `TrustedTypePolicy`. It does not change the exit code.
+  - The script does not cover Word-style content, a paste of 12 paragraphs, a paste on a selection, a reload of the page, real Word, or a real web page. For these items, do the steps of `sessions/R23/repro.json` by hand on a page that the server supplies.
+  - For a new sequence, `sessions/R23/clips/a-web.json` and `sessions/R23/clips/b-word-12.json` have the clipboard content.
 - F-08, F-09, F-23: no sequence fails. See their records.
 
 ## Priority

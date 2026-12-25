@@ -176,7 +176,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结论：同意“已知、按设计关闭”。逐条打开核对过：#1945（已关闭）写明“同一段后写的赢、不显示任何句子和按钮”，实时合并和给作者的提示句都列在范围之外；#1953（已关闭）写明页面回到前台时只读一次、不轮询；#1932 记录作者在 2026-11-27 否决写作锁、选了“每个标签页都能写”；#2577 的协调者评论（2026-12-23）重申另一标签页里同一段的修改会被替换。这些条目都没有单独写“两个窗口同时可见”的情形，也没有把“另一边已保存的句子无提示消失”当作问题；“旧页面一直可见就不更新”是由“不轮询”推出的，条目里没有这句话。光标离开正文这一部分有开放的 #2601 在跟（它写明不丢字，不涉及被盖掉的句子）。被测版本之后合并的 #2616 第 1 行写明这类追平“照旧”，补丁里也没有改按段规则和光标。另用不同词做了补充检索，没有找到新的相关条目。以上是按标题和正文做的检索，不是证明。",
+    "note": "核对结论：同意“已知、按设计关闭”。逐条打开核对过：#1945（已关闭）写明“同一段后写的赢、不显示任何句子和按钮”，实时合并和给作者的提示句都列在范围之外；#1953（已关闭）写明页面回到前台时只读一次、不轮询；#1932 记录作者在 2026-11-27 否决写作锁、选了“每个标签页都能写”；#2577 的协调者评论（2026-12-23）重申另一标签页里同一段的修改会被替换。这些任务单都没有单独写“两个窗口同时可见”的情形，也没有把“另一边已保存的句子无提示消失”当作问题；“旧页面一直可见就不更新”是由“不轮询”推出的，任务单里没有这句话。光标离开正文这一部分只有一张相近的未关闭任务单 #2601：它写的情形是作者开着“选中文字的卡片”并在卡片里打字时，另一标签页改了这一章，卡片关闭、光标离开正文，卡片里打的字转到助手的输入框、不丢。它的完成条件（页面接收另一标签页的改动后，光标和选区留在原处）可能一并覆盖本条的光标部分，没有验证；它没有描述不开卡片的情形，也就没有写本条看到的“接着打的字进不了正文”，也不涉及被盖掉的句子。被测版本之后合并的 #2616 第 1 行写明这类追平（旧页面取回新内容，再补存自己的输入）“照旧”，补丁里也没有改按段规则和光标。另用不同词做了补充检索，没有找到新的相关任务单。以上是按标题和正文做的检索，不是证明。",
+    "plain": "“同一段后写的赢、不给提示”是以前有意定的；没有任务单把“另一边已保存的句子悄悄消失”当作问题。光标离开正文只有一张相近的未关闭任务单 #2601，写的是开着选中文字卡片的情形。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 1945,
@@ -193,6 +195,13 @@
       "relation": "Checked: item 1 says 'One read when the tab comes to the front; no polling'. The issue does not name the case of two windows that are both visible; that an old page that stays visible does not update before the author types follows from this rule and is not written in the issue."
      },
      {
+      "number": 2601,
+      "kind": "issue",
+      "state": "open",
+      "title": "The menus and cards of the manuscript close when the editor part of the same Chapter starts again",
+      "relation": "Checked: open issue for a narrower case that is near one part of the finding. The condition in the issue: the author has the card of a selection open in the manuscript and types in it, and another tab changes the text of the same Chapter. Then 'the card closes, and the caret leaves the manuscript'. The text typed in the card 'is not lost: it goes into the input of the assistant'. The first done-when line (after the page takes a change of another tab, the caret and the selection are at the same place of the text when that place still exists) can cover the caret part of the finding; this is not verified. The issue does not describe the case with no open card, in which text typed in the manuscript does not go into the manuscript. It does not cover the replaced sentence of the other tab."
+     },
+     {
       "number": 1932,
       "kind": "issue",
       "state": "closed",
@@ -207,18 +216,12 @@
       "relation": "Checked: the coordinator comment of 2026-12-23 13:43 UTC states the same rule again: 'A change of the same paragraph in another tab that this tab does not know yet is replaced, as typing does today (ADR 0107).' The issue itself is about undo and redo."
      },
      {
-      "number": 2601,
-      "kind": "issue",
-      "state": "open",
-      "title": "The menus and cards of the manuscript close when the editor part of the same Chapter starts again",
-      "relation": "Checked: open issue for one part of the finding. Problem: after the page takes the new text of another tab 'the caret leaves the manuscript'. Done-when: the caret and the selection stay at the same place of the text when that place still exists. It says that no text is lost, and it does not cover the replaced sentence of the other tab."
-     },
-     {
       "number": 2616,
       "kind": "pull_request",
       "state": "closed",
       "title": "Put text that a tab cannot save into the recovery list and go on",
-      "relation": "Checked: merged 2026-12-25 13:49 UTC, after the tested commit, same area (two tabs). Row 1 of its table: 'Chapter text, a stale head, and it fits: The catch-up, as before'. The patches of earlier-base-catch-up.ts and manuscript-editor.tsx in the compare do not change the block rule or the caret after a catch-up, so this behaviour is the same on main."
+      "relation": "Checked: merged 2026-12-25 13:49 UTC, after the tested commit, same area (two tabs). Row 1 of its table: 'Chapter text, a stale head, and it fits: The catch-up, as before'. The patches of earlier-base-catch-up.ts and manuscript-editor.tsx in the compare do not change the block rule or the caret after a catch-up, so this behaviour is the same on main.",
+      "merged_at": "2026-12-25T13:49:41Z"
      }
     ],
     "commits": []
@@ -338,7 +341,7 @@
     "撤销之前导出的稿件，与恢复之后再导出的稿件逐字一致。",
     "现有保护不退化：光标在写作助手的输入框、“搜索稿件”框、项目设置里按撤销键，稿件不变；显示的章不是最近改过正文的那一章时不改动，并显示“无法撤销：最近的修改在《章名》里，请先到那一章撤销。”"
    ],
-   "regression": "可重跑的脚本：`regression/scripts/f01-undo-after-reopen.mjs`（在被测版本上运行的结果是“问题存在”，退出码 1；说明见 `evidence/regression-scripts/f01-undo-after-reopen.md`）。此前的记录：尚无会因本问题失败的自动化回归；建议的回归入口见本段末。固定种子序列里走到同一行为的有：刷新后撤销键撤掉刷新前已保存内容的 0053、0060、0064、0079（0060 里刷新后第 1 次按键撤掉一次 2988 字的粘贴，之后没有接着测重做；0064 里撤销后按 Ctrl+Shift+Z 没有可重做的内容），撤销把刚建的空章撤掉的 0033、0037、0058、0069、0071（0071 里撤掉后按 Ctrl+Shift+Z 没有可重做的内容）。这 9 条在被测版本上全部通过，因为它们的预期是按现有设计记录写的，只把这种行为记为观测；没有一条覆盖“章里有正文时整章被撤掉”。复跑命令（在研究目录下，实例须在运行；--force 会覆盖原结果文件）：`node harness/seq/runner.mjs --seed 64 --id 64 --profile undo --force`（0053、0058、0060、0069、0071 同理换序号；0033、0037 的类别是 structure，0079 是 lifecycle）；不改结果文件、按原序列重放：`node harness/seq/runner.mjs --replay regression/sequences/seq-0064.json`。建议的回归入口：以 0064 和 0071 为基础加一条序列——两章各写入正文并确认保存，在全新浏览器环境重开，连按撤销键直到第二章从目录消失，然后按验收标准检查“能否找回”“有没有说明”“撤销前后的导出是否一致”；等作者对本条拍板后再把预期写死。",
+   "regression": "可重跑的脚本：`regression/scripts/f01-undo-after-reopen.mjs`（在被测版本上运行的结果是“问题存在”，退出码 1；说明见 `evidence/regression-scripts/f01-undo-after-reopen.md`）。序列记录和脚本说明：固定种子序列里没有因本问题失败的。走到同一行为的有：刷新后撤销键撤掉刷新前已保存内容的 0053、0060、0064、0079（0060 里刷新后第 1 次按键撤掉一次 2988 字的粘贴，之后没有接着测重做；0064 里撤销后按 Ctrl+Shift+Z 没有可重做的内容），撤销把刚建的空章撤掉的 0033、0037、0058、0069、0071（0071 里撤掉后按 Ctrl+Shift+Z 没有可重做的内容）。这 9 条在被测版本上全部通过，因为它们的预期是按现有设计记录写的，只把这种行为记为观测；没有一条覆盖“章里有正文时整章被撤掉”。复跑命令（在研究目录下，实例须在运行；--force 会覆盖原结果文件）：`node harness/seq/runner.mjs --seed 64 --id 64 --profile undo --force`（0053、0058、0060、0069、0071 同理换序号；0033、0037 的类别是 structure，0079 是 lifecycle）；不改结果文件、按原序列重放：`node harness/seq/runner.mjs --replay regression/sequences/seq-0064.json`。现在的回归入口以上面的脚本为准，它补上了序列没有覆盖的情形：在自建的一章里写两段并确认已保存，在全新浏览器环境重开，连按撤销键直到这一章从目录消失，再试重做（Ctrl+Shift+Z、Ctrl+Y 和“更多”菜单里的“重做”）和再重开一次。脚本的退出码 1 表示：已保存的正文或整章被撤掉，并且这几种找回办法都无效。这是有记录的有意设计，所以作者若决定维持现状或只加说明文字，退出码仍是 1；修法若是另加一个找回入口（回收站、历史版本一类），要先把这个入口加进脚本的第 9 步，否则也仍是 1。脚本还没有覆盖验收标准里的这些：说出章名的说明和撤掉了什么的说明（脚本只记录停留在页面上的说明，不判定）、同一次打开里越过“创建章”的撤销、撤销前后的导出是否一致、光标在别的输入框时的保护、显示的章不是最近改过正文的那一章时的保护；也没有“重开后什么都不点就按”和粘贴输入的版本。等作者对本条拍板后再把预期写死。",
    "regression_script": "regression/scripts/f01-undo-after-reopen.mjs",
    "author_decision": "重开或刷新作品之后，撤销键是否还应该能撤掉之前已保存的正文、并把作者自己建的章整章撤掉？可选：（甲）维持现状，把它写成已知的设计取舍；（乙）保留这种撤销，但补上找回的办法（这类撤销可以重做，或被撤掉的章和正文有入口找回），并在整章被撤掉时给出明确说明；（丙）重开或刷新之后，撤销键不再触及之前已保存的内容。请同时确认本条的级别：“由作者自己按撤销键引发、每次按键都看得见变化、但在界面内找不回的已保存内容丢失”按 P1 还是 P0 处理（协调者定 P1，两位复现者主张 P0）。验收标准按（乙）或（丙）写；若选（甲），只保留最后一条。",
    "handoff": "handoff/H-02-undo-after-reopen.md",
@@ -375,7 +378,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结论：同意“已知、按设计关闭”。逐条打开核对过：#2577（已关闭）写明页面里的撤销步只在内存里、重开后清空，“重开后仍保留的历史”不在范围内，评论里写明“不保留持久重做”；已合并的 #2584（ADR 0151）写明页面没有撤销步时（例如重开后）撤销键照旧走服务端撤销，并否决了服务端持久重做；已合并的 #2588（ADR 0152）写明撤销“新建章”会让新章消失并打开之前那一章。三者都在被测版本之前合并。只有新作品自带的第一章被排除（#2603）。一处更正：上一位读者把“重开后撤销键走服务端撤销”记在 #2577 的评论里，实际出处是 #2584 的正文。没有找到把“撤掉的正文和整章在界面里找不回”当作问题的条目；开放的 #2596 只管目录操作撤销时的等待。被测版本之后的 11 个提交没有改撤销的源码。以上是按标题和正文做的检索，不是证明。",
+    "note": "核对结论：同意“已知、按设计关闭”。逐条打开核对过：#2577（已关闭）写明页面里的撤销步只在内存里、重开后清空，“重开后仍保留的历史”不在范围内，评论里写明“不保留持久重做”；已合并的 #2584（ADR 0151）写明页面没有撤销步时（例如重开后）撤销键照旧走服务端撤销，并否决了服务端持久重做；已合并的 #2588（ADR 0152）写明撤销“新建章”会让新章消失并打开之前那一章。三者都在被测版本之前合并。只有新作品自带的第一章被排除（#2603）。没有找到把“撤掉的正文和整章在界面里找不回”当作问题的任务单；未关闭的 #2596 只管目录操作撤销时的等待。被测版本之后的 11 个提交没有改撤销的源码。以上是按标题和正文做的检索，不是证明。",
+    "plain": "产品团队知道，而且是有意这样定的：重开作品后按撤销键，撤掉的是服务器记着的上一步；不保留重做；撤销“新建章”会让那一章消失。没有找到把“撤掉的内容找不回”当作问题的任务单。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 2577,
@@ -389,14 +394,16 @@
       "kind": "pull_request",
       "state": "closed",
       "title": "Undo and redo the text in the page at the key (#2577)",
-      "relation": "Checked: merged 2026-12-23, before the tested commit (merge e81ab36 is in the checkout), with ADR 0151. Body: 'the page has no step (for example a reload) -> Author Undo, as before'. ADR 0151 rule 9: 'A reload ends them'; considered option 'A durable redo at the Server. Rejected'."
+      "relation": "Checked: merged 2026-12-23, before the tested commit (merge e81ab36 is in the checkout), with ADR 0151. Body: 'the page has no step (for example a reload) -> Author Undo, as before'. ADR 0151 rule 9: 'A reload ends them'; considered option 'A durable redo at the Server. Rejected'.",
+      "merged_at": "2026-12-23T19:21:19Z"
      },
      {
       "number": 2588,
       "kind": "pull_request",
       "state": "closed",
       "title": "Leave a Chapter switch out of the undo order (#2577)",
-      "relation": "Checked: merged 2026-12-23, before the tested commit (merge 6f7bd59 is in the checkout), with ADR 0152. State table: after 'a new Chapter', ⌘Z now makes 'the new Chapter goes away, and the earlier one opens'; when the latest open action is in another Chapter the page changes nothing and shows 无法撤销：最近的修改在《…》里，请先到那一章撤销。"
+      "relation": "Checked: merged 2026-12-23, before the tested commit (merge 6f7bd59 is in the checkout), with ADR 0152. State table: after 'a new Chapter', ⌘Z now makes 'the new Chapter goes away, and the earlier one opens'; when the latest open action is in another Chapter the page changes nothing and shows 无法撤销：最近的修改在《…》里，请先到那一章撤销。",
+      "merged_at": "2026-12-23T23:09:02Z"
      },
      {
       "number": 2603,
@@ -527,7 +534,7 @@
     "对照不退步：服务器已存下只是答复丢失、保存延迟 8 秒这两种情况，页面仍自行恢复，全文存上。",
     "最后一次保存失败后离开页面：离开前屏幕能看出最后的文字还没存上；在同一浏览器里回来后这些文字自动补存，不出现无提示地少一段。"
    ],
-   "regression": "可重跑的脚本：`regression/scripts/f03-failed-save-not-sent-again.mjs`（在被测版本上运行的结果是“问题存在”，退出码 1；说明见 `evidence/regression-scripts/f03-failed-save-not-sent-again.md`）。此前的记录：对应固定种子序列：0099（注入中断连接）、0100（注入 503）、0105（注入中断连接），三条都失败且原样复跑仍失败；0082（不注入，服务器自己返回一次 503 后停滞，随后新建的章打不开）原样复跑一次通过，标为不稳定；同类的 0103 遇到一次 503 后自行恢复、通过。复跑命令（在研究目录下，实例需在运行）：node harness/seq/runner.mjs --replay regression/sequences/seq-0099.json --minimized（0100、0105、0082 把文件名换掉即可；去掉 --minimized 是原序列）。按序号和种子重跑：node harness/seq/runner.mjs --id 99 --seed 9700 --profile fault_abort --force；node harness/seq/runner.mjs --id 100 --seed 9700 --profile fault_status503 --force；node harness/seq/runner.mjs --id 105 --seed 9701 --profile fault_abort --force；node harness/seq/runner.mjs --seed 82 --id 82 --profile lifecycle --force。0099、0100、0105 检查的是“输入一直没有存到服务器”（故障撤掉后继续输入、在同一浏览器环境重开之后仍没有存上），0082 失败在“新建的章没有打开”；每条运行不超过约两分半钟，用的是 45 毫秒一个字和粘贴。它们不覆盖满 5 分钟变成“需要处理”、刷新后仍被锁、写作助手消息发不出这三点；这三点尚无自动化回归，建议的回归入口是在同一失败注入之后加上等待 5 分钟、刷新、发送助手消息三步检查。",
+   "regression": "可重跑的脚本：`regression/scripts/f03-failed-save-not-sent-again.mjs`（在被测版本上运行的结果是“问题存在”，退出码 1；说明见 `evidence/regression-scripts/f03-failed-save-not-sent-again.md`）。序列记录和脚本说明：对应固定种子序列：0099（注入中断连接）、0100（注入 503）、0105（注入中断连接），三条都失败且原样复跑仍失败；0082（不注入，服务器自己返回一次 503 后停滞，随后新建的章打不开）原样复跑一次通过，标为不稳定；同类的 0103 遇到一次 503 后自行恢复、通过。复跑命令（在研究目录下，实例需在运行）：node harness/seq/runner.mjs --replay regression/sequences/seq-0099.json --minimized（0100、0105、0082 把文件名换掉即可；去掉 --minimized 是原序列）。按序号和种子重跑：node harness/seq/runner.mjs --id 99 --seed 9700 --profile fault_abort --force；node harness/seq/runner.mjs --id 100 --seed 9700 --profile fault_status503 --force；node harness/seq/runner.mjs --id 105 --seed 9701 --profile fault_abort --force；node harness/seq/runner.mjs --seed 82 --id 82 --profile lifecycle --force。0099、0100、0105 检查的是“输入一直没有存到服务器”（故障撤掉后继续输入、在同一浏览器环境重开之后仍没有存上），0082 失败在“新建的章没有打开”；每条运行不超过约两分半钟，用的是 45 毫秒一个字和粘贴。现在另有上面的脚本，和这些序列互相补充：脚本只让恰好一次保存请求失败（默认 503，可改为中断连接），撤掉故障后再写一句，最多等 40 秒，然后按验收标准第 1 条判定——全新浏览器环境里读到的正文必须与作者那一页逐字一致；它另有两种“页面应自行恢复”的自检（保存被拖住 3 秒、服务器已存下但回信丢失），对应验收标准第 5 条的两种情况（第 5 条写的延迟是 8 秒，脚本只拖 3 秒；拖 7 秒左右的情形在序列 0098、0104 里，两条都通过）。脚本里的失败和序列 0099、0100、0105 里的失败都是测试工具在浏览器一侧注入的，即受控替身（MOCK）：那条保存请求没有到服务器，结果不计入真实模型的目标；0082、0103 里的 503 是服务器自己返回的，不是注入。脚本和这些序列都不覆盖这三点：满 5 分钟变成“需要处理”、刷新后仍被锁、写作助手消息发不出；也不覆盖屏幕上的说明和在同一个浏览器里回来后的补存。建议在同一失败注入之后加上等待 5 分钟、刷新、发送助手消息三步检查。写这三步的预期时要注意：被测版本之后合并的改动 #2616 改了满 5 分钟之后的表现（服务器确认没有受理那次保存时，页面不再停在“需要处理”，而是重新打开并把文字放进一次新的保存，放不进去的进“本地恢复内容”；它自己写明还有一种情况仍停在“需要处理”直到刷新），本研究没有测那个版本。",
    "regression_script": "regression/scripts/f03-failed-save-not-sent-again.mjs",
    "author_decision": "保存请求明确失败（收到 503 或连接中断）之后，页面该不该自动把同一次保存原样重发？现有记录说法不一：同步合同规定只查询、不重发，ADR 0150 和存储合同则按“会重试”来写。请决定以哪一份为准；如果维持不重发，还请决定这 5 分钟里以及变成“需要处理”之后，屏幕要给作者什么说明和操作。",
    "handoff": "handoff/H-03-failed-save-not-sent-again.md",
@@ -564,21 +571,25 @@
    "known": {
     "status": "repair_after_tested_commit",
     "label": "被测版本之后有相关改动（本研究没有测）",
-    "note": "核对结论：同意“被测版本之后已有修复”，但只修了一部分。#2616 已合并（2026-12-25 13:49 UTC，晚于被测版本的 09:39 UTC；提交 85567e334、eb5e62eb1、7eb6749b5 和合并提交 3280d9cfe 都在对比列表里，改的是保存链路的页面源码和 ADR 0158）：保存的校验凭证过期、服务器确认没有受理之后，页面不再停在“需要处理”，而是重新打开并把文字放进一次新的保存，放不进去的进“本地恢复内容”，标“未能保存”。本研究没有测到这个版本。没修的部分：凭证过期之前（约五分钟）页面停在“保存中”、只查询不重发，写作助手的消息一直挂着，以及等待中输入到 240 次编辑器停止——这些由开放的 #2618（合并时关闭 #2579）处理，尚未合并。一处更正：#2341 只讲“助手运行在自动保存期间结束时的那条追加输入”，比上一位读者写的范围窄，只能算相关。“离开前最后一次保存失败、换全新浏览器后少一段”没有找到条目。以上是按标题和正文做的检索，不是证明。",
+    "note": "核对结论：同意“被测版本之后已有修复”，但只修了一部分，而且有条件。#2616 已合并（2026-12-25 13:49 UTC，晚于被测版本的 09:39 UTC；提交 85567e334、eb5e62eb1、7eb6749b5 和合并提交 3280d9cfe 都在对比列表里，改的是保存链路的页面源码和 ADR 0158）。它改的是满 5 分钟之后的结局，并且只在一种条件下生效：保存的校验凭证（页面每次保存前向服务器领的一次性许可，5 分钟内有效）过期，服务器又确认自己没有受理这次保存。这时页面不再停在“需要处理”，而是重新打开并把文字放进一次新的保存，放不进去的进“本地恢复内容”，标“未能保存”。它的“限度”一节写明：领校验凭证的那一步请求失败的页面，仍然停在“需要处理”直到刷新，刷新后文字能存上（这一种归 #2579）。本研究没有测这个版本。没修的部分：凭证过期之前（约五分钟）页面停在“保存中”、只查询不重发，以及等待中输入到 240 次编辑器停止。这两点由未合并的 #2618（合并时关闭 #2579）处理：它让页面在等待时自己重发存下的那次保存，作者可以继续打字，已写进本机的输入不再计入 240 次。但 #2618 写明等待期间“没有新的标记、句子或按钮”（屏幕上仍只有满 5 秒后出现的“保存中”；它唯一的新句子是输入上限停止时的那一句），正文里也没有提到写作助手的消息挂着这一点：保存恢复后那条消息能否自己发出是推断，没有验证。#2341 只讲“助手运行在自动保存期间结束时的那条追加输入”，只能算相关。“离开前最后一次保存失败、换全新浏览器后少一段”没有找到任务单。以上是按标题和正文做的检索，不是证明。",
+    "plain": "被测版本之后合并了一处修改（#2616）：满五分钟、服务器确认没存上时不再锁住，本研究没有测。五分钟内不重发的部分由未合并的 #2618 处理，它不增加等待时的提示。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 2616,
       "kind": "pull_request",
       "state": "closed",
       "title": "Put text that a tab cannot save into the recovery list and go on",
-      "relation": "Checked: merged 2026-12-25 13:49 UTC, after the tested commit (2026-12-25 09:39 UTC), with ADR 0158. Summary: a save that the Server does not take ('a conflict, a refusal, or no Admission') was '需要处理, read-only, with no way out' and now 'the page opens again'. Row 11: 'Chapter text of a save with no Admission: The text goes in a new Author Edit; if it does not fit, the list'. Only the answer challenge_expired_unconsumed of the outcome Query opens this way, so it changes the end state after the Challenge ends (5 minutes), not the wait before it. A partial repair. The study did not test it."
+      "relation": "Checked: merged 2026-12-25 13:49 UTC, after the tested commit (2026-12-25 09:39 UTC), with ADR 0158. Summary: a save that the Server does not take ('a conflict, a refusal, or no Admission') was '需要处理, read-only, with no way out' and now 'the page opens again'. Row 11: 'Chapter text of a save with no Admission: The text goes in a new Author Edit; if it does not fit, the list'. Only the answer challenge_expired_unconsumed of the outcome Query opens this way, so it changes the end state after the Challenge ends (5 minutes), not the wait before it. Its Limits say: 'A page whose Command Challenge request failed stays at 需要处理 until a load, and the load saves the text. It belongs to #2579.' A partial repair. The study did not test it.",
+      "merged_at": "2026-12-25T13:49:41Z"
      },
      {
       "number": 2618,
       "kind": "pull_request",
       "state": "open",
       "title": "Let a save with no answer wait while the author types on",
-      "relation": "Checked: open, not merged (ADR 0159, 'Closes #2579'). It covers the rest of the behaviour. Row 4: 'The Server did not get the save: before: Reads the outcome until the Challenge ends; now: Waits, and the stored request goes again'. Row 1: a Challenge with no answer or HTTP 5xx was 需要处理 and becomes a wait. It also takes the stop at 240 inputs away for input in the Journal. It adds no new sign, sentence, or button."
+      "relation": "Checked: open, not merged (ADR 0159, 'Closes #2579'). It covers the rest of the behaviour. Row 4: 'The Server did not get the save: before: Reads the outcome until the Challenge ends; now: Waits, and the stored request goes again'. Row 1: a Challenge with no answer or HTTP 5xx was 需要处理 and becomes a wait. It also takes the stop at 240 inputs away for input in the Journal. For the wait it says 'There is no new sign, sentence, or button': the page shows the present 保存中 after its present delay of 5 s. Its one new sentence is for the stop of the input bound. The body has no word about a message of the assistant that waits behind a save.",
+      "merged_at": null
      },
      {
       "number": 2579,
@@ -710,7 +721,7 @@
     "贴入的是纯文字（没有加粗、颜色、链接）；带格式的单行或单段内容仍然能贴入；粘贴时浏览器控制台不再出现上面那条页面错误。",
     "任何一次粘贴如果没有改动正文，页面要有作者看得懂的提示；不允许“按了 Ctrl+V 没有任何反应也没有任何说明”。"
    ],
-   "regression": "可重跑的脚本：`regression/scripts/f28-formatted-paste.mjs`（在被测版本上运行的结果是“问题存在”，退出码 1；说明见 `evidence/regression-scripts/f28-formatted-paste.md`）。此前的记录：尚无自动化回归：固定种子序列的粘贴操作只往剪贴板写纯文字，现有失败分组里没有本条；最接近的第 4 组（全选后粘贴，序列 0233、0244）是另一条发现。建议的回归入口：（1）在序列执行器的粘贴操作里加一种“剪贴板同时带纯文字和带格式内容”的写法，素材直接用 sessions/R23/clips/ 里的 a-web.json（网页式三段）和 b-word-12.json（Word 式 12 段），在空白章和三段正文第二段末尾各贴一次，断言全文；（2）加一条全程用按键的序列：打三段 → Ctrl+Home、Shift+↓、Shift+End、Ctrl+C → 新建一章点进空白正文（或回到第二段末尾）→ Ctrl+V，断言多出两段；（3）对照保持通过：只有纯文字的多段粘贴、Ctrl+Shift+V、Ctrl+X 后 Ctrl+V。这些序列必须对着由产品服务端下发页面的实例跑（响应头带页面安全策略），否则测不到。另保留一条真机手工检查：真实 Word 和一个真实网页各复制多段，按 Ctrl+V。",
+   "regression": "可重跑的脚本：`regression/scripts/f28-formatted-paste.mjs`（在被测版本上运行的结果是“问题存在”，退出码 1；说明见 `evidence/regression-scripts/f28-formatted-paste.md`）。序列记录和脚本说明：固定种子序列没有覆盖带格式的粘贴：序列的粘贴操作只往剪贴板写纯文字，现有失败分组里没有本条；最接近的第 4 组（全选后粘贴，序列 0233、0244）是另一条发现。现在的回归入口以上面的脚本为准，它覆盖三种情形：（A）产品内复制两段——打三段 → Ctrl+Home、Shift+↓、Shift+End、Ctrl+C → 新建一章点进空白正文 → Ctrl+V；（B）剪贴板同时带纯文字和带格式内容的三段，贴到空白章；（C）同一份内容贴到已有三段正文的第二段末尾。三种情形都要求段落贴进正文并存到服务器。脚本里的对照：只有纯文字的两段粘贴必须成功；Ctrl+V 没有变化时，同一处的 Ctrl+Shift+V 必须贴入。粘贴时的页面错误只记录，不影响结论。脚本还没有覆盖，仍是建议：（1）用 sessions/R23/clips/ 里的素材，尤其是 b-word-12.json（Word 式 12 段）；脚本的带格式内容是它自己用页面脚本写进剪贴板的三个段落；（2）有选区时粘贴带格式的多段文字；（3）产品内复制后回到同一章第二段末尾粘贴；（4）Ctrl+X 后 Ctrl+V 的对照；（5）“没有改动正文时页面要有提示”的判定，和刷新后再看（脚本用公开读取接口代替刷新）；（6）带格式的单行或单段仍能贴入，贴入后没有带进加粗、颜色或链接（脚本只比对文字和分段）。脚本和以后加的序列都必须对着由产品服务端下发页面的实例跑（响应头带页面安全策略），否则测不到。另保留一条真机手工检查：真实 Word 和一个真实网页各复制多段，按 Ctrl+V。",
    "regression_script": "regression/scripts/f28-formatted-paste.mjs",
    "author_decision": "修这条时，是否允许改动页面安全策略（放行编辑器库的剪贴板策略名，需要新记一条 ADR），还是要求安全策略保持现在的“不放行任何策略名”，由产品自己在编辑器库之前按纯文字接管粘贴？另请顺带决定：贴入时段与段之间的空行，是保留成空段落（现在纯文字粘贴的做法），还是自动去掉？",
    "handoff": "handoff/H-05-paste-and-select-all.md",
@@ -747,7 +758,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "核对结果：结论不变（只有相关工单，没有同一问题的工单）。四个引用都打开核对过，编号、状态、标题和所说内容都对。#2382、#2385 只管纯文字粘贴，且都在被测版本之前修好；PR #469 只写了“粘贴取纯文字”的意图；#1984 是同一类安全策略拦截第三方库的先例，但在写作助手的回答显示里，不在正文粘贴。另做了两次不同关键词的搜索（“Trusted Types 加 paste”、“clipboard html / rich text / Word / text/html”），没有找到描述“剪贴板带格式的多段内容按 Ctrl+V 贴不进正文”的工单。被测版本之后 main 上只有 PR #2616 的 11 个提交（含合并提交），改动的 36 个文件里没有正文粘贴处理和服务端页面安全策略；其中只有一个长粘贴测试文件被改，不是产品代码。今天新开的 #2619–#2625 也与此无关。以上是按标题和正文做的文字检索，不是证明。",
+    "note": "核对结果：结论不变（只有相关任务单，没有同一问题的任务单）。四个引用都打开核对过，编号、状态、标题和所说内容都对。#2382、#2385 只管纯文字粘贴，且都在被测版本之前修好；合并请求 #469 只写了“粘贴取纯文字”的意图；#1984 是同一类安全策略拦截第三方库的先例，但在写作助手的回答显示里，不在正文粘贴。另做了两次不同关键词的搜索（“Trusted Types 加 paste”、“clipboard html / rich text / Word / text/html”），没有找到描述“剪贴板带格式的多段内容按 Ctrl+V 贴不进正文”的任务单。被测版本之后 main 上只有合并请求 #2616 的 11 个提交（含合并提交），改动的 36 个文件里没有正文粘贴处理和服务端页面安全策略；其中只有一个长粘贴测试文件被改，不是产品代码。另外几条新的未关闭记录 #2619–#2625 也与此无关。以上是按标题和正文做的文字检索，不是证明。",
+    "plain": "没有找到描述这个现象的任务单。相近的两张任务单只管纯文字粘贴，都已在被测版本之前修好。被测版本之后的改动也没有涉及正文粘贴。",
+    "limits": "按标题和正文做的文字检索；核对者没有重做第一位检索者对全部正文的本地检索",
     "refs": [
      {
       "number": 2382,
@@ -768,7 +781,8 @@
       "kind": "pull_request",
       "state": "closed (merged 2026-08-30)",
       "title": "S2-INPUT: Edit Chinese and English Text Across Visible Blocks",
-      "relation": "Records the intent that paste, cut and external-text drop use text/plain; it does not say that a clipboard that also has text/html must fail."
+      "relation": "Records the intent that paste, cut and external-text drop use text/plain; it does not say that a clipboard that also has text/html must fail.",
+      "merged_at": "2026-08-30T07:59:48Z"
      },
      {
       "number": 1984,
@@ -928,7 +942,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "核对结果：同意“仅有相关工单”。10 条引用都存在，状态、标题和所述内容都对得上（ADR 0038 的标题大小写已改正）。没有一张工单讲“写得很快、停笔后马上换设备或换浏览器，末尾的字不在，离开前也没有可靠提示”这件事；相关的每一环都是已关闭工单里定下的做法：保存每分钟 120 次的额度（#880、ADR 0038，记录里的前提是拼音输入每分钟 75–100 次上屏）、满额后的字先留在本浏览器再逐条补存（#1222、#1231）、离开时只在字还没写进本机时才询问（#2260）、“保存中”满 5 秒没有一次保存成功才显示（#2322）。还开着、没有合入的 #2618 会把排队的输入合成一次保存，#2617 会缩短单次保存，本研究都没有测；测试版本之后合入的 11 个提交（#2616）不改这几环。这些工单的正文里都没有出现“另一台设备”或“另一个浏览器”。这是按标题和正文做的检索，不是证明。",
+    "note": "核对结果：同意“仅有相关任务单”。10 条引用都存在，状态、标题和所述内容都对得上。没有一张任务单讲“写得很快、停笔后马上换设备或换浏览器，末尾的字不在，离开前也没有可靠提示”这件事；相关的每一环都是已关闭任务单里定下的做法：保存每分钟 120 次的额度（#880、ADR 0038，记录里的前提是拼音输入每分钟 75–100 次上屏）、满额后的字先留在本浏览器再逐条补存（#1222、#1231）、离开时只在字还没写进本机时才询问（#2260）、“保存中”满 5 秒没有一次保存成功才显示（#2322）。还开着、没有合并的 #2618 会把排队的输入合成一次保存，#2617 会缩短单次保存，本研究都没有测；被测版本之后合并的 11 个提交（#2616）不改这几环。这些任务单的正文里都没有出现“另一台设备”或“另一个浏览器”。这是按标题和正文做的检索，不是证明。",
+    "plain": "没有找到讲这件事的任务单。相关的每一环（每分钟 120 次的保存额度、超额的字先留在本浏览器再补存、离开时何时询问）都是以前定下的做法，没有一处提到换设备或换浏览器。",
+    "limits": "没有检索合并请求的正文（核对者只用一个词查过）",
     "refs": [
      {
       "number": 880,
@@ -984,21 +1000,24 @@
       "kind": "pull_request",
       "state": "open",
       "title": "Let a save with no answer wait while the author types on",
-      "relation": "Checked: open and not merged (head 0a8d7f32). It would send the input that waits behind a save as one save in place of one save for each commit; its row 2 keeps the 429 wait with no change; it has no word about another device or browser."
+      "relation": "Checked: open and not merged (head 0a8d7f32). It would send the input that waits behind a save as one save in place of one save for each commit; its row 2 keeps the 429 wait with no change; it has no word about another device or browser.",
+      "merged_at": null
      },
      {
       "number": 2617,
       "kind": "pull_request",
       "state": "open",
       "title": "Wait 13 times for the database in one save, not 34 times",
-      "relation": "Checked: open and not merged. It changes only the PostgreSQL adapter (one save waits 13 times, not 34); it does not change the limit, the wait, the leave prompt, or the status line."
+      "relation": "Checked: open and not merged. It changes only the PostgreSQL adapter (one save waits 13 times, not 34); it does not change the limit, the wait, the leave prompt, or the status line.",
+      "merged_at": null
      },
      {
       "number": 2616,
       "kind": "pull_request",
       "state": "closed (merged after the tested commit)",
       "title": "Put text that a tab cannot save into the recovery list and go on",
-      "relation": "Checked: the only change on main after the tested commit (11 commits, merge 3280d9cfe). It handles a save that the Server does not take; its diff does not touch the rate limit, the 429 wait, the leave prompt, or the status line."
+      "relation": "Checked: the only change on main after the tested commit (11 commits, merge 3280d9cfe). It handles a save that the Server does not take; its diff does not touch the rate limit, the 429 wait, the leave prompt, or the status line.",
+      "merged_at": "2026-12-25T13:49:41Z"
      }
     ],
     "commits": []
@@ -1178,7 +1197,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：同意“已知，按设计关闭”。6 条引用都存在，状态、标题和所述内容都对得上。写作页不显示“已保存”是作者定过的做法：界面规范那一批已关闭的工单里写着“看不到已保存，因为保存是常态”（#2314），#2322 去掉了这三个字，并规定“保存中”要满 5 秒没有一次保存成功才显示。补充一点：合入 #2322 的 #2336 里有一条专门的测试，保存一次接一次成功、持续超过 5 秒时不显示任何字，所以“稳定保存时没有字”是有意的；但“这时还有字排队没存上”这个后果，没有工单讨论。Ctrl+S（⌘S）在工单标题和产品代码里都没有找到；按正文检索这个键的那一次因为检索词被拆开、命中 496 条而不可用。测试版本之后的提交没有改这一行状态字。这是按标题和正文做的检索，不是证明。",
+    "note": "核对结果：同意“已知，按设计关闭”。6 条引用都存在，状态、标题和所述内容都对得上。写作页不显示“已保存”是作者定过的做法：界面规范那一批已关闭的任务单里写着“看不到已保存，因为保存是常态”（#2314），#2322 去掉了这三个字，并规定“保存中”要满 5 秒没有一次保存成功才显示。补充一点：交付 #2322 的合并请求 #2336 里有一条专门的测试，保存一次接一次成功、持续超过 5 秒时不显示任何字，所以“稳定保存时没有字”是有意的；但“这时还有字排队没存上”这个后果，没有任务单讨论。Ctrl+S（⌘S）在任务单标题和产品代码里都没有找到；按正文检索这个键的那一次因为检索词被拆开、命中 496 条而不可用。被测版本之后的提交没有改这一行状态字。这是按标题和正文做的检索，不是证明。",
+    "plain": "是有意定的：写作页不显示“已保存”，因为保存被当作常态；连续 5 秒没有一次存上，才显示“保存中”。“屏幕上没有字、其实还有字排队没存上”没有任务单讨论；任务单标题和产品代码里没有找到手动保存键。",
+    "limits": "没有检索合并请求的正文；按正文查手动保存键的那一次检索结果不可用",
     "refs": [
      {
       "number": 2314,
@@ -1199,7 +1220,8 @@
       "kind": "pull_request",
       "state": "closed (merged 2026-12-17, before the tested commit)",
       "title": "Put the top of the manuscript tree in one row, and remove 已保存 (#2322)",
-      "relation": "Checked: no text for the saved state, and each new authoritative revision starts the 5 s again; a review fix adds the test \"shows nothing while saves apply one after another\", so no sign during steady saves is a tested rule. The PR does not discuss text that still waits behind those saves."
+      "relation": "Checked: no text for the saved state, and each new authoritative revision starts the 5 s again; a review fix adds the test \"shows nothing while saves apply one after another\", so no sign during steady saves is a tested rule. The PR does not discuss text that still waits behind those saves.",
+      "merged_at": "2026-12-17T18:04:36Z"
      },
      {
       "number": 2344,
@@ -1413,7 +1435,9 @@
    "known": {
     "status": "known_open",
     "label": "产品仓库里已有未关闭的记录",
-    "note": "核对结果：同意“已有未关闭的工单”，但去掉了原结果列出的两个提交。仓库已经知道这件事：开着的工单 #2579 写的就是同一句“等待保存时输入过多，编辑器已停止输入”和 240 次这个上限；它写的起因是“保存一直没有回应”（网络慢或断开），没有提到本研究里“输入很快、超过每分钟额度”这条路，两者撞上的是同一个上限。它的修复 #2618（已写进本机的输入不再计入 240 次，排队的输入合成一次保存，越过上限的那次输入不再丢）在核对时仍然开着、没有合入。测试版本之后合入的 #2616（3280d9cfe、85567e334 等 11 个提交）确实比测试版本新，但它自己的说明写着“超过内存上限的输入：不变”，改动里也没有碰这个上限和这句话，所以不算这条发现的修复，本研究也没有测它。说明文字会滚出可见区、“需要处理”点不开、刷新后不指出少了哪些字，没有找到工单。这是按标题和正文做的检索，不是证明。",
+    "note": "核对结果：同意“已有未关闭的任务单”。仓库已经知道这件事：未关闭的任务单 #2579 写的就是同一句“等待保存时输入过多，编辑器已停止输入”和 240 次这个上限；它写的起因是“保存一直没有回应”（网络慢或断开），没有提到本研究里“输入很快、超过每分钟额度”这条路，两者撞上的是同一个上限。它的修复 #2618（已写进本机的输入不再计入 240 次，排队的输入合成一次保存，越过上限的那次输入不再丢）在核对时仍然开着、没有合并；北京时间 12 月 26 日约 02:17 再读，仍未合并，正文里还写明停止时的提示会换成“等待保存时输入过多，编辑器暂停输入。保存恢复后会自动继续，请不要刷新页面。”，本研究没有测。被测版本之后合并的 #2616（3280d9cfe、85567e334 等 11 个提交）确实比被测版本新，但它自己的说明写着“超过内存上限的输入：不变”，改动里也没有碰这个上限和这句话，所以不算这条发现的修复，本研究也没有测它。说明文字会滚出可见区、“需要处理”点不开、刷新后不指出少了哪些字，没有找到任务单。这是按标题和正文做的检索，不是证明。",
+    "plain": "已有未关闭的任务单 #2579：写的是同一句停止提示和 240 次上限，但它写的起因是保存没有回应，不是输入过快。修复 #2618 还没合并。提示滚出可见区等三点没有找到任务单。",
+    "limits": "没有用本条自己的词检索合并请求的正文",
     "refs": [
      {
       "number": 2579,
@@ -1427,14 +1451,16 @@
       "kind": "pull_request",
       "state": "open",
       "title": "Let a save with no answer wait while the author types on",
-      "relation": "Checked: open and not merged (head 0a8d7f32, \"Closes #2579\", ADR 0159). Its state rows say: input in the Journal no longer counts toward 240 (row 12), inputs that wait go as one save (row 15), a failed try goes again by itself (row 14), and the stop above 240 inputs in memory ends by itself with no lost input (row 13). The 429 wait itself stays (row 2)."
+      "relation": "Checked: open and not merged (head 0a8d7f32, \"Closes #2579\", ADR 0159). Its state rows say: input in the Journal no longer counts toward 240 (row 12), inputs that wait go as one save (row 15), a failed try goes again by itself (row 14), and the stop above 240 inputs in memory ends by itself with no lost input (row 13). The 429 wait itself stays (row 2). Read again on 2026-12-25 at about 18:17 UTC: still open; the body now also gives a new sentence for this stop, decided by the author on 2026-12-25: 等待保存时输入过多，编辑器暂停输入。保存恢复后会自动继续，请不要刷新页面。",
+      "merged_at": null
      },
      {
       "number": 2616,
       "kind": "pull_request",
       "state": "closed (merged after the tested commit)",
       "title": "Put text that a tab cannot save into the recovery list and go on",
-      "relation": "Checked: merged at 3280d9cfe after the tested commit. It changes what happens when the Server does not take a save. Its table says \"input above the memory bound: no change\", and its Limits say that a page whose Command Challenge request failed stays at 需要处理 and belongs to #2579. The diff does not touch the bound of 240 or its sentence, so it is no repair of this finding."
+      "relation": "Checked: merged at 3280d9cfe after the tested commit. It changes what happens when the Server does not take a save. Its table says \"input above the memory bound: no change\", and its Limits say that a page whose Command Challenge request failed stays at 需要处理 and belongs to #2579. The diff does not touch the bound of 240 or its sentence, so it is no repair of this finding.",
+      "merged_at": "2026-12-25T13:49:41Z"
      },
      {
       "number": 1229,
@@ -1588,7 +1614,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "核对结果：结论不变。四个引用都打开核对过，编号、状态、标题和所说内容都对：仓库知道“全选后退格删不掉字”（#2015、#1914），并在被测版本之前用 PR #2017 修好，但那次只改了退格和 Delete，PR 正文原话写明回车、粘贴、剪切保持原来的处理；PR #2361 里“全选后粘贴、剪切、回车被拒绝”只针对段落上有未处理候选修改的情况，并且会显示提示，与本条不同。另做了一次不同关键词的搜索（AllSelection / select-all / selects all 加 Enter、letter），结果里的 #2359 只提到“全选后带修饰键的删除键”，也不是本条。没有找到描述“Ctrl+A 全选后粘贴、按字母键、回车、剪切没有反应”的工单。被测版本之后 main 上的 11 个提交没有改这部分。以上是按标题和正文做的文字检索，不是证明。",
+    "note": "核对结果：结论不变。四个引用都打开核对过，编号、状态、标题和所说内容都对：仓库知道“全选后退格删不掉字”（#2015、#1914），并在被测版本之前用合并请求 #2017 修好，但那次只改了退格和 Delete，合并请求的正文原话写明回车、粘贴、剪切保持原来的处理；合并请求 #2361 里“全选后粘贴、剪切、回车被拒绝”只针对段落上有未处理候选修改的情况，并且会显示提示，与本条不同。另做了一次不同关键词的搜索（AllSelection / select-all / selects all 加 Enter、letter），结果里的 #2359 只提到“全选后带修饰键的删除键”，也不是本条。没有找到描述“Ctrl+A 全选后粘贴、按字母键、回车、剪切没有反应”的任务单。被测版本之后 main 上的 11 个提交没有改这部分。以上是按标题和正文做的文字检索，不是证明。",
+    "plain": "没有找到描述这个现象的任务单。产品团队知道并修过“全选后退格删不掉字”，但那次只改了退格和删除键，并写明回车、粘贴、剪切保持原来的处理。",
+    "limits": "按标题和正文做的文字检索；核对者没有重做第一位检索者对全部正文的本地检索",
     "refs": [
      {
       "number": 2015,
@@ -1609,14 +1637,16 @@
       "kind": "pull_request",
       "state": "closed (merged 2026-11-30)",
       "title": "Move the block that has the caret after the first click, and clear a select-all with Backspace",
-      "relation": "Added the AllSelection branch (deleteSelectAll) for Backspace and Delete only; its body says \"Enter, paste, cut, and Backspace or Delete on each other selection keep their earlier rule\", which is the gap that F-27 shows."
+      "relation": "Added the AllSelection branch (deleteSelectAll) for Backspace and Delete only; its body says \"Enter, paste, cut, and Backspace or Delete on each other selection keep their earlier rule\", which is the gap that F-27 shows.",
+      "merged_at": "2026-11-30T06:50:54Z"
      },
      {
       "number": 2361,
       "kind": "pull_request",
       "state": "closed (merged 2026-12-18)",
       "title": "Refuse each input in a paragraph with an open candidate (#2358)",
-      "relation": "Row 3 of its case table refuses Cmd+A then a paste, a cut, Enter or Backspace on purpose, but only when a paragraph has an open candidate (ADR 0125) and with the sentence 请先接受或拒绝。; F-27 has no candidate and no sentence."
+      "relation": "Row 3 of its case table refuses Cmd+A then a paste, a cut, Enter or Backspace on purpose, but only when a paragraph has an open candidate (ADR 0125) and with the sentence 请先接受或拒绝。; F-27 has no candidate and no sentence.",
+      "merged_at": "2026-12-18T07:04:48Z"
      }
     ],
     "commits": []
@@ -1794,7 +1824,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：三个工单都存在，状态和标题无误，内容与说明相符，结论不变。已关闭的 #1591 的验收条件原文写明“新的浏览器会话显示空白的写作助手面板，不自动打开上一次对话”，并注明作者 2026-11-16 批准；#2319 把“新对话”“历史对话”做成只有图标、悬停才出名字的按钮；#1985 去掉了空白新对话里的那一行提示。所以研究里“没找到记录”的那一点，记录在工单里而不在 ADR 里。没有找到要求在空白面板加一句提示、或自动打开最近对话的未关闭工单；测试版本之后 main 上仍只有 11 个提交（PR #2616，全是保存与恢复），不涉及这里。这是按标题、正文和少量评论做的检索，不是证明。",
+    "note": "核对结果：三个任务单都存在，状态和标题无误，内容与说明相符，结论不变。已关闭的 #1591 的验收条件原文写明“新的浏览器会话显示空白的写作助手面板，不自动打开上一次对话”，并注明作者 2026-11-16 批准；#2319 把“新对话”“历史对话”做成只有图标、悬停才出名字的按钮；#1985 去掉了空白新对话里的那一行提示。所以研究里“没找到记录”的那一点，记录在任务单里而不在 ADR 里。没有找到要求在空白面板加一句提示、或自动打开最近对话的未关闭任务单；被测版本之后 main 上仍只有 11 个提交（合并请求 #2616，全是保存与恢复），不涉及这里。这是按标题、正文和少量评论做的检索，不是证明。",
+    "plain": "是有意定的，作者在 2026-11-16 批准过：新的浏览器会话显示空白的助手面板，不自动打开上一次对话。没有找到要加一句提示或自动打开最近对话的任务单。",
+    "limits": "按标题、正文和少量评论做的文字检索",
     "refs": [
      {
       "number": 1591,
@@ -1959,7 +1991,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：四个工单都存在，状态、标题和内容与说明相符，结论不变。撤销“接受”后正文回到原句、候选重新出现且不能重做，撤销还会把更早“拒绝”的候选翻出来，都是 2026-12-23、24 两天定下的规则（已关闭的 #2577、#2563；仓库里的 ADR 0153 第 10、11 条和 ADR 0157，ADR 0153 的备选方案里写明否决了对“接受”做重做）。#2577 正文最初计划过“重做接受”，后来在 ADR 0153 里改为不做。没有找到工单的两点：撤销后界面不说明撤掉了什么；接受后手写的一句在越过“接受”之后找不回（最接近的是 ADR 0151 第 9 条“新的输入会结束重做”）。测试版本之后没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "note": "核对结果：四个任务单都存在，状态、标题和内容与说明相符，结论不变。撤销“接受”后正文回到原句、候选重新出现且不能重做，撤销还会把更早“拒绝”的候选翻出来，都是 2026-12-23、24 两天定下的规则（已关闭的 #2577、#2563；仓库里的 ADR 0153 第 10、11 条和 ADR 0157，ADR 0153 的备选方案里写明否决了对“接受”做重做）。#2577 正文最初计划过“重做接受”，后来在 ADR 0153 里改为不做。没有找到任务单的两点：撤销后界面不说明撤掉了什么；接受后手写的一句在越过“接受”之后找不回（最接近的是 ADR 0151 第 9 条“新的输入会结束重做”）。被测版本之后没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "plain": "规则是 2026 年 12 月 23、24 日有意定的：撤销“接受”后不能重做，撤销也会翻出更早拒绝的候选。没有找到任务单的两点：撤销后不说明撤掉了什么；接受后手写的一句找不回。",
+    "limits": "按标题、正文和少量评论做的文字检索",
     "refs": [
      {
       "number": 2563,
@@ -2129,7 +2163,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：所列工单和 PR 都存在，状态、标题和内容与说明相符，结论不变；补上 #1764，并把 #1980 的日期写准。同一段已有待确认候选时助手的新修改被挡住，是记录在案的规则（已关闭的 #2238、#1457；一轮里被拒 3 次后不再受理见 ADR 0091，#2444 的试验决定不改）。产品在 12 月 22 日已为“部分位置被拒”加了一行“没有改的一处：这段有待处理的建议，这次没有改。”（#2527、PR #2532，已包含在测试版本里）；但 PR #2532 自己的情况表写明：整次提交都被拒时，作者这边没有任何一行，这正是本条看到的情形，没有找到针对它的工单。助手口中的“修改”也没有找到工单；技能“局部去机器腔”的说明里有“可单独接受、修改或拒绝”这句话（#1764），可能是来源之一，未证实。D01 那种“没有候选也连续被拒”只有 #1980 这条早先的同类记录。测试版本之后没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "note": "核对结果：所列任务单和合并请求都存在，状态、标题和内容与说明相符，结论不变。同一段已有待确认候选时助手的新修改被挡住，是记录在案的规则（已关闭的 #2238、#1457；一轮里被拒 3 次后不再受理见 ADR 0091，#2444 的试验决定不改）。产品在 12 月 22 日已为“部分位置被拒”加了一行“没有改的一处：这段有待处理的建议，这次没有改。”（#2527、合并请求 #2532，已包含在被测版本里）；但合并请求 #2532 自己的情况表写明：整次提交都被拒时，作者这边没有任何一行，这正是本条看到的情形，没有找到针对它的任务单。助手口中的“修改”也没有找到任务单；技能“局部去机器腔”的说明里有“可单独接受、修改或拒绝”这句话（#1764），可能是来源之一，未证实。D01 那种“没有候选也连续被拒”只有 #1980 这条早先的同类记录。被测版本之后没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "plain": "“同一段已有待确认候选时新的修改被挡住”是记录在案的规则。部分位置被拒时产品已会显示一行说明；整次修改都被拒时作者这边什么也不显示，这一点没有找到任务单。",
+    "limits": "按标题、正文和少量评论做的文字检索",
     "refs": [
      {
       "number": 2238,
@@ -2150,7 +2186,8 @@
       "kind": "pull_request",
       "state": "closed",
       "title": "Tell the model and the author when StoryOS refuses one location of a propose_edit call",
-      "relation": "Confirmed. Merged on 2026-12-22 and in the tested commit (merge 1371af4 is an ancestor). It adds the row 没有改的一处 with 这段有待处理的建议，这次没有改。 Its case table says that a call that StoryOS refuses as a whole gives only the refusal text to the model and no box or row to the author. That is the case of the finding."
+      "relation": "Confirmed. Merged on 2026-12-22 and in the tested commit (merge 1371af4 is an ancestor). It adds the row 没有改的一处 with 这段有待处理的建议，这次没有改。 Its case table says that a call that StoryOS refuses as a whole gives only the refusal text to the model and no box or row to the author. That is the case of the finding.",
+      "merged_at": "2026-12-22T01:12:12Z"
      },
      {
       "number": 1457,
@@ -2330,8 +2367,10 @@
    "brief_checked": true,
    "known": {
     "status": "known_closed_as_designed",
-    "label": "产品仓库里已按有意设计决定过",
-    "note": "复核结果：8 个引用的问题都存在，状态、标题和内容与所述相符，结论保留，但要读准它的含义。产品仓库早就知道这一类现象：#1700（2026-11-18 关闭）的实测记录写明助手会把作者没说过的话写进记忆、也会在作者没说“记住”时当场写；当时是当作缺陷、靠改给助手的指令来修的，并写明“不再改第三次”和“只跑了一次，说明不了模型多常照做”，剩下的小出入在 #1699 里记为“暂不改，等作者真实使用后再定”。所以“没被要求就写、写进没说过的话”属于修过一次、仍会出现的已知限制，不是被认定为设计如此；真正属于有意设计的是来源一律显示“你让助手记住的”且后台不能改（#1576）、点“已记住”打开项目设置（#2367）、人物档案只能删不能改（#2371、#2370）。没有找到专门处理“没被要求就写 + 标成你让助手记住的 + 因此受保护”这个叠加结果的未关闭问题；当前 30 个未关闭条目里没有与记忆写入有关的；被测提交之后 main 上的 11 个提交只涉及保存与恢复，没有改动记忆或助手指令，所以不存在测试之后的修复。以上是按标题和正文检索得出的，不是证明。",
+    "label": "当作缺陷修过、仍会出现的已知限制（部分做法是有意设计）",
+    "note": "复核结果：8 个引用的任务单都存在，状态、标题和内容与所述相符，结论保留，但要读准它的含义。产品仓库早就知道这一类现象：#1700（2026-11-18 关闭）的实测记录写明助手会把作者没说过的话写进记忆、也会在作者没说“记住”时当场写；当时是当作缺陷、靠改给助手的指令来修的：指令的说法在这张任务单里换过两版，写明“不再改第三次”和“只跑了一次，说明不了模型多常照做”，剩下的小出入在 #1699 里记为“暂不改，等作者真实使用后再定”；2026-11-22 关闭的 #1818 又给指令补了一句，要求照作者说的写，不加标签和解释。所以“没被要求就写、写进没说过的话”属于当作缺陷修过、仍会出现的已知限制，不是被认定为设计如此；真正属于有意设计的是来源一律显示“你让助手记住的”且后台不能改（#1576）、点“已记住”打开项目设置（#2367）、人物档案只能删不能改（#2371、#2370）。没有找到专门处理“没被要求就写 + 标成你让助手记住的 + 因此受保护”这个叠加结果的未关闭任务单；当前 30 个未关闭条目里没有与记忆写入有关的；被测版本之后 main 上的 11 个提交只涉及保存与恢复，没有改动记忆或助手指令，所以不存在测试之后的修复。以上是按标题和正文检索得出的，不是证明。",
+    "plain": "产品团队早就知道：2026 年 11 月把它当缺陷，改过给助手的指令（#1700、#1818），现象仍会出现。来源一律显示“你让助手记住的”等几项是有意设计。没有找到处理这几点叠加后果的任务单。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 1700,
@@ -2523,7 +2562,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "复核结果：6 个引用的问题都存在，状态、标题和内容与所述相符，结论保留（只更正一处编号：正文与“你让助手记住的”条目冲突那一例在问题记录里是第 4 种情形）。这一条在产品仓库里是有记录的有意设计：没说“记住”的决定不当场记、等对话安静 30 分钟后由后台整理进记忆（#1700、#1584），新对话不带别的对话的内容（#1826），正文与“你让助手记住的”条目冲突时助手只提示并询问（#1589）。“项目指令没有任何填写提示”在 #1873 第 3 项提过，作者 2026-12-12 的决定是暂不做。没有找到“说定之后、后台整理之前新对话查不到”这一空档的未关闭问题；当前未关闭的 #2623 只涉及记忆列表保存后读不出来和“已保存”那句话，是别的现象；被测提交之后的 11 个提交只涉及保存与恢复。以上是按标题和正文检索得出的，不是证明。",
+    "note": "复核结果：6 个引用的任务单都存在，状态、标题和内容与所述相符，结论保留。这一条在产品仓库里是有记录的有意设计：没说“记住”的决定不当场记、等对话安静 30 分钟后由后台整理进记忆（#1700、#1584），新对话不带别的对话的内容（#1826），正文与“你让助手记住的”条目冲突时助手只提示并询问（#1589）。“项目指令没有任何填写提示”在 #1873 第 3 项提过，作者 2026-12-12 的决定是暂不做。没有找到“说定之后、后台整理之前新对话查不到”这一空档的未关闭任务单；当前未关闭的 #2623 只涉及记忆列表保存后读不出来和“已保存”那句话，是别的现象；被测版本之后的 11 个提交只涉及保存与恢复。以上是按标题和正文检索得出的，不是证明。",
+    "plain": "是有记录的有意设计：没说“记住”的决定不当场记，等对话安静 30 分钟后才整理进记忆；新对话不带别的对话的内容。“说定之后、整理之前新对话查不到”这段空档，没有找到未关闭的任务单。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 1700,
@@ -2693,7 +2734,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "复核结果：3 个引用的问题都存在，状态、标题和内容与所述相符，结论“只有相邻记录”成立；另补 1 个相邻记录 #2070。没有找到说同一件事的问题或拉取请求：仓库里没有“作者声明只有自己知道的真相，助手写正文时要守住”的规则、检查或已知限制记录，也没有“助手自查说没泄露但其实泄露了”的记录。相邻的只有：默认写作规则里“结尾不越出视角人物所知”（#1761）、人物档案不写人物不知道的事（#1803）、助手说改了三处其实只改了两处的修复（#2527），以及助手回答里有一句不符合事实的话、测过出现率后作者决定暂不处理的记录（#2070，2026-12-11 以“不计划”关闭）。当前 30 个未关闭条目里没有相关的；被测提交之后的 11 个提交只涉及保存与恢复。以上是按标题和正文检索得出的，不是证明。",
+    "note": "复核结果：3 个引用的任务单都存在，状态、标题和内容与所述相符，结论“只有相邻记录”成立；另补 1 个相邻记录 #2070。没有找到说同一件事的任务单或合并请求：仓库里没有“作者声明只有自己知道的真相，助手写正文时要守住”的规则、检查或已知限制记录，也没有“助手自查说没泄露但其实泄露了”的记录。相邻的只有：默认写作规则里“结尾不越出视角人物所知”（#1761）、人物档案不写人物不知道的事（#1803）、助手说改了三处其实只改了两处的修复（#2527），以及助手回答里有一句不符合事实的话、测过出现率后作者决定暂不处理的记录（#2070，2026-12-11 以“不计划”关闭）。当前 30 个未关闭条目里没有相关的；被测版本之后的 11 个提交只涉及保存与恢复。以上是按标题和正文检索得出的，不是证明。",
+    "plain": "没有找到讲这件事的任务单：产品里没有“作者声明要保密的真相，助手写正文时要守住”的规则或检查，也没有“助手自查说没泄露、其实泄露了”的记录。只有几条相邻的记录。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 1761,
@@ -2898,7 +2941,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：所列工单都存在，状态、标题和内容与说明相符，结论不变；另补上 #1986。等待时只显示“正在处理…”、没有别的状态字，是 #1986（2026-11-30）定的；每一步的显示和结束后才出现的“用时…”是 #2224、#2500 定的；“没有收到这次的结果…请开始新对话重试。”是 #1132 里作者批准的句子，早于“重新生成”；读取结果失败时最长每 8 秒重试且没有写明终点、去掉“刷新”后只让作者重新加载页面，是 #2081、#2226 定的。未关闭的 #2576 只是部分相关（要先做一张“请求没有回音时作者看到什么”的表，没有点名助手结果的读取）。没有找到的三点：等待中显示已用时间或上限、提示语补上“重新生成”、输出写满上限约 8 分钟后才报没有结果；测试版本之后也没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "note": "核对结果：所列任务单都存在，状态、标题和内容与说明相符，结论不变。等待时只显示“正在处理…”、没有别的状态字，是 #1986（2026-11-30）定的；每一步的显示和结束后才出现的“用时…”是 #2224、#2500 定的；“没有收到这次的结果…请开始新对话重试。”是 #1132 里作者批准的句子，早于“重新生成”；读取结果失败时最长每 8 秒重试且没有写明终点、去掉“刷新”后只让作者重新加载页面，是 #2081、#2226 定的。未关闭的 #2576 只是部分相关（要先做一张“请求没有回音时作者看到什么”的表，没有点名助手结果的读取）。没有找到的三点：等待中显示已用时间或上限、提示语补上“重新生成”、输出写满上限约 8 分钟后才报没有结果；被测版本之后也没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "plain": "等待时的状态字只有“正在处理…”、结束后才显示用时、没有结果时请作者开新对话重试，都是以前定的。等待中显示已用时间、提示补上“重新生成”、约 8 分钟才报没有结果，这三点没有找到任务单。",
+    "limits": "按标题、正文和少量评论做的文字检索",
     "refs": [
      {
       "number": 1873,
@@ -3115,8 +3160,10 @@
    "brief_checked": true,
    "known": {
     "status": "known_closed_as_designed",
-    "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：同意“已知，按设计关闭”，并补了两张更直接的工单。原有 6 条引用都存在，状态、标题和所述内容都对得上。“记忆”页不能手动新增、也没有地方写大纲或便签，是作者 2026-12-12 明确定过的：#1873 第 2 项的决定是“这两页只给作者看”（落实在 #2223，写明作者不手动新增条目，可以在对话里让助手记），第 3 项“没有放大纲、设定或便签的地方”的决定是“现在不做，作者提出时再开”。把章移到另一卷：只在 2026 年 8 月做“重命名和调整章顺序”的工单 #257 里被列在范围之外，之后没有工单再提，算不上专门的决定。版本历史或回收站：没有任何工单提到，删章后的找回只有撤销（#2589）。测试版本之后的提交没有涉及这几项。这是按标题和正文做的检索，不是证明。",
+    "label": "三项里一项以前定过，另两项没有找到专门的决定",
+    "note": "核对结果：同意“已知，按设计关闭”。8 条引用都存在，状态、标题和所述内容都对得上。“记忆”页不能手动新增、也没有地方写大纲或便签，是作者 2026-12-12 明确定过的：#1873 第 2 项的决定是“这两页仍是给作者看的页面”（落实在 #2223，写明作者不手动新增条目，可以在对话里让助手记），第 3 项“没有放大纲、设定或便签的地方”的决定是“现在不做，作者提出时再开”。把章移到另一卷：只在 2026 年 8 月做“重命名和调整章顺序”的任务单 #257 里被列在范围之外，之后没有任务单再提，算不上专门的决定。版本历史或回收站：没有找到讲这两样的任务单，删章后的找回只有撤销（#2589）。被测版本之后的提交没有涉及这几项。这是按标题和正文做的检索，不是证明。",
+    "plain": "记忆页不能手动新增，没有放大纲或便签的地方（暂时不做），都是作者 2026-12-12 定过的。把章移到另一卷只在一张早期任务单里被列在范围之外；没有找到讲版本历史或回收站的任务单。",
+    "limits": "没有检索合并请求的正文",
     "refs": [
      {
       "number": 1873,
@@ -3312,7 +3359,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：同意“已知，按设计关闭”，适用范围是标题里的三件事。8 条引用都存在，状态、标题和所述内容都对得上（#2294 的那张情形表在工单的评论里，不在正文里，已改正）。限制本身和提示不写要等多久都是定过的：每分钟 10 次的共用额度在 ADR 0038（#880）；切章被限时自动等待并显示“操作有些频繁，稍等片刻会自动打开这一章。”是作者在 #1689 定的，那张工单写明不加秒数；切章等待期间新章不接收输入写在 #1919 第 4 条。不在任何工单里的部分：新建、改名、上移下移被限时不等待、只显示“……未确认……请重试”（#1679、#2188 列出的会等待的操作里没有这三样），删除延后却没有提示，以及等待期间打的字落空而没有说明。测试版本之后的提交没有改这里。这是按标题和正文做的检索，不是证明。",
+    "note": "核对结果：同意“已知，按设计关闭”，适用范围是标题里的三件事。8 条引用都存在，状态、标题和所述内容都对得上（#2294 的那张情形表在任务单的评论里，不在正文里）。限制本身和提示不写要等多久都是定过的：每分钟 10 次的共用额度在 ADR 0038（#880）；切章被限时自动等待并显示“操作有些频繁，稍等片刻会自动打开这一章。”是作者在 #1689 定的，那张任务单写明不加秒数；切章等待期间新章不接收输入写在 #1919 第 4 条。不在任何任务单里的部分：新建、改名、上移下移被限时不等待、只显示“……未确认……请重试”（#1679、#2188 列出的会等待的操作里没有这三样），删除延后却没有提示，以及等待期间打的字落空而没有说明。被测版本之后的提交没有改这里。这是按标题和正文做的检索，不是证明。",
+    "plain": "每分钟 10 次的限制和切章等待时不写秒数，都是以前定下的。新建、改名、移动被限时不自动等待，删除延后没有提示，等待期间打的字落空没有说明，这几点没有找到任务单。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 38,
@@ -3545,21 +3594,25 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "核对结论：同意“只有相关条目”。逐条打开核对过，没有任何条目描述“多位作者（不同作品）同时使用时保存偶发 503、保存在服务端不重试、界面多数时候不提示”。已定的做法有两条：点“拒绝”遇到 503 后显示“拒绝结果尚未确认。请重试同一操作。”并可重试（#2186，已关闭）；发消息遇到数据库冲突时按“对话正忙”拒绝、不在服务端重试（#2071 和已合并的 #2203，已关闭）。一处更正：#2203 写明同一部作品里任何同时用校验凭证的命令都可能是冲突的另一方，不只是同一对话的两次发送；不同作品之间的冲突没有被提到。开放的 #2618（页面重发保存）和 #2617（缩短一次保存的数据库往返）都没合并，也都没有提 503 或冲突重试，对这条只可能有间接影响。新建章后消息记在别的章名下、两个标签页下持续被拒，补充检索后仍没有找到条目；开放的 #2623/#2625 是写作助手侧另外四个问题，与本条无关。被测版本之后的提交没有改服务端或数据库适配层。以上是按标题和正文做的检索，不是证明。",
+    "note": "核对结论：同意“只有相关任务单”。逐条打开核对过，没有任何任务单描述“多位作者（不同作品）同时使用时保存偶发 503、保存在服务端不重试、界面多数时候不提示”。已定的做法有两条：点“拒绝”遇到 503 后显示“拒绝结果尚未确认。请重试同一操作。”并可重试（#2186，已关闭）；发消息遇到数据库冲突时按“对话正忙”拒绝、不在服务端重试（#2071 和已合并的 #2203，已关闭）。#2203 写明同一部作品里任何同时用校验凭证的命令都可能是冲突的另一方，不只是同一对话的两次发送；不同作品之间的冲突没有被提到。未关闭的 #2618（页面重发保存）和 #2617（缩短一次保存的数据库往返）都没合并，也都没有提 503 或冲突重试，对这条只可能有间接影响。新建章后消息记在别的章名下、两个标签页下持续被拒，补充检索后仍没有找到任务单；未关闭的 #2623/#2625 是写作助手侧另外四个问题，与本条无关。被测版本之后的提交没有改服务端或数据库适配层。以上是按标题和正文做的检索，不是证明。",
+    "plain": "没有找到讲这件事的任务单。只有两条相邻的既定做法：点“拒绝”时服务器临时出错，可以重试；发消息遇到冲突时按“对话正忙”拒绝。不同作品之间的保存冲突没有被提到。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 2618,
       "kind": "pull_request",
       "state": "open",
       "title": "Let a save with no answer wait while the author types on",
-      "relation": "Checked: open, not merged. On the page side of a save with no answer: a save that the Server did not get goes again with its key, and a Challenge with HTTP 5xx waits. The body and the comments do not name a serialization failure, a retry of the save on the Server, or a conflict between Projects."
+      "relation": "Checked: open, not merged. On the page side of a save with no answer: a save that the Server did not get goes again with its key, and a Challenge with HTTP 5xx waits. The body and the comments do not name a serialization failure, a retry of the save on the Server, or a conflict between Projects.",
+      "merged_at": null
      },
      {
       "number": 2617,
       "kind": "pull_request",
       "state": "open",
       "title": "Wait 13 times for the database in one save, not 34 times",
-      "relation": "Checked: open, not merged. It changes only the PostgreSQL adapter: one save waits for the database 13 times in place of 34. Its rule is that each failed statement gives the error that main gave. It does not name the 503 or a retry after a serialization failure, so an effect on the rate of conflicts is only possible."
+      "relation": "Checked: open, not merged. It changes only the PostgreSQL adapter: one save waits for the database 13 times in place of 34. Its rule is that each failed statement gives the error that main gave. It does not name the 503 or a retry after a serialization failure, so an effect on the rate of conflicts is only possible.",
+      "merged_at": null
      },
      {
       "number": 2186,
@@ -3741,7 +3794,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "核对结果：结论不变。三个引用都打开核对过，编号、状态、标题和所说内容都对：#2018 是“从段首跨段选中后按退格、Delete 或剪切删不掉”，已在被测版本之前由 PR #2020 修好；#2385 里只有一条“跨两段选中后打两个字母”的测试项，测的是撤销分步；PR #2554 提到“不带按键事件的文字输入”，但只管焦点在候选卡片按钮上的情形。另做了一次不同关键词的搜索（selection、replace、same character、empty paragraph、readDOMChange），没有找到描述“跨段选中后直接输入、首字与选区首字相同时选区不被替换、原处多出空段”的工单。被测版本之后 main 上对正文编辑器文件的改动只涉及候选文字里的输入法组字，不涉及这个现象。以上是按标题和正文做的文字检索，不是证明。",
+    "note": "核对结果：结论不变。三个引用都打开核对过，编号、状态、标题和所说内容都对：#2018 是“从段首跨段选中后按退格、Delete 或剪切删不掉”，已在被测版本之前由合并请求 #2020 修好；#2385 里只有一条“跨两段选中后打两个字母”的测试项，测的是撤销分步；合并请求 #2554 提到“不带按键事件的文字输入”，但只管焦点在候选卡片按钮上的情形。另做了一次不同关键词的搜索（selection、replace、same character、empty paragraph、readDOMChange），没有找到描述“跨段选中后直接输入、首字与选区首字相同时选区不被替换、原处多出空段”的任务单。被测版本之后 main 上对正文编辑器文件的改动只涉及候选文字里的输入法组字，不涉及这个现象。以上是按标题和正文做的文字检索，不是证明。",
+    "plain": "没有找到描述这个现象的任务单。相近的三条记录讲的是别的事：跨段选中后删不掉（已修好）、撤销分步的一条测试、光标在候选卡片按钮上时的输入。",
+    "limits": "按标题和正文做的文字检索；核对者没有重做第一位检索者对全部正文的本地检索",
     "refs": [
      {
       "number": 2018,
@@ -3762,7 +3817,8 @@
       "kind": "pull_request",
       "state": "closed (merged 2026-12-22)",
       "title": "Take no input in the editor while a button of a candidate card has the focus",
-      "relation": "Its table names \"text that comes with no key (insertText of the test driver)\" as an input path, but only for the focus on a button of a candidate card; it does not describe a selection that is not replaced."
+      "relation": "Its table names \"text that comes with no key (insertText of the test driver)\" as an input path, but only for the focus on a button of a candidate card; it does not describe a selection that is not replaced.",
+      "merged_at": "2026-12-22T19:12:23Z"
      }
     ],
     "commits": []
@@ -3924,7 +3980,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "核对结果：结论不变。四个引用都打开核对过，编号、状态、标题和所说内容都对，只把 #2555 一条的说法改得更准：PR #2564 让撤销键在正文以外（不是输入框的地方）也能触发撤销，没有涉及打字。#2354 定了打开一章时正文何时取焦点，不含刷新和改完作品名；#1915 的“选章后马上打字”只对读过的章收字，PR #2001 写明新章没有这个机制。另做了一次不同关键词的搜索（focus、reload、rename、keys lost、page body），结果是 #2562、#2555、#2553、#2541 等，都不是“光标不在正文时打字被悄悄丢弃、没有提示”。被测版本之后 main 上的提交没有改加载或改名后的焦点处理。以上是按标题和正文做的文字检索，不是证明。",
+    "note": "核对结果：结论不变。四个引用都打开核对过，编号、状态、标题和所说内容都对，#2555 一条要读准：合并请求 #2564 让撤销键在正文以外（不是输入框的地方）也能触发撤销，没有涉及打字。#2354 定了打开一章时正文何时取焦点，不含刷新和改完作品名；#1915 的“选章后马上打字”只对读过的章收字，合并请求 #2001 写明新章没有这个机制。另做了一次不同关键词的搜索（focus、reload、rename、keys lost、page body），结果是 #2562、#2555、#2553、#2541 等，都不是“光标不在正文时打字被悄悄丢弃、没有提示”。被测版本之后 main 上的提交没有改加载或改名后的焦点处理。以上是按标题和正文做的文字检索，不是证明。",
+    "plain": "没有找到“光标不在正文时打字被悄悄丢弃”的任务单。相近的记录只定了打开一章时正文何时得到光标，不包括刷新后和改完作品名后。",
+    "limits": "按标题和正文做的文字检索；核对者没有重做第一位检索者对全部正文的本地检索",
     "refs": [
      {
       "number": 2354,
@@ -3945,7 +4003,8 @@
       "kind": "pull_request",
       "state": "closed (merged 2026-11-29)",
       "title": "Open a new Chapter and offer both creation actions on each Chapter row (#1991)",
-      "relation": "Says that a new Chapter has no copy and thus no Arriving Chapter, which is why keys between Enter in the title field and the open of the new Chapter have no place; it records this as a property (and names some \"no open\" cases a known limit), not as a defect."
+      "relation": "Says that a new Chapter has no copy and thus no Arriving Chapter, which is why keys between Enter in the title field and the open of the new Chapter have no place; it records this as a property (and names some \"no open\" cases a known limit), not as a defect.",
+      "merged_at": "2026-11-29T12:07:10Z"
      },
      {
       "number": 2555,
@@ -4118,7 +4177,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：所列工单都存在，状态、标题和内容与说明相符，结论不变；改正一处说明。候选待确认时那一段不能手改并显示“请先接受或拒绝。”，是作者 2026-12-18 选定的规则 A（已关闭的 #2351、#2358，ADR 0125）；逐处接受或拒绝、没有整组控件写在界面规范「Proposal」一节（第 148 行）。提示语不再写“或直接修改候选文字”不是遗漏：#2351 的评论记了这次改短（在 1000 像素宽时要占三行，而且删除类候选没有候选文字）。没有找到工单的是：与原句一字不差的段也各出一处候选、助手说“已经换成”而正文还只是候选、“回到原来的章节”不把候选带到屏幕上。未关闭的 #2569 只是相邻问题（在候选文字里输入的三种出错顺序）。测试版本之后的提交只改保存与恢复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "note": "核对结果：所列任务单都存在，状态、标题和内容与说明相符，结论不变。候选待确认时那一段不能手改并显示“请先接受或拒绝。”，是作者 2026-12-18 选定的规则 A（已关闭的 #2351、#2358，ADR 0125）；逐处接受或拒绝、没有整组控件写在界面规范「Proposal」一节（第 148 行）。提示语不再写“或直接修改候选文字”不是遗漏：#2351 的评论记了这次改短（在 1000 像素宽时要占三行，而且删除类候选没有候选文字）。没有找到任务单的是：与原句一字不差的段也各出一处候选、助手说“已经换成”而正文还只是候选、“回到原来的章节”不把候选带到屏幕上。未关闭的 #2569 只是相邻问题（在候选文字里输入的三种出错顺序）。被测版本之后的提交只改保存与恢复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "plain": "是作者 2026-12-18 选定的规则：候选待确认时那一段不能手改，只能逐处接受或拒绝。一字不差的段也出候选、助手说“已经换成”而正文还只是候选等三点，没有找到任务单。",
+    "limits": "按标题、正文和少量评论做的文字检索",
     "refs": [
      {
       "number": 2351,
@@ -4316,7 +4377,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "复核结果：5 个引用的问题都存在，状态、标题和内容与所述相符，结论“只有相邻记录”成立；另补 1 个相邻记录 #2070，并更正两处措辞（#1832 的原话是“没有证明模型不会再提到看不见的文字，新的例子另开问题”；#2500 只规定“读了 N 章”数的是读章步骤，“当前章不算”是推断）。核心现象（助手把没定的事说成已定、加进作者没说过的事实、回顾与稿子不符）没有找到对应的问题或拉取请求。两个小项仓库是知道的并且已关闭：“说上面已给出、其实看不到”对应 #1832 和 #2524（助手在调用工具之前写的话会先显示、调用一开始就消失，记为已知限制）；“读了 1 章”数的是助手另外去读的章（#2500）。另有一个相近的先例：助手回答里有一句不符合事实的话，测过出现率后作者在 2026-12-11 决定暂不处理、真实使用中再见到就重开（#2070）。半角引号和非常用编码的字没有找到任何记录。当前 30 个未关闭条目里没有相关的；被测提交之后的 11 个提交只涉及保存与恢复。以上是按标题和正文检索得出的，不是证明。",
+    "note": "复核结果：5 个引用的任务单都存在，状态、标题和内容与所述相符，结论“只有相邻记录”成立；另补 1 个相邻记录 #2070，有两处要读准（#1832 的原话是“没有证明模型不会再提到看不见的文字，新的例子另开任务单”；#2500 只规定“读了 N 章”数的是读章步骤，“当前章不算”是推断）。核心现象（助手把没定的事说成已定、加进作者没说过的事实、回顾与稿子不符）没有找到对应的任务单或合并请求。两个小项仓库是知道的并且已关闭：“说上面已给出、其实看不到”对应 #1832 和 #2524（助手在调用工具之前写的话会先显示、调用一开始就消失，记为已知限制）；“读了 1 章”数的是助手另外去读的章（#2500）。另有一个相近的先例：助手回答里有一句不符合事实的话，测过出现率后作者在 2026-12-11 决定暂不处理、真实使用中再见到就重开（#2070）。半角引号和非常用编码的字没有找到任何记录。当前 30 个未关闭条目里没有相关的；被测版本之后的 11 个提交只涉及保存与恢复。以上是按标题和正文检索得出的，不是证明。",
+    "plain": "核心现象没有找到任务单。两个小项是已知并已关闭的：助手说“上面已给出”而作者看不到，记为已知限制；“读了 1 章”数的是助手另外去读的章。半角引号、看着一样但编码不常用的字，没有找到记录。",
+    "limits": "按标题和正文做的文字检索",
     "refs": [
      {
       "number": 1832,
@@ -4494,7 +4557,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "核对结果：把状态从“已知，按设计关闭”降为“仅有相关工单”。原有 5 条引用都存在，状态、标题和所述内容都对得上，但它们只支持标题三件事里的一件。（1）“改掉前文设定后不提示后文哪里没跟着改”：没有找到任何工单；现有的只有作者主动选用的技能“核对前后矛盾”（#1763，只报告不改稿）、记忆条目与章节冲突时记忆页上的“可能已过时”（#1589），和待办清单 4.2 里一条相邻的想法。（2）“搜索没有替换”：这一件是定过的范围——#270 定了不做批量直接改写，#2092 把“替换功能”和改变匹配方式（只按字面）列在范围之外。原结果写“搜索只能替换看得见的一处”不准确：测试版本的搜索栏里没有替换控件。（3）“改完正文后结果列表不更新”：#2092 写明“搜索之后正文可能变了”，只规定点开过期结果时不选中文字，没有工单要求或否决刷新列表。测试版本之后的提交没有涉及搜索。这是按标题和正文做的检索，不是证明。",
+    "note": "核对结果：“仅有相关任务单”。6 条引用都存在，状态、标题和所述内容都对得上，但它们只支持标题三件事里的一件。（1）“改掉前文设定后不提示后文哪里没跟着改”：没有找到任何任务单；现有的只有作者主动选用的技能“核对前后矛盾”（#1763，只报告不改稿）、记忆条目与章节冲突时记忆页上的“可能已过时”（#1589），和待办清单 4.2 里一条相邻的想法。（2）“搜索没有替换”：这一件是定过的范围——#270 定了不做批量直接改写，#2092 把“替换功能”和改变匹配方式（只按字面）列在范围之外。被测版本的搜索栏里没有替换控件。（3）“改完正文后结果列表不更新”：#2092 写明“搜索之后正文可能变了”，只规定点开过期结果时不选中文字，没有任务单要求或否决刷新列表。被测版本之后的提交没有涉及搜索。这是按标题和正文做的检索，不是证明。",
+    "plain": "三件事情况不同：不提示后文哪里没跟着改，没有找到任务单；搜索不做替换是以前定过的范围；改完正文后结果列表不更新，没有任务单要求或否决过。",
+    "limits": "没有检索合并请求的正文",
     "refs": [
      {
       "number": 270,
@@ -4702,7 +4767,9 @@
    "known": {
     "status": "known_closed_as_designed",
     "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：结论不变。三个引用都打开核对过，编号、状态、标题和所说内容都对：“本章 N 字”把段落分隔算作 1 字是工单里定下的口径——#1988 原话写明“各段字符数相加，每个段落分界再加 1”“空格和换行都算”，PR #2000 按此实现并有测试固定（例如两个空段算 1）；#271 是最早的统计工单，只定了“用一个明确的、有版本的 Unicode 口径”，没有谈段落分隔。未关闭的 31 个工单里没有要改口径或在页面上说明口径的，被测版本之后 main 上的提交也没有改字数相关文件。这一条没有再做新的搜索（搜索次数用在了前几条），沿用第一位读者的检索。以上是按标题和正文做的文字检索，不是证明。",
+    "note": "核对结果：结论不变。三个引用都打开核对过，编号、状态、标题和所说内容都对：“本章 N 字”把段落分隔算作 1 字是任务单里定下的口径——#1988 原话写明“各段字符数相加，每个段落分界再加 1”“空格和换行都算”，合并请求 #2000 按此实现并有测试固定（例如两个空段算 1）；#271 是最早的统计任务单，只定了“用一个明确的、有版本的 Unicode 口径”，没有谈段落分隔。未关闭的 31 个任务单里没有要改口径或在页面上说明口径的，被测版本之后 main 上的提交也没有改字数相关文件。这一条核对时没有再做新的搜索，沿用第一位检索者的结果。以上是按标题和正文做的文字检索，不是证明。",
+    "plain": "是以前定下的算法：各段字数相加，每个段落分界再加 1，空格和换行都算。没有找到要改算法或在页面上说明算法的任务单。这一条核对时没有做新的检索。",
+    "limits": "按标题和正文做的文字检索；核对者没有做新的检索，沿用第一位检索者的结果",
     "refs": [
      {
       "number": 1988,
@@ -4716,7 +4783,8 @@
       "kind": "pull_request",
       "state": "closed (merged 2026-11-29)",
       "title": "Count the characters of the shown Chapter in the Web client (#1988)",
-      "relation": "Implements chapterCharacterCount as scalar values plus one line feed between two blocks, with tests that fix this rule (for example two empty blocks give 1)."
+      "relation": "Implements chapterCharacterCount as scalar values plus one line feed between two blocks, with tests that fix this rule (for example two empty blocks give 1).",
+      "merged_at": "2026-11-29T09:35:24Z"
      },
      {
       "number": 271,
@@ -4881,8 +4949,10 @@
    "brief_checked": true,
    "known": {
     "status": "known_closed_as_designed",
-    "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：结论不变，但改正了一处引用说明并补了两个引用。这一条是七八件小事合在一起，“工单里定下的做法”只对其中两件成立：（1）段首第一下退格只去掉首行缩进——#2365 的验收条目原话就是这样写的；（2）Ctrl+↑/↓ 移动段落——#2325 本身只写“菜单每一行与已有按键做同一件事”，没有写出 ⌘↑/⌘↓，写出这两个键的是它的 PR #2350（已补为引用，原说明里“#2325 写明 ⌘↑/⌘↓、其他系统用 Ctrl”不准确，已改）。“更多”菜单的 ⌘Z、⇧⌘Z 标注来自作者在 #2577 评论里定的样例（已核对评论原文），没有找到针对非苹果电脑标注的工单。切章后的显示位置、纯键盘往返、三击选段、删章后的 404、“需要处理”点不开，都没有找到工单。“需要处理”那一次的起因很可能是未关闭的 #2579 说的情形（PR #2618 未合并，已单列）；被测版本之后合并的 PR #2616（3280d9cfe，已确认在被测版本之后）减少了出现“需要处理”的情形，但没有让这几个字可以点开，本研究没有测。以上是按标题和正文做的文字检索，不是证明。",
+    "label": "其中两项以前定过，其余几项没有找到记录",
+    "note": "核对结果：结论不变。这一条在问题记录里是十类小事合在一起，核对记录写到其中八类，“任务单里定下的做法”只对其中两类成立：（1）段首第一下退格只去掉首行缩进——#2365 的验收条目原话就是这样写的；（2）Ctrl+↑/↓ 移动段落——#2325 本身只写“菜单每一行与已有按键做同一件事”，没有写出 ⌘↑/⌘↓，写出这两个键的是它的合并请求 #2350。“更多”菜单的 ⌘Z、⇧⌘Z 标注来自作者在 #2577 评论里定的样例（已核对评论原文），没有找到针对非苹果电脑标注的任务单。切章后的显示位置、纯键盘往返、三击选段、删章后的 404、“需要处理”点不开，都没有找到任务单。另两类（点中空段按退格、选中文字时弹出的浮层盖住一部分正文）没有单独检索的记录。“需要处理”那一次的起因很可能是未关闭的 #2579 说的情形（合并请求 #2618 未合并，已单列）；被测版本之后合并的 #2616（3280d9cfe，已确认在被测版本之后）减少了出现“需要处理”的情形，但没有让这几个字可以点开，本研究没有测。以上是按标题和正文做的文字检索，不是证明。",
+    "plain": "十类小事里，核对记录写到八类，只有两类是以前定下的：段首第一下退格只去掉首行缩进；用按键上下移动段落。切章后的显示位置、三击选段、“需要处理”点不开等，没有找到任务单。",
+    "limits": "按标题和正文做的文字检索；核对者没有重做对三击选段、显示位置、键盘往返和 404 的正文检索；点中空段按退格、选中文字的浮层这两类没有单独检索的记录",
     "refs": [
      {
       "number": 2365,
@@ -4903,7 +4973,8 @@
       "kind": "pull_request",
       "state": "closed (merged 2026-12-17 into ui-standards-1)",
       "title": "Act on one paragraph from its handle (#2325)",
-      "relation": "Its body gives the rows 上移 (⌘↑) and 下移 (⌘↓) and tests the keys ⌘↑ and ⌘↓ as paragraph moves, so the paragraph move at Ctrl+↑ (Mod-ArrowUp in the code) is the kept, decided behaviour."
+      "relation": "Its body gives the rows 上移 (⌘↑) and 下移 (⌘↓) and tests the keys ⌘↑ and ⌘↓ as paragraph moves, so the paragraph move at Ctrl+↑ (Mod-ArrowUp in the code) is the kept, decided behaviour.",
+      "merged_at": "2026-12-17T23:48:57Z"
      },
      {
       "number": 2577,
@@ -4924,14 +4995,16 @@
       "kind": "pull_request",
       "state": "open (not merged)",
       "title": "Let a save with no answer wait while the author types on",
-      "relation": "Closes #2579 when it merges (ADR 0159): fewer states stop the editor. It adds no click action to the status words. Not in main."
+      "relation": "Closes #2579 when it merges (ADR 0159): fewer states stop the editor. It adds no click action to the status words. Not in main.",
+      "merged_at": null
      },
      {
       "number": 2616,
       "kind": "pull_request",
       "state": "closed (merged 2026-12-25, after the tested commit)",
       "title": "Put text that a tab cannot save into the recovery list and go on",
-      "relation": "Merged as 3280d9cfe after the tested commit (ADR 0158): text that a tab cannot save goes to the recovery list and the page shows no 需要处理 in that case. The status words still have no click action; the study did not test it."
+      "relation": "Merged as 3280d9cfe after the tested commit (ADR 0158): text that a tab cannot save goes to the recovery list and the page shows no 需要处理 in that case. The status words still have no click action; the study did not test it.",
+      "merged_at": "2026-12-25T13:49:41Z"
      }
     ],
     "commits": []
@@ -5073,8 +5146,10 @@
    "brief_checked": true,
    "known": {
     "status": "known_closed_as_designed",
-    "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：结论不变，但改正了 #1425 的说明并补上 #1986。两部分情况不同。（一）被停止后在原对话再发消息被拒、显示“上一条请求还没有结果，请开始新对话。”，是已关闭的 #1132 里作者批准的行为，#2069 在 2026-12-11 明确保留了这条拒绝。（二）“任务已取消。”刷新后不在：#1425 的交付说明里其实记过一句观察——被取消且没有结果的请求刷新后当时显示“结果尚未生成。”；#1986 后来把这句话整个去掉了，所以现在刷新后什么也不写。这只是记录在案的观察和一次删句，没有找到专门规定“被停止的请求刷新后应显示什么”的工单，也没有找到让提示语提到“重新生成”的工单；测试版本之后没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "label": "一部分以前定过，另一部分没有找到专门的规定",
+    "note": "核对结果：结论不变。两部分情况不同。（一）被停止后在原对话再发消息被拒、显示“上一条请求还没有结果，请开始新对话。”，是已关闭的 #1132 里作者批准的行为，#2069 在 2026-12-11 明确保留了这条拒绝。（二）“任务已取消。”刷新后不在：#1425 的交付说明里其实记过一句观察——被取消且没有结果的请求刷新后当时显示“结果尚未生成。”；#1986 后来把这句话整个去掉了，所以现在刷新后什么也不写。这只是记录在案的观察和一次删句，没有找到专门规定“被停止的请求刷新后应显示什么”的任务单，也没有找到让提示语提到“重新生成”的任务单；被测版本之后没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "plain": "被停止后在原对话再发消息被拒，是作者批准过并在 2026-12-11 明确保留的做法。“任务已取消。”刷新后不见，只找到一条旧的观察记录和一次去掉旧提示句的改动，没有找到专门的规定。",
+    "limits": "按标题、正文和少量评论做的文字检索",
     "refs": [
      {
       "number": 1132,
@@ -5256,8 +5331,10 @@
    "brief_checked": true,
    "known": {
     "status": "known_closed_as_designed",
-    "label": "产品仓库里已按有意设计决定过",
-    "note": "核对结果：所列工单和 PR 都存在，状态、标题和内容与说明相符，结论不变；补上 #1986。这几处小摩擦多数是已关闭工单里定下的做法：空消息框不显示“发送”（#2318）；顶部固定提问、步骤折成“做了 N 步”（#2320）；时间从发出消息起算（PR #2339）；助手可以自己加载技能（#1533），回复后只写一行“用了技能：…”且不带理由（#1986 的原话是“with no reason”）；长回复停在末尾（#2523、#1985）。没有找到工单的是：固定的提问压住半行回复（这与 #2320 的验收条件“不遮住回复第一行”不符）、“做了 N 步”没有解释、拒绝后对话里的修改卡片没有已拒绝标记、助手不了解本产品的操作、回答不说明看了哪几章；测试版本之后没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "label": "核心规则以前定过，部分小项没有找到记录",
+    "note": "核对结果：所列任务单和合并请求都存在，状态、标题和内容与说明相符，结论不变。这几处小摩擦多数是已关闭任务单里定下的做法：空消息框不显示“发送”（#2318）；顶部固定提问、步骤折成“做了 N 步”（#2320）；时间从发出消息起算（合并请求 #2339）；助手可以自己加载技能（#1533），回复后只写一行“用了技能：…”且不带理由（#1986 的原话是“with no reason”）；长回复停在末尾（#2523、#1985）。没有找到任务单的是：固定的提问压住半行回复（这与 #2320 的验收条件“不遮住回复第一行”不符）、“做了 N 步”没有解释、拒绝后对话里的修改卡片没有已拒绝标记、助手不了解本产品的操作、回答不说明看了哪几章；被测版本之后没有相关修复。这是按标题、正文和少量评论做的检索，不是证明。",
+    "plain": "多数是以前定下的做法：空消息框不显示“发送”、顶部固定提问、步骤折叠、只写一行“用了技能”。固定的提问压住半行回复、步骤那一行没有解释、拒绝后卡片没有标记等，没有找到任务单。",
+    "limits": "按标题、正文和少量评论做的文字检索",
     "refs": [
      {
       "number": 2318,
@@ -5278,7 +5355,8 @@
       "kind": "pull_request",
       "state": "closed",
       "title": "Copy an answer, keep its question at the top, and fold its steps (#2320)",
-      "relation": "Confirmed (merged on 2026-12-17). The body says that the time is sentAt of the exchange: the clock of the page at a send, or created_at of the row in an opened Conversation. This explains why N 分钟前 is earlier than the moment the answer appeared."
+      "relation": "Confirmed (merged on 2026-12-17). The body says that the time is sentAt of the exchange: the clock of the page at a send, or created_at of the row in an opened Conversation. This explains why N 分钟前 is earlier than the moment the answer appeared.",
+      "merged_at": "2026-12-17T20:37:53Z"
      },
      {
       "number": 1533,
@@ -5457,7 +5535,9 @@
    "known": {
     "status": "related_only",
     "label": "只找到相关但不同的记录",
-    "note": "核对结果：同意“仅有相关工单”。7 条引用都存在，状态、标题和所述内容都对得上（两处措辞已收紧）。这十处小摩擦（重命名不预先选中旧名、章名留空按回车没有提示、点正文上方的章标题不能改名、一次只移一格、重开后不回到上次写到的位置、手打的全角空格与首行缩进叠加等）没有找到对应的工单，测试版本之后的提交也没有涉及。同一块地方的已关闭工单只定了相邻的事：第一章的“上移”变灰（#2354）、章名必填且新章打开后光标在章首（#1991）、段落首行“空两格/顶格”（#2365）、空章不放提示文字（#2314 的范围外）；开着的 #2596 讲的是目录操作的撤销显示得慢，不是这里的现象。导出后的提示、换书两步、删章后的提示没有用各自的词单独检索。这是按标题和正文做的检索，不是证明。",
+    "note": "核对结果：同意“仅有相关任务单”。7 条引用都存在，状态、标题和所述内容都对得上。这十处小摩擦（重命名不预先选中旧名、章名留空按回车没有提示、点正文上方的章标题不能改名、一次只移一格、重开后不回到上次写到的位置、手打的全角空格与首行缩进叠加等）没有找到对应的任务单，被测版本之后的提交也没有涉及。同一块地方的已关闭任务单只定了相邻的事：第一章的“上移”变灰（#2354）、章名必填且新章打开后光标在章首（#1991）、段落首行“空两格/顶格”（#2365）、空章不放提示文字（#2314 的范围外）；开着的 #2596 讲的是目录操作的撤销显示得慢，不是这里的现象。导出后的提示、换书两步、删章后的提示没有用各自的词单独检索。这是按标题和正文做的检索，不是证明。",
+    "plain": "这十处小摩擦没有找到对应的任务单。同一块地方的已关闭任务单只定了相邻的事，例如章名必填、段落首行空两格或顶格。导出后的提示、换书、删章后的提示没有单独检索。",
+    "limits": "没有检索合并请求的正文；导出后的提示、换书、删章后的提示没有用各自的词检索",
     "refs": [
      {
       "number": 2322,

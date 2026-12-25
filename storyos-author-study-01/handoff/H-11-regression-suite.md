@@ -2,7 +2,7 @@
 
 Candidate file for the product repository. The author decides. Evidence paths are relative to the study folder. The paths that start with `apps/` and the file `CODING_STANDARDS.md` are in the product repository.
 
-Terms: a "sequence" is a list of editor operations from one seed. The "oracle" is the expected text that the runner keeps outside the application. The "second reader" compares a reproduction record with the raw events. An "unstable" sequence did not give the same failure in its one rerun.
+Terms: a "sequence" is a list of editor operations from one seed. The "oracle" is the expected text that the runner keeps outside the application. The "second reader" compares a reproduction record with the raw events. An "unstable" sequence did not give the same failure in its one rerun. A "positive control" is a step that must pass before a script gives a result.
 
 ## Items that wait for the author
 
@@ -12,6 +12,8 @@ Terms: a "sequence" is a list of editor operations from one seed. The "oracle" i
 2. A formatted paste test needs a page with the server policy. The check found such a page only in the production host test of `make check-full` (ADR 0070). Is this tier sufficient?
 3. Does a test for F-01, F-02, or F-03 wait for the decision of H-02, H-01, or H-03?
 4. Does the production host test of `make check-full` get a paste step in the manuscript?
+
+Known in the product repository: see `evidence/notes/known-issues.md`, entries F-02, F-03, F-01, F-28, and F-27, and the section with this name in H-01, H-03, H-02, and H-05. For F-03, pull request #2616 merged after the tested commit, and pull request #2618 was open at the time of the check. Thus a product test for F-03 must start from the behavior of the new version. That check is a text search, not proof, and the study did not test commits after `b0cbd8b7`.
 
 ## Problem
 
@@ -96,7 +98,7 @@ node harness/seq/runner.mjs --replay regression/sequences/seq-0244.json --minimi
 node harness/seq/runner.mjs --selfcheck
 ```
 
-The four replays (F-02, F-03, F-27, F-27) failed at `b0cbd8b`. Each replay makes a new Project and does not change the result file. F-28 has no sequence, and F-01 has no failing sequence (`regression/sequences/seq-0064.json` passes). After this draft, the study added one self-contained script for each of F-28, F-01, and F-03:
+The four replays (F-02, F-03, F-27, F-27) failed at `b0cbd8b`. Each replay makes a new Project and does not change the result file. F-28 has no sequence, and F-01 has no failing sequence (`regression/sequences/seq-0064.json` passes). After the first version of this draft, the study added one self-contained script for each of F-28, F-01, and F-03:
 
 ```bash
 node regression/scripts/f28-formatted-paste.mjs 48
@@ -104,7 +106,23 @@ node regression/scripts/f01-undo-after-reopen.mjs 48
 node regression/scripts/f03-failed-save-not-sent-again.mjs 48
 ```
 
-Each script makes a new Project, does a positive control first, and prints one line of JSON. Exit code 1 means that the problem is present, 0 means that it is absent, and 2 means that the run is blocked. At `b0cbd8b` each script gave exit code 1 in the run of the engineer, the run of the checker, and one more run. The F-03 script uses an injected fault in the browser. The F-01 script reports a recorded design, and the author decides (H-02). The notes are in `evidence/regression-scripts/` (Chinese). `regression/README.md` gives all commands, in Chinese.
+The argument is the number of the synthetic user. The default is 47, and `harness/stack.sh` makes 48 synthetic users by default. Each script makes a new Project with a title that starts with "回归-", makes no model request, and prints one line of JSON. Exit code 0 means that the problem is absent. Exit code 2 means that the run is blocked, for example because the instance is down or a positive control did not pass. Exit code 1 means that the problem is present. For each script, this means:
+
+- **F-28.** Case A, B, or C did not put the pasted paragraphs in the manuscript, or the Server did not keep them. Case A is a Ctrl+C of two paragraphs in the manuscript and a Ctrl+V in an empty Chapter. Case B is a Ctrl+V of three formatted paragraphs in an empty Chapter. Case C is the same paste at the end of a paragraph with text. A page error does not change the exit code.
+- **F-01.** After a reopen, the undo removed saved text or the Chapter, and no redo key, no "重做" row of "更多", and no second reopen brought it back. This behavior is a recorded design, and the author decides (H-02). With option A or B of H-02, the exit code stays 1. If a repair adds a different way back, add it to step 9 of the script. Until then, the exit code stays 1.
+- **F-03.** The script makes exactly one save request fail, with a fault that it injects in the browser. Then a new browser context does not show the text of the failed save, or it does not show the later text, or its text is not equal to the text of the page. The script waits 40 s at most, and it does not wait for the 5 minutes.
+
+Recorded runs at `b0cbd8b`: each recorded run with the default settings gave exit code 1. The notes in `evidence/regression-scripts/` (Chinese) give the runs until 17:55 UTC on 2026-12-25, and `regression/rerun-check.json` gives the latest run.
+
+- The AI program that wrote each script recorded 3 runs with the default settings, with synthetic user 47. The F-28 note names 2 more such runs: one gave the result "problem_present", and the output of the other was not kept.
+- A second AI program examined each script, changed it, and ran it with synthetic user 48. Its runs after the changes: F-28 2, F-01 3, and F-03 3. All earlier runs used the scripts from before these changes.
+- The coordinator ran each script one more time at approximately 17:55 UTC on 2026-12-25, with synthetic user 48 and the scripts as they are now:
+  - F-28: 17 checks. The controls passed. Cases A, B, and C failed.
+  - F-01: 10 checks. The 6 controls passed. `saved_text_survives_undo_after_reopen`, `chapter_survives_undo_after_reopen`, `redo_restores`, and `recovery_after_second_reopen` failed.
+  - F-03: 9 checks. The 5 controls passed. `failed_save_is_sent_again`, `later_text_reaches_server`, `new_context_text_is_equal_to_page_text`, and `status_text` failed. `status_text` is a record only and does not change the exit code.
+- The program `harness/rerun-check.py` ran the three scripts again at 18:12 UTC on 2026-12-25, with synthetic user 48. Each script gave exit code 1, with the same number of checks (17, 10, and 9). The program also replayed the reduced sequences 0090, 0099, and 0244, and each failed as in its first record. The next run of this program replaces the record in `regression/rerun-check.json`.
+
+H-05, H-02, and H-03 give the limits of each script. `regression/README.md` gives all commands, in Chinese.
 
 ## Priority
 

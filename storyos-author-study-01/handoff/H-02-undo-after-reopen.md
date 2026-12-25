@@ -16,6 +16,14 @@ In this draft, "a reopen" means that the author closes the browser and opens the
 
 Draft H-07 has the decisions of F-12. For F-11, draft H-07 refers to items 3 and 4 of this draft.
 
+## Known in the product repository
+
+Source: `evidence/notes/known-issues.md`, entries F-01, F-11, and F-12. The known-issue check is a text search of the Issues and the pull requests of the product repository, and of the commits after `b0cbd8b7`. A second AI program opened each cited record. The check is not proof. The study did not test commits after `b0cbd8b7`. This check is not the design-intent check of "Intended design or defect".
+
+- **F-01: decided as intended design.** Issue #2577 (closed) says that the undo history of the page is in memory and that a reload starts with an empty history. Pull request #2584 says that the key goes to Author Undo when the page has no step, for example after a reload. Its ADR 0151 rejects a durable redo at the Server. Pull request #2588 (ADR 0152) says that the undo of a new Chapter removes that Chapter. The two pull requests merged before the tested commit. The check found no record that gives "the screen has no way to get the removed text and Chapter back" as a problem.
+- **F-11: decided as intended design** (Issues #2563 and #2577, closed; ADR 0153 and ADR 0157). The check found no record for the subject of item 3 or for the case of item 5.
+- **F-12, the part in this draft: decided as intended design.** The refused input and the sentence "请先接受或拒绝。" are the rule that the author selected on 2026-12-18 (Issues #2351 and #2358, closed; ADR 0125).
+
 ## Problem
 
 **F-01 (P1, DATA).** The author saves text, then reloads or reopens the Project. The page shows the Chapter of the latest change. Each press of the Undo key then removes one saved step. When the Chapter shows "本章 0 字", the next press removes the author-made Chapter from the tree. After such an Undo, "重做" is disabled. The only sign is the line "正在撤销…", which shows for a moment. With no reload, the same loss occurs when a press takes back the "创建章" action.
@@ -103,13 +111,26 @@ The decision of the author selects the criteria. With option A, only the last cr
 
 ## Regression entry
 
-No automated check fails today because of this problem. Nine fixed-seed sequences get to the same behavior and pass, because their expected results follow the recorded design. Sequences 0053, 0060, 0064, and 0079 undo saved text after a reload. Sequences 0033, 0037, 0058, 0069, and 0071 undo a new, empty Chapter. No sequence removes a Chapter that has text.
+No fixed-seed sequence fails today because of this problem. Nine fixed-seed sequences get to the same behavior and pass, because their expected results follow the recorded design. Sequences 0053, 0060, 0064, and 0079 undo saved text after a reload. Sequences 0033, 0037, 0058, 0069, and 0071 undo a new, empty Chapter. No sequence removes a Chapter that has text.
 
 The instance must be in operation (`sh harness/stack.sh status`). Replay from the study folder:
 
 `node harness/seq/runner.mjs --replay regression/sequences/seq-0064.json`
 
-The manual script is steps 1 to 7 in "最短步骤" of `findings/F-01.md`. R13 did these steps one time, with a paste from the tool. A new sequence can start from 0064 and 0071. It must put text in two Chapters, wait for the save, and reopen in a new browser context. It then presses Undo until the second Chapter is not in the tree, and examines the acceptance criteria. Set its expected results after the decision of the author.
+One self-contained script covers F-01 after a reopen. Run it from the study folder, with the instance in operation:
+
+`node regression/scripts/f01-undo-after-reopen.mjs 48`
+
+The argument is the number of the synthetic user (default 47). The script makes a new Project. It has 6 positive controls, and one more that runs only when the presses of Control+Z change nothing. A positive control is a step that must pass before the script gives a result. The script types two paragraphs in a new Chapter, waits for the save, and opens the Project again in a new browser context. It presses Control+Z until the Chapter is not in the tree, with a maximum of 80 presses. Then it tries the two redo keys and the "重做" row of "更多", and it reopens one more time.
+
+- Exit code 1 means that the problem is present: the undo removed saved text or the Chapter, and no redo key, no "重做" row, and no second reopen brought it back.
+- Exit code 0 means that the problem is absent. Exit code 2 means that the run is blocked: the instance is down, a positive control did not pass, or the page or the Server did not do the undo.
+- At the tested version, each recorded run with the default settings gave exit code 1. The note `evidence/regression-scripts/f01-undo-after-reopen.md` (Chinese) gives the first runs, and `regression/rerun-check.json` gives the latest run.
+- With option A or B, the exit code stays 1, because these options add no way back. If a repair adds a different way back (for example a recycle bin), add it to step 9 of the script. Until then, the script does not use that way back, and the exit code stays 1.
+- The script does not examine these acceptance criteria: the sentence with the Chapter title, an Undo of "创建章" with no reload, the export before and after the Undo, and Undo in other input fields. It records only the notices that stay on the page.
+- The script uses tool input in headless Chromium on Linux, and it types the text. It does not press Undo as the first action with no click, and it does not paste.
+
+The manual script is steps 1 to 7 in "最短步骤" of `findings/F-01.md`. R13 did these steps one time, with a paste from the tool. A new fixed-seed sequence can start from 0064 and 0071 and use the steps of the script. Set the expected results of the script and of a new sequence after the decision of the author.
 
 F-11 has no automated regression. The study did not run the real-model sequences 127 to 146. Draft H-07 has that entry.
 

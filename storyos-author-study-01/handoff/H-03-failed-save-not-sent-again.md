@@ -6,8 +6,23 @@ Candidate draft, not published. Product version: `b0cbd8b`. Evidence paths are r
 
 2 items.
 
-1. A save request gets a clear failure (503 or a broken connection). Does the page send the same request again? The records do not agree: the synchronization contract says no resend, and ADR 0150 and the storage contract assume a retry. Which record governs?
+1. A save request gets a clear failure (503 or a broken connection). Does the page send the same request again? The records do not agree: the synchronization contract says no resend, and ADR 0150 and the storage contract assume a retry. Which record governs? The study read these records at `b0cbd8b` only. See "Known in the product repository".
 2. If the client does not send again: which text and which action does the screen give during the 5 minutes and at "需要处理"?
+
+## Known in the product repository
+
+Source: `evidence/notes/known-issues.md`, entry F-03. The known-issue check is a text search of the Issues and the pull requests of the product repository, and of the commits after `b0cbd8b7`. A second AI program opened each cited record. The check is not proof. The study did not test commits after `b0cbd8b7`. Thus each statement here comes from the text of a record, not from a test.
+
+- **#2616, merged after the tested commit.** Pull request #2616 (ADR 0158) merged on 2026-12-25 at 13:49 UTC. The tested commit is from 09:39 UTC. #2616 changes the end state after the 5 minutes, and only when the Server confirms that it did not take the save. Then the page opens again and puts the text in a new save. Text that does not fit goes into the list "本地恢复内容". #2616 does not change the wait before the 5 minutes. Its Limits say that a page whose Command Challenge request failed stays at "需要处理" until a load, and that this case belongs to #2579.
+- **#2618, open.** Pull request #2618 (ADR 0159, "Closes #2579") was not merged at the time of the check. By its body, during the wait the page sends the stored request again, and the author can continue to type. For this wait, its body says: "There is no new sign, sentence, or button." The page continues to show "保存中". Its body does not name a message to the writing assistant that waits for a save.
+- **#2579, open.** This Issue describes the stop at 240 inputs with the sentence "等待保存时输入过多，编辑器已停止输入。" (one R10 attempt in "Evidence"). It names only a save with no answer as the cause.
+- **No record found.** The check found no record for the lost last paragraph after a leave (session B02).
+- **Item 1.** #2616 says that it corrects one sentence in a foundation document, and #2618 has the rule that the stored request goes again. The study did not read the three records of item 1 again on the new version.
+
+Thus the title and the "Problem" section describe `b0cbd8b`. Before work on this draft starts, examine an instance of the new version (`BASELINE.md` gives the steps to build one). Then decide which parts of this draft stay.
+
+- The F-03 script ("Regression entry") waits 40 s at most. It examines only the part of #2618: does the page send the failed save again before the 5 minutes end? On a version with #2616 and without #2618, the expected exit code is still 1. This is an inference from the text of #2616, not a test.
+- The script cannot show the change of #2616. For that change, do the steps of `sessions/R10/repro.json` and wait the full 5 minutes, or write a different script.
 
 ## Problem
 
@@ -83,7 +98,24 @@ The instance must run (check: `sh harness/stack.sh status`). Run in the study fo
 node harness/seq/runner.mjs --replay regression/sequences/seq-0099.json --minimized
 ```
 
-This sequence injects a broken connection. `regression/sequences/seq-0100.json` injects a 503. Each sequence uses 45 ms for each character and paste, and checks that the input did not get to the server. Sequence 0082 (no injection) is unstable: its replay passed 1 time. No automated check covers the lock at 5 minutes, the reload, or the assistant message. `findings/F-03.md` gives the manual steps in the sequence of one attempt. The steps of `sessions/R10/repro.json` come from more than one attempt.
+This sequence injects a broken connection. `regression/sequences/seq-0100.json` injects a 503. Each sequence uses 45 ms for each character and paste, and checks that the input did not get to the server. Sequence 0082 (no injection) is unstable: its replay passed 1 time. No automated check covers the lock at 5 minutes, the reload, or the assistant message.
+
+One self-contained script covers the first acceptance criterion:
+
+```bash
+node regression/scripts/f03-failed-save-not-sent-again.mjs 48
+```
+
+The argument is the number of the synthetic user (default 47). The script makes a new Project. It has 5 positive controls. A positive control is a step that must pass before the script gives a result. The script types one sentence and confirms that the Server has it. It makes exactly one save request fail in the browser (a 503 with an empty body) while it types a second sentence. Then it removes the fault, types a third sentence, and waits 40 s at most. Then a new browser context reads the Chapter.
+
+- Exit code 1 means that the problem is present. The new browser context does not show the text of the failed save, or it does not show the later text, or its text is not equal to the text of the page, character for character.
+- Exit code 0 means that the problem is absent. Exit code 2 means that the run is blocked: the instance is down, a positive control did not pass, or the fault did not hit exactly one save request.
+- At `b0cbd8b`, each recorded run with the default fault gave exit code 1. The note `evidence/regression-scripts/f03-failed-save-not-sent-again.md` (Chinese) gives the first runs, and `regression/rerun-check.json` gives the latest run.
+- The fault is injected in the browser, and the request does not get to the server. `F03_FAULT=abort` breaks the connection as an alternative.
+- The limit of 40 s is a decision of the script. A repair that saves the text later than 40 s gets exit code 1. The script does not wait for the 5 minutes, so it does not examine the change of #2616.
+- The script does not examine the message on the screen, the assistant message, "需要处理", or the return in the same browser.
+
+`findings/F-03.md` gives the manual steps in the sequence of one attempt. The steps of `sessions/R10/repro.json` come from more than one attempt.
 
 ## Priority
 

@@ -27,8 +27,35 @@ ROOT = os.path.dirname(STUDY)
 NAME = "StoryOS-Study-Results.zip"
 PREFIX = "storyos-author-study-01/"
 NEVER = ("run/", "logs/raw/", "node_modules/", "__pycache__/")
-SHOT = re.compile(r"(?:sessions|evidence)/[A-Za-z0-9_\-./]+?\.png")
-LOCAL_SHOT = re.compile(r"shots/[A-Za-z0-9_\-.]+?\.png")
+# A screenshot name can have Chinese characters. The name ends at white space, a quote, a bracket, or a list mark.
+STOP = r"""\s`"'<>()\[\]{},;|，；、（）"""
+SHOT = re.compile(r"(?:sessions|evidence)/[^" + STOP + r"]+?\.png")
+LOCAL_SHOT = re.compile(r"shots/[^/" + STOP + r"]+?\.png")
+MUST_HAVE = ["REPORT.md", "PRODUCT-INSIGHTS.md", "FINDINGS.md", "findings.json", "NEXT.md", "README.md", "BASELINE.md", "BLOCKED.md",
+             "progress.md", "queue.jsonl", "verification.json", "dashboard/index.html", "regression/README.md",
+             "regression/scripts/f28-formatted-paste.mjs", "regression/scripts/f01-undo-after-reopen.mjs",
+             "regression/scripts/f03-failed-save-not-sent-again.mjs", "evidence/notes/known-issues.md", "harness/verify.py"]
+
+
+def evidence_paths():
+    """Each evidence path of a finding record and of a session result, without the part after #."""
+    out = set()
+    def take(value):
+        if isinstance(value, str):
+            path = value.split("#")[0].strip()
+            if path and os.path.isfile(os.path.join(STUDY, path)):
+                out.add(path)
+        elif isinstance(value, dict):
+            take(value.get("path") or value.get("file"))
+        elif isinstance(value, list):
+            for item in value:
+                take(item)
+    try:
+        for finding in json.load(open(os.path.join(STUDY, "findings.json"), encoding="utf-8")).get("findings", []):
+            take(finding.get("evidence"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
+    return out
 
 
 def tracked():
@@ -56,6 +83,7 @@ def cited_screenshots():
             cited.update(f"sessions/{session.group(1)}/{m}" for m in LOCAL_SHOT.findall(text))
     # The evidence of each sequence that did not pass is small and is kept whole.
     cited.update(os.path.relpath(p, STUDY) for p in glob.glob(os.path.join(STUDY, "evidence", "**", "*.png"), recursive=True))
+    cited.update(e for e in evidence_paths() if e.endswith(".png"))
     return {c for c in cited if os.path.isfile(os.path.join(STUDY, c))}
 
 
@@ -109,6 +137,9 @@ def main():
         lines += [f"| `{k}` | {v} |" for k, v in sorted(by_top.items())]
         lines += ["", "## 各会话没有放进包里的截图数", "", "| 会话 | 张数 |", "|---|---|"]
         lines += [f"| `{k}` | {v} |" for k, v in sorted(sessions_out.items())]
+        lines += ["", "## 包内全部文件", "", "每行是文件的字节数和路径（截图是重新编码之前的字节数）。本文件自身不在表内。", "", "```"]
+        lines += [f"{os.path.getsize(os.path.join(STUDY, f)):>10}  {f}" for f in kept]
+        lines += ["```"]
         text = "\n".join(lines) + "\n"
         package.writestr(PREFIX + "PACKAGE.md", text)
     with open(os.path.join(STUDY, "PACKAGE.md"), "w", encoding="utf-8") as handle:
@@ -118,6 +149,12 @@ def main():
         names = package.namelist()
     if bad:
         print("the package did not pass its own test:", bad)
+        return 1
+    inside = {n[len(PREFIX):] for n in names}
+    absent = sorted(m for m in MUST_HAVE if m not in inside) + sorted(e for e in evidence_paths() if e not in inside)
+    if absent:
+        os.remove(temp)
+        print("files that the package must have are absent; no package built:", absent[:20], f"({len(absent)} in all)")
         return 1
     forbidden = [n for n in names if "/run/" in n or n.endswith(".env") or "sessions.json" in n]
     if forbidden:

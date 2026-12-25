@@ -8,12 +8,21 @@ Labels (`protocol/PROTOCOL.md`, section 6): P2 means that a workaround exists, b
 
 6 items.
 
-1. F-13: the author asks for a new version of an open candidate. Select one: the new candidate replaces the open one; the page shows one fixed sentence and points to the open candidate; or no change.
+1. F-13: the author asks for a new version of an open candidate. Select one: the new candidate replaces the open one; the page shows one fixed sentence and points to the open candidate; or no change. Issues #2238 and #1457 record the present rule.
 2. F-13: session D01 had three failed requests with no open candidate. Decide if a developer first gets the refusal reasons from the Server. Then decide if D01 stays in F-13 or becomes a different finding.
 3. F-12: decide if these two are defects: a candidate with the same text as its paragraph, and the answer "已经把……换成了版本一" before an Acceptance. For the second, select a change of the host instructions or a new sentence on the page (ADR 0111).
 4. F-12: decide if the page shows that the candidate text is editable, also in the sentence "请先接受或拒绝。". Decide if a Proposal with many paragraphs gets a control for the whole set.
 5. F-11: make decisions 3 and 4 of draft H-02. They are: the sentence that says what an Author Undo took back, the Rejection in the Author Undo Order, and a redo for the undo of an Acceptance.
 6. F-11: one case shows a typed sentence that did not come back after two undos (see Evidence). Decide if a developer first does this case again, before a decision about a fix or a sentence.
+
+## Known in the product repository
+
+Source: `evidence/notes/known-issues.md`, entries F-13, F-12, and F-11. The known-issue check is a text search, not proof. The study did not test commits after `b0cbd8b7`. The section "Intended design or defect" comes from a different check. That check read only documents and source, thus its "no record" does not include the Issues.
+
+- **F-13: the rule is decided, its effect on the author is not.** Issue #2238 (closed) says that a Block that an open candidate of a different Proposal holds "gives `not_opened`". Issue #1457 (closed) gives the only ways in which the assistant changes an open candidate. Pull request #2532 (Issue #2527) is in the tested version. It added the row "没有改的一处" for a call that opens a part of its locations. By its table, a call that StoryOS refuses as a whole gives no row to the author. That is the open-candidate case of F-13. The check found no Issue that gives this case as a problem.
+- **F-13, two related records.** Issue #2404 (closed) says that "重新生成" closes the open changes of the replaced answer and frees their paragraphs. The study did not test this way. Issue #1980 (closed) is an earlier record of a case that is similar to D01: three refused calls, and then an answer that the change was not possible.
+- **F-12: decided in part.** The author selected the refused input on 2026-12-18 (Issues #2351 and #2358, closed; ADR 0125). A comment of #2351 records the change to the short sentence "请先接受或拒绝。", which does not name the edit of the candidate text. The check found no record for three points: a candidate with the same text as its paragraph, the answer "已经……换成" before an Acceptance, and 回到原来的章节 with the candidate out of the view.
+- **F-11: decided as intended design** (Issues #2563 and #2577, closed; ADR 0153 and ADR 0157). The check found no record for the sentence that says what an undo took back, or for the typed sentence of item 6.
 
 ## Problem
 
@@ -79,9 +88,9 @@ F-13, mixed:
 
 - Recorded design: after 3 refused `propose_edit` calls in one Run, the Host refuses each later call, and the model tells the author (ADR 0091; `crates/storyos-core/src/propose_edit.rs:14-16`). The count is for each Run. The confidence of the check for this mechanism is high.
 - Recorded design: a refused call shows no step (UI standards), and internal names do not show in the answer (ADR 0142). Thus the author gets only the words of the model. The check found no record that discusses what the author sees in this case.
-- Not examined: the rule that an open candidate refuses a new change of its paragraph. The evidence is the words of the model in R09 and the controls. The study has no refusal record of the Server. Confidence: medium.
+- Not examined: the rule that an open candidate refuses a new change of its paragraph. The evidence is the words of the model in R09 and the controls. The study has no refusal record of the Server. Confidence: medium. The known-issue check found this rule later, in Issues #2238 and #1457.
 - D01: the check gives "not sure". It cannot say if the D01 failures are design, a known limit, or a defect. Its one explanation is an inference with low confidence.
-- Addition of this draft, not in the design-intent files: line 149 of `docs/design/ui-standards.md` gives the row "章 · 没有改的一处" with the sentence "这段有待处理的建议，这次没有改。" for a refused location where an open candidate holds the paragraph. The source has this sentence at `apps/web/src/proposal-location-links.tsx:9`. The screenshot `sessions/R09/shots/0116-t2-req2.png` does not show this row, and a search of the R09 text records finds no such sentence. The study did not examine when the page shows this row.
+- Addition of this draft, not in the design-intent files: line 149 of `docs/design/ui-standards.md` gives the row "章 · 没有改的一处" with the sentence "这段有待处理的建议，这次没有改。" for a refused location where an open candidate holds the paragraph. The source has this sentence at `apps/web/src/proposal-location-links.tsx:9`. The screenshot `sessions/R09/shots/0116-t2-req2.png` does not show this row, and a search of the R09 text records finds no such sentence. The study did not examine when the page shows this row. The table of pull request #2532 gives the answer: the row shows when a part of the locations opens, and not when StoryOS refuses the full call.
 - Category: BUG comes from the coordinator. The record says that the category depends on the two causes that are not known. The reviewer of C04 put the open-candidate case in UX.
 
 F-12:
@@ -110,7 +119,7 @@ F-11:
 These are options, not decisions. The sizes and the risks are estimates of this draft. No study record gives a size.
 
 - A (S): show one fixed sentence of the product when a Run opens no Proposal because of an open candidate, and point to that candidate. Risk: the study does not know if the refusal reason gets to the page. A new sentence needs a decision of the author (UI standards).
-- B (M to L): the new candidate replaces the open one. Risk: the author can lose edits in the old candidate, and the Author Undo Order gets a new case.
+- B (M to L): the new candidate replaces the open one. Risk: this changes the rule of Issues #2238 and #1457, the author can lose edits in the old candidate, and the Author Undo Order gets a new case.
 - C (S): open no Proposal Operation for a paragraph with the same text, and change the host instruction. Risk: the words of the model stay variable, and the cause of the answer is an inference.
 - D (no work): keep the behavior. Risk: the author depends on the answer of the model for the reason and the next action.
 

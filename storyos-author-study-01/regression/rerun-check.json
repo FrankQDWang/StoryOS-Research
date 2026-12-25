@@ -1,0 +1,122 @@
+{
+ "ran_at": "2026-12-25T18:12:50+00:00",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "note": "A real rerun on the study instance at the tested commit. 'agrees' means that the result today equals the recorded result.",
+ "samples": [
+  {
+   "kind": "sequence",
+   "id": "seq-0001",
+   "finding": null,
+   "command": "node harness/seq/runner.mjs --replay regression/sequences/seq-0001.json",
+   "minimized": false,
+   "recorded_result": "pass",
+   "result_now": "pass",
+   "recorded_invariant": null,
+   "invariant_now": null,
+   "agrees": true
+  },
+  {
+   "kind": "sequence",
+   "id": "seq-0006",
+   "finding": null,
+   "command": "node harness/seq/runner.mjs --replay regression/sequences/seq-0006.json",
+   "minimized": false,
+   "recorded_result": "pass",
+   "result_now": "pass",
+   "recorded_invariant": null,
+   "invariant_now": null,
+   "agrees": true
+  },
+  {
+   "kind": "sequence",
+   "id": "seq-0090",
+   "finding": "F-02",
+   "command": "node harness/seq/runner.mjs --replay regression/sequences/seq-0090.json --minimized",
+   "minimized": true,
+   "recorded_result": "fail",
+   "result_now": "fail",
+   "recorded_invariant": "two_tab_silent_loss",
+   "invariant_now": "two_tab_silent_loss",
+   "agrees": true
+  },
+  {
+   "kind": "sequence",
+   "id": "seq-0099",
+   "finding": "F-03",
+   "command": "node harness/seq/runner.mjs --replay regression/sequences/seq-0099.json --minimized",
+   "minimized": true,
+   "recorded_result": "fail",
+   "result_now": "fail",
+   "recorded_invariant": "save_stuck",
+   "invariant_now": "save_stuck",
+   "agrees": true
+  },
+  {
+   "kind": "sequence",
+   "id": "seq-0244",
+   "finding": "F-27",
+   "command": "node harness/seq/runner.mjs --replay regression/sequences/seq-0244.json --minimized",
+   "minimized": true,
+   "recorded_result": "fail",
+   "result_now": "fail",
+   "recorded_invariant": "silent_overwrite",
+   "invariant_now": "silent_overwrite",
+   "agrees": true
+  },
+  {
+   "kind": "script",
+   "id": "f28-formatted-paste",
+   "finding": "F-28",
+   "command": "node regression/scripts/f28-formatted-paste.mjs 48",
+   "recorded_result": "problem_present",
+   "result_now": "problem_present",
+   "exit_code": 1,
+   "checks": 17,
+   "checks_not_ok": [
+    "case_a_product_copy_then_paste",
+    "case_a_saved",
+    "case_b_html_three_paragraphs_paste",
+    "case_b_saved",
+    "case_c_html_paste_at_end_of_second_paragraph",
+    "case_c_saved",
+    "no_page_error"
+   ],
+   "agrees": true
+  },
+  {
+   "kind": "script",
+   "id": "f01-undo-after-reopen",
+   "finding": "F-01",
+   "command": "node regression/scripts/f01-undo-after-reopen.mjs 48",
+   "recorded_result": "problem_present",
+   "result_now": "problem_present",
+   "exit_code": 1,
+   "checks": 10,
+   "checks_not_ok": [
+    "saved_text_survives_undo_after_reopen",
+    "chapter_survives_undo_after_reopen",
+    "redo_restores",
+    "recovery_after_second_reopen"
+   ],
+   "agrees": true
+  },
+  {
+   "kind": "script",
+   "id": "f03-failed-save-not-sent-again",
+   "finding": "F-03",
+   "command": "node regression/scripts/f03-failed-save-not-sent-again.mjs 48",
+   "recorded_result": "problem_present",
+   "result_now": "problem_present",
+   "exit_code": 1,
+   "checks": 9,
+   "checks_not_ok": [
+    "failed_save_is_sent_again",
+    "later_text_reaches_server",
+    "new_context_text_is_equal_to_page_text",
+    "status_text"
+   ],
+   "agrees": true
+  }
+ ],
+ "all_agree": true
+}

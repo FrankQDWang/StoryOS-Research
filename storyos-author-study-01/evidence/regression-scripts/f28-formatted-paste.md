@@ -4,21 +4,32 @@
 被测实例：隔离实例 `http://127.0.0.1:38100`，合成用户第 47 号（第一个参数可改）。不发模型请求。
 
 运行：`node regression/scripts/f28-formatted-paste.mjs [用户序号] [--verbose]`
-退出码：1 = 问题还在；0 = 问题不在；2 = 受阻（实例没起来、页面步骤失败，或对照没有通过）。
+退出码：1 = 问题还在；0 = 问题不在；2 = 受阻（实例没起来、页面步骤失败、按粘贴键之前光标不在正文里，或对照没有通过）。
+
+**本文件的读法**：写脚本的程序（下称“起草者”）和检查脚本的程序（下称“核对者”）都是 AI 程序，不是真人。“它一步步做什么”和“限制”两节已经更新到现在的脚本（核对者改过之后的版本）。“三次运行结果”和“核对”里“改之前的 2 次运行”是旧版本的运行，节首有标注。现在这份脚本的运行在“改之后的运行”和文末“协调者另跑一次”（协调者是汇总全部工作的 AI 主程序；那一节还写了一次有记录文件的重跑）。脚本文件开头的英文说明是最准的一份。
 
 ## 它一步步做什么
 
-每次运行新建一个作品，标题以“回归-”开头（`回归-F28带格式粘贴-<北京时间>`），用四章，句子都是脚本里写的原创合成句。
+（本节写的是现在的脚本，即核对者改过之后的版本。改动清单见“核对”一节的“改了什么”。）
+
+每次运行新建一个作品，标题以“回归-”开头（`回归-F28带格式粘贴-<北京时间>`），用五章，句子都是脚本里写的原创合成句。每次按粘贴键之前，脚本都先读一遍焦点和光标；不在正文里就判“受阻”，不往下做。
 
 1. **对照（剪贴板只有纯文字）**：在空白的第一章，用 `navigator.clipboard.writeText` 写入两段纯文字，读回确认剪贴板只有 `text/plain`，按 Ctrl+V。要求正文正好是这两段，并且公开读取接口读回的也是这两段。不通过就判“受阻”，不判“问题还在”。
 2. **情形 A（产品自己的复制）**：新建第二章，逐字打入三段短句（段间按 Enter），等页面显示已保存；按 Ctrl+Home、Shift+↓、Shift+End 选中前两段，按 Ctrl+C。读回剪贴板，要求纯文字那份正好是这两段（同时记下有没有 `text/html`，现在有）。选区或剪贴板不对就判“受阻”。然后新建第三章，点进空白正文，按 Ctrl+V，记下粘贴前后的段落数、字符数和“本章 N 字”。预期：正文里出现这两段（忽略空段落后逐字相同）。另用公开读取接口核对第三章已保存、第二章的三段没有变。
 3. **情形 B（页面脚本写入的带格式内容）**：新建第四章，用 `navigator.clipboard.write([new ClipboardItem(...)])` 写入 `text/html`（三个 `<p>`）和 `text/plain`，读回确认两种类型都在，按 Ctrl+V。预期：正文里出现这三段，服务端读回相同。
-4. **同位置对照**：情形 A 或 B 按 Ctrl+V 后正文没有变化时，在同一处再按 Ctrl+Shift+V（粘贴为纯文字）。文字贴进来，说明当时光标在正文里、剪贴板内容也对，没有变化不是脚本没点中。这一步也不通过就判“受阻”。
-5. **`no_page_error`**：全程监听页面错误，记下点名 TrustedTypePolicy 的条数和出现在哪一步。这一项只记录，不决定结果。
+4. **情形 C（贴到已有正文的第二段末尾）**：新建第五章，逐字打入另外三段短句，等页面显示已保存；按 Ctrl+Home、↓、End 把光标放到第二段末尾。读回确认光标在第二段、后面没有字、剪贴板仍是情形 B 那份带格式内容（不对就判“受阻”），再按 Ctrl+V。预期：三段贴在第二段的文字之后，原来三段的文字都在。两种分段都算对：贴入的第一段并进第二段（5 个有字段落），或另起一段（6 个）。服务端读回也要符合其中一种。
+5. **同位置对照**：情形 A、B、C 里哪一个按 Ctrl+V 后正文完全没有变化，就在同一处再按 Ctrl+Shift+V（粘贴为纯文字）。文字贴进来，说明当时光标在正文里、剪贴板内容也对，没有变化不是脚本没点中。这一步不通过就判“受阻”。
+6. **`no_page_error`**：全程监听页面错误，记下点名 TrustedTypePolicy 的条数和出现在哪一步。这一项只记录，不决定结果。结果是“问题不在”而这一项没有通过时，输出里多一条 `note` 指向它。
 
-判定：情形 A 或 B 没把段落贴进正文（或服务端没有存下）→ `problem_present`；都贴入并存下 → `problem_absent`。情形检查的 `actual.outcome` 有三种取值：`pasted`（按预期贴入）、`unchanged`（正文完全没变，即 F-28 的现象）、`changed_not_as_expected`（正文变了但段落不对，也算没有通过）。
+读服务端的做法：页面上已经贴入时，读公开读取接口最多等 6 秒，直到内容出现；页面上没有贴入时只读一次。
+
+判定：情形 A、B、C 里有一个没把段落贴进正文（或服务端没有存下）→ `problem_present`；三个都贴入并存下 → `problem_absent`。情形检查的 `actual.outcome` 有三种取值：`pasted`（按预期贴入）、`unchanged`（正文完全没变，即 F-28 的现象）、`changed_not_as_expected`（正文变了但段落不对，也算没有通过）。
+
+一次运行输出 17 项检查：对照 2 项；情形 A 5 项（打字、复制、粘贴、已保存、同位置对照）；情形 B 4 项（剪贴板、粘贴、已保存、同位置对照）；情形 C 5 项（打字、光标位置、粘贴、已保存、同位置对照）；`no_page_error` 1 项。
 
 ## 三次运行结果
+
+（本节是起草者用旧版本脚本跑的：那时没有情形 C，只用四章，一次输出 12 项检查，每次约 14 秒。现在的脚本的运行见“核对”一节的“改之后的运行”和文末。）
 
 三次结果相同：`problem_present`，退出码 1，每次约 14 秒，运行时主机负载 0.8–0.9。对照两项、打字、复制、带格式剪贴板、两次同位置对照都通过；情形 A、情形 B 的正文完全没变（段落数 1→1，字符数 0→0，“本章 0 字”不变，页面没有提示）；点名 TrustedTypePolicy 的页面错误每次 2 条，正好是情形 A、情形 B 各一条，纯文字对照和 Ctrl+Shift+V 没有。
 
@@ -43,19 +54,23 @@
 另外做过的检验（不算在上面三次里）：
 
 - 同样条件下另跑过 2 次（1 次在加入自检开关之前，1 次是写本文件时误触发的），都是约 14 秒；第 1 次的结果是 `problem_present`，第 2 次的输出没有留下。所以第 47 号用户名下共有 6 个本脚本建的“回归-”作品（含下面自检的 1 个）。
-- “问题不在”这条路的自检：环境变量 `F28_PASTE_KEYS=Control+Shift+v`（把情形 A、B 的粘贴键换成现在能用的“粘贴为纯文字”）跑 1 次，得到 `problem_absent`、退出码 0、12 项检查全部通过、页面错误 0 条。输出里带 `note: SELF-TEST …`，不是对 F-28 的结论，只说明产品修好后脚本认得出来。
+- “问题不在”这条路的自检：环境变量 `F28_PASTE_KEYS=Control+Shift+v`（把情形 A、B 的粘贴键换成现在能用的“粘贴为纯文字”；现在的脚本里也换情形 C 的）跑 1 次，得到 `problem_absent`、退出码 0、12 项检查全部通过、页面错误 0 条。输出里带 `note: SELF-TEST …`，不是对 F-28 的结论，只说明产品修好后脚本认得出来。
 - 受阻这条路：把实例地址指到一个不通的端口，得到 `blocked`、退出码 2；用户序号给 99（不存在），得到 `blocked`、退出码 2。
 - 脚本本身、本文件和以上输出都查过，没有任何合成用户的会话标识。
 
 ## 限制
 
+（本节已更新到现在的脚本。）
+
 - 只在这台 Linux 上自动化驱动的无头 Chromium 里跑，没有别的浏览器和操作系统。
-- 按键是工具发给浏览器的，不是人按的。没有真实输入法：汉字是工具逐字直接插入的，只有 Enter、选区键、Ctrl+C、Ctrl+V、Ctrl+Shift+V 是按键事件。
-- 情形 B 的剪贴板是页面脚本写的三个 `<p>`，不是真实网页，更不是真实 Word；Word 式、聊天式、12 段长文、有选区时粘贴、贴到已有正文的段尾，都没有覆盖。验收标准里“真机 Word”那两项仍要手工检查。
-- 只贴到空白章；每段十几个字。
+- 按键是工具发给浏览器的，不是真人按的。没有真实输入法：汉字是工具逐字直接插入的，只有 Enter、选区键、方向键、Ctrl+C、Ctrl+V、Ctrl+Shift+V 是按键事件。
+- 情形 B 的剪贴板是页面脚本写的三个 `<p>`，不是真实网页，更不是真实 Word；情形 C 用的是同一份剪贴板，没有用产品自己复制的两段。Word 式内容、聊天软件式内容、12 段长文、有选区时粘贴，都没有覆盖。验收标准里“真机 Word”那两项仍要手工检查。
+- 粘贴位置只有两种：空白章（情形 A、B）和已有三段正文的第二段末尾（情形 C）。每段十几到二十几个字。
 - “已保存”用公开读取接口核对，没有刷新页面再看。
-- 产品修好后如果贴入时段间多出空段落，脚本仍判通过（比较时忽略空段落）；“空行保留还是去掉”要作者决定，脚本不替它判。
+- 产品修好后如果贴入时段间多出空段落，脚本仍判通过（比较时忽略空段落）；“空行保留还是去掉”要作者决定，脚本不替作者判。情形 C 里贴入的第一段并进第二段还是另起一段，脚本两种都接受。
 - `no_page_error` 不通过不会单独让结果变成“问题还在”；验收标准里“控制台不再出现那条错误”要看这一项的 `ok`。
+- 验收标准第 5 条只查了页面错误：带格式的单行或单段还能不能贴入、贴入后有没有带进加粗、颜色或链接，脚本都不检查（它只比对文字和分段）。
+- “没有改动正文时页面要有提示”不作判定：脚本只把页面上的提示文字记在 `page_message` 里。
 - 必须对着由产品服务端下发页面的实例跑（响应头带页面安全策略），否则测不到这个问题。
 - 每次运行会在合成用户名下留下一个“回归-”开头的作品，脚本不删除。
 
@@ -69,7 +84,7 @@
 - **会不会因为别的原因报“问题还在”**：没有找到。每次按粘贴键之前，脚本都读回焦点和光标是否在正文里；剪贴板内容在按键前用 `navigator.clipboard.read()` 读回核对（产品里 Ctrl+C 之后确实同时有 `text/plain` 和 `text/html`）；Ctrl+V 无变化时，在同一处、同一剪贴板再按 Ctrl+Shift+V，文字贴入，说明无变化不是没点中、也不是剪贴板空。选择器用的是 `[data-manuscript-editor]`、`[data-add-chapter]`、`input[name="chapter-title"]`，与研究目录里序列执行器用的一致。两处偏松的地方已收紧（见“改了什么”第 2、3 条）。
 - **对照是不是真的**：是。纯文字对照走的是同一次登录、同一种点击、同一个按键、同一个读回方法，并且用公开读取接口核对了服务端；不通过就判“受阻”，不判“问题还在”。
 - **会话标识**：脚本只在运行时从 `run/sessions.json` 读，只放进浏览器的 cookie；不写任何文件，输出里的错误文字先经过替换。核对者用全部合成会话标识逐个比对了脚本、本文件和 5 次运行的输出，0 处命中。
-- **产品修好后会不会报“问题不在”**：会。按代码推：两种修法（产品在编辑器库之前按纯文字接管粘贴；或放行那个策略名）贴入后都是原来的段落，段间多不多空段落都通过（比较时忽略空段落），页面错误为 0；所有会让结果变成“问题还在”的检查，在修好后都通过。自检（把粘贴键换成现在能用的 Ctrl+Shift+V）也证实了这条路：18 项检查全部通过，退出码 0。没有发现“修对了仍然不通过”的检查。
+- **产品修好后会不会报“问题不在”**：会。按代码推：两种修法（产品在编辑器库之前按纯文字接管粘贴；或放行那个策略名）贴入后都是原来的段落，段间多不多空段落都通过（比较时忽略空段落），页面错误为 0；所有会让结果变成“问题还在”的检查，在修好后都通过。自检（把粘贴键换成现在能用的 Ctrl+Shift+V）也证实了这条路：17 项检查全部通过，退出码 0。没有发现“修对了仍然不通过”的检查。
 
 ### 改之前的 2 次运行（原脚本，用户 48）
 
@@ -95,11 +110,13 @@
 4. **备注**：结果是“问题不在”但点名 TrustedTypePolicy 的页面错误还在时，输出加一条 `note` 指向 `no_page_error`。这一项仍然不决定结果（与起草者的设计一致），只是不让验收标准第 5 条被悄悄放过。
 5. 文件头的英文说明同步改了（情形 C、退出码、限制）。
 
-上面“它一步步做什么”一节写的是改之前的脚本：现在用五章，检查 18 项，每次约 22 秒。
+现在的脚本用五章，检查 17 项，每次约 22 秒。文件前面“它一步步做什么”和“限制”两节后来已经更新到这个版本；“三次运行结果”和上面“改之前的 2 次运行”仍是旧版本（12 项检查）的运行。
+
+更正：本节原来三处把检查数写成 18，是数错了。按下面收录的输出逐项数是 17（改之前 12 项，加新增的 5 项）；脚本每次运行固定输出这 17 项。三处都已改成 17。
 
 ### 改之后的运行（用户 48）
 
-2 次，都是 `problem_present`，退出码 1，各约 22 秒，两次的 18 项检查逐项相同。情形 A、B、C 正文都没有变化（情形 C：段落数 3→3，“本章 65 字”不变，页面没有提示）；三次同位置的 Ctrl+Shift+V 对照都贴入（情形 C 贴成 5 个有字段落，中间夹 2 个空段落）；点名 TrustedTypePolicy 的页面错误 3 条，正好情形 A、B、C 各一条。
+2 次，都是 `problem_present`，退出码 1，各约 22 秒，两次的 17 项检查逐项相同。情形 A、B、C 正文都没有变化（情形 C：段落数 3→3，“本章 65 字”不变，页面没有提示）；三次同位置的 Ctrl+Shift+V 对照都贴入（情形 C 贴成 5 个有字段落，中间夹 2 个空段落）；点名 TrustedTypePolicy 的页面错误 3 条，正好情形 A、B、C 各一条。
 
 最后一次（退出码 1）：
 
@@ -107,10 +124,16 @@
 {"script":"f28-formatted-paste","finding":"F-28","result":"problem_present","checks":[{"name":"control_plain_paste","expected":{"clipboard_types":["text/plain"],"outcome":"pasted","text_paragraphs_after":2,"chars_after":37},"actual":{"clipboard_types":["text/plain"],"outcome":"pasted","paragraphs_before":1,"paragraphs_after":2,"text_paragraphs_after":2,"chars_before":0,"chars_after":37,"count_before":"本章 0 字","count_after":"本章 38 字","body_had_focus":true,"page_says_saved":true,"page_message":null},"ok":true},{"name":"control_plain_saved","expected":{"server_paragraphs":2,"server_chars":37},"actual":{"server_paragraphs":2,"server_chars":37,"same_text":true},"ok":true},{"name":"case_a_typed_three_paragraphs","expected":{"paragraphs":3,"chars":55},"actual":{"paragraphs":3,"chars":55,"same_text":true,"page_says_saved":true},"ok":true},{"name":"case_a_copy_two_paragraphs","expected":{"selection_paragraphs":2,"clipboard_plain_paragraphs":2,"clipboard_types":"text/plain (text/html also, at the time of the finding)"},"actual":{"selection_paragraphs":2,"selection_same_text":true,"clipboard_plain_paragraphs":2,"clipboard_plain_same_text":true,"clipboard_types":["text/html","text/plain"],"clipboard_html_paragraphs":2},"ok":true},{"name":"case_a_product_copy_then_paste","expected":{"outcome":"pasted","text_paragraphs_after":2,"chars_after":37},"actual":{"outcome":"unchanged","paragraphs_before":1,"paragraphs_after":1,"text_paragraphs_after":0,"chars_before":0,"chars_after":0,"count_before":"本章 0 字","count_after":"本章 0 字","body_had_focus":true,"page_says_saved":true,"page_message":null},"ok":false},{"name":"case_a_saved","expected":{"server_text_paragraphs":2,"server_chars":37,"source_chapter_unchanged":true},"actual":{"server_text_paragraphs":0,"server_chars":0,"same_text":false,"source_chapter_unchanged":true},"ok":false},{"name":"case_a_control_same_place_plain_shortcut","expected":{"outcome":"pasted","text_paragraphs_after":2,"chars_after":37},"actual":{"outcome":"pasted","paragraphs_before":1,"paragraphs_after":3,"text_paragraphs_after":2,"chars_before":0,"chars_after":37,"count_before":"本章 0 字","count_after":"本章 39 字","body_had_focus":true,"page_says_saved":true,"page_message":null},"ok":true},{"name":"case_b_clipboard_has_html_and_plain","expected":{"clipboard_types":["text/html","text/plain"],"html_paragraphs":3,"plain_paragraphs":3},"actual":{"clipboard_types":["text/html","text/plain"],"html_paragraphs":3,"plain_paragraphs":3},"ok":true},{"name":"case_b_html_three_paragraphs_paste","expected":{"outcome":"pasted","text_paragraphs_after":3,"chars_after":56},"actual":{"outcome":"unchanged","paragraphs_before":1,"paragraphs_after":1,"text_paragraphs_after":0,"chars_before":0,"chars_after":0,"count_before":"本章 0 字","count_after":"本章 0 字","body_had_focus":true,"page_says_saved":true,"page_message":null},"ok":false},{"name":"case_b_saved","expected":{"server_text_paragraphs":3,"server_chars":56},"actual":{"server_text_paragraphs":0,"server_chars":0,"same_text":false},"ok":false},{"name":"case_b_control_same_place_plain_shortcut","expected":{"outcome":"pasted","text_paragraphs_after":3,"chars_after":56},"actual":{"outcome":"pasted","paragraphs_before":1,"paragraphs_after":5,"text_paragraphs_after":3,"chars_before":0,"chars_after":56,"count_before":"本章 0 字","count_after":"本章 60 字","body_had_focus":true,"page_says_saved":true,"page_message":null},"ok":true},{"name":"case_c_typed_three_paragraphs","expected":{"paragraphs":3,"chars":63},"actual":{"paragraphs":3,"chars":63,"same_text":true,"page_says_saved":true},"ok":true},{"name":"case_c_caret_at_end_of_second_paragraph","expected":{"paragraph":2,"collapsed":true,"chars_after_caret":0,"clipboard_is_that_of_case_b":true},"actual":{"paragraph":2,"collapsed":true,"chars_after_caret":0,"clipboard_is_that_of_case_b":true},"ok":true},{"name":"case_c_html_paste_at_end_of_second_paragraph","expected":{"outcome":"pasted","text_paragraphs_after":"5 (the first pasted paragraph joins paragraph 2) or 6","chars_after":119},"actual":{"outcome":"unchanged","paragraphs_before":3,"paragraphs_after":3,"text_paragraphs_after":3,"chars_before":63,"chars_after":63,"count_before":"本章 65 字","count_after":"本章 65 字","body_had_focus":true,"page_says_saved":true,"page_message":null},"ok":false},{"name":"case_c_saved","expected":{"server_text_paragraphs":"5 or 6","server_chars":119},"actual":{"server_text_paragraphs":3,"server_chars":63,"same_text":false},"ok":false},{"name":"case_c_control_same_place_plain_shortcut","expected":{"outcome":"pasted","text_paragraphs_after":"5 (the first pasted paragraph joins paragraph 2) or 6","chars_after":119},"actual":{"outcome":"pasted","paragraphs_before":3,"paragraphs_after":7,"text_paragraphs_after":5,"chars_before":63,"chars_after":119,"count_before":"本章 65 字","count_after":"本章 125 字","body_had_focus":true,"page_says_saved":true,"page_message":null},"ok":true},{"name":"no_page_error","expected":{"page_errors_that_name_TrustedTypePolicy":0},"actual":{"page_errors_that_name_TrustedTypePolicy":3,"by_phase":{"case_a_paste":1,"case_b_paste":1,"case_c_paste":1},"console_errors_that_name_it":3,"first_text":"Failed to execute 'createPolicy' on 'TrustedTypePolicyFactory': Policy \"ProseMirrorClipboard\" disallowed.","other_page_errors":0},"ok":false}],"project_title":"回归-F28带格式粘贴-20261226014117","ms":22475}
 ```
 
-自检 1 次（`F28_PASTE_KEYS=Control+Shift+v`，不是对 F-28 的结论）：`problem_absent`，退出码 0，18 项全部通过，页面错误 0 条，约 18 秒。
+自检 1 次（`F28_PASTE_KEYS=Control+Shift+v`，不是对 F-28 的结论）：`problem_absent`，退出码 0，17 项全部通过，页面错误 0 条，约 18 秒。
 
 ### 仍然没有覆盖的
 
-验收标准里有选区时的粘贴、Word 式内容和 12 段长文、真机 Word、刷新页面后再看（脚本用公开读取接口代替刷新）、“没有改动正文时页面要有提示”（脚本只把页面提示文字记在 `page_message` 里，不作判定）。这些与起草者“限制”一节写的一致；“贴到已有正文的段尾”现在由情形 C 覆盖（只用了情形 B 那份剪贴板，没有用产品自己复制的两段）。
+验收标准里有选区时的粘贴、Word 式内容和 12 段长文、真机 Word、带格式的单行或单段、贴入后有没有带进加粗一类格式、刷新页面后再看（脚本用公开读取接口代替刷新）、“没有改动正文时页面要有提示”（脚本只把页面提示文字记在 `page_message` 里，不作判定）。这些也写在前面“限制”一节里；“贴到已有正文的段尾”现在由情形 C 覆盖（只用了情形 B 那份剪贴板，没有用产品自己复制的两段）。
 
 `python3 harness/scan-secrets.py`：0 处命中。
+
+## 协调者另跑一次
+
+协调者另跑一次（2026-12-25 约 17:55 UTC，合成用户 48）：退出码 1。用的是现在的脚本，默认设置。协调者给出的记录是：共 17 项检查，对照通过，情形 A、B、C 不通过。记录没有逐项列出检查名；这三种情形在脚本里对应的检查是 `case_a_product_copy_then_paste`、`case_a_saved`、`case_b_html_three_paragraphs_paste`、`case_b_saved`、`case_c_html_paste_at_end_of_second_paragraph`、`case_c_saved`。这一次的输出原文没有收进本文件；`no_page_error`（只作记录、不影响结论的那一项）这一次的结果因此不写在这里。
+
+之后的一次重跑有记录：`regression/rerun-check.json`（`python3 harness/rerun-check.py`，2026-12-25 18:12 UTC，合成用户 48，现在的脚本）。结果 `problem_present`，退出码 1，共 17 项检查，10 项通过，7 项不通过：上面列的 6 项，加上 `no_page_error`。

@@ -145,8 +145,53 @@ def run(study=STUDY, quiet=False):
             ok = done.returncode == 0
             detail += "; browser open: " + (done.stdout.strip() or done.stderr.strip())[:200]
     check(checks, "dashboard_opens", ok, detail)
+    # A sample of the regression suite ran again on the study instance, and each result equals the recorded result.
+    rerun = metrics.load_json(os.path.join(study, "regression", "rerun-check.json")) or {}
+    samples = rerun.get("samples") or []
+    kinds = {(s.get("kind"), s.get("recorded_result")) for s in samples}
+    need = {("sequence", "pass"), ("sequence", "fail"), ("script", "problem_present")}
+    ok = bool(samples) and all(s.get("agrees") for s in samples) and need <= kinds and rerun.get("sha") == data.get("sha")
+    check(checks, "regression_rerun_agrees", ok,
+          (f"{len(samples)} samples ran again at {rerun.get('ran_at')}; each result equals the recorded result" if ok else
+           "regression/rerun-check.json is absent (run python3 harness/rerun-check.py)" if not samples else
+           f"not agree: {[s.get('id') for s in samples if not s.get('agrees')]}; kinds {sorted(map(str, kinds))}; sha {rerun.get('sha')}"))
     absent = [d for d in DELIVERABLES if not os.path.exists(os.path.join(study, d))]
     check(checks, "deliverables_present", not absent, f"missing: {absent}" if absent else "all present")
+    # The result package is the package of the reports as they are now, it has the evidence of each finding, and it
+    # has no run state. verification.json and the dashboard are written after this check, so they are not compared.
+    package = os.path.join(study, "StoryOS-Study-Results.zip")
+    problems = []
+    try:
+        import zipfile
+        with zipfile.ZipFile(package) as archive:
+            names = set(archive.namelist())
+            prefix = "storyos-author-study-01/"
+            for name in ("REPORT.md", "PRODUCT-INSIGHTS.md", "FINDINGS.md", "findings.json", "NEXT.md", "README.md", "BLOCKED.md"):
+                if prefix + name not in names:
+                    problems.append(f"{name} is not in the package")
+                elif archive.read(prefix + name) != open(os.path.join(study, name), "rb").read():
+                    problems.append(f"{name} in the package is older than the file")
+            for name in ("verification.json", "dashboard/index.html", "PACKAGE.md", "regression/rerun-check.json"):
+                if prefix + name not in names:
+                    problems.append(f"{name} is not in the package")
+            evidence = set()
+            for finding in findings.get("findings", []):
+                for item in finding.get("evidence") or []:
+                    path = ((item.get("path") or item.get("file") or "") if isinstance(item, dict) else str(item)).split("#")[0].strip()
+                    if path and os.path.isfile(os.path.join(study, path)):
+                        evidence.add(path)
+            gone = sorted(e for e in evidence if prefix + e not in names)
+            if gone:
+                problems.append(f"{len(gone)} evidence files of findings are not in the package, for example {gone[:3]}")
+            forbidden = [n for n in names if "/run/" in n or n.endswith(".env") or n.endswith("sessions.json") or "node_modules/" in n]
+            if forbidden:
+                problems.append(f"forbidden files: {forbidden[:3]}")
+            evidence_count = len(evidence)
+    except (FileNotFoundError, zipfile.BadZipFile) as error:
+        problems.append(f"cannot open the package: {error}")
+        evidence_count = 0
+    check(checks, "package_current", not problems, "; ".join(problems) if problems else
+          f"the package has the reports as they are now and the {evidence_count} evidence files of the findings; no run state")
 
     passed = all(c["pass"] for c in checks)
     minimum = (inst["total"] >= MINIMUM["instances"] and len(inst["by_group"]) == 5

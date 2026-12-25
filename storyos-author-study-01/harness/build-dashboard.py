@@ -611,8 +611,9 @@ def findings_data(instances):
             "strength": brief.get("evidence_strength"), "caveats": short("caveats", item.get("limits")),
             "design": short("design", item.get("design_intent")), "decision": short("decision", item.get("author_decision")),
             "severity_note": item.get("severity_note"),
-            "known": (lambda k: (k.get("label", "") + "。" + k.get("note", "")
-                                  + ("　相关记录：" + "；".join("#%s（%s）" % (x.get("number"), x.get("state")) for x in k.get("refs", [])) if k.get("refs") else ""))
+            "known": (lambda k: (k.get("label", "").replace("产品仓库里", "") + "。" + (k.get("plain") or k.get("note", ""))
+                                 + (" 主要的记录：" + "、".join((f"ADR {int(r['number']):04d}" if str(r.get("kind", "")).lower() == "adr" else f"#{r['number']}") for r in k["refs"][:4]) + "。" if k.get("refs") else "")
+                                 + " 文字检索，不是证明；逐条依据见完整记录。")
                       if isinstance(k, dict) and k.get("label") else None)(item.get("known")),
             "full_record": evidence_item(full_record, None) if full_record and os.path.exists(path_of(*full_record.split("/"))) else None,
             "id": item.get("id"), "title": item.get("title"), "category": item.get("category"),

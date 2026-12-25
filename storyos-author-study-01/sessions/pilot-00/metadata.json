@@ -1,0 +1,22 @@
+{
+ "session": "pilot-00",
+ "kind": "pilot",
+ "mode": "pilot",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:18:59.097Z",
+ "last_event_at": "2026-12-25T14:22:35.881Z",
+ "events": 46,
+ "browser_contexts": 2,
+ "browser": "Chromium via Playwright, private context, zh-CN; headless",
+ "link_type": "real_model",
+ "assistant_requests_in_trace": 3,
+ "assistant_requests_in_net": 3,
+ "usage_recorded": true,
+ "model": "app default (see BASELINE.md)",
+ "findings_that_name_this_session": [],
+ "context_independence": null,
+ "verdict": null,
+ "second_reader_record": null,
+ "counts_as_author_instance": false,
+ "written_by": "harness/write-repro-metadata.py"
+}

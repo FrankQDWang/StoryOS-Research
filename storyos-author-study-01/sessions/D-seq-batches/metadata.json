@@ -1,0 +1,22 @@
+{
+ "session": "D-seq-batches",
+ "kind": "sequence_run_logs",
+ "mode": "fixed_seed_sequences",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": null,
+ "last_event_at": null,
+ "events": 0,
+ "browser_contexts": null,
+ "browser": null,
+ "link_type": "no_assistant_request",
+ "assistant_requests_in_trace": 0,
+ "assistant_requests_in_net": 0,
+ "usage_recorded": false,
+ "model": null,
+ "findings_that_name_this_session": [],
+ "context_independence": null,
+ "verdict": null,
+ "second_reader_record": null,
+ "counts_as_author_instance": false,
+ "written_by": "harness/write-repro-metadata.py"
+}

@@ -21,7 +21,7 @@ def load_json(path, default=None):
     try:
         with open(path, encoding="utf-8") as file:
             return json.load(file)
-    except (FileNotFoundError, json.JSONDecodeError):
+    except (FileNotFoundError, NotADirectoryError, json.JSONDecodeError):
         return default
 
 
@@ -65,6 +65,8 @@ def task_windows(events):
 
 
 def session_record(directory):
+    if not os.path.isdir(directory):
+        return None
     meta = load_json(os.path.join(directory, "metadata.json"))
     if not meta or meta.get("group") not in list("ABCDE"):
         return None
@@ -149,6 +151,8 @@ def summary():
     experiments = [r["session"] for r in done if r["group"] == "C" and r["real_model_runs"] >= 3]
     controls = []
     for directory in sorted(glob.glob(os.path.join(STUDY, "sessions", "CTL-*"))):
+        if not os.path.isdir(directory):
+            continue
         trace = load_lines(os.path.join(directory, "trace.jsonl"))
         real = [t for t in trace if any((u or {}).get("kind") == "reported" for u in t.get("usage", []))]
         if len(real) >= 3 and os.path.exists(os.path.join(directory, "result.json")):

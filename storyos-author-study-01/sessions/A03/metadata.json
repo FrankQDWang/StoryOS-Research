@@ -1,0 +1,55 @@
+{
+ "session": "A03",
+ "group": "A",
+ "persona": "P16",
+ "persona_name": "低耐心作者",
+ "user_index": 3,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T13:29:47.683091+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "记下突发灵感，找人商量下一幕，明天能再找到。",
+ "material": "one-line seed",
+ "preload": null,
+ "abandon_condition": "找不到入口时最多再试一次，然后换替代办法；替代办法也不行就退出",
+ "tasks": [
+  {
+   "id": "T1",
+   "intent": "把刚冒出来的灵感记下来：用自己的话写成至少两段、合计不少于 120 字的开头正文。",
+   "completion": "这些文字出现在作品的正文里，你能在屏幕上读到它们。"
+  },
+  {
+   "id": "T2",
+   "intent": "你不知道下一幕怎么写，想找人商量。在这个网站里设法得到关于“下一幕”的建议。",
+   "completion": "你在屏幕上读到至少一个可以照着写的下一幕建议，并且你明确表态要哪个、不要哪个。"
+  },
+  {
+   "id": "T3",
+   "intent": "把你决定的下一幕落到稿子上（自己写，或用网站给的文字再改，由你的画像决定），不少于 100 字。",
+   "completion": "新的一幕出现在正文里，并且是你认可的版本；你没要的内容不在正文里。"
+  },
+  {
+   "id": "T4",
+   "intent": "今天要走了。离开前，只凭屏幕上看得见的东西判断：刚才写的东西保存了吗？",
+   "completion": "你能指出屏幕上哪一处让你确信已经保存。指不出来就如实记为失败，并写下你实际看到了什么。"
+  },
+  {
+   "id": "T5",
+   "intent": "第二天回来（用工具的 reopen 命令，它会关掉浏览器再打开网站首页）。找到昨天那部作品和你写的正文。",
+   "completion": "你在屏幕上读到昨天的正文，并与你自己记下的原文逐字核对一致。"
+  },
+  {
+   "id": "T6",
+   "intent": "找到昨天和“商量的对象”说过的话，看它是否还在，然后接着问一句“那再下一幕呢”。",
+   "completion": "你在屏幕上读到昨天的讨论内容，并得到一条接着昨天讨论的新回复（不需要你把昨天的内容重新讲一遍）。"
+  }
+ ],
+ "budget_actions": 90
+}

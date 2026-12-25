@@ -1,0 +1,124 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "失声的播音" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2ad67-7331-7532-9992-a4ba1b78b66d/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e77]
+      - generic [aria-hidden] [ref=e79] [cursor=pointer]
+      - generic [ref=e85]:
+        - paragraph [ref=e86]: 小城只有一个配音演员，叫沈禾。入冬那天早上，她张开嘴想跟卖豆浆的打声招呼，喉咙里却一点声音也没有，像一口被人抽干了水的井。医生说不出原因，只让她回家歇着，别着急。
+        - paragraph [ref=e87]: 可是傍晚六点，巷口小卖部的收音机照常响了。播的是今天的天气，今天的菜价，还有今天刚出的寻人启事，念稿的正是她的声音。沈禾站在柜台前，手里攥着找回来的零钱，一个字也说不出，只能听着自己把明天的节目预告念完。
+        - paragraph [ref=e88]: 广播站的后门没有锁。沈禾没去值班室，她顺着走了十年的楼梯直接上了二楼，推开播音室的门。桌上的稿子叠得整整齐齐，话筒罩还是她上周洗过的那只。
+        - paragraph [ref=e89]: 架子上的带子都按规矩贴着标签，日期，栏目，播音员，一盘不落。只有录音机旁边单放着一盘，白色的标签上什么也没写。她拿起来掂了掂，带子是满的，已经录到了头。她没有按播放键，把它揣进了大衣口袋。
+      - paragraph [ref=e90]
+      - generic [ref=e91]: 本章 349 字
+    - complementary "写作助手对话" [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - strong [ref=e98]: 写作助手
+          - button "新对话" [ref=e99] [cursor=pointer]
+          - button "历史对话" [ref=e102] [cursor=pointer]
+        - generic [ref=e106]:
+          - paragraph [ref=e123]:
+            - generic [ref=e124]: 那再下一幕呢
+          - generic [ref=e125]:
+            - paragraph [ref=e127]: 我刚写了第一章开头，不知道下一幕怎么写。请只给我两三个下一幕的方向建议，说清楚每个方向里发生什么。不要改动我的正文，我自己来写。
+            - button "用时 44 秒 · 做了 1 步" [ref=e130] [cursor=pointer]
+            - generic [ref=e133]:
+              - paragraph [ref=e134]:
+                - text: 基于开头已有的两个事实——她今天早上失声，而收音机里的“她”播的是
+                - strong [ref=e135]: 今天
+                - text: 的内容——下一幕可以往这三个方向走：
+              - paragraph [ref=e136]:
+                - strong [ref=e137]: 方向一：去广播站，撞见“自己”的痕迹
+                - text: 沈禾冲到广播站找值班的人，想搞清今天的节目是谁录的。排班表、磁带标签、进出登记全都写着她的名字，同事也说她下午亲自来过，还照常跟大家打了招呼。她说不出话辩解。转折是她在播音…〔共159字符〕
+              - paragraph [ref=e138]:
+                - strong [ref=e139]: 方向二：咬住那则寻人启事
+                - text: 她意识到节目里最反常的是“今天刚出的寻人启事”——她不可能录过。她找小卖部老板、居委会或派出所，问是谁送来的稿子。送稿人的描述越来越像她：同样的外套、同样的声音，甚至知道她…〔共144字符〕
+              - paragraph [ref=e140]:
+                - strong [ref=e141]: 方向三：声音先回到了家里
+                - text: 她没有声张，先回家，却发现“她”已经介入了她的私人生活：电话里有她白天发出去的语音，家人或邻居引用她今天说过的话，有人按“她”的约定正在赶来。另一个沈禾正用她的声音重新安排…〔共154字符〕
+              - paragraph [ref=e142]: 我个人更倾向方向二：它直接利用了“寻人启事”这个已埋下的钩子，也能自然地把悬念从“谁在播音”推向“谁在找她”。你想沿哪个方向写？或者想把其中两个揉在一起也可以告诉我。
+            - paragraph [ref=e143]: 用了技能：先对齐再动笔
+            - generic [ref=e144]:
+              - button "复制" [ref=e145] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e216] [cursor=pointer]
+              - time [ref=e152]: 3 分钟前
+          - generic [ref=e188]:
+            - paragraph [ref=e190]: 我要方向一，去广播站。但我只取其中一个细节：播音室里那盘没标日期的带子。字条、同事说她下午来过、红灯亮起这些我先不用。方向二和方向三我不要。这一幕我自己写，你不要替我写正文，也不要改我的稿子。
+            - generic [ref=e191]:
+              - paragraph [ref=e192]: 这一场只保留“广播站”和“没标日期的带子”：
+              - list [ref=e193]:
+                - listitem [ref=e194]:
+                  - strong [ref=e195]: 任务
+                  - text: ：让沈禾从“听见自己的声音”走到“找到声音的实物来源”，把怪事推进到可追查的物件上。
+                - listitem [ref=e196]:
+                  - strong [ref=e197]: 视角与冲突
+                  - text: ：仍贴沈禾写。她失声，无法向门卫或值班人员解释来意，只能靠旧习惯、工作证或熟悉路线进入播音室。
+                - listitem [ref=e198]:
+                  - strong [ref=e199]: 转折
+                  - text: ：她在今天播出的磁带、稿件或录音设备附近，发现一盘没有日期、没有节目名的带子；它和站内按规矩标注的磁带都不一样。
+                - listitem [ref=e200]:
+                  - strong [ref=e201]: 结尾事件
+                  - text: ：她确认周围无人后，把带子放进录音机，按下播放键；场景停在她等待磁带转动、还没放出内容的一瞬。
+                - listitem [ref=e202]:
+                  - strong [ref=e203]: 保留前文事实
+                  - text: ：她今天早上失声；傍晚六点的节目包含当天天气、菜价、寻人启事和明天预告；声音确实是她的。
+              - paragraph [ref=e204]: 这个框架可以吗？尤其结尾是停在“按下播放键”，还是让她先在带盒上发现别的异样，再决定要不要听？
+            - generic [ref=e205]:
+              - button "复制" [ref=e206] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e219] [cursor=pointer]
+              - time [ref=e210]: 2 分钟前
+          - generic [ref=e153]:
+            - paragraph [ref=e155]: 那再下一幕呢
+            - generic [ref=e222]:
+              - paragraph [ref=e223]:
+                - text: 她已经把带子带走，下一幕最自然的问题是：
+                - strong [ref=e224]: 她在哪里、用什么方式听，以及先听到什么。
+                - text: 可以有三个走向：
+              - paragraph [ref=e225]:
+                - strong [ref=e226]: 方向一：回家独自听
+                - text: 她避开熟人，带着带子回家，用自己的录音机倒回开头。磁带里先是她熟悉的试音、空白和剪辑痕迹，随后出现今天傍晚的节目，证明声音来自这盘带子。转折是节目播完后，磁带还没走完，里面的“她”开始说一段从未播出的话，像是知道有人会在事后听。
+              - paragraph [ref=e227]:
+                - strong [ref=e228]: 方向二：不敢直接听，先找人确认
+                - text: 她怕在广播站被人发现，也怕一个人面对，于是去找站里唯一懂录音设备的人，或一个不会多问的老同事。她失声，只能靠纸笔、手势说明来意。对方检查磁带后发现技术上不合理的地方：录制时…〔共138字符〕
+              - paragraph [ref=e229]:
+                - strong [ref=e230]: 方向三：带子先逼她处理现实问题
+                - text: 她离开广播站时差点被人发现，或回到家才想起这种磁带不能在普通录音机上随便听，可能洗掉内容。她必须藏好带子、借设备、避开今晚可能来找她的人。这一幕不让磁带发声，而是让她为“听…〔共136字符〕
+              - paragraph [ref=e231]:
+                - text: 我建议选
+                - strong [ref=e232]: 方向一
+                - text: ：前面节奏很稳，下一幕应该尽快让读者听到带子的内容，不要把悬念拖得太久。你希望磁带给她的是“解释”、"威胁”，还是“另一个人的寻人线索”？
+            - generic [ref=e234]:
+              - button "复制" [ref=e235] [cursor=pointer]
+              - button "重新生成" [ref=e239] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e243] [cursor=pointer]
+              - time [ref=e246]: 刚刚
+        - generic [ref=e108]:
+          - textbox "给写作助手的消息" [active] [ref=e109]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e111] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e112] [cursor=pointer]

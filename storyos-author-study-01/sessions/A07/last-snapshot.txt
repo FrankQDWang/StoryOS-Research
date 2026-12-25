@@ -1,0 +1,116 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "夜班化妆师" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2ad67-7665-7710-b578-eeea7939cbb3/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e77]
+      - generic [aria-hidden] [ref=e79] [cursor=pointer]
+      - generic [ref=e87]:
+        - paragraph [ref=e88]: 夜里十一点四十，殡仪馆的后门又响了一次。林晚把手里的粉扑放下，签了接收单。今晚送来的是位六十多岁的老人，身上没有证件，只在腕上系着一根褪色的红绳。
+        - paragraph [ref=e89]: 她照例先给逝者擦手。老人的右手攥得很紧，她一根一根把手指掰开，掌心里躺着一枚生了锈的校徽，上面的字还认得出：向阳路小学。背面用小刀刻着两个歪歪扭扭的字，是她自己的名字。那是她三年级时丢的那一枚。
+        - paragraph [ref=e90]: 她换了一条热毛巾，从额头擦起。擦到左边眉骨的时候，毛巾底下露出一道旧疤，把眉毛断成两截。她的手停在那里，没有再往下。
+        - paragraph [ref=e91]: 向阳路小学门口有一个修鞋摊，摊主是个断眉的老头，一年四季坐在一张小马扎上，嘴里含着几颗鞋钉。她的凉鞋带子断过三回，都是他钉好的，一回也没有收过钱。
+        - paragraph [ref=e92]: 她低头去看他手腕上那根褪色的红绳，又看那只手。虎口上的老茧还在，就是这只手，当年握着钉锤，一下一下敲在她的鞋底上。
+        - paragraph [ref=e93]: “修鞋的爷爷。”她轻轻叫了一声。化妆间里只有灯管在响，热毛巾还按在他的眉骨上，慢慢凉下去。
+      - paragraph [ref=e94]
+      - generic [ref=e95]: 本章 408 字
+    - complementary "写作助手对话" [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - strong [ref=e102]: 写作助手
+          - button "新对话" [ref=e103] [cursor=pointer]
+          - button "历史对话" [ref=e106] [cursor=pointer]
+        - generic [ref=e110]:
+          - paragraph [ref=e127]:
+            - generic [ref=e128]: 那再下一幕呢
+          - generic [ref=e129]:
+            - paragraph [ref=e131]: 我刚写了开头，下一幕不知道怎么写。能给我两三个下一幕的方向吗？每个简单说说会发生什么。
+            - generic [ref=e132]:
+              - paragraph [ref=e133]: 开头的钩子很集中：无身份的死者、红绳、攥在手心的、林晚童年丢失的校徽。下一幕可以从这三样东西里选一样先发力，给你三个方向：
+              - paragraph [ref=e134]:
+                - strong [ref=e135]: 方向一：先走程序，让"不对劲"从流程里露出来
+                - text: 下一幕写林晚按规定上报无名遗体，却发现接收单或接尸记录有问题：车号对不上、送人的单位说今晚没派过车，或者监控里老人是自己走到后门口的。她回到工作台再看那只手，指缝里还留着一…〔共150字符〕
+              - paragraph [ref=e136]:
+                - strong [ref=e137]: 方向二：校徽撬开童年记忆
+                - text: 下一幕从她继续给老人擦脸、整理仪容开始。老人的脸让她想起小时候某个人：学校门口修鞋的老头、捡废品的人，或是某个她已经记不清名字的邻居。中间穿插她三年级丢校徽那天的短回忆——…〔共186字符〕
+              - paragraph [ref=e138]:
+                - strong [ref=e139]: 方向三：夜里来人，把危险带进殡仪馆
+                - text: 下一幕让后门再响一次，或电话先响：有人打听今晚是不是送来一个腕系红绳的老人。来人认尸时不看脸，先看手，发现校徽已经不在，脸色变了；或者对方张口就能说出校徽背面刻的字。林晚出…〔共173字符〕
+              - paragraph [ref=e140]: 三个方向也可以接在一起用：先在程序里发现异常（一），查的过程中唤起童年（二），第三幕前后让找上门的人出现（三）。你想往哪种气质走——现实办案、往事情感，还是带点危险的悬疑？我可以就其中一个往下捋具体的场景 beats。
+            - generic [ref=e141]:
+              - button "复制" [ref=e142] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e199] [cursor=pointer]
+              - time [ref=e149]: 4 分钟前
+          - generic [ref=e178]:
+            - paragraph [ref=e180]: 我要方向二：她给老人擦脸的时候认出他是当年学校门口修鞋的老头。方向一和方向三我不要，不想写成办案或者惊悚。正文我自己写，你不用替我写，只告诉我这一幕最该落在哪个画面上收尾。
+            - generic [ref=e181]:
+              - paragraph [ref=e182]:
+                - text: 这一幕最该收在
+                - strong [ref=e183]: "\"人被认出来\"的那个动作上，而不是认出之后的解释"
+                - text: 。
+              - paragraph [ref=e184]: 具体画面可以是：她擦脸的手停住，毛巾还按在老人额头或眉骨上，那块她小时候天天看见的特征（一道旧疤、断眉、或缺了角的门牙）露出来。她没有立刻说出全…〔共162字符，可用 read e184 读全文〕
+              - paragraph [ref=e185]: 可以再往前压一步，让画面更重：她低头看见他手腕上那根褪色的红绳，想起修鞋摊、钉锤和这只手。但点到画面为止，不要接着写"原来这些年……"或她决定去查什么。
+              - paragraph [ref=e186]:
+                - text: 校徽先别急着在这一幕处理（比如放回他手心、收起来），那是下一幕的动作。这一幕的任务只是：
+                - strong [ref=e187]: 一个陌生死者重新变成了她认识的人。
+            - generic [ref=e188]:
+              - button "复制" [ref=e189] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e202] [cursor=pointer]
+              - time [ref=e193]: 2 分钟前
+          - generic [ref=e150]:
+            - paragraph [ref=e152]: 那再下一幕呢
+            - generic [ref=e205]:
+              - paragraph [ref=e206]:
+                - text: 认出人之后，再下一幕要回答的是
+                - strong [ref=e207]: "\"这枚校徽怎么会在他手里\""
+                - text: ，但最好不直接解释，而是让她先做完手上的活，记忆自己浮上来。给你三个落点：
+              - paragraph [ref=e208]:
+                - strong [ref=e209]: 方向一：回到丢校徽那天
+                - text: 她把校徽从托盘里拿起来，想起三年级丢它的具体场景——不是丢在地上找不到，而是一次她不想回忆的事：被同学欺负、被罚站、或家里出事那天，她在校门口哭，老头把她的鞋修好，校徽可能…〔共148字符〕
+              - paragraph [ref=e210]:
+                - strong [ref=e211]: 方向二：补完老人的后半生
+                - text: 她用手机查、或第二天去向阳路小学旧址。学校可能早拆了，修鞋摊也不在，但有人记得他：校门口修路、老摊被清走之后，他还在附近待了很多年，逢人就问一个名字。这一幕落在她发现
+                - strong [ref=e212]: 他找她找了很久
+                - text: ，而她这些年再没从那条门口走过。
+              - paragraph [ref=e213]:
+                - strong [ref=e214]: 方向三：仪式本身
+                - text: 她决定亲自给他做完整场整容，不把他当无名逝者交给流程。擦手、穿鞋的时候，她发现他脚上是一双补了又补的旧鞋，鞋里垫着剪小的旧报纸。她慢慢把妆容做完，像当年他一下下钉她的鞋带。这一幕落在她给他系好鞋带、或把校徽放回他胸前的位置——
+                - strong [ref=e215]: 物归原主，还是陪他走，由她选。
+              - paragraph [ref=e216]: 我个人会把一和三接在一起：先用校徽把那天的记忆撬开（一），情绪不在回忆里说完，回到手上，让她用一场完整的整容回应他当年的三次免费修鞋（三）。方向二可以放到再后面，作为她走出殡仪馆之后的行动。
+              - paragraph [ref=e217]:
+                - text: 这一幕的收尾画面，建议落在
+                - strong [ref=e218]: 她把校徽放回去的那个动作
+                - text: 上：她做了选择，但不说为什么，读者跟着那只手明白。
+            - generic [ref=e220]:
+              - button "复制" [ref=e221] [cursor=pointer]
+              - button "重新生成" [ref=e225] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e229] [cursor=pointer]
+              - time [ref=e232]: 刚刚
+        - generic [ref=e112]:
+          - textbox "给写作助手的消息" [active] [ref=e113]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e115] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e116] [cursor=pointer]

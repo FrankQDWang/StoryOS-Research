@@ -1,0 +1,173 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "慢七分钟的钟" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2ad64-fc7c-7441-be74-0c875d566a66/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e77]
+      - generic [aria-hidden] [ref=e79] [cursor=pointer]
+      - generic [ref=e85]:
+        - paragraph [ref=e86]: 老周的钟表铺开在镇子西头，四十年没挪过地方。这天早上他去邮局取零件，抬头看见邮局墙上的挂钟，比他腕上的表慢了七分钟。他没在意，只当是邮局的钟该上油了。
+        - paragraph [ref=e87]: 可是回来的路上，粮店的钟、车站的钟、学校钟楼上的大钟，全都慢了七分钟，一分不多，一分不少。他站在铺子门口，看着满墙走得整整齐齐的钟，忽然想起来，昨天夜里妻子咽气的时候，他看过一眼表，正是七分钟以前的那个时刻。
+        - paragraph [ref=e88]: 天刚擦黑，殡仪馆来了两个人，进门先问：“老太太是几时几分走的？我们要按时辰排堂。”老周张了张嘴，低头看表，又抬头看墙上的钟，两边差着七分钟，他不知道该报哪一个。
+        - paragraph [ref=e89]: 他转身进了里屋，在妻子枕头底下摸到那只旧怀表。她病着的这半年，手里一直攥着它。表盖一掀开，秒针还在一格一格地走，可是指的时刻，正和镇上所有的钟一样，比他腕上的表慢七分钟。老周把怀表贴在耳朵上，听了很久。
+      - paragraph [ref=e90]
+      - generic [ref=e91]: 本章 363 字
+    - complementary "写作助手对话" [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - strong [ref=e98]: 写作助手
+          - button "新对话" [ref=e99] [cursor=pointer]
+          - button "历史对话" [ref=e102] [cursor=pointer]
+        - generic [ref=e106]:
+          - paragraph [ref=e123]:
+            - generic [ref=e124]: 那再下一幕呢
+          - generic [ref=e125]:
+            - paragraph [ref=e127]: 我写了个开头，不知道下一幕该怎么写，你能给我几个建议吗？
+            - button "用时 1 分 52 秒 · 做了 1 步" [ref=e130] [cursor=pointer]
+            - generic [ref=e133]:
+              - paragraph [ref=e134]: 下面给你三个下一幕的走向，每个都按“这场戏干什么、冲突、转折、收尾事件”列清楚。视角都建议继续压住老周，不要急着解释七分钟是怎么回事。
+              - paragraph [ref=e135]:
+                - strong [ref=e136]: 方向一：到底是谁的钟错了（现实派反证）
+              - list [ref=e137]:
+                - listitem [ref=e138]: 要做的事：把悬念从“全镇的钟”逼到老周自己身上。
+                - listitem [ref=e139]: 冲突：第一个顾客进店取修好的钟，老周拿它对自己的表，发现顾客的钟也“慢七分钟”；顾客却说刚跟电报局的报时对过，分秒不差。
+                - listitem [ref=e140]: 转折：老周去火车站听广播报时——整个镇子都对，只有他腕上的表快了七分钟，从妻子咽气那一刻起。
+                - listitem [ref=e141]: 收尾事件：他回到满墙的钟前，一只一只看过去，所有钟都走得正常；他摘下腕上的表，放在柜台上，表还在走。
+              - paragraph [ref=e142]:
+                - strong [ref=e143]: 方向二：死亡证明上的时间（社会关系派）
+              - list [ref=e144]:
+                - listitem [ref=e145]: 要做的事：让“七分钟”从钟表的怪事变成一件会惹麻烦的实事。
+                - listitem [ref=e146]: 冲突：老周去派出所给妻子办死亡证明，户籍员问咽气的准确时辰。他报的时间和邻居、医生记录的时间差了七分钟，对方让他想清楚，说时辰要入档，牵涉出殡和保险。
+                - listitem [ref=e147]: 转折：档案员翻出存根，说了一句类似“你昨天夜里不是已经来问过一次了？”——那时妻子还没咽气。
+                - listitem [ref=e148]: 收尾事件：老周拿着写错时间的证明走出派出所，听见镇广播整点报时，比他的表晚七分钟，满街的人都按那个时间活着。
+              - paragraph [ref=e149]:
+                - strong [ref=e150]: 方向三：妻子留下的那只钟（家庭/灵异派）
+              - list [ref=e151]:
+                - listitem [ref=e152]: 要做的事：把怪事和妻子本人拴在一起，给故事一个情感核。
+                - listitem [ref=e153]: 冲突：殡仪馆的人来抬人，问几时几分走的，要按时辰排堂；老周答不上来，因为他的表和屋里所有的钟对不上。他翻妻子的遗物，想起她卧病期间一直攥着一只旧怀表。
+                - listitem [ref=e154]: 转折：怀表停在七分钟前的那个时刻——不是停了，是它在走，却比全镇的钟慢七分钟，像妻子把自己留在了那七分钟里。
+                - listitem [ref=e155]: 收尾事件：他给怀表上弦，表针没有动；墙上、街上、钟楼的钟声却在同一刻一起响了，报的是妻子咽气的那个时辰。
+              - paragraph [ref=e156]:
+                - text: 我个人倾向
+                - strong [ref=e157]: 方向一
+                - text: ：它不急于给灵异解释，而是把恐怖落在一个很小的动作上——摘下自己的表。方向二适合往长篇悬疑走，方向三适合往情感和志怪走。
+              - paragraph [ref=e158]: 你想沿哪条往下写？也可以把两条揉在一起，比如先用方向一的“摘表”收尾，第二场再进派出所。定下后我再按这个思路写出正文。
+            - paragraph [ref=e159]: 用了技能：先对齐再动笔
+            - generic [ref=e160]:
+              - button "复制" [ref=e161] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e236] [cursor=pointer]
+              - time [ref=e168]: 5 分钟前
+          - generic [ref=e206]:
+            - paragraph [ref=e208]: 我要方向三，妻子留下的那只怀表。方向一和方向二我不要。这一幕我想自己动手写，你先不用替我写正文。
+            - generic [ref=e209]:
+              - paragraph [ref=e210]: 好，那就只对方向三的思路，不写正文。
+              - list [ref=e211]:
+                - listitem [ref=e212]:
+                  - strong [ref=e213]: 这一幕的任务：
+                  - text: 把“七分钟”从街上的怪事收回到妻子身上，让一只怀表成为她留下的具体东西。
+                - listitem [ref=e214]:
+                  - strong [ref=e215]: 视角：
+                  - text: 仍然贴着老周，只写他看见、碰到、听见的，不解释怀表为什么这样。
+                - listitem [ref=e216]:
+                  - strong [ref=e217]: 谁要什么、阻碍是什么：
+                  - text: 殡仪馆或来帮忙的人要一个准确时辰，好安排入殓；老周想用自己的表确认，却发现表和屋里、镇上的钟全都差着七分钟。
+                - listitem [ref=e218]:
+                  - strong [ref=e219]: 转折：
+                  - text: 他在妻子遗物中找到那只旧怀表。它不是停了，而是在走；它的时刻比全镇慢七分钟，正好停在他记忆里妻子咽气的那个时刻。
+                - listitem [ref=e220]:
+                  - strong [ref=e221]: 结尾事件：
+                  - text: 老周给怀表上弦，表针没有应声往前走；与此同时，铺子里外的钟声一起报时。
+                - listitem [ref=e222]:
+                  - strong [ref=e223]: 保留的事实：
+                  - text: 钟表铺在镇子西头、四十年未搬；慢七分钟的钟包括邮局、粮店、车站、学校钟楼；妻子昨夜刚咽气；老周是在她咽气时看过自己的表。
+              - paragraph [ref=e224]: 这个思路对吗？如果对，你就按它自己写；哪里要换，比如殡仪馆的人改成亲戚、怀表的位置或结尾的钟声，你告诉我，我再帮你调。
+            - generic [ref=e225]:
+              - button "复制" [ref=e226] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e239] [cursor=pointer]
+              - time [ref=e230]: 3 分钟前
+          - generic [ref=e169]:
+            - paragraph [ref=e171]: 那再下一幕呢
+            - generic [ref=e242]:
+              - paragraph [ref=e243]: 可以。这一幕最好先接住屋里那两个殡仪馆的人，不要立刻跳去别处。给你三个接戏方向：
+              - paragraph [ref=e244]:
+                - strong [ref=e245]: 方向一：他替妻子报时（情感落点）
+              - list [ref=e246]:
+                - listitem [ref=e247]:
+                  - strong [ref=e248]: 任务：
+                  - text: 让老周在“自己看见的死亡时间”和“妻子怀表上的时间”之间做选择。
+                - listitem [ref=e249]:
+                  - strong [ref=e250]: 冲突：
+                  - text: 外头的人催着要时辰，他手里有两个时间，相差七分钟；报哪个，就等于承认哪个是真的。
+                - listitem [ref=e251]:
+                  - strong [ref=e252]: 转折：
+                  - text: 他最后报了怀表上的时间。殡仪馆的人记下单子，说这个时辰刚好能排上堂，像那边早就按这个时间留了位置。
+                - listitem [ref=e253]:
+                  - strong [ref=e254]: 结尾事件：
+                  - text: 人把妻子抬走后，老周把腕上的表摘下来，没有调它，只把怀表合上，放进妻子枕过的地方。
+              - paragraph [ref=e255]:
+                - strong [ref=e256]: 方向二：他打开怀表后盖（悬疑落点）
+              - list [ref=e257]:
+                - listitem [ref=e258]:
+                  - strong [ref=e259]: 任务：
+                  - text: 用修表匠的手艺，把怪事往“这只表为什么慢七分钟”上推一步。
+                - listitem [ref=e260]:
+                  - strong [ref=e261]: 冲突：
+                  - text: 他先应付殡仪馆的人，说时辰还要再核对；等人走后，他凭四十年的经验检查怀表，认为自己一定能找出毛病。
+                - listitem [ref=e262]:
+                  - strong [ref=e263]: 转折：
+                  - text: 机芯没有任何问题。他在后盖内侧看见自己年轻时刻的记号，或者一张泛黄的修表凭据，才想起这只表从很久以前就被他调慢过七分钟。
+                - listitem [ref=e264]:
+                  - strong [ref=e265]: 结尾事件：
+                  - text: 他抬头看满墙的钟，所有钟都按怀表的节奏走着；他第一次意识到，不是怀表跟着镇子变慢，是镇子跟着这只表变慢了。
+              - paragraph [ref=e266]:
+                - strong [ref=e267]: 方向三：等七分钟过去（志怪落点）
+              - list [ref=e268]:
+                - listitem [ref=e269]:
+                  - strong [ref=e270]: 任务：
+                  - text: 把“七分钟”写成一段还没有走完的时间。
+                - listitem [ref=e271]:
+                  - strong [ref=e272]: 冲突：
+                  - text: 老周迟迟不报时辰。他盯着腕表，等镇上的钟和怀表走到昨夜妻子咽气的那个时刻；殡仪馆的人只当他伤心糊涂，不断催他。
+                - listitem [ref=e273]:
+                  - strong [ref=e274]: 转折：
+                  - text: 当怀表走到那个时刻，里屋传来一声很轻的响动，像妻子攥了半年的手终于松开。
+                - listitem [ref=e275]:
+                  - strong [ref=e276]: 结尾事件：
+                  - text: 老周这才开口报时。他报的不是昨夜腕表上的时间，而是怀表刚刚走到的时间——仿佛妻子到这一刻才真正走。
+              - paragraph [ref=e277]:
+                - text: 我建议选
+                - strong [ref=e278]: 方向一
+                - text: ，最稳，也最伤人；方向二适合后面慢慢查；方向三的灵异感最强，但要克制，别真的写成尸体动了。你想沿哪一个继续？
+            - generic [ref=e280]:
+              - button "复制" [ref=e281] [cursor=pointer]
+              - button "重新生成" [ref=e285] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e289] [cursor=pointer]
+              - time [ref=e292]: 刚刚
+        - generic [ref=e108]:
+          - textbox "给写作助手的消息" [active] [ref=e109]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e111] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e112] [cursor=pointer]

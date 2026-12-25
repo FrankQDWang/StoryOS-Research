@@ -1,0 +1,81 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "十一点的订单" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2ad64-f883-73d1-979e-5929bf3432b8/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e77]
+      - generic [aria-hidden] [ref=e79] [cursor=pointer]
+      - generic [ref=e85]:
+        - paragraph [ref=e86]: 陈默跑外卖跑了两年，最怕的不是差评，是晚上十一点。每晚十一点整，手机都会响一声，跳出同一个地址的订单：旧城区槐树巷十七号，四楼。
+        - paragraph [ref=e87]: 他一开始没在意，直到有一天等红灯的时候多看了一眼收货人。那一栏写的是“陈默”，后面跟着的手机尾号，也是他自己的。他把车停在路边，盯着屏幕看了很久，没敢点接单。
+        - paragraph [ref=e88]: 那天晚上他没接单，可还是骑车去了槐树巷。十七号是栋老楼，楼道灯坏了一半。他在楼下抬头数到四楼，窗户亮着。
+        - paragraph [ref=e89]: 他一层一层往上走，走到三楼半就停住了。四楼门口摆着一双鞋，鞋头开了胶，和他脚上这双一模一样。门里有手机在响，是他自己的铃声。接着，门从里面开了一条缝。
+      - paragraph [ref=e90]
+      - generic [ref=e91]: 本章 273 字
+    - complementary "写作助手对话" [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - strong [ref=e98]: 写作助手
+          - button "新对话" [ref=e99] [cursor=pointer]
+          - button "历史对话" [active] [ref=e102] [cursor=pointer]
+        - generic [ref=e106]:
+          - paragraph [ref=e123]:
+            - generic [ref=e124]: 我不知道下一幕怎么写，给我两三个下一幕的建议，短一点
+          - generic [ref=e125]:
+            - paragraph [ref=e127]: 我不知道下一幕怎么写，给我两三个下一幕的建议，短一点
+            - button "用时 30 秒 · 做了 1 步" [ref=e130] [cursor=pointer]
+            - generic [ref=e133]:
+              - paragraph [ref=e134]: 给你三个方向，都接着他“没敢点接单”这一刻往下走：
+              - paragraph [ref=e135]:
+                - strong [ref=e136]: 一、他自己去了
+                - text: 不接单，骑车去槐树巷，在楼下抬头数到四楼——窗户亮着。 冲突：上不上楼。他走到三楼半，看见四楼门口放着一双自己那双开胶的外卖鞋。 转折：门里传来手机响，铃声是他的。 结尾停在：门从里面开了一条缝。
+              - paragraph [ref=e137]:
+                - strong [ref=e138]: 二、订单自己完成了
+                - text: 他关机睡觉，第二天被站长叫醒：昨晚那单超时投诉，签收照片都有。 冲突：照片里是个穿外卖服的背影，站在他出租屋门口，车牌号是他的车。 转折：他翻看自己的里程记录，昨晚十一点到…〔共149字符〕
+              - paragraph [ref=e139]:
+                - strong [ref=e140]: 三、打听那个地址
+                - text: 他问老骑手槐树巷十七号，对方一听就收了笑。 信息：半年前有个外卖员在那栋楼四楼出事，死了，工牌上的名字叫陈默。 转折：对方打量他，说“那人跟你长得还挺像”，并翻出手机里的旧…〔共139字符〕
+              - paragraph [ref=e141]:
+                - text: 我个人倾向
+                - strong [ref=e142]: 一
+                - text: ，能立刻把恐惧落到具体空间里；
+                - strong [ref=e143]: 三
+                - text: 信息量大但节奏会慢半拍。选一个，或者告诉我把哪两个的点拼起来，我再给你那场戏的完整构思。
+            - paragraph [ref=e144]: 用了技能：先对齐再动笔
+            - generic [ref=e145]:
+              - button "复制" [ref=e146] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e150] [cursor=pointer]
+              - time [ref=e153]: 3 分钟前
+          - generic [ref=e154]:
+            - paragraph [ref=e156]: 要一，不要二和三。直接帮我把这一幕写进正文，接在后面，一百多字就行
+            - generic [ref=e158]:
+              - button "重新生成" [ref=e159] [cursor=pointer]
+              - time [ref=e163]: 2 分钟前
+        - generic [ref=e108]:
+          - textbox "给写作助手的消息" [ref=e109]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e111] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e112] [cursor=pointer]

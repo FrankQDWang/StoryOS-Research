@@ -1,0 +1,100 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "树皮信" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2ad67-790e-7491-b60f-ebc130354d80/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e77]
+      - generic [aria-hidden] [ref=e79] [cursor=pointer]
+      - generic [ref=e85]:
+        - paragraph [ref=e86]: 瞭望塔上的风比山下早到一个钟头。老秦换班上来的时候，铁梯还是凉的，他照例先看一圈林子，再看桌上的登记簿。登记簿旁边多了一样东西：一块巴掌大的桦树皮，卷着，用草茎扎了一道。
+        - paragraph [ref=e87]: 他以为是哪个巡山的留的记号，解开来看，里面是炭条写的字，一笔一画很用力。信不长，只说东坡那片落叶松不要去，说完就落了款。老秦把日期念了两遍。那是明年的腊月初九，而眼下才刚入秋，塔底下的草还没黄透。
+        - paragraph [ref=e88]: 第二天交了班，老秦没回管护站，拐上了去东坡的岔路。他跟自己说是顺路看看防火道，脚却一直往落叶松那边偏。林子里很静，松针落得比别处早，厚厚铺了一层，踩下去没有声音。
+        - paragraph [ref=e89]: 走到坡腰，他站住了。那一片落叶松的树干上，齐腰高的地方都系着一圈草茎，扎法和桦皮上那一道一模一样。他数了数，一共十一棵。草茎是新割的，断口还泛着青，可他昨天在塔上看了一整天，没见有人进过这片林子。
+      - paragraph [ref=e90]
+      - generic [ref=e91]: 本章 365 字
+    - complementary "写作助手对话" [ref=e95]:
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - strong [ref=e98]: 写作助手
+          - button "新对话" [ref=e99] [cursor=pointer]
+          - button "历史对话" [ref=e102] [cursor=pointer]
+        - generic [ref=e106]:
+          - paragraph [ref=e123]:
+            - generic [ref=e124]: 要走向二，他偏去东坡。走向一和走向三都不要。但第二块桦皮我也不要，太巧了，林子里该有什么我自己想。你就在对话里试写三四句他走进落叶松林的样子给我看看，不要放进正文，我自己写。
+          - generic [ref=e125]:
+            - paragraph [ref=e127]: 我只有这个开头，下一幕不知道怎么写。先别替我写，给我两三种走向，每种一两句话。
+            - button "用时 30 秒 · 做了 1 步" [ref=e130] [cursor=pointer]
+            - generic [ref=e133]:
+              - paragraph [ref=e134]: 这个开头的钩子有两个：信是谁留的，"明年的日期"是怎么回事。下一幕可以往三个方向走，你挑一个：
+              - paragraph [ref=e135]:
+                - strong [ref=e136]: 走向一：当天下山，查"人"。
+                - text: 老秦带着桦皮塔下山，到管护点和村子里核对这两天谁上过东坡、谁认得这笔迹；没人承认，却有人看见一个早该不在山里的人回来了。日期先不解释，把悬念压到"人"身上。
+              - paragraph [ref=e137]:
+                - strong [ref=e138]: 走向二：第二天偏去东坡，查"林子"。
+                - text: 老秦没听警告，照常巡到那片落叶松，林子里一切正常，只在一棵树根部找到新削的痕迹和另一块扎好的桦皮——像有人知道他会来，提前一步留了话。警告变成一场隔空对话，日期仍是谜。
+              - paragraph [ref=e139]:
+                - strong [ref=e140]: 走向三：从笔迹认出是自己。
+                - text: 老秦在灯下细看，认出炭字是自己的写法，可他从没写过这封信；他翻登记簿，发现明年腊月初九那一页被人提前写上了一行交班记录。走向偏时间循环或预言，寒意从外物收回到他自己身上。
+              - paragraph [ref=e141]: 我倾向走向一或二：先走现实路子，把山林和日常立住，超自然的东西晚一点揭更有力。你想往哪边走，或者想把哪两种拧在一起？
+            - paragraph [ref=e142]: 用了技能：先对齐再动笔
+            - generic [ref=e143]:
+              - button "复制" [ref=e144] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e204] [cursor=pointer]
+              - time [ref=e151]: 1 分钟前
+          - generic [ref=e177]:
+            - paragraph [ref=e179]: 要走向二，他偏去东坡。走向一和走向三都不要。但第二块桦皮我也不要，太巧了，林子里该有什么我自己想。你就在对话里试写三四句他走进落叶松林的样子给我看看，不要放进正文，我自己写。
+            - generic [ref=e180]:
+              - paragraph [ref=e181]: 好，只在这儿给你试几句，不落稿，林子里的东西留给你自己安排：
+              - paragraph [ref=e182]: 进东坡的路他走了十几年，落叶松还青着，脚底下却是干的，头一层松针已经脆了，踩上去轻轻一响。林子一密，风就被切成细丝，只剩高处的树梢在动，底下闷得…〔共172字符，可用 read e182 读全文〕
+              - paragraph [ref=e183]: 几句可以拆着用，也可以全扔。要我换个调子（更日常、更紧，或者干脆不露异样）再试一版也行。
+            - generic [ref=e184]:
+              - button "复制" [ref=e185] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e207] [cursor=pointer]
+              - time [ref=e189]: 1 分钟前
+          - generic [ref=e152]:
+            - paragraph [ref=e154]: 那再下一幕呢
+            - generic [ref=e210]:
+              - paragraph [ref=e211]: 再下一幕的关键是：让“十一棵树”逼出一个动作，而不是马上给答案。三种走法：
+              - paragraph [ref=e212]:
+                - strong [ref=e213]: 一、他解开一圈草茎。
+                - text: 他想看草茎下面勒着什么，结果发现树皮上有旧刀痕或编号，十一棵树不是刚选的，是一排早就存在的记号。这能把怪事往“以前发生过”上引。
+              - paragraph [ref=e214]:
+                - strong [ref=e215]: 二、他回塔上查昨天的视野。
+                - text: 他不信有人能躲过瞭望塔，便在登记簿、地图或望远镜里重新核对东坡进出的沟口；查不到人，却发现自己昨天有一段时间没有记录。悬念从“谁进了林子”转到“他自己漏了什么”。
+              - paragraph [ref=e216]:
+                - strong [ref=e217]: 三、他数到第十一棵树时听见人声。
+                - text: 林子外来了另一个护林员或采山货的人，对方一看见草茎就变脸，叫他别碰，却不肯解释。这样可以引入一个知道禁忌的人，让信息从对话里漏出来。
+              - paragraph [ref=e218]: 我建议选二：它最能扣住日期、瞭望塔和老秦的身份，也不用急着解释草茎。你想让下一幕偏“查痕迹”，还是偏“来人”？
+            - generic [ref=e220]:
+              - button "复制" [ref=e221] [cursor=pointer]
+              - button "重新生成" [ref=e225] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e229] [cursor=pointer]
+              - time [ref=e232]: 刚刚
+        - generic [ref=e108]:
+          - textbox "给写作助手的消息" [active] [ref=e109]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e111] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e112] [cursor=pointer]

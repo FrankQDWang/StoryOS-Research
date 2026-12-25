@@ -156,7 +156,9 @@ const commands = {
     while (Date.now() - started < limit) {
       await page.waitForTimeout(1500);
       const next = await snapshot(true);
-      if (next !== last) { last = next; stableSince = Date.now(); }
+      // A visible busy sign (the processing text or the stop button) tells an author that work still runs.
+      const busy = /正在处理|button "停止"/.test(next);
+      if (next !== last || busy) { last = next; stableSince = Date.now(); }
       else if (Date.now() - stableSince >= quietFor) return { waited_ms: Date.now() - started, settled: true };
     }
     return { waited_ms: Date.now() - started, settled: false };

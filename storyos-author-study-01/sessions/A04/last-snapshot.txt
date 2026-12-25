@@ -1,0 +1,104 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "准考证" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+      - generic [ref=e60]:
+        - link "项目设置" [ref=e61] [cursor=pointer]:
+          - /url: /projects/01a2ad64-f9f2-7463-a999-4a3ad33a3165/settings
+        - button "导出稿件" [ref=e67] [cursor=pointer]
+    - generic [ref=e70]:
+      - button "更多" [ref=e71] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e77]
+      - generic [aria-hidden] [ref=e79] [cursor=pointer]
+      - generic [ref=e84]:
+        - paragraph [ref=e85]: 高考前一晚，林小满把准考证从文件袋里抽出来，想再看一眼考场号。台灯底下，那张一寸照片上的人不是她。短头发，单眼皮，嘴角有一颗痣，穿着跟她一样的校服，直直地看着镜头。
+        - paragraph [ref=e86]: 她把准考证翻过来又翻回去，名字是她的，考号是她的，学校也没错，只有照片换了人。她喊了一声妈，妈妈在厨房里应了一句“早点睡”，没有过来。小满盯着那张脸，越看越觉得在哪里见过。
+        - paragraph [ref=e87]: 第二天，小满把准考证塞进透明文件袋，进了考场。监考老师拿着她的证看了又看，又抬头看她，最后把证递回来，让她进去。她按座位号找到位子，刚坐下，看见桌角贴着一张一…〔共165字符，可用 read e87 读全文〕
+      - paragraph [ref=e88]
+      - generic [ref=e89]: 本章 312 字
+    - complementary "写作助手对话" [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - strong [ref=e96]: 写作助手
+          - button "新对话" [ref=e97] [cursor=pointer]
+          - button "历史对话" [ref=e100] [cursor=pointer]
+        - generic [ref=e104]:
+          - paragraph [ref=e121]:
+            - generic [ref=e122]: 要C，A和B不要。你直接把C写进正文，接在后面，一百多字就行，快点
+          - generic [ref=e123]:
+            - paragraph [ref=e125]: 下一幕怎么写？给我两三个选择，短点
+            - button "用时 1 分 3 秒 · 做了 1 步" [ref=e128] [cursor=pointer]
+            - generic [ref=e131]:
+              - paragraph [ref=e132]: 三个方向，都接在她觉得“这张脸在哪见过”之后：
+              - paragraph [ref=e133]:
+                - strong [ref=e134]: A. 妈妈不对劲（悬疑走家庭线）
+                - text: 她拿准考证去厨房问妈妈。妈妈看到照片的瞬间停了手里的活，却说“印错了而已，别声张”，催她睡觉。小满半夜听见妈妈在阳台压低声音打电话，说“她看见了”。 结尾：她翻开妈妈钱包，里面有张剪去半张脸的旧合影，剩下的那颗痣和准考证上的位置一样。
+              - paragraph [ref=e135]:
+                - strong [ref=e136]: B. 旧照片里的人（悬疑走校园线）
+                - text: 她翻出小学毕业合照找那张脸，在最后排角落找到了——就站在小时候的自己旁边。可她完全不记得这个人，合照背面用铅笔写了个名字，被划掉了。 结尾：她发微信问当年的班主任，对方回：“我们班从来没有这个人。”
+              - paragraph [ref=e137]:
+                - strong [ref=e138]: C. 进考场（紧张感前置，直接进高考）
+                - text: 第二天她硬着头皮去考试。监考老师核对准考证时看了她很久，最终放行；可她落座后发现，桌角贴着的照片才是“她”——正是准考证上那个短发女孩。 结尾：前排有人回头，和照片上长得一模一样，冲她笑了一下。
+              - paragraph [ref=e139]: A 最慢最阴，B 最像解谜的钩子，C 节奏最快。你选哪个，或者想把哪两个拼一起，我再写正文。
+            - paragraph [ref=e140]: 用了技能：先对齐再动笔
+            - generic [ref=e141]:
+              - button "复制" [ref=e142] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e254] [cursor=pointer]
+              - time [ref=e149]: 5 分钟前
+          - generic [ref=e224]:
+            - paragraph [ref=e226]: 要C，A和B不要。你直接把C写进正文，接在后面，一百多字就行，快点
+            - button "用时 1 分 41 秒 · 做了 1 步" [ref=e229] [cursor=pointer]
+            - paragraph [ref=e232]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+            - generic [ref=e233]:
+              - paragraph [ref=e234]:
+                - button "第一章 · 第1处修改 保留原结尾，另起一段写作者选定的 C 方向：进考场、桌角照片、前排真人回头，约一百四十字，结束在笑这一动作上。" [ref=e235] [cursor=pointer]:
+                  - generic [ref=e236]: 第一章 · 第1处修改
+                  - generic [ref=e239]: 保留原结尾，另起一段写作者选定的 C 方向：进考场、桌角照片、前排真人回头，约一百四十字，结束在笑这一动作上。
+              - button "回到原来的章节" [ref=e240] [cursor=pointer]
+            - paragraph [ref=e242]: 已按 C 方向接在第一章后面，约一百四十字：小满进考场，发现桌角贴着短发女孩的照片，前排的人随即回头冲她笑。请在建议里查看，接受或告诉我要改哪里。
+            - generic [ref=e243]:
+              - button "复制" [ref=e244] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e257] [cursor=pointer]
+              - time [ref=e248]: 4 分钟前
+          - generic [ref=e150]:
+            - paragraph [ref=e152]: 那再下一幕呢
+            - generic [ref=e260]:
+              - paragraph [ref=e261]: 接在短发女孩回头笑之后，三个走法：
+              - paragraph [ref=e262]:
+                - strong [ref=e263]: A. 她先开口（对手戏，悬疑从对话起）
+                - text: 开考铃响前，女孩转回身，用只有两人听见的声音说：“别声张，考完跟我走，不然你出不去。”小满想喊监考，却发现讲台上的座位表写着自己的名字，配的是那张短发照片。
+              - paragraph [ref=e264]:
+                - strong [ref=e265]: B. 考卷露馅（从高考本身施压）
+                - text: 发下卷子，小满发现语文作文题印的不是题目，而是一行字：“写出你是怎么死的。”全考场只有她举手，周围人都在低头写，前排女孩写下答案，笔尖没停。
+              - paragraph [ref=e266]:
+                - strong [ref=e267]: C. 妈妈出现（把家里线拉进来）
+                - text: 考到一半，教室后门被推开，进来的巡考是她妈妈，穿着她从没见过的制服。妈妈走到她身边，没看她，只收走前排女孩的卷子，低声说：“又没看住。”
+              - paragraph [ref=e268]: A 最直接，两个人物立刻咬住；B 最惊悚，适合快节奏；C 把妈妈和怪事连起来，伏笔最深。选哪个？
+            - generic [ref=e270]:
+              - button "复制" [ref=e271] [cursor=pointer]
+              - button "重新生成" [ref=e275] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e279] [cursor=pointer]
+              - time [ref=e282]: 刚刚
+        - generic [ref=e106]:
+          - textbox "给写作助手的消息" [active] [ref=e107]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e109] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e110] [cursor=pointer]

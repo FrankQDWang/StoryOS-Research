@@ -1,0 +1,117 @@
+- main [ref=e2]:
+  - generic [ref=e18]:
+    - separator "调整目录宽度" [ref=e19]
+    - separator "调整写作助手宽度" [ref=e20]
+    - complementary [ref=e21]:
+      - generic [ref=e23]:
+        - heading [level=1] [ref=e25]:
+          - button "晨钟自鸣" [ref=e26] [cursor=pointer]
+        - button "搜索稿件" [ref=e30] [cursor=pointer]
+        - button "新建" [ref=e35] [cursor=pointer]
+      - navigation "稿件目录" [ref=e38]:
+        - list [ref=e39]:
+          - listitem [ref=e40]:
+            - generic [ref=e41]:
+              - button "折叠卷" [expanded] [ref=e42] [cursor=pointer]
+              - generic [ref=e45]:
+                - generic "第一卷" [ref=e46]
+                - button "卷菜单" [ref=e47] [cursor=pointer]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - button "第一章" [ref=e54] [cursor=pointer]
+                - button "章菜单" [ref=e55] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "第二章" [ref=e61] [cursor=pointer]
+                - button "章菜单" [ref=e62] [cursor=pointer]
+      - generic [ref=e67]:
+        - link "项目设置" [ref=e68] [cursor=pointer]:
+          - /url: /projects/01a2ad67-7845-7601-8e82-240dda8f5228/settings
+        - button "导出稿件" [ref=e74] [cursor=pointer]
+    - generic [ref=e77]:
+      - button "更多" [ref=e78] [cursor=pointer]
+      - heading "第二章" [level=2] [ref=e123]
+      - generic [aria-hidden] [ref=e125] [cursor=pointer]
+      - paragraph [ref=e129]: 执事堂的人来得比陆小满想的还快。三个内门弟子提着剑冲上钟楼，为首的一把揪住他的领子，问他钟是谁敲的。陆小满说不出话，只把空着的那只手举起来给他们看。另一只手缩在袖子里，掌心那团符纸烫得像一块炭，他不敢松，也不敢攥紧。
+      - paragraph [ref=e130]
+      - generic [ref=e131]: 本章 108 字
+    - complementary "写作助手对话" [ref=e102]:
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - strong [ref=e105]: 写作助手
+          - button "新对话" [ref=e106] [cursor=pointer]
+          - button "历史对话" [active] [ref=e109] [cursor=pointer]
+        - generic [ref=e113]:
+          - paragraph [ref=e143]:
+            - generic [ref=e144]: 要点子二：钟内壁贴着符，符上是他自己的名字。点子一和点子三不要。正文我自己写，你不用动稿子。
+          - generic [ref=e145]:
+            - paragraph [ref=e147]: 下一幕怎么写？我卡住了，给我两三个点子就行，别替我写正文。
+            - button "用时 58 秒 · 做了 1 步" [ref=e150] [cursor=pointer]
+            - generic [ref=e153]:
+              - paragraph [ref=e154]: 钟自鸣、丧钟敲到第七下——下一幕的劲在"谁死了"和"为什么偏偏让他撞上"。给你三个方向，都接着陆小满的视角走：
+              - paragraph [ref=e155]:
+                - strong [ref=e156]: 点子一：丧钟是活人敲的，死人也是"活的"
+                - text: 他冲上楼顶，没人，钟还在震。全宗被钟声惊动，他成了唯一在场的人，按规矩得去报丧、守灵。可等众人赶到那位"坐化"长老的静室，长老好端端坐着——或者说，坐着的东西不太对。冲突落…〔共167字符〕
+              - paragraph [ref=e157]:
+                - strong [ref=e158]: 点子二：钟里留了东西，丧钟是冲他敲的
+                - text: 他爬上楼顶，钟楼空无一人，却在钟内壁摸到余温、血痕，或一道刚贴上的符，符上是个名字——可以是三年前带他进宗门、据说已经死了的人，也可以干脆就是他自己的名字。三长一短再三长不…〔共178字符〕
+              - paragraph [ref=e159]:
+                - strong [ref=e160]: 点子三：差事把他送进灵堂，看见不该看见的
+                - text: 让丧钟正常落地：确实有一位长老坐化，他因为是敲钟人被指派干最苦的灵堂杂役（守夜、搬物、烧纸），宗门大人物轮番登场，他低头干活、竖着耳朵。冲突是他无意中看见破绽——尸体少了件…〔共166字符〕
+              - paragraph [ref=e161]:
+                - text: 三个方向分别把故事推向
+                - strong [ref=e162]: 悬疑（死状不对）
+                - text: 、
+                - strong [ref=e163]: 身世（暗号与旧人）
+                - text: 、
+                - strong [ref=e164]: 密室（灵堂过夜）
+                - text: 。我个人倾向先从"点子一"入：它不立刻抖包袱，还能顺势把宗门规矩和陆小满的卑微地位立起来，钟是谁敲的可以留到后面再接"点子二"。
+              - paragraph [ref=e165]: 哪个方向对路？或者想把哪两个揉在一起，告诉我，我再帮你把那一场的细节对齐。
+            - paragraph [ref=e166]: 用了技能：先对齐再动笔
+            - generic [ref=e167]:
+              - button "复制" [ref=e168] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e172] [cursor=pointer]
+              - time [ref=e175]: 2 分钟前
+          - generic [ref=e176]:
+            - paragraph [ref=e178]: 要点子二：钟内壁贴着符，符上是他自己的名字。点子一和点子三不要。正文我自己写，你不用动稿子。
+            - generic [ref=e179]:
+              - paragraph [ref=e180]: 好，就按"钟内壁有符，符上是陆小满自己的名字"往下走。下面只搭骨架，不写正文。
+              - paragraph [ref=e181]:
+                - strong [ref=e182]: 这一场的任务
+                - text: 把"丧钟"从宗门事件扭成陆小满个人的事：所有人以为长老坐化，只有他知道，钟像是冲他来的。
+              - paragraph [ref=e183]:
+                - strong [ref=e184]: 视角与延续
+                - text: 继续贴着陆小满。开场可以接住他"僵在梯子上"的状态：钟声未停，他要么被逼上楼查看，要么想跑又不敢跑。天还没亮，灯笼、木梯、空钟楼都能帮他制造孤立感。
+              - paragraph [ref=e185]:
+                - strong [ref=e186]: 现场可以出现的关键信息
+              - list [ref=e187]:
+                - listitem [ref=e188]: 钟楼顶没有人，钟却还在震，说明符可能不是普通留言，而是驱动钟声的媒介。
+                - listitem [ref=e189]: 符贴在钟内壁，位置隐蔽；外人第一眼只会看钟、看楼顶，不会看见符。
+                - listitem [ref=e190]: 符上写的是"陆小满"三字，字迹可以有三种取向：像他自己的字、像某个旧人的字、或根本不是墨写的。
+                - listitem [ref=e191]: 符的状态要定一个：还在发烫、正在变潮、边角被钟震得卷起，或钟声一停就开始脱落。这个状态能决定他要不要立刻撕走它。
+              - paragraph [ref=e192]:
+                - strong [ref=e193]: 冲突
+                - text: 外层冲突：钟声已经惊动宗门，随时有人上楼，他不能被人发现符；内层冲突：他不知道这符是警告、招魂、索命，还是有人冒他的名做局。一个底层外门弟子撞见这种事，第一反应不该是豪横查证，而是判断"我会不会被当成凶手/妖人"。
+              - paragraph [ref=e194]:
+                - strong [ref=e195]: 转折
+                - text: 他可以先听见下面有人来，再被迫立刻做选择：藏符、撕符、原样留下，或把符吞掉。选择不同，后续调性不同：藏符是查案，撕符是切断证据，吞符是被迫卷入修行秘密。
+              - paragraph [ref=e196]:
+                - strong [ref=e197]: 结尾事件建议
+                - text: 别在这一场解释符是谁贴的。结尾可以停在：他刚处理好符，第一批人冲上楼；有人问他看见了什么，他张嘴前，发现自己手心/钟内壁/灯笼光里又多出一个只有他能看见的记号。这样下一场自然进入"他必须一边应付宗门，一边瞒着符的事"。
+              - paragraph [ref=e198]:
+                - text: 要先定一个问题：这道符对陆小满到底是
+                - strong [ref=e199]: 害他
+                - text: 、
+                - strong [ref=e200]: 叫他
+                - text: ，还是
+                - strong [ref=e201]: 救他
+                - text: ？定下这一点，我可以继续帮你列下一场的因果和风险，但仍然不写正文。
+            - generic [ref=e203]:
+              - button "复制" [ref=e204] [cursor=pointer]
+              - button "重新生成" [ref=e208] [cursor=pointer]
+              - button "从这里分出新对话" [ref=e212] [cursor=pointer]
+              - time [ref=e215]: 1 分钟前
+        - generic [ref=e115]:
+          - textbox "给写作助手的消息" [ref=e116]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e118] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e119] [cursor=pointer]

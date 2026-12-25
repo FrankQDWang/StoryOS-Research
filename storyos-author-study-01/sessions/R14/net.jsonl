@@ -373,3 +373,254 @@
 {"ts":"2026-12-25T15:25:12.701Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
 {"ts":"2026-12-25T15:25:12.702Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":1}
 {"ts":"2026-12-25T15:25:12.703Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:25:20.706Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:25:20.710Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":4}
+{"ts":"2026-12-25T15:25:20.710Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:25:28.710Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:25:28.711Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":1}
+{"ts":"2026-12-25T15:25:28.711Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:25:36.714Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:25:36.717Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":4}
+{"ts":"2026-12-25T15:25:36.718Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:25:44.720Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:25:44.723Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:25:44.724Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:25:52.723Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:25:52.724Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":1}
+{"ts":"2026-12-25T15:25:52.724Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:26:00.726Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:26:00.728Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:26:00.728Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:26:08.730Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:26:08.731Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":1}
+{"ts":"2026-12-25T15:26:08.732Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:26:16.733Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:26:16.734Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:26:16.735Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:26:24.736Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:26:24.740Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":4}
+{"ts":"2026-12-25T15:26:24.740Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:26:32.741Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:26:32.743Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:26:32.743Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:26:40.745Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:26:40.748Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":4}
+{"ts":"2026-12-25T15:26:40.749Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:26:48.749Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:26:48.750Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":1}
+{"ts":"2026-12-25T15:26:48.750Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:26:56.753Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:26:56.755Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:26:56.755Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:27:04.756Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:27:04.758Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:27:04.758Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:27:12.760Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:27:12.762Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:27:12.762Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:27:20.764Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:27:20.766Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:27:20.766Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:27:28.768Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:27:28.769Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:27:28.769Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:27:36.771Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:27:36.774Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:27:36.774Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:27:44.778Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:27:44.780Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:27:44.780Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:27:52.782Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:27:52.786Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":4}
+{"ts":"2026-12-25T15:27:52.786Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:28:00.787Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:28:00.791Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":4}
+{"ts":"2026-12-25T15:28:00.791Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:28:08.793Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:28:08.797Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":4}
+{"ts":"2026-12-25T15:28:08.797Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:28:16.801Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:28:16.803Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:28:16.805Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:28:24.805Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:28:24.813Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":8}
+{"ts":"2026-12-25T15:28:24.813Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:28:32.817Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:28:32.824Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":7}
+{"ts":"2026-12-25T15:28:32.824Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:28:40.828Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:28:40.831Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:28:40.832Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:28:48.838Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:28:48.844Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":7}
+{"ts":"2026-12-25T15:28:48.845Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:28:56.847Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:28:56.848Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":1}
+{"ts":"2026-12-25T15:28:56.848Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:29:04.851Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:29:04.853Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:29:04.855Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:29:12.857Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:29:12.858Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:29:12.859Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:29:20.860Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:29:20.862Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:29:20.862Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:29:28.864Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:29:28.867Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:29:28.867Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:29:36.868Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:29:36.870Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:29:36.871Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:29:44.872Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:29:44.875Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:29:44.875Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:29:52.877Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:29:52.883Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":7}
+{"ts":"2026-12-25T15:29:52.883Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:30:00.885Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:30:00.890Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":5}
+{"ts":"2026-12-25T15:30:00.890Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:30:08.892Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:30:08.894Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:30:08.894Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:30:16.895Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:30:16.898Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:30:16.898Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:30:24.899Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:30:24.900Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":1}
+{"ts":"2026-12-25T15:30:24.900Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:30:32.902Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:30:32.905Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:30:32.906Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:30:40.910Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:30:40.913Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:30:40.913Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:30:48.914Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:30:48.916Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":2}
+{"ts":"2026-12-25T15:30:48.916Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:30:56.917Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:30:56.920Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":3}
+{"ts":"2026-12-25T15:30:56.920Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:31:04.921Z","ctx":1,"fault":"abort","method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8"}
+{"ts":"2026-12-25T15:31:04.922Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":1}
+{"ts":"2026-12-25T15:31:04.922Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:31:12.935Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc9-7f63-7d50-85e7-5aa9941bbacb/agent-runs/01a2adc9-9ea3-7550-a5b9-bbe7efb398c8","status":200,"failure":null,"ms":12}
+{"ts":"2026-12-25T15:31:35.318Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:31:35.331Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":7}
+{"ts":"2026-12-25T15:31:36.265Z","ctx":1,"method":"POST","path":"/api/v1/anti-forgery-challenges","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:31:36.303Z","ctx":1,"method":"POST","path":"/api/v1/projects","status":200,"failure":null,"ms":38}
+{"ts":"2026-12-25T15:31:36.312Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":7}
+{"ts":"2026-12-25T15:31:36.316Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:31:36.316Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:31:36.333Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/manuscript/statistics","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:31:36.342Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/manuscript/tree","status":200,"failure":null,"ms":18}
+{"ts":"2026-12-25T15:31:36.343Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/chapters/01a2add4-38cb-7932-9b7c-b594e310246c","status":200,"failure":null,"ms":12}
+{"ts":"2026-12-25T15:31:36.344Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/anti-forgery-challenges","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:31:36.370Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/editor-sessions","status":200,"failure":null,"ms":16}
+{"ts":"2026-12-25T15:31:36.481Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/chapters/01a2add4-38cb-7932-9b7c-b594e310246c/open-proposals","status":200,"failure":null,"ms":34}
+{"ts":"2026-12-25T15:31:36.481Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/skills","status":200,"failure":null,"ms":34}
+{"ts":"2026-12-25T15:31:36.481Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/assistance","status":200,"failure":null,"ms":34}
+{"ts":"2026-12-25T15:31:36.495Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/activity","status":200,"failure":null,"ms":22}
+{"ts":"2026-12-25T15:31:39.298Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/anti-forgery-challenges","status":200,"failure":null,"ms":4}
+{"ts":"2026-12-25T15:31:39.313Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/manuscript/author-edits","status":200,"failure":null,"ms":13}
+{"ts":"2026-12-25T15:31:39.327Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/chapters/01a2add4-38cb-7932-9b7c-b594e310246c/open-proposals","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:31:39.328Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/manuscript/statistics","status":200,"failure":null,"ms":4}
+{"ts":"2026-12-25T15:31:39.329Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/activity","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:31:43.789Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/anti-forgery-challenges","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:31:43.789Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/manuscript/tree","status":200,"failure":null,"ms":12}
+{"ts":"2026-12-25T15:31:43.873Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/agent-runs","status":202,"failure":null,"ms":82}
+{"ts":"2026-12-25T15:31:43.873Z","ctx":1,"fault":"status","method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/agent-runs/01a2add4-5630-7dd0-86f1-8cdadab777c4"}
+{"ts":"2026-12-25T15:31:43.875Z","ctx":1,"console_error":"Failed to load resource: the server responded with a status of 404 (Not Found)"}
+{"ts":"2026-12-25T15:31:43.876Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/agent-runs/01a2add4-5630-7dd0-86f1-8cdadab777c4","status":404,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:33:27.922Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":2}
+{"ts":"2026-12-25T15:33:27.923Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:33:27.923Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:33:27.929Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/skills","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:33:27.930Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/assistance","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:33:27.933Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/manuscript/statistics","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:33:27.933Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/editor-sessions/01a2add4-3924-7351-8790-421c7d680c66","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:33:27.933Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/manuscript/tree","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:33:27.934Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/chapters/01a2add4-38cb-7932-9b7c-b594e310246c","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:33:27.969Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/chapters/01a2add4-38cb-7932-9b7c-b594e310246c/open-proposals","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:33:27.969Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/agent-runs/01a2add4-5630-7dd0-86f1-8cdadab777c4","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:33:27.977Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add4-38bb-7600-aa4f-50e10cb20b47/activity","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:33:44.370Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":31}
+{"ts":"2026-12-25T15:33:44.375Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:33:45.213Z","ctx":1,"method":"POST","path":"/api/v1/anti-forgery-challenges","status":200,"failure":null,"ms":12}
+{"ts":"2026-12-25T15:33:45.234Z","ctx":1,"method":"POST","path":"/api/v1/projects","status":200,"failure":null,"ms":20}
+{"ts":"2026-12-25T15:33:45.237Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":2}
+{"ts":"2026-12-25T15:33:45.238Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:33:45.239Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529","status":200,"failure":null,"ms":4}
+{"ts":"2026-12-25T15:33:45.244Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/manuscript/tree","status":200,"failure":null,"ms":4}
+{"ts":"2026-12-25T15:33:45.245Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/anti-forgery-challenges","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:33:45.246Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/manuscript/statistics","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:33:45.246Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/chapters/01a2add6-3082-77c3-a1f3-21ebc6a530a7","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:33:45.251Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/editor-sessions","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:33:45.277Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/skills","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:33:45.279Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/chapters/01a2add6-3082-77c3-a1f3-21ebc6a530a7/open-proposals","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:33:45.280Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/assistance","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:33:45.282Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/activity","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:33:48.199Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/anti-forgery-challenges","status":200,"failure":null,"ms":7}
+{"ts":"2026-12-25T15:33:48.212Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/manuscript/author-edits","status":200,"failure":null,"ms":12}
+{"ts":"2026-12-25T15:33:48.226Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/chapters/01a2add6-3082-77c3-a1f3-21ebc6a530a7/open-proposals","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:33:48.227Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/activity","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:33:48.229Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/manuscript/statistics","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:33:52.251Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/manuscript/tree","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:33:52.251Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/anti-forgery-challenges","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:33:52.284Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/agent-runs","status":202,"failure":null,"ms":34}
+{"ts":"2026-12-25T15:33:52.303Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/agent-runs/01a2add6-4bf9-7693-be9e-0d3cd06e3de1","status":200,"failure":null,"ms":17}
+{"ts":"2026-12-25T15:34:12.419Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":1}
+{"ts":"2026-12-25T15:34:12.420Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529","status":200,"failure":null,"ms":2}
+{"ts":"2026-12-25T15:34:12.420Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":2}
+{"ts":"2026-12-25T15:34:12.427Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/chapters/01a2add6-3082-77c3-a1f3-21ebc6a530a7","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:34:12.427Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/skills","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:34:12.430Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/manuscript/tree","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:34:12.430Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/assistance","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:34:12.430Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/manuscript/statistics","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:34:12.432Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/editor-sessions/01a2add6-30a0-7681-9cbc-f68e05e8e567","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:34:12.459Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/chapters/01a2add6-3082-77c3-a1f3-21ebc6a530a7/open-proposals","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:34:12.460Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/agent-runs/01a2add6-4bf9-7693-be9e-0d3cd06e3de1","status":200,"failure":null,"ms":7}
+{"ts":"2026-12-25T15:34:12.467Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/activity","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:35:36.507Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/chapters/01a2add6-3082-77c3-a1f3-21ebc6a530a7/open-proposals","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:35:36.516Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/proposals/01a2add7-e303-79b1-970a-f9d06281cb72","status":200,"failure":null,"ms":17}
+{"ts":"2026-12-25T15:35:44.929Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add6-3070-7a72-adb0-d9f3dfff8529/agent-runs/01a2add6-4bf9-7693-be9e-0d3cd06e3de1/watch","status":null,"failure":"net::ERR_ABORTED","ms":92467}
+{"ts":"2026-12-25T15:36:26.457Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:36:26.471Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:36:27.358Z","ctx":1,"method":"POST","path":"/api/v1/anti-forgery-challenges","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:36:27.381Z","ctx":1,"method":"POST","path":"/api/v1/projects","status":200,"failure":null,"ms":23}
+{"ts":"2026-12-25T15:36:27.385Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:36:27.390Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:36:27.393Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:36:27.403Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/anti-forgery-challenges","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:36:27.408Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/manuscript/tree","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:36:27.408Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/manuscript/statistics","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:36:27.411Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/chapters/01a2add8-a9de-7170-b167-50ff7a36d18f","status":200,"failure":null,"ms":13}
+{"ts":"2026-12-25T15:36:27.423Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/editor-sessions","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:36:27.479Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/chapters/01a2add8-a9de-7170-b167-50ff7a36d18f/open-proposals","status":200,"failure":null,"ms":18}
+{"ts":"2026-12-25T15:36:27.479Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/assistance","status":200,"failure":null,"ms":18}
+{"ts":"2026-12-25T15:36:27.480Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/skills","status":200,"failure":null,"ms":19}
+{"ts":"2026-12-25T15:36:27.486Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/activity","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:36:30.407Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/anti-forgery-challenges","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:36:30.431Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/manuscript/author-edits","status":200,"failure":null,"ms":20}
+{"ts":"2026-12-25T15:36:30.457Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/chapters/01a2add8-a9de-7170-b167-50ff7a36d18f/open-proposals","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:36:30.459Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/manuscript/statistics","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:36:30.462Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/activity","status":200,"failure":null,"ms":14}
+{"ts":"2026-12-25T15:36:34.926Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/anti-forgery-challenges","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:36:34.935Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/manuscript/tree","status":200,"failure":null,"ms":16}
+{"ts":"2026-12-25T15:36:34.935Z","ctx":1,"fault":"drop-response","method":"POST","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/agent-runs"}
+{"ts":"2026-12-25T15:36:34.975Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/agent-runs","status":null,"failure":"net::ERR_CONNECTION_FAILED","ms":41}
+{"ts":"2026-12-25T15:36:34.976Z","ctx":1,"console_error":"Failed to load resource: net::ERR_CONNECTION_FAILED"}
+{"ts":"2026-12-25T15:39:10.112Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":1}
+{"ts":"2026-12-25T15:39:10.115Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:39:10.115Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:39:10.126Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/skills","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:39:10.129Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/manuscript/tree","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:39:10.130Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/manuscript/statistics","status":200,"failure":null,"ms":10}
+{"ts":"2026-12-25T15:39:10.131Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/chapters/01a2add8-a9de-7170-b167-50ff7a36d18f","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:39:10.132Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/editor-sessions/01a2add8-aa17-70a1-bf97-c87d1c0e87bb","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:39:10.133Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/assistance","status":200,"failure":null,"ms":13}
+{"ts":"2026-12-25T15:39:10.174Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/chapters/01a2add8-a9de-7170-b167-50ff7a36d18f/open-proposals","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:39:10.174Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/activity","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:39:10.181Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/activity","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:39:10.187Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2add8-a9d1-7842-8b76-a7309e1d56cd/agent-runs/01a2add8-c77c-7243-8157-a2c35e8e3610","status":200,"failure":null,"ms":13}

@@ -32,6 +32,7 @@ if (closeAt === 'done') {
   const s = await state();
   log({ step: 'msg1-running', panel_tail: s.panel.slice(-80), buttons: s.buttons.slice(-2) });
 }
+if (process.env.SWITCH_CH) { await cmd('click', { role: 'button', name: '第一章', exact: true, note: `${label}：关浏览器前切到第一章`, quiet: true }); await sleep(1500); }
 const r = await cmd('reopen', { last: reopenMode === 'last', note: `${label}：关掉浏览器环境，重新打开（${reopenMode}）`, quiet: true });
 log({ step: 'reopen', ...r, snapshot: undefined });
 if (reopenMode !== 'last') {

@@ -9,10 +9,15 @@ const root = '/home/user/storyos-research/storyos-author-study-01';
 const dir = path.join(root, 'sessions/R08');
 const [nn, delayText, waitText, leave, textFile, startSecText = '', label = ''] = process.argv.slice(2);
 const startSec = startSecText === '' || startSecText === '-' ? null : Number(startSecText);
-const delay = Number(delayText);
+// "c3x550" means: put 3 characters on the screen at one time (as a word commit of an input method), one group each 550 ms.
+const chunkMode = /^c(\d+)x(\d+)$/.exec(delayText);
+// "p300x2000" means: 300 ms each character, and a pause of 2000 ms after each sentence end.
+const pauseMode = /^p(\d+)x(\d+)$/.exec(delayText);
+const delay = chunkMode ? Number(chunkMode[2]) : pauseMode ? Number(pauseMode[1]) : Number(delayText);
+const chunkSize = chunkMode ? Number(chunkMode[1]) : 1;
 const waitS = Number(waitText);
 const text = fs.readFileSync(path.join(dir, 'texts', textFile), 'utf8').replace(/\n$/, '');
-const title = `复现R08-${nn}-d${delay}-w${waitS}-${leave}`;
+const title = `复现R08-${nn}-${chunkMode || pauseMode ? delayText : 'd' + delay}-w${waitS}-${leave}`;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const load = () => fs.readFileSync('/proc/loadavg', 'utf8').split(' ')[0];
 const lines = (file) => (fs.existsSync(file) ? fs.readFileSync(file, 'utf8').split('\n').filter(Boolean) : []);
@@ -97,15 +102,38 @@ if (startSec !== null) {
 }
 const typeStart = Date.now();
 record.type_start_clock = new Date(typeStart).toISOString().slice(11, 23);
-const typed = await call('type', { stdin: text, delay }, `连续输入 ${[...text].length} 字，每字 ${delay} 毫秒`);
+let typed;
+let lastChunkAt = 0;
+if (pauseMode) {
+  const sentences = text.match(/[^。？！]*[。？！]?/g).filter(Boolean);
+  for (let i = 0; i < sentences.length; i += 1) {
+    await call('type', { stdin: sentences[i], delay, quiet: true }, i === 0 ? `每字 ${delay} 毫秒，每句话后停 ${pauseMode[2]} 毫秒` : '');
+    if (i < sentences.length - 1) await sleep(Number(pauseMode[2]));
+  }
+  typed = { ms: Date.now() - typeStart };
+} else if (!chunkMode) typed = await call('type', { stdin: text, delay }, `连续输入 ${[...text].length} 字，每字 ${delay} 毫秒`);
+else {
+  const paragraphs = text.split('\n');
+  for (let p = 0; p < paragraphs.length; p += 1) {
+    const chars = [...paragraphs[p]];
+    for (let i = 0; i < chars.length; i += chunkSize) {
+      const t = Date.now();
+      await call('paste', { value: chars.slice(i, i + chunkSize).join(''), quiet: true }, i === 0 && p === 0 ? `按词上屏：每次 ${chunkSize} 字，每 ${delay} 毫秒一次` : '');
+      lastChunkAt = Date.now();
+      await sleep(Math.max(0, delay - (Date.now() - t)));
+    }
+    if (p < paragraphs.length - 1) { await call('press', { key: 'Enter', quiet: true }); await sleep(delay); }
+  }
+  typed = { ms: Date.now() - typeStart };
+}
 const typeReturn = Date.now();
 const pre = await evalJs(STATE, '离开前读屏幕状态');
 const preShot = (await call('shot', { name: `a${nn}-typed` }, '输入刚结束的截图')).screenshot;
 record.type_cmd_ms = typed.ms;
-record.type_duration_s = pre?.r08 ? Number(((pre.r08.last - pre.r08.first) / 1000).toFixed(1)) : null;
+record.type_duration_s = pre?.r08?.last ? Number(((pre.r08.last - pre.r08.first) / 1000).toFixed(1)) : null;
 record.input_events = pre?.r08?.count;
 record.typed_chars_expected = [...text.replace(/\n/g, '')].length;
-const lastInput = pre?.r08?.last ?? typeReturn;
+const lastInput = pre?.r08?.last || lastChunkAt || typeReturn;
 
 // Wait until wait_s after the last keystroke.
 const leaveAt = lastInput + waitS * 1000;
@@ -162,7 +190,7 @@ record.missing_tail = exp.slice(common(exp, after)).join('');
 record.paragraphs = { typed: text.split('\n').length, before: pre2?.paras?.filter((p) => p.trim()).length, after: post?.paras?.filter((p) => p.trim()).length };
 record.before_unload_probe = beforeUnloadProbe;
 record.outside_texts_seen_while_typing = [...seenOutside.keys()];
-record.status_timeline = statusTimeline.map((x) => ({ t_from_first_key_s: Number(((x.t - (pre?.r08?.first ?? typeStart)) / 1000).toFixed(1)), t_from_last_key_s: Number(((x.t - lastInput) / 1000).toFixed(1)), status: x.status, count: x.count, ed_chars: x.ed_chars }));
+record.status_timeline = statusTimeline.map((x) => ({ t_from_first_key_s: Number(((x.t - (pre?.r08?.first || typeStart)) / 1000).toFixed(1)), t_from_last_key_s: Number(((x.t - lastInput) / 1000).toFixed(1)), status: x.status, count: x.count, ed_chars: x.ed_chars }));
 record.outside_just_after_typing = pre?.outside;
 record.outside_before_leave = pre2?.outside;
 record.outside_after_return = post?.outside;
@@ -173,7 +201,7 @@ record.live_after_return = post?.live;
 // The save requests that the browser sent, from the network record of this session.
 const net = lines(path.join(dir, 'net.jsonl')).slice(netBefore).map((l) => JSON.parse(l));
 const saves = net.filter((n) => n.method === 'POST' && /author-edits/.test(n.path ?? '') && n.ctx === (leave === 'reload' ? leaveResult.context ?? n.ctx : n.ctx));
-const first = pre?.r08?.first ?? typeStart;
+const first = pre?.r08?.first || typeStart;
 record.save_posts = saves.map((s) => ({ ctx: s.ctx, t_from_first_key_s: Number(((Date.parse(s.ts) - first) / 1000).toFixed(1)), t_from_last_key_s: Number(((Date.parse(s.ts) - lastInput) / 1000).toFixed(1)), status: s.status, failure: s.failure, ms: s.ms }));
 const rel = (n) => ({ ctx: n.ctx, method: n.method, path: (n.path ?? '').replace(/\/api\/v1\/projects\/[0-9a-f-]+/, 'P'), status: n.status, failure: n.failure, t_from_first_key_s: Number(((Date.parse(n.ts) - first) / 1000).toFixed(1)), t_from_last_key_s: Number(((Date.parse(n.ts) - lastInput) / 1000).toFixed(1)) });
 record.non_200 = net.filter((n) => n.method && n.status !== 200).map(rel);

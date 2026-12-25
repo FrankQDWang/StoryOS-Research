@@ -1,0 +1,204 @@
+{
+  "id": "A05",
+  "title": "复现R17-A05-很快-等15秒",
+  "mode": "ime",
+  "delay": 80,
+  "letter": 40,
+  "chunk": 2,
+  "wait_ms": 15000,
+  "close": "reopen",
+  "text_file": "texts/A.txt",
+  "original_chars": 1274,
+  "original_paragraphs": 15,
+  "load_before": 3.27,
+  "seq_first": 254,
+  "project_path": "/projects/01a2add3-d320-7e02-a04b-ea055c2886a4",
+  "focus": {
+    "clicked": false,
+    "focused": true,
+    "paragraphs": 1
+  },
+  "t_input_start": "2026-12-25T15:31:13.164Z",
+  "input_result": {
+    "ok": true,
+    "ms": 170116,
+    "url": "/projects/01a2add3-d320-7e02-a04b-ea055c2886a4",
+    "commits": 740
+  },
+  "t_input_end": "2026-12-25T15:34:03.242Z",
+  "input_seconds": 170.1,
+  "chars_per_second": 7.49,
+  "commits_per_minute": 261,
+  "screen_at_end": {
+    "chars": 780,
+    "equals_original": false,
+    "paragraphs": 10,
+    "probe": {
+      "status": "本章 789 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "239",
+        "data-authoritative-revision-id": "01a2add5-80b0-75d0-9965-650c7ac5b04b",
+        "data-author-undo-frontier": "220",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "noticeRect": {
+        "top": -275,
+        "bottom": -184,
+        "inViewport": false
+      },
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "385",
+      "statLag": "0",
+      "len": 780
+    }
+  },
+  "load_at_end": 1.41,
+  "pre_close_probe": {
+    "status": "本章 789 字\n需要处理",
+    "small": "需要处理",
+    "save": {
+      "data-save-state": "needs_attention",
+      "data-editor-failure": "Manual input queue limit failed",
+      "data-unsettled-intent-count": "239",
+      "data-authoritative-revision-id": "01a2add5-80b0-75d0-9965-650c7ac5b04b",
+      "data-author-undo-frontier": "220",
+      "data-chapter-switch-waiting": "",
+      "data-arrival-no-open-suggestion": ""
+    },
+    "smallVisible": {
+      "w": 48,
+      "h": 17,
+      "opacity": "1",
+      "visibility": "visible"
+    },
+    "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+    "noticeRect": {
+      "top": -275,
+      "bottom": -184,
+      "inViewport": false
+    },
+    "alerts": [
+      "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+    ],
+    "statChars": "385",
+    "statLag": "0",
+    "len": 780
+  },
+  "t_close": "2026-12-25T15:34:18.196Z",
+  "close_after_last_commit_ms": 14954,
+  "close_result": {
+    "ok": true,
+    "ms": 112,
+    "url": "/",
+    "context": 6,
+    "opened": "/"
+  },
+  "after": {
+    "chars_first_read": 382,
+    "chars": 382,
+    "paragraphs": 4,
+    "equals_original": false,
+    "is_prefix_of_original": true,
+    "common_prefix": 382,
+    "missing_chars": 892,
+    "missing_tail": "个很小的人。她想了想，在小人旁边添了一盏灯。镇子比她记忆里的要吵。卖糖葫芦的、修伞的、吹糖人的，全都挤在桥头那一小块空地上，谁也不肯让谁。三叔的杂货铺在桥的另一边，门口挂着一串干辣椒和一块写着“代写书信”的木牌。三叔不在，柜台后面坐着一个戴眼镜的年轻人，正低头在算盘上拨来拨去。“你找谁？”年轻人头也不抬。“我找陈有田，我是他侄女。”阿榆把筐子放在地上，柿饼的甜味一下子散开来。年轻人终于抬起头，看了",
+    "last_30_after": "的日期，又在下面画了一条歪歪扭扭的河，河上有一条船，船上有一",
+    "probe": {
+      "status": "本章 385 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2add5-8a50-7283-ae4e-f384412cf2b6",
+        "data-author-undo-frontier": "221",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "noticeRect": null,
+      "alerts": [],
+      "statChars": "385",
+      "statLag": "0",
+      "len": 382
+    }
+  },
+  "seq_last": 322,
+  "net": {
+    "save_requests": 221,
+    "by_status": {
+      "200": 220,
+      "503": 1
+    },
+    "methods": [
+      "POST"
+    ],
+    "any_429_or_503": true,
+    "non_2xx_in_window": [
+      "429 POST /api/v1/projects/:id/anti-forgery-challenges",
+      "503 POST /api/v1/projects/:id/manuscript/author-edits"
+    ],
+    "failures_in_window": [],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+      "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    ],
+    "first_ok_save": "2026-12-25T15:31:13.417Z",
+    "last_ok_save": "2026-12-25T15:33:02.707Z",
+    "last_ok_save_before_input_end_ms": 60535,
+    "last_ok_save_before_close_ms": 75489,
+    "max_gap_between_ok_saves_ms": 18335,
+    "median_save_ms": 24,
+    "max_save_ms": 99
+  },
+  "probe_summary": {
+    "count": 33,
+    "distinct_states": {
+      "saving|左下角:|顶部提示:|提示在可见区:-": 18,
+      "saving|左下角:保存中|顶部提示:|提示在可见区:-": 3,
+      "needs_attention|左下角:需要处理|顶部提示:等待保存时输入过多，编辑器已停止输入。已|提示在可见区:false": 12
+    },
+    "max_load": 3.73,
+    "max_unsettled": 239
+  },
+  "shots": [
+    "sessions/R17/shots/0261-A05-start.png",
+    "sessions/R17/shots/0265-A05-typing-010s.png",
+    "sessions/R17/shots/0268-A05-typing-020s.png",
+    "sessions/R17/shots/0271-A05-typing-030s.png",
+    "sessions/R17/shots/0274-A05-typing-040s.png",
+    "sessions/R17/shots/0277-A05-typing-050s.png",
+    "sessions/R17/shots/0280-A05-typing-060s.png",
+    "sessions/R17/shots/0283-A05-typing-070s.png",
+    "sessions/R17/shots/0286-A05-typing-080s.png",
+    "sessions/R17/shots/0289-A05-typing-090s.png",
+    "sessions/R17/shots/0292-A05-typing-100s.png",
+    "sessions/R17/shots/0295-A05-typing-110s.png",
+    "sessions/R17/shots/0298-A05-typing-120s.png",
+    "sessions/R17/shots/0301-A05-typing-130s.png",
+    "sessions/R17/shots/0304-A05-typing-140s.png",
+    "sessions/R17/shots/0307-A05-typing-150s.png",
+    "sessions/R17/shots/0310-A05-typing-160s.png",
+    "sessions/R17/shots/0314-A05-input-end.png",
+    "sessions/R17/shots/0321-A05-after-reopen.png"
+  ]
+}

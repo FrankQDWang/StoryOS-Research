@@ -1,0 +1,1065 @@
+{
+  "nn": "10",
+  "title": "复现R08-10-d250-w2-nav-reopen",
+  "delay_ms": 250,
+  "wait_s": 2,
+  "leave": "nav-reopen",
+  "text_file": "p1.txt",
+  "label": "",
+  "started": "2026-12-25T15:26:32.437Z",
+  "load_wait_s": 30,
+  "load_start": "3.98",
+  "type_start_clock": "15:28:02.034",
+  "type_cmd_ms": 53796,
+  "type_duration_s": 53.2,
+  "input_events": 203,
+  "typed_chars_expected": 203,
+  "load_leave": "6.00",
+  "leave_after_last_key_ms": 1922,
+  "leave_result": {
+    "ok": true,
+    "context": 10,
+    "url": "/"
+  },
+  "open_ok": true,
+  "screen_chars_before_leave": 203,
+  "screen_matches_typed": true,
+  "chars_after_return": 118,
+  "chars_after_return_10s": 118,
+  "missing_chars": 85,
+  "is_prefix": true,
+  "first_diff_index": 118,
+  "missing_tail": "浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，如今还出水吗？",
+  "paragraphs": {
+    "typed": 3,
+    "before": 3,
+    "after": 3
+  },
+  "before_unload_probe": {
+    "kind": "BeforeUnloadEvent",
+    "defaultPrevented": false,
+    "returnValue": "",
+    "onbeforeunload": "object"
+  },
+  "outside_texts_seen_while_typing": [
+    "复现R08-10-d250-w2-nav-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 N 字 | 写作助手 豆包 Seed 2.1 Pro 中"
+  ],
+  "status_timeline": [
+    {
+      "t_from_first_key_s": -56.3,
+      "t_from_last_key_s": -109.5,
+      "status": "（无状态字）",
+      "count": "本章 0 字",
+      "ed_chars": 0
+    }
+  ],
+  "outside_just_after_typing": "复现R08-10-d250-w2-nav-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 205 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_before_leave": "复现R08-10-d250-w2-nav-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 205 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_after_return": "复现R08-10-d250-w2-nav-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 120 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "dialogs_before_leave": [],
+  "dialogs_after_return": [],
+  "live_after_return": [
+    "复现R08-10-d250-w2-nav-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢\n\n本章 120 字\n写作助手\n豆包 Seed 2.1 Pro 中"
+  ],
+  "save_posts": [
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 0.3,
+      "t_from_last_key_s": -52.9,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 0.6,
+      "t_from_last_key_s": -52.6,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 0.9,
+      "t_from_last_key_s": -52.3,
+      "status": 200,
+      "failure": null,
+      "ms": 33
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 1.1,
+      "t_from_last_key_s": -52.1,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 1.4,
+      "t_from_last_key_s": -51.8,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 1.6,
+      "t_from_last_key_s": -51.6,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 1.9,
+      "t_from_last_key_s": -51.3,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 2.1,
+      "t_from_last_key_s": -51,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 2.4,
+      "t_from_last_key_s": -50.7,
+      "status": 200,
+      "failure": null,
+      "ms": 38
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 2.7,
+      "t_from_last_key_s": -50.4,
+      "status": 200,
+      "failure": null,
+      "ms": 65
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 2.9,
+      "t_from_last_key_s": -50.2,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 3.2,
+      "t_from_last_key_s": -50,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 3.5,
+      "t_from_last_key_s": -49.7,
+      "status": 200,
+      "failure": null,
+      "ms": 35
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 3.7,
+      "t_from_last_key_s": -49.5,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 4,
+      "t_from_last_key_s": -49.2,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 4.2,
+      "t_from_last_key_s": -48.9,
+      "status": 200,
+      "failure": null,
+      "ms": 52
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 4.5,
+      "t_from_last_key_s": -48.7,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 4.7,
+      "t_from_last_key_s": -48.4,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 5,
+      "t_from_last_key_s": -48.2,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 5.3,
+      "t_from_last_key_s": -47.9,
+      "status": 200,
+      "failure": null,
+      "ms": 34
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 5.5,
+      "t_from_last_key_s": -47.6,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 5.8,
+      "t_from_last_key_s": -47.4,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 6.1,
+      "t_from_last_key_s": -47.1,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 6.3,
+      "t_from_last_key_s": -46.8,
+      "status": 200,
+      "failure": null,
+      "ms": 35
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 6.6,
+      "t_from_last_key_s": -46.6,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 6.8,
+      "t_from_last_key_s": -46.3,
+      "status": 200,
+      "failure": null,
+      "ms": 35
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 7.1,
+      "t_from_last_key_s": -46.1,
+      "status": 200,
+      "failure": null,
+      "ms": 38
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 7.3,
+      "t_from_last_key_s": -45.8,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 7.6,
+      "t_from_last_key_s": -45.5,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 7.9,
+      "t_from_last_key_s": -45.3,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 8.1,
+      "t_from_last_key_s": -45,
+      "status": 200,
+      "failure": null,
+      "ms": 27
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 8.4,
+      "t_from_last_key_s": -44.8,
+      "status": 200,
+      "failure": null,
+      "ms": 43
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 8.7,
+      "t_from_last_key_s": -44.5,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 8.9,
+      "t_from_last_key_s": -44.3,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 9.2,
+      "t_from_last_key_s": -44,
+      "status": 200,
+      "failure": null,
+      "ms": 49
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 9.4,
+      "t_from_last_key_s": -43.7,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 9.7,
+      "t_from_last_key_s": -43.4,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 10,
+      "t_from_last_key_s": -43.1,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 10.2,
+      "t_from_last_key_s": -43,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 10.5,
+      "t_from_last_key_s": -42.7,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 10.8,
+      "t_from_last_key_s": -42.4,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 11,
+      "t_from_last_key_s": -42.1,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 11.3,
+      "t_from_last_key_s": -41.8,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 11.6,
+      "t_from_last_key_s": -41.6,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 11.8,
+      "t_from_last_key_s": -41.3,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 12.1,
+      "t_from_last_key_s": -41.1,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 12.3,
+      "t_from_last_key_s": -40.8,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 12.6,
+      "t_from_last_key_s": -40.5,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 12.9,
+      "t_from_last_key_s": -40.3,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 13.3,
+      "t_from_last_key_s": -39.9,
+      "status": 200,
+      "failure": null,
+      "ms": 48
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 13.6,
+      "t_from_last_key_s": -39.6,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 13.9,
+      "t_from_last_key_s": -39.2,
+      "status": 200,
+      "failure": null,
+      "ms": 32
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 14.2,
+      "t_from_last_key_s": -39,
+      "status": 200,
+      "failure": null,
+      "ms": 53
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 14.5,
+      "t_from_last_key_s": -38.7,
+      "status": 200,
+      "failure": null,
+      "ms": 34
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 14.8,
+      "t_from_last_key_s": -38.4,
+      "status": 200,
+      "failure": null,
+      "ms": 43
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 15.1,
+      "t_from_last_key_s": -38.1,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 15.6,
+      "t_from_last_key_s": -37.5,
+      "status": 200,
+      "failure": null,
+      "ms": 36
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 16,
+      "t_from_last_key_s": -37.2,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 16.3,
+      "t_from_last_key_s": -36.9,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 16.6,
+      "t_from_last_key_s": -36.6,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 16.8,
+      "t_from_last_key_s": -36.4,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 17.1,
+      "t_from_last_key_s": -36,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 17.4,
+      "t_from_last_key_s": -35.7,
+      "status": 200,
+      "failure": null,
+      "ms": 33
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 17.9,
+      "t_from_last_key_s": -35.3,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 18.1,
+      "t_from_last_key_s": -35,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 18.5,
+      "t_from_last_key_s": -34.6,
+      "status": 200,
+      "failure": null,
+      "ms": 32
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 18.9,
+      "t_from_last_key_s": -34.3,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 19.2,
+      "t_from_last_key_s": -34,
+      "status": 200,
+      "failure": null,
+      "ms": 52
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 19.6,
+      "t_from_last_key_s": -33.6,
+      "status": 200,
+      "failure": null,
+      "ms": 39
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 20.1,
+      "t_from_last_key_s": -33.1,
+      "status": 200,
+      "failure": null,
+      "ms": 48
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 20.5,
+      "t_from_last_key_s": -32.7,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 20.8,
+      "t_from_last_key_s": -32.3,
+      "status": 200,
+      "failure": null,
+      "ms": 40
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 21.4,
+      "t_from_last_key_s": -31.8,
+      "status": 200,
+      "failure": null,
+      "ms": 53
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 21.8,
+      "t_from_last_key_s": -31.4,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 22.1,
+      "t_from_last_key_s": -31.1,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 22.6,
+      "t_from_last_key_s": -30.5,
+      "status": 200,
+      "failure": null,
+      "ms": 32
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 23.1,
+      "t_from_last_key_s": -30.1,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 23.4,
+      "t_from_last_key_s": -29.7,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 23.9,
+      "t_from_last_key_s": -29.3,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 24.2,
+      "t_from_last_key_s": -29,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 24.7,
+      "t_from_last_key_s": -28.5,
+      "status": 200,
+      "failure": null,
+      "ms": 38
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 25.2,
+      "t_from_last_key_s": -27.9,
+      "status": 200,
+      "failure": null,
+      "ms": 29
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 25.7,
+      "t_from_last_key_s": -27.5,
+      "status": 200,
+      "failure": null,
+      "ms": 38
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 26.2,
+      "t_from_last_key_s": -27,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 26.6,
+      "t_from_last_key_s": -26.6,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 27.1,
+      "t_from_last_key_s": -26,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 27.8,
+      "t_from_last_key_s": -25.4,
+      "status": 200,
+      "failure": null,
+      "ms": 52
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 28.3,
+      "t_from_last_key_s": -24.9,
+      "status": 200,
+      "failure": null,
+      "ms": 48
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 28.8,
+      "t_from_last_key_s": -24.4,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 29.5,
+      "t_from_last_key_s": -23.7,
+      "status": 200,
+      "failure": null,
+      "ms": 41
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 30.2,
+      "t_from_last_key_s": -23,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 30.8,
+      "t_from_last_key_s": -22.4,
+      "status": 200,
+      "failure": null,
+      "ms": 33
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 31.7,
+      "t_from_last_key_s": -21.5,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 32.2,
+      "t_from_last_key_s": -20.9,
+      "status": 200,
+      "failure": null,
+      "ms": 32
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 33,
+      "t_from_last_key_s": -20.2,
+      "status": 200,
+      "failure": null,
+      "ms": 58
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 33.7,
+      "t_from_last_key_s": -19.5,
+      "status": 200,
+      "failure": null,
+      "ms": 34
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 34.3,
+      "t_from_last_key_s": -18.9,
+      "status": 200,
+      "failure": null,
+      "ms": 42
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 35,
+      "t_from_last_key_s": -18.2,
+      "status": 200,
+      "failure": null,
+      "ms": 36
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 35.6,
+      "t_from_last_key_s": -17.6,
+      "status": 200,
+      "failure": null,
+      "ms": 40
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 36.3,
+      "t_from_last_key_s": -16.9,
+      "status": 200,
+      "failure": null,
+      "ms": 32
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 36.8,
+      "t_from_last_key_s": -16.3,
+      "status": 200,
+      "failure": null,
+      "ms": 29
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 37.4,
+      "t_from_last_key_s": -15.7,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 38.2,
+      "t_from_last_key_s": -15,
+      "status": 200,
+      "failure": null,
+      "ms": 42
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 38.8,
+      "t_from_last_key_s": -14.4,
+      "status": 200,
+      "failure": null,
+      "ms": 44
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 39.6,
+      "t_from_last_key_s": -13.6,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 40.2,
+      "t_from_last_key_s": -13,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 40.7,
+      "t_from_last_key_s": -12.4,
+      "status": 200,
+      "failure": null,
+      "ms": 44
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 41.6,
+      "t_from_last_key_s": -11.6,
+      "status": 200,
+      "failure": null,
+      "ms": 34
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 42.3,
+      "t_from_last_key_s": -10.9,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 43.1,
+      "t_from_last_key_s": -10.1,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 43.9,
+      "t_from_last_key_s": -9.3,
+      "status": 200,
+      "failure": null,
+      "ms": 37
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 44.7,
+      "t_from_last_key_s": -8.5,
+      "status": 200,
+      "failure": null,
+      "ms": 27
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 45.4,
+      "t_from_last_key_s": -7.7,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 46.1,
+      "t_from_last_key_s": -7,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 46.8,
+      "t_from_last_key_s": -6.4,
+      "status": 200,
+      "failure": null,
+      "ms": 33
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 47.8,
+      "t_from_last_key_s": -5.3,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 48.8,
+      "t_from_last_key_s": -4.4,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 49.7,
+      "t_from_last_key_s": -3.5,
+      "status": 200,
+      "failure": null,
+      "ms": 40
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 50.8,
+      "t_from_last_key_s": -2.4,
+      "status": 200,
+      "failure": null,
+      "ms": 33
+    },
+    {
+      "ctx": 9,
+      "t_from_first_key_s": 51.8,
+      "t_from_last_key_s": -1.3,
+      "status": 200,
+      "failure": null,
+      "ms": 47
+    }
+  ],
+  "non_200": [
+    {
+      "ctx": 9,
+      "method": "POST",
+      "path": "P/anti-forgery-challenges",
+      "status": 429,
+      "failure": null,
+      "t_from_first_key_s": 52.5,
+      "t_from_last_key_s": -0.6
+    }
+  ],
+  "requests_after_last_key_before_leave": [],
+  "save_posts_ok": 120,
+  "challenge_posts_before_leave": 123,
+  "non_200_clock": [
+    "15:28:54.881"
+  ],
+  "last_key_clock": "15:28:55.516",
+  "leave_clock": "15:28:57.438",
+  "save_posts_after_leave": 0,
+  "url_after_leave_step": "/",
+  "console_or_page_errors": [
+    "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+  ],
+  "shots": {
+    "mid": "sessions/R08/shots/1131-a10-typing.png",
+    "typed": "sessions/R08/shots/1262-a10-typed.png",
+    "before_leave": "sessions/R08/shots/1265-a10-before-leave.png",
+    "after_return": "sessions/R08/shots/1271-a10-after-return.png"
+  },
+  "events_seq": [
+    1113,
+    1272
+  ],
+  "load_end": "5.99",
+  "finished": "2026-12-25T15:29:09.736Z",
+  "typed_text": "渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，如今还出水吗？",
+  "text_before_leave": "渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，如今还出水吗？",
+  "text_after_return": "渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢"
+}

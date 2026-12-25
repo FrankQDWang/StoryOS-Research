@@ -1,0 +1,213 @@
+{
+  "nn": "15",
+  "title": "复现R08-15-d200-w2-reopen",
+  "delay_ms": 200,
+  "wait_s": 2,
+  "leave": "reopen",
+  "text_file": "p2.txt",
+  "label": "",
+  "started": "2026-12-25T15:39:45.498Z",
+  "load_wait_s": 0,
+  "load_start": "3.42",
+  "type_start_clock": "15:40:02.083",
+  "type_cmd_ms": 44626,
+  "type_duration_s": 44.1,
+  "input_events": 213,
+  "typed_chars_expected": 213,
+  "load_leave": "2.67",
+  "leave_after_last_key_ms": 1921,
+  "leave_result": {
+    "ok": true,
+    "context": 15,
+    "url": "/"
+  },
+  "open_ok": true,
+  "screen_chars_before_leave": 213,
+  "screen_matches_typed": true,
+  "chars_after_return": 213,
+  "chars_after_return_10s": 213,
+  "missing_chars": 0,
+  "is_prefix": true,
+  "first_diff_index": 213,
+  "missing_tail": "",
+  "paragraphs": {
+    "typed": 3,
+    "before": 3,
+    "after": 3
+  },
+  "before_unload_probe": {
+    "kind": "BeforeUnloadEvent",
+    "defaultPrevented": false,
+    "returnValue": "",
+    "onbeforeunload": "object"
+  },
+  "outside_texts_seen_while_typing": [
+    "复现R08-15-d200-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 N 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+    "复现R08-15-d200-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 N 字 保存中 | 写作助手 豆包 Seed 2.1 Pro 中"
+  ],
+  "status_timeline": [
+    {
+      "t_from_first_key_s": -13.4,
+      "t_from_last_key_s": -57.5,
+      "status": "（无状态字）",
+      "count": "本章 0 字",
+      "ed_chars": 0
+    },
+    {
+      "t_from_first_key_s": 5.5,
+      "t_from_last_key_s": -38.5,
+      "status": "保存中",
+      "count": "本章 27 字",
+      "ed_chars": 27
+    },
+    {
+      "t_from_first_key_s": 12.4,
+      "t_from_last_key_s": -31.7,
+      "status": "（无状态字）",
+      "count": "本章 61 字",
+      "ed_chars": 60
+    },
+    {
+      "t_from_first_key_s": 17.7,
+      "t_from_last_key_s": -26.3,
+      "status": "保存中",
+      "count": "本章 86 字",
+      "ed_chars": 85
+    },
+    {
+      "t_from_first_key_s": 21.5,
+      "t_from_last_key_s": -22.6,
+      "status": "（无状态字）",
+      "count": "本章 105 字",
+      "ed_chars": 103
+    },
+    {
+      "t_from_first_key_s": 26.8,
+      "t_from_last_key_s": -17.2,
+      "status": "保存中",
+      "count": "本章 131 字",
+      "ed_chars": 129
+    }
+  ],
+  "outside_just_after_typing": "复现R08-15-d200-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 215 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_before_leave": "复现R08-15-d200-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 215 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_after_return": "复现R08-15-d200-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 215 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "dialogs_before_leave": [],
+  "dialogs_after_return": [],
+  "live_after_return": [
+    "复现R08-15-d200-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n阿禾第一次进染坊，是跟着舅舅去送一车板蓝根。院子里横七竖八晾着几十匹布，风一过，蓝的白的一齐鼓起来，像一片被谁掀动的湖。\n\n掌柜的是个瘦高的老太太，指甲缝里全是洗不掉的靛青。她拿眼角扫了阿禾一下，说：手伸出来。\n\n阿禾把手伸过去。老太太捏了捏她的指节，又翻过来看掌心，半晌才点头：手是凉的，能吃这碗饭。留下吧，先学三年搅缸，三年里不许碰花版。舅舅在旁边赔着笑，阿禾却只盯着缸里那一圈一圈转开的蓝色泡沫，觉得它们像极了夜里没有做完的梦。\n\n本章 215 字\n写作助手\n豆包 Seed 2.1 Pro 中"
+  ],
+  "save_posts": [
+    {
+      "ctx": 14,
+      "t_from_first_key_s": 12.3,
+      "t_from_last_key_s": -31.8,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 14,
+      "t_from_first_key_s": 12.4,
+      "t_from_last_key_s": -31.7,
+      "status": 200,
+      "failure": null,
+      "ms": 12
+    },
+    {
+      "ctx": 14,
+      "t_from_first_key_s": 21.4,
+      "t_from_last_key_s": -22.7,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 14,
+      "t_from_first_key_s": 21.4,
+      "t_from_last_key_s": -22.6,
+      "status": 200,
+      "failure": null,
+      "ms": 12
+    },
+    {
+      "ctx": 14,
+      "t_from_first_key_s": 44.4,
+      "t_from_last_key_s": 0.3,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    }
+  ],
+  "non_200": [],
+  "requests_after_last_key_before_leave": [
+    {
+      "ctx": 14,
+      "method": "POST",
+      "path": "P/anti-forgery-challenges",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 44.4,
+      "t_from_last_key_s": 0.3
+    },
+    {
+      "ctx": 14,
+      "method": "POST",
+      "path": "P/manuscript/author-edits",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 44.4,
+      "t_from_last_key_s": 0.3
+    },
+    {
+      "ctx": 14,
+      "method": "GET",
+      "path": "P/manuscript/statistics",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 44.5,
+      "t_from_last_key_s": 0.4
+    },
+    {
+      "ctx": 14,
+      "method": "GET",
+      "path": "P/chapters/01a2addb-b3a9-7ef2-b49a-677f4447b4c8/open-proposals",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 44.5,
+      "t_from_last_key_s": 0.4
+    },
+    {
+      "ctx": 14,
+      "method": "GET",
+      "path": "P/activity",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 44.5,
+      "t_from_last_key_s": 0.4
+    }
+  ],
+  "save_posts_ok": 5,
+  "challenge_posts_before_leave": 7,
+  "non_200_clock": [],
+  "last_key_clock": "15:40:46.397",
+  "leave_clock": "15:40:48.318",
+  "save_posts_after_leave": 0,
+  "url_after_leave_step": "/",
+  "console_or_page_errors": [],
+  "shots": {
+    "mid": "sessions/R08/shots/1907-a15-typing.png",
+    "typed": "sessions/R08/shots/1975-a15-typed.png",
+    "before_leave": "sessions/R08/shots/1978-a15-before-leave.png",
+    "after_return": "sessions/R08/shots/1983-a15-after-return.png"
+  },
+  "events_seq": [
+    1889,
+    1984
+  ],
+  "load_end": "2.51",
+  "finished": "2026-12-25T15:41:00.074Z",
+  "typed_text": "阿禾第一次进染坊，是跟着舅舅去送一车板蓝根。院子里横七竖八晾着几十匹布，风一过，蓝的白的一齐鼓起来，像一片被谁掀动的湖。\n掌柜的是个瘦高的老太太，指甲缝里全是洗不掉的靛青。她拿眼角扫了阿禾一下，说：手伸出来。\n阿禾把手伸过去。老太太捏了捏她的指节，又翻过来看掌心，半晌才点头：手是凉的，能吃这碗饭。留下吧，先学三年搅缸，三年里不许碰花版。舅舅在旁边赔着笑，阿禾却只盯着缸里那一圈一圈转开的蓝色泡沫，觉得它们像极了夜里没有做完的梦。",
+  "text_before_leave": "阿禾第一次进染坊，是跟着舅舅去送一车板蓝根。院子里横七竖八晾着几十匹布，风一过，蓝的白的一齐鼓起来，像一片被谁掀动的湖。\n\n掌柜的是个瘦高的老太太，指甲缝里全是洗不掉的靛青。她拿眼角扫了阿禾一下，说：手伸出来。\n\n阿禾把手伸过去。老太太捏了捏她的指节，又翻过来看掌心，半晌才点头：手是凉的，能吃这碗饭。留下吧，先学三年搅缸，三年里不许碰花版。舅舅在旁边赔着笑，阿禾却只盯着缸里那一圈一圈转开的蓝色泡沫，觉得它们像极了夜里没有做完的梦。",
+  "text_after_return": "阿禾第一次进染坊，是跟着舅舅去送一车板蓝根。院子里横七竖八晾着几十匹布，风一过，蓝的白的一齐鼓起来，像一片被谁掀动的湖。\n\n掌柜的是个瘦高的老太太，指甲缝里全是洗不掉的靛青。她拿眼角扫了阿禾一下，说：手伸出来。\n\n阿禾把手伸过去。老太太捏了捏她的指节，又翻过来看掌心，半晌才点头：手是凉的，能吃这碗饭。留下吧，先学三年搅缸，三年里不许碰花版。舅舅在旁边赔着笑，阿禾却只盯着缸里那一圈一圈转开的蓝色泡沫，觉得它们像极了夜里没有做完的梦。"
+}

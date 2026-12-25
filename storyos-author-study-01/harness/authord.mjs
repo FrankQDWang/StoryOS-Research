@@ -29,7 +29,10 @@ const now = () => new Date().toISOString();
 const log = (file, record) => fs.appendFileSync(file, JSON.stringify(record) + '\n');
 let seq = fs.existsSync(eventsPath) ? fs.readFileSync(eventsPath, 'utf8').split('\n').filter(Boolean).length : 0;
 
-const browser = await chromium.launch();
+// STUDY_HEADED=1 with a DISPLAY (a virtual display) gives a browser with real windows: a tab in the background is
+// hidden, and two windows side by side are both visible. The default is the headless browser.
+const headed = !!process.env.STUDY_HEADED;
+const browser = await chromium.launch({ headless: !headed });
 // A daemon without its browser is of no use: it stops, and the next command of the session starts a new one.
 browser.on('disconnected', () => { try { fs.rmSync(path.join(dir, 'daemon.json'), { force: true }); } catch {} process.exit(1); });
 let context;
@@ -229,6 +232,33 @@ const commands = {
     return { tab: pages.length - 1 };
   },
   async tab(a) { page = pages[a.index]; await page.bringToFront(); return { tab: a.index }; },
+  // Opens the same address in a second window of the same browser (not a tab). With a headed browser the two
+  // windows are both visible at the same time, as two windows side by side on a desk.
+  async newwindow(a) {
+    const [next] = await Promise.all([
+      context.waitForEvent('page'),
+      page.evaluate((url) => { window.open(url, '_blank', 'popup,width=1200,height=850,left=200,top=60'); }, a.last === false ? origin + '/' : lastUrl),
+    ]);
+    await next.waitForLoadState('load');
+    watch(next);
+    pages.push(next);
+    page = next;
+    return { tab: pages.length - 1, window: true };
+  },
+  // Turns off the focus emulation of the automation tool on each open page. With it on, each page reports that it
+  // is visible and has focus all the time. With it off in a headed browser, a background tab reports hidden.
+  async realfocus() {
+    const states = [];
+    for (const one of pages) {
+      const cdp = await context.newCDPSession(one);
+      await cdp.send('Emulation.setFocusEmulationEnabled', { enabled: false });
+      await cdp.detach();
+      states.push(await one.evaluate(() => [document.visibilityState, document.hasFocus()]));
+    }
+    return { states };
+  },
+  // Selects a tab for the next commands and does not bring it to the front (two windows stay as they are).
+  async use(a) { page = pages[a.index]; return { tab: a.index }; },
   async url() { return { url: cleanPath(page.url()), quiet: true }; },
   // Engineer commands.
   async goto(a) { await page.goto(a.url.startsWith('http') ? a.url : origin + a.url, { waitUntil: 'load' }); },

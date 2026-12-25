@@ -1,0 +1,1140 @@
+{
+  "id": "A03",
+  "title": "复现R17-A03-很快",
+  "mode": "ime",
+  "delay": 80,
+  "letter": 40,
+  "chunk": 2,
+  "wait_ms": 2000,
+  "close": "reopen",
+  "text_file": "texts/A.txt",
+  "original_chars": 1274,
+  "original_paragraphs": 15,
+  "load_before": 4.75,
+  "seq_first": 120,
+  "project_path": "/projects/01a2adcc-f2a9-72c0-96ff-4f3960b9d803",
+  "focus": {
+    "clicked": false,
+    "focused": true,
+    "paragraphs": 1
+  },
+  "t_input_start": "2026-12-25T15:23:42.510Z",
+  "input_result": {
+    "ok": true,
+    "ms": 172364,
+    "url": "/projects/01a2adcc-f2a9-72c0-96ff-4f3960b9d803",
+    "commits": 740
+  },
+  "t_input_end": "2026-12-25T15:26:34.837Z",
+  "input_seconds": 172.3,
+  "chars_per_second": 7.39,
+  "commits_per_minute": 258,
+  "screen_at_end": {
+    "chars": 788,
+    "equals_original": false,
+    "paragraphs": 10,
+    "probe": {
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    }
+  },
+  "load_at_end": 4.68,
+  "pre_close_probe": {
+    "status": "本章 797 字\n需要处理",
+    "small": "需要处理",
+    "save": {
+      "data-save-state": "needs_attention",
+      "data-editor-failure": "Manual input queue limit failed",
+      "data-unsettled-intent-count": "238",
+      "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+      "data-author-undo-frontier": "226",
+      "data-chapter-switch-waiting": "",
+      "data-arrival-no-open-suggestion": ""
+    },
+    "smallVisible": {
+      "w": 48,
+      "h": 17,
+      "opacity": "1",
+      "visibility": "visible"
+    },
+    "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+    "alerts": [
+      "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+    ],
+    "statChars": "392",
+    "statLag": "0",
+    "len": 788
+  },
+  "t_close": "2026-12-25T15:26:36.783Z",
+  "close_after_last_commit_ms": 1946,
+  "close_result": {
+    "ok": true,
+    "ms": 145,
+    "url": "/",
+    "context": 4,
+    "opened": "/"
+  },
+  "after": {
+    "chars_first_read": 388,
+    "chars": 388,
+    "paragraphs": 4,
+    "equals_original": false,
+    "is_prefix_of_original": true,
+    "common_prefix": 388,
+    "missing_chars": 886,
+    "missing_tail": "她想了想，在小人旁边添了一盏灯。镇子比她记忆里的要吵。卖糖葫芦的、修伞的、吹糖人的，全都挤在桥头那一小块空地上，谁也不肯让谁。三叔的杂货铺在桥的另一边，门口挂着一串干辣椒和一块写着“代写书信”的木牌。三叔不在，柜台后面坐着一个戴眼镜的年轻人，正低头在算盘上拨来拨去。“你找谁？”年轻人头也不抬。“我找陈有田，我是他侄女。”阿榆把筐子放在地上，柿饼的甜味一下子散开来。年轻人终于抬起头，看了看筐子，又看",
+    "last_30_after": "下面画了一条歪歪扭扭的河，河上有一条船，船上有一个很小的人。",
+    "probe": {
+      "status": "本章 392 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 388
+    }
+  },
+  "seq_last": 190,
+  "net": {
+    "save_requests": 226,
+    "by_status": {
+      "200": 224,
+      "503": 2
+    },
+    "methods": [
+      "POST"
+    ],
+    "any_429_or_503": true,
+    "non_2xx_in_window": [
+      "503 POST /api/v1/projects/:id/manuscript/author-edits",
+      "503 POST /api/v1/projects/:id/manuscript/author-edits",
+      "429 POST /api/v1/projects/:id/anti-forgery-challenges"
+    ],
+    "failures_in_window": [],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+    ],
+    "first_ok_save": "2026-12-25T15:23:42.808Z",
+    "last_ok_save": "2026-12-25T15:25:32.971Z",
+    "last_ok_save_before_input_end_ms": 61866,
+    "last_ok_save_before_close_ms": 63812,
+    "max_gap_between_ok_saves_ms": 33244,
+    "median_save_ms": 22,
+    "max_save_ms": 73
+  },
+  "probe_summary": {
+    "count": 34,
+    "distinct_states": {
+      "saving|||": 16,
+      "saving|保存中||": 6,
+      "needs_attention|需要处理|等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。|等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。": 12
+    },
+    "max_load": 6.47,
+    "max_unsettled": 238
+  },
+  "shots": [
+    "sessions/R17/shots/0127-A03-start.png",
+    "sessions/R17/shots/0131-A03-typing-010s.png",
+    "sessions/R17/shots/0134-A03-typing-020s.png",
+    "sessions/R17/shots/0137-A03-typing-030s.png",
+    "sessions/R17/shots/0140-A03-typing-040s.png",
+    "sessions/R17/shots/0143-A03-typing-050s.png",
+    "sessions/R17/shots/0146-A03-typing-060s.png",
+    "sessions/R17/shots/0149-A03-typing-070s.png",
+    "sessions/R17/shots/0152-A03-typing-080s.png",
+    "sessions/R17/shots/0155-A03-typing-090s.png",
+    "sessions/R17/shots/0158-A03-typing-100s.png",
+    "sessions/R17/shots/0161-A03-typing-110s.png",
+    "sessions/R17/shots/0164-A03-typing-120s.png",
+    "sessions/R17/shots/0167-A03-typing-130s.png",
+    "sessions/R17/shots/0170-A03-typing-140s.png",
+    "sessions/R17/shots/0173-A03-typing-150s.png",
+    "sessions/R17/shots/0176-A03-typing-160s.png",
+    "sessions/R17/shots/0179-A03-typing-170s.png",
+    "sessions/R17/shots/0182-A03-input-end.png",
+    "sessions/R17/shots/0189-A03-after-reopen.png"
+  ],
+  "probes": [
+    {
+      "t": "2026-12-25T15:23:47.516Z",
+      "at_s": 5,
+      "load": 4.33,
+      "status": "本章 37 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adcd-1186-70e3-874d-29e6c9ba36a4",
+        "data-author-undo-frontier": "19",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "33",
+      "statLag": "0",
+      "len": 37
+    },
+    {
+      "t": "2026-12-25T15:23:52.523Z",
+      "at_s": 10,
+      "load": 4.31,
+      "status": "本章 74 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adcd-24cb-7a03-ae2a-9e4d24f298a7",
+        "data-author-undo-frontier": "39",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "72",
+      "statLag": "0",
+      "len": 74
+    },
+    {
+      "t": "2026-12-25T15:23:57.583Z",
+      "at_s": 15,
+      "load": 4.28,
+      "status": "本章 110 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adcd-38dc-7392-a103-99ea49db9bd8",
+        "data-author-undo-frontier": "61",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "107",
+      "statLag": "0",
+      "len": 110
+    },
+    {
+      "t": "2026-12-25T15:24:02.592Z",
+      "at_s": 20,
+      "load": 4.42,
+      "status": "本章 149 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adcd-4bbd-77c2-9335-4dca059f7ce3",
+        "data-author-undo-frontier": "84",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "147",
+      "statLag": "0",
+      "len": 148
+    },
+    {
+      "t": "2026-12-25T15:24:07.645Z",
+      "at_s": 25,
+      "load": 4.14,
+      "status": "本章 188 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adcd-5fe4-7883-9069-581392610d33",
+        "data-author-undo-frontier": "106",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "186",
+      "statLag": "0",
+      "len": 187
+    },
+    {
+      "t": "2026-12-25T15:24:12.653Z",
+      "at_s": 30,
+      "load": 3.89,
+      "status": "本章 223 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "2",
+        "data-authoritative-revision-id": "01a2adcd-72a1-79c0-bcd4-0cf63400aa35",
+        "data-author-undo-frontier": "126",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "220",
+      "statLag": "0",
+      "len": 221
+    },
+    {
+      "t": "2026-12-25T15:24:17.723Z",
+      "at_s": 35,
+      "load": 3.58,
+      "status": "本章 263 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adcd-8719-7bc1-ba5c-0cd5ed49f178",
+        "data-author-undo-frontier": "150",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "260",
+      "statLag": "0",
+      "len": 261
+    },
+    {
+      "t": "2026-12-25T15:24:22.726Z",
+      "at_s": 40,
+      "load": 3.45,
+      "status": "本章 301 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adcd-9a6c-7672-91a4-1acfd06bb571",
+        "data-author-undo-frontier": "172",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "297",
+      "statLag": "0",
+      "len": 298
+    },
+    {
+      "t": "2026-12-25T15:24:27.765Z",
+      "at_s": 45,
+      "load": 3.42,
+      "status": "本章 337 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adcd-ae45-7753-8a78-8cde7d824d05",
+        "data-author-undo-frontier": "192",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 334
+    },
+    {
+      "t": "2026-12-25T15:24:32.771Z",
+      "at_s": 50,
+      "load": 3.86,
+      "status": "本章 371 字\n保存中",
+      "small": "保存中",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "21",
+        "data-authoritative-revision-id": "01a2adcd-ae45-7753-8a78-8cde7d824d05",
+        "data-author-undo-frontier": "192",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 36,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 368
+    },
+    {
+      "t": "2026-12-25T15:24:37.814Z",
+      "at_s": 55,
+      "load": 3.71,
+      "status": "本章 411 字\n保存中",
+      "small": "保存中",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "45",
+        "data-authoritative-revision-id": "01a2adcd-ae45-7753-8a78-8cde7d824d05",
+        "data-author-undo-frontier": "192",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 36,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 406
+    },
+    {
+      "t": "2026-12-25T15:24:42.821Z",
+      "at_s": 60,
+      "load": 3.58,
+      "status": "本章 449 字\n保存中",
+      "small": "保存中",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "67",
+        "data-authoritative-revision-id": "01a2adcd-ae45-7753-8a78-8cde7d824d05",
+        "data-author-undo-frontier": "192",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 36,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 444
+    },
+    {
+      "t": "2026-12-25T15:24:47.875Z",
+      "at_s": 65,
+      "load": 3.45,
+      "status": "本章 487 字\n保存中",
+      "small": "保存中",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "88",
+        "data-authoritative-revision-id": "01a2adcd-ae45-7753-8a78-8cde7d824d05",
+        "data-author-undo-frontier": "192",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 36,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 482
+    },
+    {
+      "t": "2026-12-25T15:24:52.881Z",
+      "at_s": 70,
+      "load": 3.74,
+      "status": "本章 525 字\n保存中",
+      "small": "保存中",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "109",
+        "data-authoritative-revision-id": "01a2adcd-ae45-7753-8a78-8cde7d824d05",
+        "data-author-undo-frontier": "192",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 36,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 520
+    },
+    {
+      "t": "2026-12-25T15:24:57.935Z",
+      "at_s": 75,
+      "load": 4.4,
+      "status": "本章 565 字\n保存中",
+      "small": "保存中",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "137",
+        "data-authoritative-revision-id": "01a2adcd-ae45-7753-8a78-8cde7d824d05",
+        "data-author-undo-frontier": "192",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 36,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 558
+    },
+    {
+      "t": "2026-12-25T15:25:02.946Z",
+      "at_s": 80,
+      "load": 4.37,
+      "status": "本章 600 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "155",
+        "data-authoritative-revision-id": "01a2adce-363e-7533-96c9-e75c4687f85b",
+        "data-author-undo-frontier": "196",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 593
+    },
+    {
+      "t": "2026-12-25T15:25:08.001Z",
+      "at_s": 85,
+      "load": 4.42,
+      "status": "本章 636 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "165",
+        "data-authoritative-revision-id": "01a2adce-4a5e-7cf3-8e48-6a6469c2bd1e",
+        "data-author-undo-frontier": "206",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 629
+    },
+    {
+      "t": "2026-12-25T15:25:13.042Z",
+      "at_s": 91,
+      "load": 4.3,
+      "status": "本章 669 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "179",
+        "data-authoritative-revision-id": "01a2adce-5796-7223-9967-04d01447d828",
+        "data-author-undo-frontier": "211",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 661
+    },
+    {
+      "t": "2026-12-25T15:25:18.114Z",
+      "at_s": 96,
+      "load": 4.6,
+      "status": "本章 698 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "192",
+        "data-authoritative-revision-id": "01a2adce-6cc7-7f10-9a8c-15fac126968c",
+        "data-author-undo-frontier": "215",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 690
+    },
+    {
+      "t": "2026-12-25T15:25:23.133Z",
+      "at_s": 101,
+      "load": 5.03,
+      "status": "本章 731 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "206",
+        "data-authoritative-revision-id": "01a2adce-830b-7171-b414-fa30b97e17d3",
+        "data-author-undo-frontier": "219",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 723
+    },
+    {
+      "t": "2026-12-25T15:25:28.267Z",
+      "at_s": 106,
+      "load": 5.35,
+      "status": "本章 760 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "220",
+        "data-authoritative-revision-id": "01a2adce-98d0-7a50-8631-ff457fd30c1c",
+        "data-author-undo-frontier": "223",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 752
+    },
+    {
+      "t": "2026-12-25T15:25:33.271Z",
+      "at_s": 111,
+      "load": 5.72,
+      "status": "本章 793 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "236",
+        "data-authoritative-revision-id": "01a2adce-a418-75a0-a1c0-015965199ea3",
+        "data-author-undo-frontier": "225",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "331",
+      "statLag": "0",
+      "len": 784
+    },
+    {
+      "t": "2026-12-25T15:25:38.325Z",
+      "at_s": 116,
+      "load": 6.47,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:25:43.332Z",
+      "at_s": 121,
+      "load": 6.19,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:25:48.392Z",
+      "at_s": 126,
+      "load": 6.09,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:25:53.403Z",
+      "at_s": 131,
+      "load": 6.16,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:25:58.465Z",
+      "at_s": 136,
+      "load": 5.67,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:26:03.470Z",
+      "at_s": 141,
+      "load": 5.3,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:26:08.544Z",
+      "at_s": 146,
+      "load": 5.11,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:26:13.549Z",
+      "at_s": 151,
+      "load": 4.78,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:26:18.599Z",
+      "at_s": 156,
+      "load": 4.64,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:26:23.604Z",
+      "at_s": 161,
+      "load": 4.35,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:26:28.657Z",
+      "at_s": 166,
+      "load": 4.48,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    },
+    {
+      "t": "2026-12-25T15:26:33.661Z",
+      "at_s": 171,
+      "load": 5,
+      "status": "本章 797 字\n需要处理",
+      "small": "需要处理",
+      "save": {
+        "data-save-state": "needs_attention",
+        "data-editor-failure": "Manual input queue limit failed",
+        "data-unsettled-intent-count": "238",
+        "data-authoritative-revision-id": "01a2adce-ad8a-7c12-9005-3f1a8a53fedf",
+        "data-author-undo-frontier": "226",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 48,
+        "h": 17,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。",
+      "alerts": [
+        "等待保存时输入过多，编辑器已停止输入。已写入本机的输入会在刷新页面后继续保存，最后几次输入可能没有保存。请先复制需要保留的文字，再刷新页面。"
+      ],
+      "statChars": "392",
+      "statLag": "0",
+      "len": 788
+    }
+  ]
+}

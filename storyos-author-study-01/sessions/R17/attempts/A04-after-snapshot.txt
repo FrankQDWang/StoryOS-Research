@@ -1,0 +1,49 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - separator "调整目录宽度" [ref=e4]
+    - separator "调整写作助手宽度" [ref=e5]
+    - complementary [ref=e6]:
+      - generic [ref=e8]:
+        - heading [level=1] [ref=e10]:
+          - button "复现R17-A04-很快-二" [ref=e11] [cursor=pointer]
+        - button "搜索稿件" [ref=e15] [cursor=pointer]
+        - button "新建" [ref=e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=e23]:
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e26]:
+              - button "折叠卷" [expanded] [ref=e27] [cursor=pointer]
+              - generic [ref=e30]:
+                - generic "第一卷" [ref=e31]
+                - button "卷菜单" [ref=e32] [cursor=pointer]
+            - list [ref=e37]:
+              - listitem [ref=e38]:
+                - button "第一章" [ref=e39] [cursor=pointer]
+                - button "章菜单" [ref=e40] [cursor=pointer]
+      - generic [ref=e45]:
+        - link "项目设置" [ref=e46] [cursor=pointer]:
+          - /url: /projects/01a2add0-fba7-78f0-b803-b0aad77e9fce/settings
+        - button "导出稿件" [ref=e52] [cursor=pointer]
+    - generic [ref=e55]:
+      - button "更多" [ref=e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e62]
+      - generic [aria-hidden] [ref=e64] [cursor=pointer]
+      - generic [ref=e71]:
+        - paragraph [ref=e72]: 台风过境后的第三天，岛上的电还没有来。林穗把冰箱里化了一半的带鱼全部拿出来，摊在院子里的竹匾上，撒了粗盐，又压上两块洗干净的石头。隔壁的阿婆隔着矮墙看了一眼，说你这样晒不行，得先用淘米水泡。
+        - paragraph [ref=e73]: 林穗说家里没有米了。
+        - paragraph [ref=e74]: 阿婆没再说话，过了一会儿，墙头上递过来一只搪瓷盆，盆里是半盆发白的水，水面上漂着两粒没淘干净的糠。
+        - paragraph [ref=e75]: 她是去年秋天搬到岛上来的。来的时候只带了一只箱子和一台坏掉的收音机，租的是码头后面最便宜的一间石头屋。屋主说这房子以前住过一个看灯塔的人，后来灯塔改成自动的了，人就走了，留下一墙的潮汐表，用铅笔写的，一直写到一九九六年。
+        - paragraph [ref=e76]: 林穗没有把那些数字擦
+      - paragraph [ref=e77]
+      - generic [ref=e78]: 本章 278 字
+    - complementary "写作助手对话" [ref=e82]:
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - strong [ref=e85]: 写作助手
+          - button "新对话" [disabled] [ref=e86]
+          - button "历史对话" [ref=e89] [cursor=pointer]
+        - generic [ref=e95]:
+          - textbox "给写作助手的消息" [ref=e96]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e98] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e99] [cursor=pointer]

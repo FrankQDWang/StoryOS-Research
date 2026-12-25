@@ -1,0 +1,25 @@
+{"ok":true,"ms":4,"url":"/projects/01a2add4-1eda-7241-a887-c8c22bd1c3ac","value"
+== 事件 window:pageshow ; 切到 B 后1.5秒（未派发事件）:
+":{"t":"15:31:53.808","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。","focus":"BODY","vis":"visible","hasFocus":true}}
+":"dispatched window:pageshow"}
+":{"t":"15:31:56.852","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。","focus":"BODY","vis":"visible","hasFocus":true}}
+== 事件 window:online ; 切到 B 后1.5秒（未派发事件）:
+":{"t":"15:32:04.308","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。","focus":"BODY","vis":"visible","hasFocus":true}}
+":"dispatched window:online"}
+":{"t":"15:32:07.410","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。","focus":"BODY","vis":"visible","hasFocus":true}}
+== 事件 document:visibilitychange ; 切到 B 后1.5秒（未派发事件）:
+":{"t":"15:32:14.904","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。","focus":"BODY","vis":"visible","hasFocus":true}}
+":"dispatched document:visibilitychange"}
+":{"t":"15:32:17.975","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。甲1。甲2。甲3。","focus":"BODY","vis":"visible","hasFocus":true}}
+== 事件 window:focus ; 切到 B 后1.5秒（未派发事件）:
+":{"t":"15:32:25.489","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。甲1。甲2。甲3。","focus":"BODY","vis":"visible","hasFocus":true}}
+":"dispatched window:focus"}
+":{"t":"15:32:28.554","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。甲1。甲2。甲3。","focus":"BODY","vis":"visible","hasFocus":true}}
+== 事件 document:focus ; 切到 B 后1.5秒（未派发事件）:
+":{"t":"15:32:36.071","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。甲1。甲2。甲3。","focus":"BODY","vis":"visible","hasFocus":true}}
+":"dispatched document:focus"}
+":{"t":"15:32:39.123","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。甲1。甲2。甲3。","focus":"BODY","vis":"visible","hasFocus":true}}
+== 事件 window:blur ; 切到 B 后1.5秒（未派发事件）:
+":{"t":"15:32:46.634","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。甲1。甲2。甲3。","focus":"BODY","vis":"visible","hasFocus":true}}
+":"dispatched window:blur"}
+":{"t":"15:32:49.681","p3":"船舱里的灯亮了一夜，账本摊在桌上没有合。甲1。甲2。甲3。","focus":"BODY","vis":"visible","hasFocus":true}}

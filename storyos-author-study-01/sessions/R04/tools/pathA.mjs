@@ -13,6 +13,11 @@ if (pre === 'ch1msg') {
   log({ step: 'msg0', rejected: m0.rejected, first_reply_ms: m0.first_reply_ms, done_ms: m0.done_ms });
   await sleep(4000);
 }
+if (process.env.PRE_TEXT) {
+  await cmd('eval', { script: `(() => { const e = [...document.querySelectorAll('[contenteditable="true"]')].filter((x) => !x.closest('[aria-label="写作助手对话"]')); const t = e[e.length - 1]; t.focus(); return e.length; })()`, quiet: true });
+  await cmd('type', { value: process.env.PRE_TEXT, delay: 8, quiet: true, note: `${label}：先在第一章写一段正文` });
+  await sleep(2500);
+}
 await cmd('click', { role: 'button', name: '新建', exact: true, note: `${label}：点新建`, quiet: true });
 await cmd('click', { role: 'menuitem', name: '创建章', note: `${label}：创建章`, quiet: true });
 await sleep(300);

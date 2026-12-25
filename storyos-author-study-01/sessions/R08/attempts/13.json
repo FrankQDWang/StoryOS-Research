@@ -1,0 +1,363 @@
+{
+  "nn": "13",
+  "title": "复现R08-13-c3x600-w2-reopen",
+  "delay_ms": 600,
+  "wait_s": 2,
+  "leave": "reopen",
+  "text_file": "p4.txt",
+  "label": "",
+  "started": "2026-12-25T15:36:09.194Z",
+  "load_wait_s": 0,
+  "load_start": "2.47",
+  "type_start_clock": "15:37:02.044",
+  "type_cmd_ms": 41550,
+  "type_duration_s": 41,
+  "input_events": 0,
+  "typed_chars_expected": 199,
+  "load_leave": "1.76",
+  "leave_after_last_key_ms": 1439,
+  "leave_result": {
+    "ok": true,
+    "context": 13,
+    "url": "/"
+  },
+  "open_ok": true,
+  "screen_chars_before_leave": 199,
+  "screen_matches_typed": true,
+  "chars_after_return": 199,
+  "chars_after_return_10s": 199,
+  "missing_chars": 0,
+  "is_prefix": true,
+  "first_diff_index": 199,
+  "missing_tail": "",
+  "paragraphs": {
+    "typed": 3,
+    "before": 3,
+    "after": 3
+  },
+  "before_unload_probe": {
+    "kind": "BeforeUnloadEvent",
+    "defaultPrevented": false,
+    "returnValue": "",
+    "onbeforeunload": "object"
+  },
+  "outside_texts_seen_while_typing": [
+    "复现R08-13-c3x600-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 N 字 | 写作助手 豆包 Seed 2.1 Pro 中"
+  ],
+  "status_timeline": [
+    {
+      "status": "（无状态字）全程"
+    }
+  ],
+  "outside_just_after_typing": "复现R08-13-c3x600-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 201 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_before_leave": "复现R08-13-c3x600-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 201 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_after_return": "复现R08-13-c3x600-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 201 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "dialogs_before_leave": [],
+  "dialogs_after_return": [],
+  "live_after_return": [
+    "复现R08-13-c3x600-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n修钟表的铺子开在巷子最深处，门脸窄得只容一个人侧身进去。柜台后面坐着的少年叫小满，今年十六岁，左眼上常年扣着一只放大镜。\n\n他师父走的那天，留给他一屋子停摆的钟，和一句没头没尾的话：别急着让它们都走起来。\n\n小满起初不懂。他把最大的那座落地钟拆开，洗净每一枚齿轮，上了油，装回去，钟摆晃了三下又停了。夜里他躺在阁楼上，听见满屋子的寂静里有一种极细的声响，像是许多只钟在各自的时间里轻轻呼吸，谁也不肯迁就谁。\n\n本章 201 字\n写作助手\n豆包 Seed 2.1 Pro 中"
+  ],
+  "save_posts": [
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    },
+    {
+      "ctx": 12,
+      "status": 200
+    }
+  ],
+  "non_200": [],
+  "save_posts_ok": 69,
+  "challenge_posts_before_leave": 71,
+  "non_200_clock": [],
+  "last_key_clock": "15:37:43.054",
+  "leave_clock": "15:37:44.493",
+  "save_posts_after_leave": 0,
+  "url_after_leave_step": "/",
+  "console_or_page_errors": [],
+  "shots": {
+    "mid": "sessions/R08/shots/1680-a13-typing.png",
+    "typed": "sessions/R08/shots/1860-a13-typed.png",
+    "before_leave": "sessions/R08/shots/1863-a13-before-leave.png",
+    "after_return": "sessions/R08/shots/1868-a13-after-return.png"
+  },
+  "events_seq": [
+    1662,
+    1869
+  ],
+  "load_end": "1.75",
+  "finished": "2026-12-25T15:37:56.270Z",
+  "typed_text": "修钟表的铺子开在巷子最深处，门脸窄得只容一个人侧身进去。柜台后面坐着的少年叫小满，今年十六岁，左眼上常年扣着一只放大镜。\n他师父走的那天，留给他一屋子停摆的钟，和一句没头没尾的话：别急着让它们都走起来。\n小满起初不懂。他把最大的那座落地钟拆开，洗净每一枚齿轮，上了油，装回去，钟摆晃了三下又停了。夜里他躺在阁楼上，听见满屋子的寂静里有一种极细的声响，像是许多只钟在各自的时间里轻轻呼吸，谁也不肯迁就谁。",
+  "text_before_leave": "修钟表的铺子开在巷子最深处，门脸窄得只容一个人侧身进去。柜台后面坐着的少年叫小满，今年十六岁，左眼上常年扣着一只放大镜。\n\n他师父走的那天，留给他一屋子停摆的钟，和一句没头没尾的话：别急着让它们都走起来。\n\n小满起初不懂。他把最大的那座落地钟拆开，洗净每一枚齿轮，上了油，装回去，钟摆晃了三下又停了。夜里他躺在阁楼上，听见满屋子的寂静里有一种极细的声响，像是许多只钟在各自的时间里轻轻呼吸，谁也不肯迁就谁。",
+  "text_after_return": "修钟表的铺子开在巷子最深处，门脸窄得只容一个人侧身进去。柜台后面坐着的少年叫小满，今年十六岁，左眼上常年扣着一只放大镜。\n\n他师父走的那天，留给他一屋子停摆的钟，和一句没头没尾的话：别急着让它们都走起来。\n\n小满起初不懂。他把最大的那座落地钟拆开，洗净每一枚齿轮，上了油，装回去，钟摆晃了三下又停了。夜里他躺在阁楼上，听见满屋子的寂静里有一种极细的声响，像是许多只钟在各自的时间里轻轻呼吸，谁也不肯迁就谁。",
+  "note": "按词上屏方式：用 paste 每次放 3 个字，每 600 毫秒一次；页面的 input 监听收不到粘贴事件，所以本条的时间由 events.jsonl 里最后一次 paste 的时刻补算。status_timeline 与 save_posts 的相对时间无效，已删除相对时间。"
+}

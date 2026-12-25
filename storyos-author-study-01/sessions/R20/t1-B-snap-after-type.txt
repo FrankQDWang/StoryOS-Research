@@ -1,0 +1,48 @@
+{"ok":true,"ms":5,"url":"/projects/01a2add7-1b6a-7d40-b494-645fdbc12228"}
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - separator "调整目录宽度" [ref=e4]
+    - separator "调整写作助手宽度" [ref=e5]
+    - complementary [ref=e6]:
+      - generic [ref=e8]:
+        - heading [level=1] [ref=e10]:
+          - button "复现R20-1 同段" [ref=e11] [cursor=pointer]
+        - button "搜索稿件" [ref=e15] [cursor=pointer]
+        - button "新建" [ref=e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=e23]:
+        - list [ref=e24]:
+          - listitem [ref=e25]:
+            - generic [ref=e26]:
+              - button "折叠卷" [expanded] [ref=e27] [cursor=pointer]
+              - generic [ref=e30]:
+                - generic "第一卷" [ref=e31]
+                - button "卷菜单" [ref=e32] [cursor=pointer]
+            - list [ref=e37]:
+              - listitem [ref=e38]:
+                - button "第一章" [ref=e39] [cursor=pointer]
+                - button "章菜单" [ref=e40] [cursor=pointer]
+      - generic [ref=e45]:
+        - link "项目设置" [ref=e46] [cursor=pointer]:
+          - /url: /projects/01a2add7-1b6a-7d40-b494-645fdbc12228/settings
+        - button "导出稿件" [ref=e52] [cursor=pointer]
+    - generic [ref=e55]:
+      - button "更多" [ref=e56] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e99]
+      - generic [aria-hidden] [ref=e101] [cursor=pointer]
+      - generic [ref=e106]:
+        - paragraph [ref=e107]: 腊月二十三，老街上的雪下了整整一夜。
+        - paragraph [ref=e108]: 周慕清推开药铺的门，看见柜台上放着一封没有署名的信。
+        - paragraph [ref=e109]: 她把信揣进袖口，转身去后院烧水。她低
+      - paragraph [ref=e110]
+      - generic [ref=e111]: 本章 64 字
+    - complementary "写作助手对话" [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - strong [ref=e81]: 写作助手
+          - button "新对话" [disabled] [ref=e82]
+          - button "历史对话" [ref=e85] [cursor=pointer]
+        - generic [ref=e91]:
+          - textbox "给写作助手的消息" [ref=e92]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e94] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e95] [cursor=pointer]

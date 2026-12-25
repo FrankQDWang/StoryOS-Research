@@ -27,6 +27,7 @@ const PROBE = `(() => { const st = document.querySelector('.editor-status'); con
     save: s ? Object.fromEntries([...s.attributes].filter((a) => a.name.startsWith('data-')).map((a) => [a.name, a.value])) : null,
     smallVisible: s ? (() => { const r = s.getBoundingClientRect(); const c = getComputedStyle(s); return { w: Math.round(r.width), h: Math.round(r.height), opacity: c.opacity, visibility: c.visibility }; })() : null,
     notice: n ? n.innerText : null,
+    noticeRect: n && n.innerText ? (() => { const r = n.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom), inViewport: r.bottom > 0 && r.top < innerHeight && r.height > 0 }; })() : null,
     alerts: [...document.querySelectorAll('[role=alert],[role=alertdialog],[role=dialog],.editor-announcement')].map((e) => e.innerText.slice(0, 200)).filter(Boolean),
     statChars: stat ? stat.getAttribute('data-statistics-chapter-characters') : null, statLag: stat ? stat.getAttribute('data-statistics-lag') : null,
     len: ed ? [...ed.querySelectorAll('p')].map((p) => p.textContent).join('').length : null }; })()`;
@@ -34,7 +35,7 @@ const READ = `(() => { const ed = document.querySelector('[data-manuscript-edito
 
 const id = opt.id;
 const title = opt.title;
-let original = fs.readFileSync(path.join(here, opt.text), 'utf8').replace(/\n$/, '');
+let original = opt.text.split(',').map((f) => fs.readFileSync(path.join(here, f), 'utf8').replace(/\n$/, '')).join('\n');
 if (opt.max) {
   // Cut at the end of a sentence at or before the limit, so that the text ends with a full stop.
   const limit = Number(opt.max);
@@ -72,7 +73,9 @@ const shotStart = await send('shot', { name: `${id}-start` });
 // The input runs as one command. The page state is read every 5 seconds while it runs.
 const probes = [];
 const shots = [shotStart.screenshot];
+if (opt.align !== undefined) { const target = Number(opt.align) * 1000; const nowMs = Date.now() % 60000; await sleep((target - nowMs + 60000) % 60000); }
 const tStart = Date.now();
+result.align = opt.align;
 result.t_input_start = iso(tStart);
 let running = true;
 const inputArgs = mode === 'ime'
@@ -121,6 +124,11 @@ if (closeKind === 'reopen') {
   result.close_result = await send('reopen', { quiet: true, note: `${id} 关掉浏览器，开全新浏览器环境` });
   await sleep(800);
   await send('click', { role: 'button', name: title, exact: true, note: `${id} 在首页点开作品` });
+} else if (closeKind === 'home') {
+  // The same browser context: the author leaves the work for the front page and opens the work again.
+  result.close_result = await send('home', { quiet: true, note: `${id} 同一浏览器里回首页` });
+  await sleep(800);
+  await send('click', { role: 'button', name: title, exact: true, note: `${id} 在首页点开作品` });
 } else if (closeKind === 'reload') {
   result.close_result = await send('reload', { quiet: true, note: `${id} 刷新页面` });
 }
@@ -165,7 +173,7 @@ result.net = { save_requests: saves.length, by_status: statusCount, methods: [..
   max_gap_between_ok_saves_ms: gaps.length ? Math.max(...gaps) : null, median_save_ms: ok.length ? ok.map((n) => n.ms).sort((a, b) => a - b)[Math.floor(ok.length / 2)] : null,
   max_save_ms: ok.length ? Math.max(...ok.map((n) => n.ms)) : null };
 const states = {};
-for (const p of probes) { const k = `${p.save?.['data-save-state']}|${p.small}|${p.notice}|${(p.alerts ?? []).join('/')}`; states[k] = (states[k] ?? 0) + 1; }
+for (const p of probes) { const k = `${p.save?.['data-save-state']}|左下角:${p.small}|顶部提示:${(p.notice ?? '').slice(0, 20)}|提示在可见区:${p.noticeRect ? p.noticeRect.inViewport : '-'}`; states[k] = (states[k] ?? 0) + 1; }
 result.probe_summary = { count: probes.length, distinct_states: states, max_load: Math.max(result.load_before, ...probes.map((p) => p.load)),
   max_unsettled: Math.max(0, ...probes.map((p) => Number(p.save?.['data-unsettled-intent-count'] ?? 0))) };
 result.shots = shots;

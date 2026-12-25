@@ -1,68 +1,62 @@
-- main [ref=f6e2]:
-  - generic [ref=f6e3]:
-    - separator "调整目录宽度" [ref=f6e4]
-    - separator "调整写作助手宽度" [ref=f6e5]
-    - complementary [ref=f6e6]:
-      - generic [ref=f6e8]:
-        - heading [level=1] [ref=f6e10]:
-          - button "复现R04-A8" [ref=f6e11] [cursor=pointer]
-        - button "搜索稿件" [ref=f6e15] [cursor=pointer]
-        - button "新建" [ref=f6e20] [cursor=pointer]
-      - navigation "稿件目录" [ref=f6e23]:
-        - list [ref=f6e24]:
-          - listitem [ref=f6e25]:
-            - generic [ref=f6e26]:
-              - button "折叠卷" [expanded] [ref=f6e27] [cursor=pointer]
-              - generic [ref=f6e30]:
-                - generic "第一卷" [ref=f6e31]
-                - button "卷菜单" [ref=f6e32] [cursor=pointer]
-            - list [ref=f6e37]:
-              - listitem [ref=f6e38]:
-                - button "第一章" [ref=f6e39] [cursor=pointer]
-                - button "章菜单" [ref=f6e40] [cursor=pointer]
-              - listitem [ref=f6e45]:
-                - button "渡口" [ref=f6e46] [cursor=pointer]
-                - button "章菜单" [ref=f6e47] [cursor=pointer]
-      - generic [ref=f6e52]:
-        - link "项目设置" [ref=f6e53] [cursor=pointer]:
-          - /url: /projects/01a2adc9-150a-71f2-9dae-80864e735c70/settings
-        - button "导出稿件" [ref=f6e59] [cursor=pointer]
-    - generic [ref=f6e62]:
-      - button "更多" [ref=f6e63] [cursor=pointer]
-      - heading "渡口" [level=2] [ref=f6e69]
-      - generic [ref=f6e71]:
-        - paragraph [ref=f6e72]
-        - group "候选文字，尚未成为正文" [ref=f6e73]:
-          - paragraph [ref=f6e74]: 雾还没散。 阿槿蹲在渡口的石阶上，把包袱抱在怀里。河上什么都看不见，只有水声，和对岸偶尔一声橹响。她数着那声音，数到第七下，又断了。 石阶叫夜露浸得透…〔共157字符〕
-          - generic [ref=f6e75]:
-            - button "接受" [ref=f6e76] [cursor=pointer]
-            - button "拒绝" [ref=f6e77] [cursor=pointer]
-      - paragraph [ref=f6e78]
-      - generic [ref=f6e79]: 本章 0 字
-    - complementary "写作助手对话" [ref=f6e83]:
-      - generic [ref=f6e84]:
-        - generic [ref=f6e85]:
-          - strong [ref=f6e86]: 写作助手
-          - button "新对话" [ref=f6e87] [cursor=pointer]
-          - button "历史对话" [ref=f6e90] [cursor=pointer]
-        - generic [ref=f6e95]:
-          - paragraph [ref=f6e97]: 请帮我把这一章的开头写出来，大约一百字：阿槿清晨在渡口等船。直接写进这一章。
-          - button "用时 29 秒 · 搜索了 1 次" [ref=f6e100] [cursor=pointer]
-          - paragraph [ref=f6e103]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
-          - generic [ref=f6e104]:
-            - paragraph [ref=f6e105]:
-              - button "渡口 · 第1处修改 以雾、水声、橹响和石阶的湿冷交代清晨渡口的环境，用包袱、面线摊和走到水边的动作呈现阿槿等待的状态，结尾停在人物动作上，不点明去向或预兆。" [ref=f6e106] [cursor=pointer]:
-                - generic [ref=f6e107]: 渡口 · 第1处修改
-                - generic [ref=f6e110]: 以雾、水声、橹响和石阶的湿冷交代清晨渡口的环境，用包袱、面线摊和走到水边的动作呈现阿槿等待的状态，结尾停在人物动作上，不点明去向或预兆。
-            - button "回到原来的章节" [ref=f6e111] [cursor=pointer]
-          - paragraph [ref=f6e113]: 我已把这一章的开头写好（约一百字）：清晨雾气未散，阿槿抱着包袱蹲在湿冷的渡口石阶上等船，听着对岸断续的橹声，身后面线摊刚支起来，她最后起身走到水边。文字已作为建议写入本章，等你确
-          - generic [ref=f6e115]:
-            - button "复制" [ref=f6e116] [cursor=pointer]
-            - button "重新生成" [ref=f6e120] [cursor=pointer]
-            - button "从这里分出新对话" [ref=f6e124] [cursor=pointer]
-            - time [ref=f6e127]: 刚刚
-        - generic [ref=f6e129]:
-          - textbox "给写作助手的消息" [active] [ref=f6e130]:
+- main [ref=f12e2]:
+  - generic [ref=f12e3]:
+    - separator "调整目录宽度" [ref=f12e4]
+    - separator "调整写作助手宽度" [ref=f12e5]
+    - complementary [ref=f12e6]:
+      - generic [ref=f12e8]:
+        - heading [level=1] [ref=f12e10]:
+          - button "复现R04-W1" [ref=f12e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f12e15] [cursor=pointer]
+        - button "新建" [ref=f12e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f12e23]:
+        - list [ref=f12e24]:
+          - listitem [ref=f12e25]:
+            - generic [ref=f12e26]:
+              - button "折叠卷" [expanded] [ref=f12e27] [cursor=pointer]
+              - generic [ref=f12e30]:
+                - generic "第一卷" [ref=f12e31]
+                - button "卷菜单" [ref=f12e32] [cursor=pointer]
+            - list [ref=f12e37]:
+              - listitem [ref=f12e38]:
+                - button "第一章" [ref=f12e39] [cursor=pointer]
+                - button "章菜单" [ref=f12e40] [cursor=pointer]
+              - listitem [ref=f12e45]:
+                - button "渡口" [ref=f12e46] [cursor=pointer]
+                - button "章菜单" [ref=f12e47] [cursor=pointer]
+      - generic [ref=f12e52]:
+        - link "项目设置" [ref=f12e53] [cursor=pointer]:
+          - /url: /projects/01a2addc-7c07-76c3-8723-009fd38598ab/settings
+        - button "导出稿件" [ref=f12e59] [cursor=pointer]
+    - generic [ref=f12e62]:
+      - button "更多" [ref=f12e63] [cursor=pointer]
+      - heading "渡口" [level=2] [ref=f12e69]
+      - paragraph [ref=f12e72]
+      - paragraph [ref=f12e73]
+      - generic [ref=f12e74]: 本章 0 字
+    - complementary "写作助手对话" [ref=f12e78]:
+      - generic [ref=f12e79]:
+        - generic [ref=f12e80]:
+          - strong [ref=f12e81]: 写作助手
+          - button "新对话" [ref=f12e82] [cursor=pointer]
+          - button "历史对话" [ref=f12e85] [cursor=pointer]
+        - generic [ref=f12e90]:
+          - paragraph [ref=f12e92]: 请把这一章的开头写出来，大约八十字：阿槿清晨在渡口等船。直接写进这一章。
+          - button "用时 34 秒 · 读了 1 章" [ref=f12e95] [cursor=pointer]
+          - paragraph [ref=f12e98]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+          - generic [ref=f12e99]:
+            - paragraph [ref=f12e100]:
+              - button "第一章 · 第1处修改 以约八十字直接交代时间、地点、人物与等待的动作，用雾、树影和水声呈现清晨渡口，不提前说明事件意义。" [ref=f12e101] [cursor=pointer]:
+                - generic [ref=f12e102]: 第一章 · 第1处修改
+                - generic [ref=f12e105]: 以约八十字直接交代时间、地点、人物与等待的动作，用雾、树影和水声呈现清晨渡口，不提前说明事件意义。
+            - button "回到原来的章节" [ref=f12e106] [cursor=pointer]
+          - paragraph [ref=f12e108]: 已把约八十字的开头写入第一章：清晨雾里，阿槿提着蓝布包袱在渡口石阶上等船，只听见水声，船和橹声都还没来。请在建议中查看并决定是否接受。
+          - generic [ref=f12e110]:
+            - button "复制" [ref=f12e111] [cursor=pointer]
+            - button "重新生成" [ref=f12e115] [cursor=pointer]
+            - button "从这里分出新对话" [ref=f12e119] [cursor=pointer]
+            - time [ref=f12e122]: 刚刚
+        - generic [ref=f12e124]:
+          - textbox "给写作助手的消息" [active] [ref=f12e125]:
             - /placeholder: 给写作助手发消息…
-          - button "豆包 Seed 2.1 Pro 中" [ref=f6e132] [cursor=pointer]
-    - button "收起写作助手" [expanded] [ref=f6e133] [cursor=pointer]
+          - button "豆包 Seed 2.1 Pro 中" [ref=f12e127] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f12e128] [cursor=pointer]

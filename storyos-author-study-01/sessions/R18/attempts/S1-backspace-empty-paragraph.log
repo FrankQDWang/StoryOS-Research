@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; v=json.loads(sys.stdin.readline())["value"]; print(v["paras"][1:],v["ids"],v["sel"],v["focus"],v["count"])
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyError: 'value'
+['老周把缆绳一圈一圈盘好，抬头看了看天色。', '', '远处传来汽笛，一声长，两声短。'] ['c0ebf8', '45f3d4', 'f30fee', 'ef8831'] {'para': 2, 'offset': 0, 'collapsed': True} editor 本章 58 字
+['老周把缆绳一圈一圈盘好，抬头看了看天色。', '', '远处传来汽笛，一声长，两声短。'] ['c0ebf8', '45f3d4', 'f30fee', 'ef8831'] {'para': 2, 'offset': 0, 'collapsed': True} editor 本章 58 字
+['老周把缆绳一圈一圈盘好，抬头看了看天色。', '远处传来汽笛，一声长，两声短。'] ['c0ebf8', '45f3d4', 'ef8831'] {'para': 1, 'offset': 20, 'collapsed': True} editor 本章 57 字
+['老周把缆绳一圈一圈盘好，抬头看了看天色', '远处传来汽笛，一声长，两声短。'] ['c0ebf8', '45f3d4', 'ef8831'] {'para': 1, 'offset': 19, 'collapsed': True} editor 本章 56 字

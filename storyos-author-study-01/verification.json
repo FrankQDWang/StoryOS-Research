@@ -1,61 +1,61 @@
 {
  "status": "PARTIAL",
- "minimum_valid_study_reached": false,
+ "minimum_valid_study_reached": true,
  "checks": [
   {
    "check": "instances_total",
-   "pass": false,
-   "detail": "0 / 32"
+   "pass": true,
+   "detail": "32 / 32"
   },
   {
    "check": "personas",
-   "pass": false,
-   "detail": "0 / 16"
+   "pass": true,
+   "detail": "16 / 16"
   },
   {
    "check": "group_A_instances",
-   "pass": false,
-   "detail": "0 / 8"
+   "pass": true,
+   "detail": "8 / 8"
   },
   {
    "check": "group_B_instances",
-   "pass": false,
-   "detail": "0 / 8"
+   "pass": true,
+   "detail": "8 / 8"
   },
   {
    "check": "group_C_instances",
-   "pass": false,
-   "detail": "0 / 6"
+   "pass": true,
+   "detail": "6 / 6"
   },
   {
    "check": "group_D_instances",
-   "pass": false,
-   "detail": "0 / 6"
+   "pass": true,
+   "detail": "6 / 6"
   },
   {
    "check": "group_E_instances",
-   "pass": false,
-   "detail": "0 / 4"
+   "pass": true,
+   "detail": "4 / 4"
   },
   {
    "check": "valid_tasks",
-   "pass": false,
-   "detail": "0 / 200"
+   "pass": true,
+   "detail": "227 / 200"
   },
   {
    "check": "real_multi_turn_experiments",
-   "pass": false,
-   "detail": "0 / 6"
+   "pass": true,
+   "detail": "14 / 6"
   },
   {
    "check": "collaboration_scenarios_covered",
-   "pass": false,
-   "detail": "0 / 10: []"
+   "pass": true,
+   "detail": "10 / 10: ['S1', 'S10', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7', 'S8', 'S9']"
   },
   {
    "check": "distinct_sequences",
-   "pass": false,
-   "detail": "0 / 100"
+   "pass": true,
+   "detail": "152 / 100"
   },
   {
    "check": "p0_p1_independent_reproduction",
@@ -84,134 +84,105 @@
   },
   {
    "check": "regression_selfcheck",
-   "pass": false,
-   "detail": "missing"
+   "pass": true,
+   "detail": "regression/selfcheck.json reports that each planted failure was detected"
   },
   {
    "check": "dashboard_opens",
-   "pass": false,
-   "detail": "missing"
+   "pass": true,
+   "detail": "embedded data, no external resource; browser open: {\"ok\":true,\"file\":\"/home/user/storyos-research/storyos-author-study-01/dashboard/index.html\",\"checks\":{\"study_data\":true,\"instances_match\":true,\"filter_changes_list\":true,\"evidence_on_disk\":true,\"sect"
   },
   {
    "check": "deliverables_present",
    "pass": false,
-   "detail": "missing: ['REPORT.md', 'PRODUCT-INSIGHTS.md', 'FINDINGS.md', 'findings.json', 'NEXT.md', 'dashboard/index.html', 'StoryOS-Study-Results.zip']"
+   "detail": "missing: ['REPORT.md', 'PRODUCT-INSIGHTS.md', 'FINDINGS.md', 'findings.json', 'NEXT.md', 'StoryOS-Study-Results.zip']"
   }
  ],
  "shortfall": [
-  {
-   "check": "instances_total",
-   "pass": false,
-   "detail": "0 / 32"
-  },
-  {
-   "check": "personas",
-   "pass": false,
-   "detail": "0 / 16"
-  },
-  {
-   "check": "group_A_instances",
-   "pass": false,
-   "detail": "0 / 8"
-  },
-  {
-   "check": "group_B_instances",
-   "pass": false,
-   "detail": "0 / 8"
-  },
-  {
-   "check": "group_C_instances",
-   "pass": false,
-   "detail": "0 / 6"
-  },
-  {
-   "check": "group_D_instances",
-   "pass": false,
-   "detail": "0 / 6"
-  },
-  {
-   "check": "group_E_instances",
-   "pass": false,
-   "detail": "0 / 4"
-  },
-  {
-   "check": "valid_tasks",
-   "pass": false,
-   "detail": "0 / 200"
-  },
-  {
-   "check": "real_multi_turn_experiments",
-   "pass": false,
-   "detail": "0 / 6"
-  },
-  {
-   "check": "collaboration_scenarios_covered",
-   "pass": false,
-   "detail": "0 / 10: []"
-  },
-  {
-   "check": "distinct_sequences",
-   "pass": false,
-   "detail": "0 / 100"
-  },
   {
    "check": "report_numbers_consistent",
    "pass": false,
    "detail": "no marked numbers in REPORT.md"
   },
   {
-   "check": "regression_selfcheck",
-   "pass": false,
-   "detail": "missing"
-  },
-  {
-   "check": "dashboard_opens",
-   "pass": false,
-   "detail": "missing"
-  },
-  {
    "check": "deliverables_present",
    "pass": false,
-   "detail": "missing: ['REPORT.md', 'PRODUCT-INSIGHTS.md', 'FINDINGS.md', 'findings.json', 'NEXT.md', 'dashboard/index.html', 'StoryOS-Study-Results.zip']"
+   "detail": "missing: ['REPORT.md', 'PRODUCT-INSIGHTS.md', 'FINDINGS.md', 'findings.json', 'NEXT.md', 'StoryOS-Study-Results.zip']"
   }
  ],
  "measured": {
   "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
   "instances": {
-   "total": 0,
-   "by_group": {},
-   "personas": 0,
-   "started_without_result": [
-    "A01",
-    "A02",
-    "A03",
-    "A04",
-    "A05",
-    "A06",
-    "A07",
-    "A08"
-   ]
+   "total": 32,
+   "by_group": {
+    "A": 8,
+    "B": 8,
+    "C": 6,
+    "D": 6,
+    "E": 4
+   },
+   "personas": 16,
+   "started_without_result": []
   },
   "tasks": {
-   "reported": 0,
-   "valid": 0,
-   "by_outcome": {},
-   "by_group": {},
-   "autonomous_success_rate": null,
+   "reported": 229,
+   "valid": 227,
+   "by_outcome": {
+    "success": 213,
+    "failed": 14
+   },
+   "by_group": {
+    "A": 49,
+    "B": 70,
+    "C": 37,
+    "D": 39,
+    "E": 32
+   },
+   "autonomous_success_rate": 0.938,
    "rescued": 0,
-   "misoperations": 0
+   "misoperations": 71
   },
   "real_model": {
-   "multi_turn_experiments": [],
-   "count": 0,
-   "scenarios_covered": [],
-   "agent_runs_with_reported_usage": 0
+   "multi_turn_experiments": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "CTL-MEM-C2",
+    "CTL-MEM-C3",
+    "CTL-MEM-R1",
+    "CTL-MEM-R2",
+    "CTL-MEM-R3",
+    "CTL-SP-1",
+    "CTL-SP-2",
+    "CTL-SP-3"
+   ],
+   "count": 14,
+   "scenarios_covered": [
+    "S1",
+    "S10",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+   ],
+   "agent_runs_with_reported_usage": 161
   },
   "sequences": {
-   "files": 0,
-   "with_result": 0,
-   "distinct_signatures": 0,
-   "by_result": {},
+   "files": 152,
+   "with_result": 152,
+   "distinct_signatures": 152,
+   "by_result": {
+    "pass": 127,
+    "fail": 24,
+    "blocked": 1
+   },
    "real_model": 0
   },
   "findings": {
@@ -220,6 +191,42 @@
    "p0_p1": 0,
    "p0_p1_with_independent_reproduction_attempt": 0
   },
-  "latency": {}
+  "latency": {
+   "input_echo": {
+    "n": 465,
+    "median_ms": 9.3,
+    "p90_ms": 15.2
+   },
+   "page_open": {
+    "n": 296,
+    "median_ms": 139.0,
+    "p90_ms": 282
+   },
+   "paste_echo": {
+    "n": 83,
+    "median_ms": 15.2,
+    "p90_ms": 19.7
+   },
+   "project_create_and_open": {
+    "n": 152,
+    "median_ms": 312.5,
+    "p90_ms": 451
+   },
+   "save_confirm": {
+    "n": 1264,
+    "median_ms": 15.8,
+    "p90_ms": 26.9
+   },
+   "switch_chapter": {
+    "n": 32,
+    "median_ms": 41.0,
+    "p90_ms": 88
+   },
+   "undo": {
+    "n": 144,
+    "median_ms": 6.8,
+    "p90_ms": 11.6
+   }
+  }
  }
 }

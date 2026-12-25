@@ -5,7 +5,7 @@
     - complementary [ref=e6]:
       - generic [ref=e8]:
         - heading [level=1] [ref=e10]:
-          - button "复现R09-三" [ref=e11] [cursor=pointer]
+          - button "复现R09-四" [ref=e11] [cursor=pointer]
         - button "搜索稿件" [ref=e15] [cursor=pointer]
         - button "新建" [ref=e20] [cursor=pointer]
       - navigation "稿件目录" [ref=e23]:
@@ -22,28 +22,60 @@
                 - button "章菜单" [ref=e40] [cursor=pointer]
       - generic [ref=e45]:
         - link "项目设置" [ref=e46] [cursor=pointer]:
-          - /url: /projects/01a2adc2-d1a7-73a2-9454-a42181c83fd3/settings
+          - /url: /projects/01a2adc7-45fa-7a90-8a15-c5c5c2e0f7c6/settings
         - button "导出稿件" [ref=e52] [cursor=pointer]
     - generic [ref=e55]:
       - button "更多" [ref=e56] [cursor=pointer]
       - heading "第一章" [level=2] [ref=e62]
       - generic [aria-hidden] [ref=e64] [cursor=pointer]
-      - generic [active] [ref=e71]:
-        - paragraph [ref=e72]: 飞船“白鹭号”离开木卫二轨道的第四十天，导航员陈屿发现星图上少了一颗星。
-        - paragraph [ref=e73]: 他把这件事报告给船长，船长正在给舱里唯一一盆薄荷浇水，连头都没回。
-        - paragraph [ref=e74]: “少一颗就少一颗，”船长说，“宇宙那么大，丢三落四也正常。”
-        - paragraph [ref=e75]: 陈屿回到导航台，把那片空白放大了十六倍，屏幕上只有均匀的黑。
-        - paragraph [ref=e76]: 那天夜里他没有睡，一直盯着那片黑，直到它好像也在盯着他。
-      - paragraph [ref=e77]
-      - generic [ref=e78]: 本章 161 字
-    - complementary "写作助手对话" [ref=e82]:
-      - generic [ref=e83]:
-        - generic [ref=e84]:
-          - strong [ref=e85]: 写作助手
-          - button "新对话" [disabled] [ref=e86]
-          - button "历史对话" [ref=e89] [cursor=pointer]
-        - generic [ref=e95]:
-          - textbox "给写作助手的消息" [ref=e96]:
+      - generic [ref=e70]:
+        - paragraph [ref=e71]: 外婆的院子里有一口井，井沿被绳子磨出了七道沟。
+        - paragraph [ref=e72]: 每年夏天，她都把西瓜用网兜吊下去，傍晚再提上来，切开的时候刀都是凉的。瓜皮上凝着一层细细的水珠，我总要先拿脸去贴一下，再被她轻轻拍开，她说小孩子贴凉东西要肚子…〔共150字符，可用 read e72 读全文〕
+        - group "候选文字，尚未成为正文" [ref=e305]:
+          - paragraph [ref=e306]: 每年夏天，她都把西瓜用网兜吊下去，傍晚再提上来，切开的时候刀都是凉的。瓜皮上凝着一层细细的水珠，我总要先拿脸去贴一下，再被她轻轻拍开，她说小孩子贴凉东西…〔共165字符，可用 read e306 读全文〕
+          - generic [ref=e307]:
+            - button "接受" [ref=e308] [cursor=pointer]
+            - button "拒绝" [ref=e309] [cursor=pointer]
+        - paragraph [ref=e310]: 那年我九岁，偷偷趴在井口往下看，只看见一小块晃动的天。井壁上长着青苔，有一股凉气顶上来，带着铁锈和泥的味道。我喊了一声，下面隔了很久才回我半声，像是有人在水底学我说话，学得不像，又不肯停。我又喊了一声，这回它没有回。
+        - group "候选文字，尚未成为正文" [ref=e311]:
+          - paragraph [ref=e312]: 那年我九岁，偷偷趴在井口往下看。井壁是一圈圈青砖，一圈比一圈小，一直收到底下的黑里。水面上浮着一小块天，云慢慢从那块天上挪过去，我的脸压在水面上，跟着水…〔共187字符，可用 read e312 读全文〕
+          - generic [ref=e313]:
+            - button "接受" [ref=e314] [cursor=pointer]
+            - button "拒绝" [ref=e315] [cursor=pointer]
+        - paragraph [ref=e74]: 外婆在身后喊我的小名，声音不大，我却吓得差点把凉鞋掉下去。
+      - paragraph [ref=e75]
+      - generic [ref=e76]: 本章 290 字
+    - complementary "写作助手对话" [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - strong [ref=e83]: 写作助手
+          - button "新对话" [ref=e84] [cursor=pointer]
+          - button "历史对话" [ref=e87] [cursor=pointer]
+        - generic [ref=e239]:
+          - paragraph [ref=e241]: 请直接在正文里改第三段：让井口那一眼更具体。
+          - generic [ref=e273]:
+            - button "用时 1 分 2 秒 · 做了 1 步" [expanded] [active] [ref=e288] [cursor=pointer]
+            - list "用时 1 分 2 秒 · 做了 1 步" [ref=e316]:
+              - listitem [ref=e317]: 把第三段井口那一眼改得更具体，补上孩子俯身时的触感、井壁、水面和回声。
+              - listitem [ref=e318]: 补全第三段断句，并把井口所见写具体。
+              - listitem [ref=e319]: 只把井口那一眼写具体，保留段内其余文字。
+              - listitem [ref=e320]:
+                - generic [ref=e324]: 写了修改建议
+          - paragraph [ref=e279]: 这次修改涉及 1 个章节、1 处文字，具体建议在下方。
+          - generic [ref=e280]:
+            - paragraph [ref=e281]:
+              - button "第一章 · 第1处修改 把原来一句“只看见一小块晃动的天”展开：青砖井壁往下收拢，给出井的纵深；井底水面上浮着天、云挪动、自己的脸压在水上跟着水纹晃，让孩子真正看到的东西具…〔共169字符，可用 read e282 读全文〕
+                - generic [ref=e283]: 第一章 · 第1处修改
+                - generic [ref=e286]: 把原来一句“只看见一小块晃动的天”展开：青砖井壁往下收拢，给出井的纵深；井底水面上浮着天、云挪动、自己的脸压在水上跟着水纹晃，让孩子真正看到的东…〔共139字符，可用 read e286 读全文〕
+            - button "回到原来的章节" [ref=e287] [cursor=pointer]
+          - paragraph [ref=e290]: 第三段已经改好，等你决定：我把井口那一眼展开成青砖井壁往下收拢、井底水面上浮着天、云挪过去、自己的脸压在水上跟着水纹晃，青苔、凉气和回声那几句都保持原样没动。
+          - generic [ref=e292]:
+            - button "复制" [ref=e293] [cursor=pointer]
+            - button "重新生成" [ref=e297] [cursor=pointer]
+            - button "从这里分出新对话" [ref=e301] [cursor=pointer]
+            - time [ref=e304]: 刚刚
+        - generic [ref=e93]:
+          - textbox "给写作助手的消息" [ref=e94]:
             - /placeholder: 给写作助手发消息…
-          - button "豆包 Seed 2.1 Pro 中" [ref=e98] [cursor=pointer]
-    - button "收起写作助手" [expanded] [ref=e99] [cursor=pointer]
+          - button "豆包 Seed 2.1 Pro 中" [ref=e96] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e97] [cursor=pointer]

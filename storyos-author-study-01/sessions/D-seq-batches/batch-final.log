@@ -1,3 +1,4 @@
 seq-0095 twotab seed=95 → fail [two_tab_silent_loss @op9] 79s sig=00f394707ebc7c88
 seq-0096 twotab seed=96 → fail [two_tab_silent_loss @op1] 9s sig=a06acb416bb070a3
 汇总：153 条，153 个不同签名，{"pass":127,"fail":24,"blocked":2}
+seq-0102 fault_offline seed=9700 → fail [silent_overwrite @op5] 71s sig=27badc6aa7b1a307

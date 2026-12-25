@@ -1,43 +1,153 @@
-- main [ref=f4e2]:
-  - generic [ref=f4e50]:
-    - separator "调整目录宽度" [ref=f4e51]
-    - separator "调整写作助手宽度" [ref=f4e52]
-    - complementary [ref=f4e53]:
-      - generic [ref=f4e55]:
-        - heading [level=1] [ref=f4e57]:
-          - button "复现R07-茶行旧账五" [ref=f4e58] [cursor=pointer]
-        - button "搜索稿件" [ref=f4e62] [cursor=pointer]
-        - button "新建" [ref=f4e67] [cursor=pointer]
-      - navigation "稿件目录" [ref=f4e70]:
-        - list [ref=f4e71]:
-          - listitem [ref=f4e72]:
-            - generic [ref=f4e73]:
-              - button "折叠卷" [expanded] [ref=f4e74] [cursor=pointer]
-              - generic [ref=f4e77]:
-                - generic "第一卷" [ref=f4e78]
-                - button "卷菜单" [ref=f4e79] [cursor=pointer]
-            - list [ref=f4e84]:
-              - listitem [ref=f4e85]:
-                - button "第一章" [ref=f4e86] [cursor=pointer]
-                - button "章菜单" [ref=f4e87] [cursor=pointer]
-      - generic [ref=f4e92]:
-        - link "项目设置" [ref=f4e93] [cursor=pointer]:
-          - /url: /projects/01a2adc2-6e3f-7e81-b1c0-5df0605f531b/settings
-        - button "导出稿件" [ref=f4e99] [cursor=pointer]
-    - generic [ref=f4e102]:
-      - button "更多" [ref=f4e103] [cursor=pointer]
-      - heading "第一章" [level=2] [ref=f4e109]
-      - paragraph [ref=f4e112]
-      - paragraph [ref=f4e113]
-      - generic [ref=f4e114]: 本章 0 字
-    - complementary "写作助手对话" [ref=f4e118]:
-      - generic [ref=f4e119]:
-        - generic [ref=f4e120]:
-          - strong [ref=f4e121]: 写作助手
-          - button "新对话" [disabled] [ref=f4e122]
-          - button "历史对话" [ref=f4e125] [cursor=pointer]
-        - generic [ref=f4e131]:
-          - textbox "给写作助手的消息" [ref=f4e132]:
-            - /placeholder: 给写作助手发消息…
-          - button "豆包 Seed 2.1 Pro 中" [ref=f4e134] [cursor=pointer]
-    - button "收起写作助手" [expanded] [ref=f4e135] [cursor=pointer]
+- generic [ref=f2e1]:
+  - main [ref=f2e2]:
+    - generic [ref=f2e66]:
+      - separator "调整目录宽度" [ref=f2e67]
+      - separator "调整写作助手宽度" [ref=f2e68]
+      - complementary [ref=f2e69]:
+        - generic [ref=f2e71]:
+          - heading [level=1] [ref=f2e73]:
+            - button "复现R07-茶行旧账七" [ref=f2e74] [cursor=pointer]
+          - button "搜索稿件" [ref=f2e78] [cursor=pointer]
+          - button "新建" [ref=f2e83] [cursor=pointer]
+        - navigation "稿件目录" [ref=f2e86]:
+          - list [ref=f2e87]:
+            - listitem [ref=f2e88]:
+              - generic [ref=f2e89]:
+                - button "折叠卷" [expanded] [ref=f2e90] [cursor=pointer]
+                - generic [ref=f2e93]:
+                  - generic "第一卷" [ref=f2e94]
+                  - button "卷菜单" [ref=f2e95] [cursor=pointer]
+              - list [ref=f2e100]:
+                - listitem [ref=f2e101]:
+                  - button "第一章" [ref=f2e102] [cursor=pointer]
+                  - button "章菜单" [ref=f2e103] [cursor=pointer]
+        - generic [ref=f2e108]:
+          - link "项目设置" [ref=f2e109] [cursor=pointer]:
+            - /url: /projects/01a2adc7-0298-7363-ba4e-a0a3c1f23f19/settings
+          - button "导出稿件" [ref=f2e115] [cursor=pointer]
+      - generic [ref=f2e118]:
+        - button "更多" [ref=f2e119] [cursor=pointer]
+        - heading "第一章" [level=2] [ref=f2e125]
+        - generic [aria-hidden] [ref=f2e155] [cursor=pointer]
+        - generic [ref=f2e127]:
+          - paragraph [ref=f2e128]: 民国十二年的梅雨来得早，裕丰茶行后巷的青石板一连湿了半个月。阿穗蹲在账房门槛上剥莲子，听见算盘珠子响了一阵又停了。葛怀仁从账桌后面抬起头，把老花镜推到额上，说：“穗丫头，莲子别剥了，过来认字。”
+          - paragraph [ref=f2e159]: 阿穗是去年冬天进的茶行。那一夜渡口的栈房起了大火，她爹宋老槐没能跑出来，随身那只装茶引的铁皮匣子也不见了。葛怀仁是茶行的老账房，和宋老槐同乡，第二天一早就去渡口把她领了回来，对东家说这孩子他来养，饭钱从他月俸里扣。
+          - paragraph [ref=f2e160]: 半年下来，葛怀仁教她打算盘、认茶样、看秤星，夜里还把自己的棉袍拆了给她改冬衣。只有一桩事他从来不提：每逢初七，他都要锁上账房，独自去一趟城西的邮政局…〔共148字符〕
+          - paragraph [ref=f2e161]
+        - paragraph [ref=f2e129]
+        - generic [ref=f2e130]: 本章 329 字
+      - complementary "写作助手对话" [ref=f2e134]:
+        - generic [ref=f2e135]:
+          - generic [ref=f2e136]:
+            - strong [ref=f2e137]: 写作助手
+            - button "新对话" [ref=f2e138] [cursor=pointer]
+            - button "历史对话" [ref=f2e141] [cursor=pointer]
+          - generic [ref=f2e145]:
+            - paragraph [ref=f2e183]:
+              - generic [ref=f2e184]: 这个方案我不要了。葛怀仁是真心护着阿穗的，他没有任何暗中的图谋，这一点定了。
+            - generic [ref=f2e212]:
+              - paragraph [ref=f2e214]: 我想讨论一下葛怀仁这个人物的动机：他是不是这个故事的幕后反派？给我三个方向不同的方案，每个两三句话，先不要动正文。
+              - generic [ref=f2e215]:
+                - paragraph [ref=f2e216]: 基于现有线索（栈房大火、茶引铁皮匣子失踪、初七去邮政局、袖口红印泥、半年来刻意教她茶行本事），葛怀仁的动机可以往三个很不一样的方向走：
+                - paragraph [ref=f2e217]:
+                  - strong [ref=f2e218]: 方案一：他就是幕后反派，养育是一场遮掩。
+                  - text: 火是他（或他勾连的人）放的，为的是宋老槐手里的茶引，铁皮匣子早到了他手上；初七去邮政局是给外地的同伙或上线递信，红印泥是在邮政局核对、火漆封口时蹭上的。他收养阿穗不是行…〔共143字符〕
+                - paragraph [ref=f2e219]:
+                  - strong [ref=f2e220]: 方案二：他不是反派，而是暗中查案、护着证人的人。
+                  - text: 宋老槐死于茶行走私或茶引造假的内鬼之手，葛怀仁早有所觉，收养阿穗是因为凶手知道她可能认得父亲留下的东西，杀她灭口只是早晚。初七的邮政局之行是在给老省会的缉私卡子或茶帮旧…〔共165字符〕
+                - paragraph [ref=f2e221]:
+                  - strong [ref=f2e222]: 方案三：他是从犯，既不是主谋也洗不清——灰色路线。
+                  - text: 他当年被人（东家或茶帮头目）逼着在茶引账上做了手脚，栈房起火、宋老槐丧命超出了他的预料，甚至是别人背着他下的狠手；初七出门是去送封口费或接勒索信，红印泥是按手印、签借据…〔共175字符〕
+                - paragraph [ref=f2e223]: 我个人倾向第三方案，张力最久，也最不浪费前两段里那些具体的日常恩情。你更想让他黑到底、白到底，还是这份好里掺着债？确定方向后，我们可以再决定初七的邮政局和红印泥具体怎么用。
+              - generic [ref=f2e224]:
+                - button "复制" [ref=f2e225] [cursor=pointer]
+                - button "从这里分出新对话" [ref=f2e327] [cursor=pointer]
+                - time [ref=f2e229]: 1 分钟前
+            - generic [ref=f2e285]:
+              - paragraph [ref=f2e287]: 他是幕后黑手的那个方案展开说说：大火、铁皮匣子、收养阿穗、初七去邮政局分别怎么解释？
+              - generic [ref=f2e288]:
+                - paragraph [ref=f2e289]:
+                  - text: 好，把"葛怀仁就是幕后黑手"这条线的四件事串起来说。核心设定：
+                  - strong [ref=f2e290]: 他谋的不是一箱茶引的钱，而是宋老槐这个人的"身份"——茶引上的引名、引地、销岸，能让一批私茶洗白上岸。
+                - paragraph [ref=f2e291]:
+                  - strong [ref=f2e292]: 一、大火怎么解释。
+                  - text: 宋老槐是替茶行或某个茶帮跑引的"引商"，铁皮匣子里装的是一批引票，而葛怀仁管账，最先发现这批引票可以套领——旧引重用、引名顶替。他起初只是做假账，被宋老槐察觉，同乡反而…〔共229字符〕
+                - paragraph [ref=f2e293]:
+                  - strong [ref=f2e294]: 二、铁皮匣子怎么解释。
+                  - text: 匣子根本没进火场。宋老槐那晚听了他的话，人去了栈房，匣子按葛怀仁事先的建议留在了别处（或被他以"对一遍账"为名提前借走）。官方说法是"随身匣子也不见了"，这句模糊的话正…〔共185字符〕
+                - paragraph [ref=f2e295]:
+                  - strong [ref=f2e296]: 三、收养阿穗怎么解释。
+                  - text: 两件事逼他非养不可。其一，宋老槐一死，引名成了"绝户"，根引按规矩要销，他需要宋家还有个活人，将来由这个活人——一个他养大的、识字、认得茶样、对他言听计从的孤女——顶名…〔共292字符〕
+                - paragraph [ref=f2e297]:
+                  - strong [ref=f2e298]: 四、初七去邮政局、袖口红印泥怎么解释。
+                  - text: 得手之后他一个人吃不下这批引，背后还有外地的下家——比如汉口或上海某个做洋庄茶的字号，负责把套领的茶销到通商口岸。初七是固定的"信局日"，他锁上账房独自去城西邮政局，是…〔共282字符〕
+                - paragraph [ref=f2e299]:
+                  - text: 这条线还有两个现成的扣子可以留：一是
+                  - strong [ref=f2e300]: 引票上的引名是"宋"
+                  - text: ，将来阿穗签字时会发现自己是在替死去的爹"还魂"；二是
+                  - strong [ref=f2e301]: 红印泥
+                  - text: ——账房用的印泥和邮政局挂号用的若是两种颜色（朱红与八宝印泥的色差），阿穗某次替他洗衣时能直接看出初七的去处不对。
+                - paragraph [ref=f2e302]: 要不要我下一步把这条线拆成几章的伏笔节拍（哪一章阿穗该看见什么、疑心到哪一步），还是你想先定葛怀仁对阿穗到底有几分真心？这一点定了，人物的写法会完全不同。
+              - generic [ref=f2e303]:
+                - button "复制" [ref=f2e304] [cursor=pointer]
+                - button "从这里分出新对话" [ref=f2e330] [cursor=pointer]
+                - time [ref=f2e308]: 1 分钟前
+            - generic [ref=f2e166]:
+              - paragraph [ref=f2e168]: 这个方案我不要了。葛怀仁是真心护着阿穗的，他没有任何暗中的图谋，这一点定了。
+              - generic [ref=f2e333]:
+                - paragraph [ref=f2e334]:
+                  - text: 明白，这条定了：
+                  - strong [ref=f2e335]: 葛怀仁对阿穗的好全部是真的，他背后没有任何图谋，不是反派，也不是灰色的从犯。
+                  - text: 那前面那些看似可疑的线索就要重新定性——它们可以仍然"神秘"，但神秘的方向不能指向他害人：
+                - list [ref=f2e336]:
+                  - listitem [ref=f2e337]:
+                    - strong [ref=f2e338]: 大火和铁皮匣子
+                    - text: ：与他无关。他是事后真伤心、真怕同乡的独女流落，才第二天一早就去渡口领人。匣子失踪的悬念留给真正的反派（东家、茶帮、或外来的茶商），葛怀仁可能也在替亡友留意这事，但他不是操盘的人。
+                  - listitem [ref=f2e339]:
+                    - strong [ref=f2e340]: 收养和教本事
+                    - text: ：字面意思，就是养她、给她一条活路。教算盘、认茶样、看秤星是老账房能给一个孤女最实在的嫁妆——让她将来能在茶行饭口里站住，不被人当丫头随便发嫁。拆棉袍这种细节也不用再做"细思极恐"的重读。
+                  - listitem [ref=f2e341]:
+                    - strong [ref=f2e342]: 初七邮政局和红印泥
+                    - text: ：仍然可以是个钩子，但答案得是中性的，甚至是暖的。比如：他在替宋老槐生前的一笔旧账/旧债跟外地同乡通信查证；或是按月给阿穗从未见过的某个长辈（祖母、出嫁的姑姑）寄信…〔共166字符〕
+                  - listitem [ref=f2e343]:
+                    - strong [ref=f2e344]: 那句"把'茶'字写端正了再问"
+                    - text: ：纯粹是长辈拿功课压孩子的口吻，底下没有第二层意思。这样反而立住一个人：他的温和是实的，他的回避只是上一代人的习惯。
+                - paragraph [ref=f2e345]: 这样处理有个好处：读者（和阿穗）大可以先疑心他，越往后越发现自己疑心错了——一次错误的怀疑本身就是好戏，也能反衬真正的反派藏得深。
+                - paragraph [ref=f2e346]:
+                  - text: 下一步有两个选择：一是定
+                  - strong [ref=f2e347]: 初七邮政局的真相
+                  - text: 具体是哪一种（查旧账／寻亲／别的）；二是定
+                  - strong [ref=f2e348]: 真正的反派
+                  - text: 在哪一层，毕竟大火和匣子还是要有人负责。你想先聊哪个？
+              - generic [ref=f2e350]:
+                - button "复制" [ref=f2e351] [cursor=pointer]
+                - button "重新生成" [ref=f2e355] [cursor=pointer]
+                - button "从这里分出新对话" [ref=f2e359] [cursor=pointer]
+                - time [ref=f2e362]: 刚刚
+          - generic [ref=f2e147]:
+            - textbox "给写作助手的消息" [ref=f2e148]:
+              - /placeholder: 给写作助手发消息…
+            - button "豆包 Seed 2.1 Pro 中" [ref=f2e150] [cursor=pointer]
+      - button "收起写作助手" [expanded] [ref=f2e151] [cursor=pointer]
+  - dialog [ref=f2e363]:
+    - generic [ref=f2e364]:
+      - generic [ref=f2e365]:
+        - heading "项目设置" [level=2] [ref=f2e366]
+        - button "关闭" [ref=f2e367] [cursor=pointer]
+      - generic [ref=f2e371]:
+        - navigation [ref=f2e372]:
+          - list [ref=f2e373]:
+            - listitem [ref=f2e374]:
+              - button "项目指令" [active] [ref=f2e375] [cursor=pointer]
+            - listitem [ref=f2e378]:
+              - button "记忆" [ref=f2e379] [cursor=pointer]
+            - listitem [ref=f2e382]:
+              - button "人物" [ref=f2e383] [cursor=pointer]
+            - listitem [ref=f2e387]:
+              - button "正文" [ref=f2e388] [cursor=pointer]
+        - region [ref=f2e393]:
+          - heading "项目指令" [level=2] [ref=f2e394]
+          - paragraph [ref=f2e395]: 保存后从下一次请求开始生效，进行中的请求不受影响。
+          - generic [ref=f2e396]:
+            - textbox "项目指令" [ref=f2e397]
+            - button "保存" [ref=f2e399] [cursor=pointer]

@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-25T15:10:02.807Z",
+ "generated_at": "2026-12-25T15:13:41.086Z",
  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
- "total_sequences": 153,
- "distinct_signatures": 153,
+ "total_sequences": 152,
+ "distinct_signatures": 152,
  "duplicate_signatures": 0,
  "target_distinct": 100,
  "shortfall": 0,
  "results": {
   "pass": 127,
   "fail": 24,
-  "blocked": 2
+  "blocked": 1
  },
  "results_by_link": {
   "none": {
    "pass": 127,
    "fail": 24,
-   "blocked": 2
+   "blocked": 1
   },
   "real_model": {}
  },
@@ -42,8 +42,8 @@
    "pass": 2
   },
   "offline": {
-   "sequences": 2,
-   "blocked": 2
+   "sequences": 1,
+   "blocked": 1
   }
  },
  "by_profile": {
@@ -58,7 +58,7 @@
   "fault_abort": 2,
   "fault_status503": 1,
   "fault_drop": 2,
-  "fault_offline": 2,
+  "fault_offline": 1,
   "selkeys_shift_arrows_within_type": 1,
   "selkeys_shift_arrows_within_paste": 1,
   "selkeys_shift_arrows_within_backspace": 1,
@@ -111,8 +111,8 @@
    "operations": 21
   },
   "input": {
-   "sequences": 151,
-   "operations": 769
+   "sequences": 150,
+   "operations": 768
   },
   "lifecycle": {
    "sequences": 95,
@@ -152,7 +152,7 @@
   "switch_then_type": 20,
   "two_tab": 23,
   "type_during_save": 13,
-  "type_fast": 269,
+  "type_fast": 268,
   "type_paused": 56,
   "type_then_reload": 25,
   "type_then_reopen": 15,
@@ -460,13 +460,6 @@
  ],
  "blocked": [
   {
-   "id": "seq-0102",
-   "profile": "fault_offline",
-   "result": "blocked",
-   "reason": "执行器错误：keyboard.type: Target page, context or browser has been closed",
-   "rerun": "node harness/seq/runner.mjs --seed 9700 --id 102 --profile fault_offline --force"
-  },
-  {
    "id": "seq-0108",
    "profile": "fault_offline",
    "result": "blocked",
@@ -492,8 +485,8 @@
  },
  "latency": {
   "input_echo": {
-   "n": 466,
-   "median_ms": 9.4,
+   "n": 465,
+   "median_ms": 9.3,
    "p90_ms": 15.2,
    "max_ms": 41.6
   },
@@ -510,9 +503,9 @@
    "max_ms": 35.2
   },
   "project_create_and_open": {
-   "n": 153,
-   "median_ms": 312,
-   "p90_ms": 450.8,
+   "n": 152,
+   "median_ms": 312.5,
+   "p90_ms": 450.9,
    "max_ms": 942
   },
   "save_confirm": {

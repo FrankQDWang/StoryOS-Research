@@ -1,0 +1,197 @@
+[
+{
+"session": "A01",
+"idx": 3,
+"finding": "F-25"
+},
+{
+"session": "A01",
+"idx": 4,
+"finding": "F-25"
+},
+{
+"session": "A01",
+"idx": 7,
+"finding": "F-25"
+},
+{
+"session": "A02",
+"idx": 6,
+"finding": "F-25"
+},
+{
+"session": "A02",
+"idx": 7,
+"finding": "F-25"
+},
+{
+"session": "A02",
+"idx": 9,
+"finding": "F-25"
+},
+{
+"session": "A02",
+"idx": 11,
+"finding": "F-25"
+},
+{
+"session": "A05",
+"idx": 3,
+"finding": "F-25"
+},
+{
+"session": "A06",
+"idx": 4,
+"finding": "F-25"
+},
+{
+"session": "A07",
+"idx": 4,
+"finding": "F-25"
+},
+{
+"session": "B02",
+"idx": 6,
+"finding": "F-25"
+},
+{
+"session": "D01",
+"idx": 9,
+"finding": "F-25"
+},
+{
+"session": "D01",
+"idx": 10,
+"finding": "F-25"
+},
+{
+"session": "C02",
+"idx": 2,
+"finding": "F-25"
+},
+{
+"session": "B08",
+"idx": 5,
+"finding": "F-25"
+},
+{
+"session": "C05",
+"idx": 5,
+"finding": "F-25"
+},
+{
+"session": "A06",
+"idx": 5,
+"finding": "F-17"
+},
+{
+"session": "A08",
+"idx": 4,
+"finding": "F-17"
+},
+{
+"session": "B01",
+"idx": 8,
+"finding": "F-17"
+},
+{
+"session": "E02",
+"idx": 13,
+"finding": "F-17"
+},
+{
+"session": "B03",
+"idx": 9,
+"finding": "F-17"
+},
+{
+"session": "B04",
+"idx": 5,
+"finding": "F-17"
+},
+{
+"session": "C06",
+"idx": 6,
+"finding": "F-17"
+},
+{
+"session": "A06",
+"idx": 1,
+"finding": "F-26"
+},
+{
+"session": "B02",
+"idx": 5,
+"finding": "F-26"
+},
+{
+"session": "B03",
+"idx": 6,
+"finding": "F-26"
+},
+{
+"session": "B03",
+"idx": 7,
+"finding": "F-26"
+},
+{
+"session": "B04",
+"idx": 7,
+"finding": "F-26"
+},
+{
+"session": "B04",
+"idx": 8,
+"finding": "F-26"
+},
+{
+"session": "B05",
+"idx": 4,
+"finding": "F-26"
+},
+{
+"session": "B05",
+"idx": 8,
+"finding": "F-26"
+},
+{
+"session": "B08",
+"idx": 2,
+"finding": "F-26"
+},
+{
+"session": "B08",
+"idx": 6,
+"finding": "F-26"
+},
+{
+"session": "D01",
+"idx": 3,
+"finding": "F-26"
+},
+{
+"session": "D02",
+"idx": 3,
+"finding": "F-26"
+},
+{
+"session": "D03",
+"idx": 3,
+"finding": "F-26"
+},
+{
+"session": "E01",
+"idx": 6,
+"finding": "F-26"
+},
+{
+"session": "B08",
+"idx": 4,
+"finding": "F-19"
+},
+{
+"session": "D05",
+"idx": 5,
+"finding": "F-23"
+}
+]

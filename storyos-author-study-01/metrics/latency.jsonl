@@ -1927,8 +1927,6 @@
 {"kind":"save_confirm","ms":18.5,"scale":1135,"seq":"0101"}
 {"kind":"page_open","ms":236,"scale":1135,"seq":"0101","how":"reopen_same"}
 {"kind":"page_open","ms":119,"scale":1135,"seq":"0101","how":"reload"}
-{"kind":"project_create_and_open","ms":266,"scale":0,"seq":"0102"}
-{"kind":"input_echo","ms":14.5,"scale":0,"seq":"0102","dom_ms":6.6}
 {"kind":"project_create_and_open","ms":383,"scale":0,"seq":"0103"}
 {"kind":"input_echo","ms":9.6,"scale":0,"seq":"0103","dom_ms":6.6}
 {"kind":"save_confirm","ms":23.5,"scale":36,"seq":"0103"}

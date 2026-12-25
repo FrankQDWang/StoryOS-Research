@@ -1,0 +1,503 @@
+{
+ "batch": "m1",
+ "rows": [
+  {
+   "session": "A01",
+   "idx": 0,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "整屏找不到已保存依据，T4 失败；内容实际已保存"
+  },
+  {
+   "session": "A01",
+   "idx": 1,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "三次回复等 52 到 112 秒，等待时只有静止的“正在处理…”；前两次含排队，可信的单用户数字只有 74 秒"
+  },
+  {
+   "session": "A01",
+   "idx": 2,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手栏空白，昨天的讨论要点无文字的钟形图标才找回"
+  },
+  {
+   "session": "A01",
+   "idx": 3,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：消息框空着时没有“发送”按钮，只有一个没有解释的模型名按钮“豆包 Seed 2.1 Pro 中”"
+  },
+  {
+   "session": "A01",
+   "idx": 4,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：助手回复旁的“用了技能：…”“用时…做了 1 步”没有解释；其中菜单显示 ⌘Z 的部分属于 F-23 的范围，但不是这条的主体"
+  },
+  {
+   "session": "A01",
+   "idx": 5,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "自动化工具点末尾空段超时，回车落到仍有焦点的消息框；复核者判定为工具点击故障、不应记为产品缺陷（主题上挨着 F-09 的“点末尾空段点不中”）"
+  },
+  {
+   "session": "A01",
+   "idx": 6,
+   "finding": "NP",
+   "role": "occurrence",
+   "why": "同一句话重复只在文字列表里可见，顶部气泡看起来是有意的吸顶设计，半截气泡是正常滚动位置；复核者判断对真人基本无影响"
+  },
+  {
+   "session": "A01",
+   "idx": 7,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：长回复到达后助手栏停在回复末尾，开头在可见区域之外，要往上滚才能从头读"
+  },
+  {
+   "session": "A01",
+   "idx": 8,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "字数比实际字符多，差值等于段落数减一（四个数据点）"
+  },
+  {
+   "session": "A01",
+   "idx": 9,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "idle 等待命令提前返回，属测试工具的旧行为"
+  },
+  {
+   "session": "A02",
+   "idx": 0,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "三处都找不到保存状态，T4 失败；内容实际已保存"
+  },
+  {
+   "session": "A02",
+   "idx": 1,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "第一次求助等了 2 分 28 秒；等待时长主要来自 13:33 UTC 前单 Worker 的排队，不能当作单用户延迟（约 110 秒是排队）"
+  },
+  {
+   "session": "A02",
+   "idx": 2,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "148 秒里只有静止的“正在处理…”和“停止”，没有进度或排队说明"
+  },
+  {
+   "session": "A02",
+   "idx": 3,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "自述的等待时长来自 idle 提前返回后的固定等待，不是产品延迟"
+  },
+  {
+   "session": "A02",
+   "idx": 4,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手栏是空白新对话，昨天的讨论藏在无文字的钟表图标后面"
+  },
+  {
+   "session": "A02",
+   "idx": 5,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "自动化点击末尾空段超时，随后的字进了仍有焦点的消息框；复核者判定本会话无法判断产品是否有问题（主题上挨着 F-09）"
+  },
+  {
+   "session": "A02",
+   "idx": 6,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：消息框空着时没有“发送”按钮，只有一个没有解释的模型名按钮“豆包 Seed 2.1 Pro 中”"
+  },
+  {
+   "session": "A02",
+   "idx": 7,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：助手回复下方的“用了技能：先对齐再动笔”没有解释"
+  },
+  {
+   "session": "A02",
+   "idx": 8,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "“更多”菜单的快捷键显示 ⌘Z、⇧⌘Z；无头浏览器上报的系统未知，需在已知系统上确认"
+  },
+  {
+   "session": "A02",
+   "idx": 9,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：助手栏顶部吸顶的作者消息遮住回复的一行，长回复到达后停在末尾"
+  },
+  {
+   "session": "A02",
+   "idx": 10,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "179 对 178、349 对 346，差值等于分段次数"
+  },
+  {
+   "session": "A02",
+   "idx": 11,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：回复旁的“N 分钟前”从作者发消息起算，不是从回复出现起算"
+  },
+  {
+   "session": "A02",
+   "idx": 12,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "模拟作者自述的取舍与时间记录不符，是模拟作者行为的问题，不是产品问题"
+  },
+  {
+   "session": "A02",
+   "idx": 13,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "动作计数口径和引文留存属记录方法的限制"
+  },
+  {
+   "session": "A03",
+   "idx": 0,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "找不到已保存提示，只能靠刷新确认，T4 失败"
+  },
+  {
+   "session": "A03",
+   "idx": 1,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "请求 106 秒未开始（模型尝试 0 次）是单 Worker 排队造成的，复核者归为测试限制；显示层面的现象在下一条"
+  },
+  {
+   "session": "A03",
+   "idx": 2,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "请求未开始的 106 秒里只显示“正在处理…”，看不出是排队还是生成；触发条件是测试环境的排队"
+  },
+  {
+   "session": "A03",
+   "idx": 3,
+   "finding": "F-24",
+   "role": "occurrence",
+   "why": "“任务已取消。”在刷新和重开后消失，被取消的消息只剩“重新生成”"
+  },
+  {
+   "session": "A03",
+   "idx": 4,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "144 对 143、273 对 270，差值等于段落分隔数"
+  },
+  {
+   "session": "A03",
+   "idx": 5,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手栏为空，要点无文字的时钟图标才找回昨天的对话"
+  },
+  {
+   "session": "A03",
+   "idx": 6,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "按元素定位的自动化点击在末尾空白处超时，真人按坐标点击的情形没有测到（主题上挨着 F-09）"
+  },
+  {
+   "session": "A03",
+   "idx": 7,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "idle 等待命令提前返回，自述等待时长不等于实际耗时"
+  },
+  {
+   "session": "A03",
+   "idx": 8,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "动作计数、备注数字和截图重复属记录口径差异"
+  },
+  {
+   "session": "A04",
+   "idx": 0,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "整页和两个菜单都没有保存状态，只能靠刷新确认，T4 失败"
+  },
+  {
+   "session": "A04",
+   "idx": 1,
+   "finding": "F-07",
+   "role": "occurrence",
+   "why": "从历史对话恢复后第一次发送被拒（422，“本次请求未被接收。请检查当前章节和写作助手状态。”），原样重发成功"
+  },
+  {
+   "session": "A04",
+   "idx": 2,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "两次回复显示用时 1 分 3 秒和 1 分 41 秒，等待时界面不区分排队和处理；等待时长主要来自 13:33 UTC 前单 Worker 的排队，不能当作单用户延迟"
+  },
+  {
+   "session": "A04",
+   "idx": 3,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开浏览器后助手区为空，要点“历史对话”图标再点记录才恢复"
+  },
+  {
+   "session": "A04",
+   "idx": 4,
+   "finding": "F-12",
+   "role": "related",
+   "why": "候选组先完整重复已有的第二段再接新段；与 F-12 范围里“候选含与原句相同的段”相关，但不是“只能整块接受/不能手改”这一现象本身"
+  },
+  {
+   "session": "A04",
+   "idx": 5,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "第一次点“接受”超时是自动化按旧元素编号定位造成的，没有证据说明产品吞掉点击"
+  },
+  {
+   "session": "A04",
+   "idx": 6,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "idle 等待命令提前返回，属测试工具的旧行为"
+  },
+  {
+   "session": "A05",
+   "idx": 0,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "三处找不到保存提示，Ctrl+S 无可见变化也无请求，T4 失败"
+  },
+  {
+   "session": "A05",
+   "idx": 1,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手面板为空，要点只有图标的“历史对话”按钮才找回"
+  },
+  {
+   "session": "A05",
+   "idx": 2,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "三次回复用时 30、13、15 秒，等待时只看到“正在处理…”；排队贡献很小，“只显示正在处理”无截图"
+  },
+  {
+   "session": "A05",
+   "idx": 3,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：助手面板顶部吸顶的作者提问气泡，使相邻的回复看不到（文字列表里同一句出现两次）；可能是有意设计，需真人验证"
+  },
+  {
+   "session": "A05",
+   "idx": 4,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "184 对 183、365 对 362，差值等于段落数减一"
+  },
+  {
+   "session": "A05",
+   "idx": 5,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "“更多”菜单在 Linux 无头浏览器上显示 Mac 的 ⌘Z 和 ⇧⌘Z"
+  },
+  {
+   "session": "A05",
+   "idx": 6,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "多项自述的界面文字没有原始记录可核对，属测试方法限制"
+  },
+  {
+   "session": "A06",
+   "idx": 0,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "整页、菜单、Ctrl+S、悬停字数都没有保存状态，T4 失败"
+  },
+  {
+   "session": "A06",
+   "idx": 1,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：“导出稿件”点“导出”后对话框直接关闭，页面没有成功提示、文件名或位置"
+  },
+  {
+   "session": "A06",
+   "idx": 2,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手栏为空，要点无文字的时钟图标再选记录才出现"
+  },
+  {
+   "session": "A06",
+   "idx": 3,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "第一条回复等了 44 秒，其间页面基本静止；排队最多占约 2 秒"
+  },
+  {
+   "session": "A06",
+   "idx": 4,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：助手回复里的“用了技能：…”“用时…做了 1 步”没有解释"
+  },
+  {
+   "session": "A06",
+   "idx": 5,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：作者说“这一幕我自己写”后，助手仍给出没要的整套场景框架并反问（没有写正文、没有改稿）"
+  },
+  {
+   "session": "A06",
+   "idx": 6,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "184 对 183、349 对 346，差值等于分段数"
+  },
+  {
+   "session": "A06",
+   "idx": 7,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "idle 等待命令提前返回，属测试工具的旧行为"
+  },
+  {
+   "session": "A06",
+   "idx": 8,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "ERR_ABORTED 和“第二天”都是测试环境的特性"
+  },
+  {
+   "session": "A07",
+   "idx": 0,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "整屏、两个菜单、悬停字数都没有保存状态，T4 失败"
+  },
+  {
+   "session": "A07",
+   "idx": 1,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手面板为空，要点“历史对话”（画面上是无文字的时钟图标）再点条目才出现"
+  },
+  {
+   "session": "A07",
+   "idx": 2,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "三次回复等 18 到 49 秒，无可见进度，回复不是逐步出现；第一次约 17 秒是排队"
+  },
+  {
+   "session": "A07",
+   "idx": 3,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "171 对 170、408 对 403，差值等于段落间的换行数"
+  },
+  {
+   "session": "A07",
+   "idx": 4,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：助手面板顶部吸顶的作者提问气泡遮住回复半行、使中间的回复看不到（文字列表里同一句出现两次）；看起来像有意设计"
+  },
+  {
+   "session": "A07",
+   "idx": 5,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "idle 等待命令提前返回，自述等待时间偏长"
+  },
+  {
+   "session": "A07",
+   "idx": 6,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "自报动作计数口径与原始记录不一致，属记录方法问题"
+  },
+  {
+   "session": "A08",
+   "idx": 0,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "整屏没有保存状态，Ctrl+S 无反馈也无请求，T4 失败"
+  },
+  {
+   "session": "A08",
+   "idx": 1,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手面板为空，昨天的讨论要经无文字的时钟图标点两次才出现"
+  },
+  {
+   "session": "A08",
+   "idx": 2,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "三条回复等 27 到 58 秒，等待期间只有“正在处理…”；第一次约 10 秒可能是排队"
+  },
+  {
+   "session": "A08",
+   "idx": 3,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "214 对 213、378 对 375，单段的章 108 对 108，差值等于段落数减一"
+  },
+  {
+   "session": "A08",
+   "idx": 4,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：作者只要点子并说“正文我自己写”后，助手仍给出长篇骨架并连续反问（没有写正文、没有改稿）"
+  },
+  {
+   "session": "A08",
+   "idx": 5,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "idle 等待命令提前返回、旧元素编号读取超时，属测试工具问题"
+  },
+  {
+   "session": "A08",
+   "idx": 6,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "自动化作者靠可访问名认出纯图标按钮，入口发现成功率可能高估，属测试方法限制"
+  }
+ ],
+ "uncovered_themes": [
+  "消息框空着时没有“发送”按钮，只有一个没有解释的模型名按钮“豆包 Seed 2.1 Pro 中”（A01#3、A02#6）",
+  "助手回复旁的“用了技能：…”“用时…做了 N 步”没有解释（A01#4、A02#7、A06#4）",
+  "助手栏的阅读位置：长回复到达后停在末尾；顶部吸顶的作者提问气泡遮住回复或使中间的回复看不到（A01#7、A02#9、A05#3、A07#4；A01#6 同主题但复核者判为不构成问题）",
+  "回复旁的“N 分钟前”从作者发消息起算，不是从回复出现起算（A02#11）",
+  "“导出稿件”完成后页面没有成功提示（A06#1）",
+  "作者表态“正文我自己写/只要点子”后，助手仍给出没要的长篇框架并反复反问（A06#5、A08#4）"
+ ]
+}

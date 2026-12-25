@@ -1,12 +1,43 @@
-- main [ref=e2]:
-  - generic [ref=e3]:
-    - heading "StoryOS" [level=1] [ref=e4]
-    - list [ref=e5]:
-      - listitem [ref=e6]:
-        - button "迟到的回信" [ref=e7] [cursor=pointer]
-        - button "项目菜单" [ref=e9] [cursor=pointer]
-    - generic [ref=e14]:
-      - generic [ref=e15]:
-        - text: 项目标题
-        - textbox "项目标题" [ref=e16]
-      - button "创建项目" [ref=e17] [cursor=pointer]
+- main [ref=f1e2]:
+  - generic [ref=f1e50]:
+    - separator "调整目录宽度" [ref=f1e51]
+    - separator "调整写作助手宽度" [ref=f1e52]
+    - complementary [ref=f1e53]:
+      - generic [ref=f1e55]:
+        - heading [level=1] [ref=f1e57]:
+          - button "复现R19-A5" [ref=f1e58] [cursor=pointer]
+        - button "搜索稿件" [ref=f1e62] [cursor=pointer]
+        - button "新建" [ref=f1e67] [cursor=pointer]
+      - navigation "稿件目录" [ref=f1e70]:
+        - list [ref=f1e71]:
+          - listitem [ref=f1e72]:
+            - generic [ref=f1e73]:
+              - button "折叠卷" [expanded] [ref=f1e74] [cursor=pointer]
+              - generic [ref=f1e77]:
+                - generic "第一卷" [ref=f1e78]
+                - button "卷菜单" [ref=f1e79] [cursor=pointer]
+            - list [ref=f1e84]:
+              - listitem [ref=f1e85]:
+                - button "第一章" [ref=f1e86] [cursor=pointer]
+                - button "章菜单" [ref=f1e87] [cursor=pointer]
+      - generic [ref=f1e92]:
+        - link "项目设置" [ref=f1e93] [cursor=pointer]:
+          - /url: /projects/01a2adce-49b3-72c1-9108-14f29519b039/settings
+        - button "导出稿件" [ref=f1e99] [cursor=pointer]
+    - generic [ref=f1e102]:
+      - button "更多" [ref=f1e103] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=f1e109]
+      - paragraph [ref=f1e112]
+      - paragraph [ref=f1e113]
+      - generic [ref=f1e114]: 本章 0 字
+    - complementary "写作助手对话" [ref=f1e118]:
+      - generic [ref=f1e119]:
+        - generic [ref=f1e120]:
+          - strong [ref=f1e121]: 写作助手
+          - button "新对话" [disabled] [ref=f1e122]
+          - button "历史对话" [ref=f1e125] [cursor=pointer]
+        - generic [ref=f1e131]:
+          - textbox "给写作助手的消息" [ref=f1e132]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f1e134] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f1e135] [cursor=pointer]

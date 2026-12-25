@@ -1,0 +1,190 @@
+load 6.25 waiting
+load 5.78 waiting
+load 5.23 waiting
+{
+  "id": "A02",
+  "title": "复现R17-A02-快手",
+  "mode": "ime",
+  "delay": 200,
+  "letter": 60,
+  "wait_ms": 2000,
+  "close": "reopen",
+  "text_file": "texts/B.txt",
+  "original_chars": 504,
+  "original_paragraphs": 7,
+  "load_before": 4.91,
+  "seq_first": 67,
+  "project_path": "/projects/01a2adca-4811-7ac1-853a-2b569e6376c6",
+  "focus": {
+    "clicked": false,
+    "focused": true,
+    "paragraphs": 1
+  },
+  "t_input_start": "2026-12-25T15:20:47.749Z",
+  "input_result": {
+    "ok": true,
+    "ms": 112334,
+    "url": "/projects/01a2adca-4811-7ac1-853a-2b569e6376c6",
+    "commits": 255
+  },
+  "t_input_end": "2026-12-25T15:22:39.987Z",
+  "input_seconds": 112.2,
+  "chars_per_second": 4.49,
+  "commits_per_minute": 136,
+  "screen_at_end": {
+    "chars": 504,
+    "equals_original": true,
+    "paragraphs": 7,
+    "probe": {
+      "status": "本章 510 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saving",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "1",
+        "data-authoritative-revision-id": "01a2adcc-094c-77b2-8e18-f0f773f36ca2",
+        "data-author-undo-frontier": "257",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "509",
+      "statLag": "0",
+      "len": 504
+    }
+  },
+  "load_at_end": 4.54,
+  "pre_close_probe": {
+    "status": "本章 510 字",
+    "small": "",
+    "save": {
+      "data-save-state": "saved",
+      "data-editor-failure": "",
+      "data-unsettled-intent-count": "0",
+      "data-authoritative-revision-id": "01a2adcc-0b1b-7c00-b43e-5b3f99d08f57",
+      "data-author-undo-frontier": "258",
+      "data-chapter-switch-waiting": "",
+      "data-arrival-no-open-suggestion": ""
+    },
+    "smallVisible": {
+      "w": 1,
+      "h": 15,
+      "opacity": "1",
+      "visibility": "visible"
+    },
+    "notice": "",
+    "alerts": [],
+    "statChars": "510",
+    "statLag": "0",
+    "len": 504
+  },
+  "t_close": "2026-12-25T15:22:41.934Z",
+  "close_after_last_commit_ms": 1947,
+  "close_result": {
+    "ok": true,
+    "ms": 285,
+    "url": "/",
+    "context": 3,
+    "opened": "/"
+  },
+  "after": {
+    "chars_first_read": 504,
+    "chars": 504,
+    "paragraphs": 7,
+    "equals_original": true,
+    "is_prefix_of_original": true,
+    "common_prefix": 504,
+    "missing_chars": 0,
+    "missing_tail": "",
+    "last_30_after": "点点头，说我知道，我只是想问问它，当年为什么停在三点零七分。",
+    "probe": {
+      "status": "本章 510 字",
+      "small": "",
+      "save": {
+        "data-save-state": "saved",
+        "data-editor-failure": "",
+        "data-unsettled-intent-count": "0",
+        "data-authoritative-revision-id": "01a2adcc-0b1b-7c00-b43e-5b3f99d08f57",
+        "data-author-undo-frontier": "258",
+        "data-chapter-switch-waiting": "",
+        "data-arrival-no-open-suggestion": ""
+      },
+      "smallVisible": {
+        "w": 1,
+        "h": 15,
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "notice": "",
+      "alerts": [],
+      "statChars": "510",
+      "statLag": "0",
+      "len": 504
+    }
+  },
+  "seq_last": 119,
+  "net": {
+    "save_requests": 258,
+    "by_status": {
+      "200": 255,
+      "503": 3
+    },
+    "methods": [
+      "POST"
+    ],
+    "any_429_or_503": true,
+    "non_2xx_in_window": [
+      "503 POST /api/v1/projects/:id/manuscript/author-edits",
+      "503 POST /api/v1/projects/:id/manuscript/author-edits",
+      "429 POST /api/v1/projects/:id/anti-forgery-challenges",
+      "503 POST /api/v1/projects/:id/manuscript/author-edits"
+    ],
+    "failures_in_window": [],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+      "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    ],
+    "first_ok_save": "2026-12-25T15:20:48.122Z",
+    "last_ok_save": "2026-12-25T15:22:40.317Z",
+    "last_ok_save_before_input_end_ms": -330,
+    "last_ok_save_before_close_ms": 1617,
+    "max_gap_between_ok_saves_ms": 8510,
+    "median_save_ms": 25,
+    "max_save_ms": 72
+  },
+  "probe_summary": {
+    "count": 22,
+    "distinct_states": {
+      "saving|||": 17,
+      "saved|||": 4,
+      "saving|保存中||": 1
+    },
+    "max_load": 5.29,
+    "max_unsettled": 16
+  },
+  "shots": [
+    "sessions/R17/shots/0074-A02-start.png",
+    "sessions/R17/shots/0078-A02-typing-010s.png",
+    "sessions/R17/shots/0081-A02-typing-020s.png",
+    "sessions/R17/shots/0084-A02-typing-030s.png",
+    "sessions/R17/shots/0087-A02-typing-040s.png",
+    "sessions/R17/shots/0090-A02-typing-050s.png",
+    "sessions/R17/shots/0093-A02-typing-060s.png",
+    "sessions/R17/shots/0096-A02-typing-070s.png",
+    "sessions/R17/shots/0099-A02-typing-080s.png",
+    "sessions/R17/shots/0102-A02-typing-090s.png",
+    "sessions/R17/shots/0105-A02-typing-100s.png",
+    "sessions/R17/shots/0108-A02-typing-110s.png",
+    "sessions/R17/shots/0111-A02-input-end.png",
+    "sessions/R17/shots/0118-A02-after-reopen.png"
+  ]
+}

@@ -1,0 +1,300 @@
+{
+ "batch": "m3",
+ "rows": [
+  {
+   "session": "B05",
+   "idx": 0,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "连续快速输入后编辑器两次停止接收输入、显示“需要处理”，要刷新才能继续。"
+  },
+  {
+   "session": "B05",
+   "idx": 1,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "停止输入并刷新后，屏幕上已显示的最后一个字丢失（两次各一字）。"
+  },
+  {
+   "session": "B05",
+   "idx": 2,
+   "finding": "F-06",
+   "role": "related",
+   "why": "停止输入时截图里只见角落的“需要处理”，看不到说明文字；是复核者从截图看到的相关迹象，提示条可能在视口之外。"
+  },
+  {
+   "session": "B05",
+   "idx": 3,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "段首按 Backspace 没有并段，该段此后失去首行缩进。"
+  },
+  {
+   "session": "B05",
+   "idx": 4,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：正文上方的章标题点了不能改名，改名入口只在目录的章菜单里。"
+  },
+  {
+   "session": "B05",
+   "idx": 5,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "调整章节顺序后章名里的序号不跟着变，要再手动改两次名。"
+  },
+  {
+   "session": "B05",
+   "idx": 6,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "“本章 N 字”比正文字符数多出“段落数减一”，6 处数据一致。"
+  },
+  {
+   "session": "B05",
+   "idx": 7,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开浏览器后助手面板是空的，之前的对话要点时钟图标进“历史对话”才找到。"
+  },
+  {
+   "session": "B05",
+   "idx": 8,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：重开作品后停在上次那一章的章首，不在上次写到的结尾，要自己移到末尾。"
+  },
+  {
+   "session": "B05",
+   "idx": 9,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "助手试写把正文里的“七点开始加载”写成“八点加载”，与稿子不符，作者要重说一次。"
+  },
+  {
+   "session": "B05",
+   "idx": 10,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "浏览器工具没有拖动选择，只能靠方向键数格子；作者也没有试“搜索稿件”。"
+  },
+  {
+   "session": "B05",
+   "idx": 11,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "自动化点击用了过期的元素编号而超时，下一条键入直接成功。"
+  },
+  {
+   "session": "B05",
+   "idx": 12,
+   "finding": "F-07",
+   "role": "occurrence",
+   "why": "一次保存请求返回 503，客户端约 2 秒后自行恢复，界面没有提示，正文未受影响。"
+  },
+  {
+   "session": "B06",
+   "idx": 0,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "连续输入时编辑器停止接收输入并要求刷新，刷新后屏幕上出现过的最后一个字没有了。"
+  },
+  {
+   "session": "B06",
+   "idx": 1,
+   "finding": "F-12",
+   "role": "occurrence",
+   "why": "替换一场对话要逐段点 10 次“接受”，其中 4 段候选与原句一字不差。"
+  },
+  {
+   "session": "B06",
+   "idx": 2,
+   "finding": "F-12",
+   "role": "occurrence",
+   "why": "助手写“已经把这一场换成了版本一”，而正文里还只是待接受的候选文字。"
+  },
+  {
+   "session": "B06",
+   "idx": 3,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "试写的版本二在已互叫名字的阶段用“纪老师”，称呼与阶段不符。"
+  },
+  {
+   "session": "B06",
+   "idx": 4,
+   "finding": "F-09",
+   "role": "occurrence",
+   "why": "新建章并回车确认标题后直接打字，约 550 字落空，屏幕上没有提示；点一下正文后才写进去。"
+  },
+  {
+   "session": "B06",
+   "idx": 5,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "章节上移后标题里的“第七章/第八章”不跟着变，作者又做了两次重命名。"
+  },
+  {
+   "session": "B06",
+   "idx": 6,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "助手总结关系阶段时说“误会已解”“信件误会说开”，超出稿子里已写明的程度。"
+  },
+  {
+   "session": "B06",
+   "idx": 7,
+   "finding": "F-07",
+   "role": "occurrence",
+   "why": "一次保存请求返回 503，约 0.5 秒后自动恢复，作者没有看到任何提示，正文未受影响。"
+  },
+  {
+   "session": "B06",
+   "idx": 8,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "自动化点击超时 4 次和本会话记录口径上的限制，复核者自己标明不是产品问题。"
+  },
+  {
+   "session": "B07",
+   "idx": 0,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "连续输入约 350 字时编辑器停止接收输入、显示“需要处理”，要求刷新页面。"
+  },
+  {
+   "session": "B07",
+   "idx": 1,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "停止输入后按提示刷新，刷新前屏幕上已显示的约 80 字没有回来。"
+  },
+  {
+   "session": "B07",
+   "idx": 2,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "状态栏“本章 N 字”把段落换行也算成字，八个时点都符合同一规则。"
+  },
+  {
+   "session": "B07",
+   "idx": 3,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "助手核对现状时把稿子里没写的两件事（顺安号是父亲的船、明早拖船的期限）当成既定事实。"
+  },
+  {
+   "session": "B07",
+   "idx": 4,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "两次较长的助手回复各等了约一分钟，作者记为摩擦。"
+  },
+  {
+   "session": "B07",
+   "idx": 5,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开浏览器后助手面板是空的新对话，之前的对话不在面板里，只有“历史对话”图标。"
+  },
+  {
+   "session": "B07",
+   "idx": 6,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "手填的序号式章名在调整顺序后不跟着变，作者又多花 4 个动作改名。"
+  },
+  {
+   "session": "B07",
+   "idx": 7,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "两次点击新建空章正文都是自动化点击超时，之后直接打字进了正确的章；复核者归为测试限制。"
+  },
+  {
+   "session": "B07",
+   "idx": 8,
+   "finding": "F-07",
+   "role": "occurrence",
+   "why": "一次正文保存请求返回 503，1 秒后自动重发成功，界面没有对应反馈，正文无偏差。"
+  },
+  {
+   "session": "B08",
+   "idx": 0,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "连续快速输入后编辑器停止接收输入并要求刷新，刷新后屏幕上已显示的最后一个字丢失。"
+  },
+  {
+   "session": "B08",
+   "idx": 1,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "章菜单和卷菜单里都没有把一章移到另一卷的入口，任务失败（拖拽路径没测到）。"
+  },
+  {
+   "session": "B08",
+   "idx": 2,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：卷内移动章节一次只能移一格，每移一格都要重新打开章菜单。"
+  },
+  {
+   "session": "B08",
+   "idx": 3,
+   "finding": "F-19",
+   "role": "occurrence",
+   "why": "改了前文的马名后没有后文影响提示；搜索稿件没有替换，306 处旧名留在后文。"
+  },
+  {
+   "session": "B08",
+   "idx": 4,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：搜索稿件只按字面匹配，按记得的概念词搜不到，要换成正文里的用字（复核者认为更像认知落差，不是缺陷）。"
+  },
+  {
+   "session": "B08",
+   "idx": 5,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：问助手这个产品怎么操作，它说看不到界面，只给通用猜测，其中包括“复制全文、另建一章、删掉原章”。"
+  },
+  {
+   "session": "B08",
+   "idx": 6,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：新建章后正文区一片空白，没有占位提示告诉作者可以直接打字（本次直接打字是进了正文的）。"
+  },
+  {
+   "session": "B08",
+   "idx": 7,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "换新浏览器上下文重开后助手面板为空，旁边有“历史对话”按钮；复核者补充，历史里是否还有原对话没有验证。"
+  },
+  {
+   "session": "B08",
+   "idx": 8,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "助手三次回复分别等了约 43 秒、79 秒、30 秒；复核者补充，作者没有列为摩擦。"
+  },
+  {
+   "session": "B08",
+   "idx": 9,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "本次会话的测试方法限制清单，复核者自己标明不是产品问题。"
+  }
+ ],
+ "uncovered_themes": [
+  "正文上方的章标题不能直接点击改名，改名入口只在目录的章菜单里（B05#4）",
+  "重开作品后停在章首，不在上次写到的位置（B05#8）",
+  "卷内移动章节一次只能移一格，每格都要重新打开菜单（B08#2）",
+  "搜索稿件只按字面匹配，按概念词搜不到（B08#4）",
+  "助手不了解产品自身的操作和能力，被问到怎么操作时只给通用猜测（B08#5）",
+  "新建空章的正文区没有占位提示（B08#6）"
+ ]
+}

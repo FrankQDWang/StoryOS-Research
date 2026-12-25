@@ -167,3 +167,54 @@ node harness/seq/runner.mjs --batch 1 248 --workers 2 --force
 
 - **保存状态指示**：正文下方有一行状态文字。已保存时这一行是空的，没有“已保存”字样；保存超过 5 秒才显示“保存中”；另有“未保存”“需要处理”“正在撤销…”“正在打开本章…”。保存请求失败后只显示“保存中”，没有失败提示。
 - **Ctrl+Z 的分组**：一次不停顿的输入、一次粘贴、一次回车各是一步，一次按键撤一步（记录里 `page_step`，全部与冻结文档一致）。建章、改章名、删章各是一步，由服务端撤销（`act_create`、`act_rename`、`act_delete`）。最近的修改在别的章时不改任何东西，并显示“无法撤销：最近的修改在《章名》里，请先到那一章撤销。”刷新后本页的步清空，Ctrl+Z 按服务端的保存粒度撤销（`server_step`，粒度与输入步不一定相同，记为 `undo_grouping` 观测）。段首退格合并带首行缩进的段落需要按两次。
+
+## 结果（生成于 2026-12-25T15:13:41.086Z）
+
+共 152 条序列，152 个不同签名：通过 127，失败 24，阻塞 1。按现象归并的分组和判断见 `regression/failures.md`，各类明细表见 `regression/RESULTS.md`，计数和延迟见 `metrics/sequences-summary.json`。
+
+已跑的序号：1–101、103–105、107–109、201–245。没有跑：102、106、110–200、246–248（原因见 `failures.md` 末尾）。
+
+### 失败和阻塞的序列
+
+| 序列 | 类别 | 注入 | 不变量 | 现象 | 分组 | 稳定 | 最小步数 | 证据 |
+|---|---|---|---|---|---|---|---|---|
+| 0048 | structure | none | `wrong_chapter_shown` | 偶发：输入只进了第一个字，停在“保存中”，切章被拒“请先完成当前输入” | 第 5 组 | 否 | 12 | `evidence/sequences/seq-0048/` |
+| 0075 | lifecycle | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 否 | 14 | `evidence/sequences/seq-0075/` |
+| 0076 | lifecycle | none | `unconfirmed_loss` | 输入后立刻刷新或关页，最后几个字没保存；浏览器离开确认框出现过（少 1 字） | 第 3 组 | 是 | 5 | `evidence/sequences/seq-0076/` |
+| 0077 | lifecycle | none | `unconfirmed_loss` | 输入后立刻刷新或关页，最后几个字没保存；浏览器离开确认框出现过（少 35 字） | 第 3 组 | 是 | 1 | `evidence/sequences/seq-0077/` |
+| 0078 | lifecycle | none | `two_tab_loss` | 两个标签页写同一段后服务端少了一页的句子（该页当时还在“保存中”） | 第 2 组 | 否 | 12 | `evidence/sequences/seq-0078/` |
+| 0080 | lifecycle | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 否 | 11 | `evidence/sequences/seq-0080/` |
+| 0081 | lifecycle | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 3 | `evidence/sequences/seq-0081/` |
+| 0082 | lifecycle | none | `new_chapter` | 服务端自己返回一次 503 后页面不再保存；之后新建的章打不开，提示“无法切换章节：请先完成当前输入。” | 第 1 组 | 否 | 13 | `evidence/sequences/seq-0082/` |
+| 0083 | lifecycle | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 6 | `evidence/sequences/seq-0083/` |
+| 0085 | lifecycle | none | `unconfirmed_loss` | 输入后立刻刷新或关页，最后几个字没保存；浏览器离开确认框出现过（少 5 字） | 第 3 组 | 是 | 7 | `evidence/sequences/seq-0085/` |
+| 0087 | lifecycle | none | `unconfirmed_loss` | 输入后立刻刷新或关页，最后几个字没保存；浏览器离开确认框出现过（少 8 字） | 第 3 组 | 是 | 2 | `evidence/sequences/seq-0087/` |
+| 0089 | twotab | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 3 | `evidence/sequences/seq-0089/` |
+| 0090 | twotab | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 1 | `evidence/sequences/seq-0090/` |
+| 0091 | twotab | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 3 | `evidence/sequences/seq-0091/` |
+| 0092 | twotab | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 1 | `evidence/sequences/seq-0092/` |
+| 0093 | twotab | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 1 | `evidence/sequences/seq-0093/` |
+| 0094 | twotab | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 1 | `evidence/sequences/seq-0094/` |
+| 0095 | twotab | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 1 | `evidence/sequences/seq-0095/` |
+| 0096 | twotab | none | `two_tab_silent_loss` | 两个标签页写同一段，先保存的一句被覆盖，两页都显示已保存、无提示 | 第 2 组 | 是 | 1 | `evidence/sequences/seq-0096/` |
+| 0099 | fault_abort | abort | `save_stuck` | 一次保存请求失败后页面不再保存，一直“保存中”，这些字只在本浏览器里 | 第 1 组 | 是 | 8 | `evidence/sequences/seq-0099/` |
+| 0100 | fault_status503 | status503 | `save_stuck` | 一次保存请求失败后页面不再保存，一直“保存中”，这些字只在本浏览器里 | 第 1 组 | 是 | 8 | `evidence/sequences/seq-0100/` |
+| 0105 | fault_abort | abort | `save_stuck` | 一次保存请求失败后页面不再保存，一直“保存中”，这些字只在本浏览器里 | 第 1 组 | 是 | 11 | `evidence/sequences/seq-0105/` |
+| 0233 | selkeys_ctrl_a_cross_paste_dwell | none | `silent_overwrite` | Ctrl+A 全选后粘贴没有任何效果，正文不变、无提示 | 第 4 组 | 是 | 2 | `evidence/sequences/seq-0233/` |
+| 0244 | selkeys_ctrl_a_cross_paste | none | `silent_overwrite` | Ctrl+A 全选后粘贴没有任何效果，正文不变、无提示 | 第 4 组 | 是 | 2 | `evidence/sequences/seq-0244/` |
+| 0108 | fault_offline | offline | 阻塞 | 执行器在断网时调用刷新，浏览器报网络错误（测试方法问题） | — | — | — | `evidence/sequences/seq-0108/` |
+
+每条失败的复跑命令：`node harness/seq/runner.mjs --replay regression/sequences/seq-NNNN.json --minimized`（去掉 `--minimized` 是原序列）。
+
+### 延迟（浏览器事件计时，本机回环）
+
+| 项目 | 样本数 | 中位数 ms | P90 ms |
+|---|---|---|---|
+| 输入回显 | 465 | 9.3 | 15.2 |
+| 页面打开（刷新/重开到可编辑） | 296 | 139 | 280 |
+| 粘贴回显 | 83 | 15.2 | 19.7 |
+| 新建作品到可编辑 | 152 | 312.5 | 450.9 |
+| 保存确认 | 1264 | 15.8 | 26.9 |
+| 章节切换 | 32 | 41 | 87.6 |
+| 撤销 | 144 | 6.8 | 11.6 |
+| 真实模型首次反馈 | 0 | 未测 | 未测 |

@@ -1,0 +1,380 @@
+{
+ "batch": "m7",
+ "rows": [
+  {
+   "session": "E01",
+   "idx": 0,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "出现“等待保存时输入过多，编辑器已停止输入”，刷新后屏幕上已有的 37 字不见，停止后的 170 字落空；击键 8 毫秒，测试放大风险高"
+  },
+  {
+   "session": "E01",
+   "idx": 1,
+   "finding": "F-15",
+   "role": "occurrence",
+   "why": "构思时在对话里说定的借火规则和门派设定没有进记忆，换对话后助手查不到，作者重说一遍"
+  },
+  {
+   "session": "E01",
+   "idx": 2,
+   "finding": "F-12",
+   "role": "occurrence",
+   "why": "扩写候选只有“接受”“拒绝”两个按钮，没有只收其中几句的入口"
+  },
+  {
+   "session": "E01",
+   "idx": 3,
+   "finding": "F-19",
+   "role": "occurrence",
+   "why": "把山改成岛后页面没有后文不一致的提示，要靠选中文字浮层里的“核对前后矛盾”去问"
+  },
+  {
+   "session": "E01",
+   "idx": 4,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "写作页没有“已保存”字样或保存时间，只能靠刷新后内容还在来判断"
+  },
+  {
+   "session": "E01",
+   "idx": 5,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "五个时点的“本章 N 字”都等于非空白字符数加（段落数减一）"
+  },
+  {
+   "session": "E01",
+   "idx": 6,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：同一卷内调整章节顺序只能逐格“上移”，每点一次章菜单就关闭（清单 F-20 只含跨卷移动，不含这一条）"
+  },
+  {
+   "session": "E01",
+   "idx": 7,
+   "finding": "F-14",
+   "role": "occurrence",
+   "why": "只对应 F-14 scope 里的“点已记住跳到设置页”这一项（实际是盖在写作页上的弹窗）；标题说的“把助手展开的内容记成作者已定”在这条候选里没有出现"
+  },
+  {
+   "session": "E01",
+   "idx": 8,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "助手两次带入作者没定过的设定（借火耗灯油、杂役夜间上三层犯规矩），被追问后撤回"
+  },
+  {
+   "session": "E01",
+   "idx": 9,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "11 次助手请求等待 29 至 163 秒；多位作者同时使用、主机负载高，不能当单用户延迟"
+  },
+  {
+   "session": "E01",
+   "idx": 10,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "会话记录方法的限制（旧元素编号点击超时、8 毫秒击键、没有 quotes 目录、自述计数不准）；其中 seq 154 点空段超时与 F-09 的“点末尾空段点不中”可能有关，但原因不明"
+  },
+  {
+   "session": "E02",
+   "idx": 0,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "一次请求“正在处理…”约 8 分钟后报“没有收到这次的结果”，重新生成后 173 秒才有回复"
+  },
+  {
+   "session": "E02",
+   "idx": 1,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "停止输入后按提示刷新，屏幕上 588 字变 488 字，界面不说明丢在哪里"
+  },
+  {
+   "session": "E02",
+   "idx": 2,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "与 idx 1 是同一次事件的触发部分：一次输入 419 字符时出现“等待保存时输入过多”和“需要处理”；复核者因 8 毫秒击键把类别标成 TEST-LIMITATION，但描述的是产品自己的停止输入提示，不是纯工具故障"
+  },
+  {
+   "session": "E02",
+   "idx": 3,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "助手两次说“六行简报已在上面给出”，对话区里没有这份简报（说给了某内容实际没给）"
+  },
+  {
+   "session": "E02",
+   "idx": 4,
+   "finding": "F-24",
+   "role": "related",
+   "why": "失败提示写“请开始新对话重试”，而同一条消息下的“重新生成”就能成功并保留对话；这是失败请求而不是被停止或取消的请求，原对话其实可以继续，所以只算相关"
+  },
+  {
+   "session": "E02",
+   "idx": 5,
+   "finding": "F-19",
+   "role": "occurrence",
+   "why": "把“四个人”改成“六个人”后屏幕没有任何后文提示，核对入口是选段时偶然看到的"
+  },
+  {
+   "session": "E02",
+   "idx": 6,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "离开前屏幕上没有“已保存”或保存时间，只有字数和短暂的“保存中”"
+  },
+  {
+   "session": "E02",
+   "idx": 7,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "三击选段范围不稳：一次只换掉一个句号，一次带上段尾换行把两段并成一段；自动化点击时序的风险高"
+  },
+  {
+   "session": "E02",
+   "idx": 8,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "屏幕字数等于正文字符数加分段数，八个数值都对得上"
+  },
+  {
+   "session": "E02",
+   "idx": 9,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "助手回复下只有复制、重新生成、分出新对话，没有“放进正文”的入口，作者把句子重打一遍"
+  },
+  {
+   "session": "E02",
+   "idx": 10,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "没有找到给自己留“下次从哪继续”的位置，改用让助手记进记忆"
+  },
+  {
+   "session": "E02",
+   "idx": 11,
+   "finding": "F-15",
+   "role": "occurrence",
+   "why": "“不要替我写正文”没有带到新对话，助手提出动笔写第三章，作者又说了一遍"
+  },
+  {
+   "session": "E02",
+   "idx": 12,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "助手把作者没给过的“父亲还活着”当作真相说出（加进作者没说过的事实）；出现在对作者的说明里，不是试写泄底，所以不归 F-16"
+  },
+  {
+   "session": "E02",
+   "idx": 13,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：作者要得失两面的分析时，助手给出带倾向的结论（小标题“得大于失”），作者否决后才逐条确认"
+  },
+  {
+   "session": "E02",
+   "idx": 14,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "三次重开后助手面板都是空的新对话，上一次对话要到“历史对话”里找"
+  },
+  {
+   "session": "E02",
+   "idx": 15,
+   "finding": "F-07",
+   "role": "occurrence",
+   "why": "三次正文保存请求返回 503，客户端自动恢复，屏幕没有提示，终稿完整；另有一条 CSP 控制台错误；全部发生在快速输入和高负载时段"
+  },
+  {
+   "session": "E02",
+   "idx": 16,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "作者自述的动作数、reopen 次数与原始记录不一致，属于记录方法问题"
+  },
+  {
+   "session": "E03",
+   "idx": 0,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "两次出现停止输入提示，刷新后分别少末尾 1 字和 5 字，停止后输入的几段全部落空；击键速度远快于真人"
+  },
+  {
+   "session": "E03",
+   "idx": 1,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "新对话回顾进度时日期和“苏迟认路”两处与稿子不符，作者指出后才更正"
+  },
+  {
+   "session": "E03",
+   "idx": 2,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "屏幕上没有任何“已保存”类状态，正常时只有“本章 N 字”"
+  },
+  {
+   "session": "E03",
+   "idx": 3,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "11 次助手请求等待 16 至 158 秒；时长可能含排队和主机变慢"
+  },
+  {
+   "session": "E03",
+   "idx": 4,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "从搜索结果跳到第二章后第一次三击没有选中整段，新文字插进段落中间，撤销可恢复；只发生一次，自动化点击风险中到高"
+  },
+  {
+   "session": "E03",
+   "idx": 5,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "扩写只在对话里，没有把某一句放进正文的控件，作者手打进正文"
+  },
+  {
+   "session": "E03",
+   "idx": 6,
+   "finding": "F-19",
+   "role": "occurrence",
+   "why": "把出身从军户之女改成车马行的女儿后，编辑器和目录不提示后文不一致，要靠搜索加问助手"
+  },
+  {
+   "session": "E03",
+   "idx": 7,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "没有专门留“下次从哪里继续”的位置，记忆页只能编辑和删除、不能手动新增"
+  },
+  {
+   "session": "E03",
+   "idx": 8,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "作者在几处菜单和设置页都没找到版本历史，只有撤销和重做；没有菜单截图，证据弱"
+  },
+  {
+   "session": "E03",
+   "idx": 9,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "三次重开后助手面板都是空的新对话，面板上有“历史对话”按钮但作者没有点开"
+  },
+  {
+   "session": "E03",
+   "idx": 10,
+   "finding": "F-07",
+   "role": "occurrence",
+   "why": "刷新后补发保存时 author-edits 两次返回 503，随后自动恢复，作者没有看到任何提示，终稿逐字一致"
+  },
+  {
+   "session": "E03",
+   "idx": 11,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "会话证据的缺口（没有 quotes 目录、菜单内容没有截图、final 目录为空）"
+  },
+  {
+   "session": "E04",
+   "idx": 0,
+   "finding": "F-06",
+   "role": "occurrence",
+   "why": "出现停止输入提示和“需要处理”，刷新后屏幕上的 1 个字不见，停止后的 136 字落空；停止前有一次保存 503 且此后客户端不再发保存请求，这一点与 F-03、F-07 有关"
+  },
+  {
+   "session": "E04",
+   "idx": 1,
+   "finding": "F-19",
+   "role": "occurrence",
+   "why": "正文改完后“搜索稿件”的结果列表仍显示旧句子和“1 章，3 处”"
+  },
+  {
+   "session": "E04",
+   "idx": 2,
+   "finding": "F-19",
+   "role": "occurrence",
+   "why": "把十五天改成三十天后页面没有提示；字面搜索只找到 3 处，由旧期限推出的数字要问助手才发现"
+  },
+  {
+   "session": "E04",
+   "idx": 3,
+   "finding": "F-15",
+   "role": "occurrence",
+   "why": "正文改成三十天后，记忆条目仍是“限十五天”，作者再发一条消息才更新；助手自己指出了条目过期"
+  },
+  {
+   "session": "E04",
+   "idx": 4,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "段首按退格第一下常常没有可见变化；一个手动拆出的段落失去首行缩进，重开后仍然如此"
+  },
+  {
+   "session": "E04",
+   "idx": 5,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "13 张截图里静止时只有“本章 N 字”，没有常驻的“已保存”或保存时间"
+  },
+  {
+   "session": "E04",
+   "idx": 6,
+   "finding": "F-20",
+   "role": "occurrence",
+   "why": "在“更多”、标题菜单、项目设置里没找到留续写便签的地方，只能请助手记一条"
+  },
+  {
+   "session": "E04",
+   "idx": 7,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "作者没说性别时，助手把主角默认写成男性（把没定的事当成已定），作者说明后改正"
+  },
+  {
+   "session": "E04",
+   "idx": 8,
+   "finding": "F-17",
+   "role": "occurrence",
+   "why": "重返回顾把“剩余天数改成二十九”说成“把期限改成二十九天”，与稿子含义不符；分量很轻，作者没有记为偏差"
+  },
+  {
+   "session": "E04",
+   "idx": 9,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "9 次助手请求等待 22 至 117 秒；复核者从网络记录补充，作者没有记为摩擦，时长含排队"
+  },
+  {
+   "session": "E04",
+   "idx": 10,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "新建章后点正文区的自动化点击两次 8 秒超时，元素编号可能已失效，随后直接打字都进了正文；与 F-09 的“点末尾空段点不中”可能有关，但无法判断真人点击是否也失败"
+  },
+  {
+   "session": "E04",
+   "idx": 11,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "第一章的段落修补由作者分块输入时漏了换行造成，确定是测试方法造成的"
+  },
+  {
+   "session": "E04",
+   "idx": 12,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "部分自述的可见反馈在原始记录里无法核对，是记录方法的限制"
+  }
+ ],
+ "uncovered_themes": [
+  "同一卷内调整章节顺序只能逐格“上移”，每点一次章菜单就关闭（E01 idx 6）",
+  "作者要得失两面的分析时，助手给出带倾向的结论（E02 idx 13）"
+ ]
+}

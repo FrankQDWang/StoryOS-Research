@@ -1,0 +1,29 @@
+{"ok":true,"ms":526,"url":"/","context":7,"opened":"/"}
+{"ok":true,"ms":3,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","船舱里的灯亮了一夜，账本摊在桌上没有合。","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":3,"offset":15,"collapsed":true},"focus":"editor","hasFocus":true,"vis":"visible","notes":[],"count":"本章 78 字","t":"2026-12-25T15:20:45.374Z"}}
+{"ok":true,"ms":486,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","tab":1}
+{"ok":true,"ms":4,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","船舱里的灯亮了一夜，账本摊在桌上没有合。","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":-1,"offset":-1,"collapsed":true},"focus":"BODY","hasFocus":true,"vis":"visible","notes":[],"count":"本章 78 字","t":"2026-12-25T15:20:47.393Z"}}
+{"ok":true,"ms":358,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","tab":0}
+{"ok":true,"ms":5,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":2,"offset":0,"collapsed":true},"focus":"editor","hasFocus":true,"vis":"visible","notes":[],"count":"本章 58 字","t":"2026-12-25T15:20:49.709Z"}}
+{"ok":true,"ms":49,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","screenshot":"sessions/R18/shots/0314-T6-A-after-delete.png"}
+{"ok":true,"ms":2,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":2,"offset":0,"collapsed":true},"focus":"editor","hasFocus":true,"vis":"visible","notes":[],"count":"本章 58 字","t":"2026-12-25T15:20:51.536Z"}}
+{"ok":true,"ms":360,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","tab":1,"lines":48}
+load=4.19
+{"ok":true,"ms":2,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"had_mark_before":false}}
+{"ok":true,"ms":2,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","船舱里的灯亮了一夜，账本摊在桌上没有合。","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":2,"offset":20,"collapsed":true},"focus":"editor","hasFocus":true,"vis":"visible","notes":[],"count":"本章 78 字","t":"2026-12-25T15:20:57.962Z"}}
+{"ok":true,"ms":27,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","screenshot":"sessions/R18/shots/0322-T6-B-1s-after-first-save.png"}
+{"ok":true,"ms":2,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","船舱里的灯亮了一夜，账本摊在桌上没有合。乙页","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":-1,"offset":-1,"collapsed":true},"focus":"BODY","hasFocus":true,"vis":"visible","notes":[],"count":"本章 80 字","t":"2026-12-25T15:20:59.051Z"}}
+{"ok":true,"ms":5186,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","commits":9,"lines":48}
+[1]+  Done                    ( A ime --value "$2" ${3:-} -m "B 用输入法连续输入一句" | head -1 )
+{"ok":true,"ms":2,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"editor_node_is_same":false}}
+{"ok":true,"ms":2,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","船舱里的灯亮了一夜，账本摊在桌上没有合。乙页","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":-1,"offset":-1,"collapsed":true},"focus":"BODY","hasFocus":true,"vis":"visible","notes":[],"count":"本章 80 字","t":"2026-12-25T15:21:03.329Z"}}
+{"ok":true,"ms":53,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","screenshot":"sessions/R18/shots/0326-T6-B-after-typing.png"}
+{"ok":true,"ms":358,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","tab":1}
+{"ok":true,"ms":398,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4"}
+{"ok":true,"ms":5,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","船舱里的灯亮了一夜，账本摊在桌上没有合。乙页","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":-1,"offset":-1,"collapsed":true},"focus":"BODY","hasFocus":true,"vis":"visible","notes":[],"count":"本章 80 字","t":"2026-12-25T15:21:05.663Z"}}
+{"ok":true,"ms":31,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","screenshot":"sessions/R18/shots/0331-T6-B-reloaded.png"}
+{"ok":true,"ms":358,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","tab":0,"lines":48}
+{"ok":true,"ms":2,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":2,"offset":0,"collapsed":true},"focus":"editor","hasFocus":true,"vis":"visible","notes":[],"count":"本章 58 字","t":"2026-12-25T15:21:06.233Z"}}
+{"ok":true,"ms":406,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","lines":48}
+{"ok":true,"ms":7,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","value":{"paras":["清晨的码头还没有醒，雾贴着水面慢慢地走。","老周把缆绳一圈一圈盘好，抬头看了看天色。","船舱里的灯亮了一夜，账本摊在桌上没有合。乙页","远处传来汽笛，一声长，两声短。"],"ids":["b1524e","dab0db","b86765","61b6fc"],"sel":{"para":-1,"offset":-1,"collapsed":true},"focus":"BODY","hasFocus":true,"vis":"visible","notes":[],"count":"本章 80 字","t":"2026-12-25T15:21:08.002Z"}}
+{"ok":true,"ms":39,"url":"/projects/01a2adca-12e1-7c92-a39b-6784b4f20ab4","screenshot":"sessions/R18/shots/0337-T6-A-reloaded.png"}
+337

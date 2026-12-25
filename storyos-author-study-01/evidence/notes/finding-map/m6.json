@@ -1,0 +1,440 @@
+{
+ "batch": "m6",
+ "rows": [
+  {
+   "session": "D01",
+   "idx": 0,
+   "finding": "F-13",
+   "role": "occurrence",
+   "why": "同一对话三次请助手提修改都回复“没能提交/被系统拒绝/已锁定”，屏幕无原因说明，换新对话后成功。"
+  },
+  {
+   "session": "D01",
+   "idx": 1,
+   "finding": "F-15",
+   "role": "related",
+   "why": "换新对话后作者把上个对话谈定的修改重说一遍；但没有验证助手是否真的不知道，复核者认为是 F-13 的后果、不宜单独计数。"
+  },
+  {
+   "session": "D01",
+   "idx": 2,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "段首退格第一下只去掉首行缩进、文字不变，空段第一下看不出变化。"
+  },
+  {
+   "session": "D01",
+   "idx": 3,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：作者手打的段首全角空格与产品自动首行缩进叠加成四格，输入时无提示（清单 F-23 未列此项）。"
+  },
+  {
+   "session": "D01",
+   "idx": 4,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "“本章 N 字”把段落间隔算成字（本例还把全角空格算入）。"
+  },
+  {
+   "session": "D01",
+   "idx": 5,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "第一次点“拒绝”是工具点击超时没点中，复核者判定为假象。"
+  },
+  {
+   "session": "D01",
+   "idx": 6,
+   "finding": "F-11",
+   "role": "occurrence",
+   "why": "拒绝候选后 Ctrl+Z 撤掉的是“拒绝”动作，候选重新出现，屏幕不说明撤了什么。"
+  },
+  {
+   "session": "D01",
+   "idx": 7,
+   "finding": "F-12",
+   "role": "occurrence",
+   "why": "候选待确认时同一段不能手改，只显示“请先接受或拒绝。”。"
+  },
+  {
+   "session": "D01",
+   "idx": 8,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "每次选中文字（含撤销恢复出的选区）都弹出浮层并遮住候选块一部分，属“选中文字浮层”。"
+  },
+  {
+   "session": "D01",
+   "idx": 9,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：作者没有点技能，助手回复却显示“用了技能：局部去机器腔”，事先无说明。"
+  },
+  {
+   "session": "D01",
+   "idx": 10,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：助手面板顶部固定显示上一条提问气泡，压住回复一行，被作者读成重复消息。"
+  },
+  {
+   "session": "D01",
+   "idx": 11,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开浏览器后助手面板为空，只有“历史对话”按钮；复核者提示 reopen 用全新无痕上下文，假象风险高，且未验证对话是否保留。"
+  },
+  {
+   "session": "D01",
+   "idx": 12,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "“立刻刷新”实际落在保存完成之后，是工具节奏造成的覆盖缺口。"
+  },
+  {
+   "session": "D01",
+   "idx": 13,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "trace 记录被采集脚本截断，属记录方法问题。"
+  },
+  {
+   "session": "D02",
+   "idx": 0,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "辅助脚本把光标放到助手回复的段落上，两句没进正文；复核者判定不应记为产品问题（现象上接近 F-09）。"
+  },
+  {
+   "session": "D02",
+   "idx": 1,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "同一浏览器的新标签页和重开后助手栏为空，只留“历史对话”按钮。"
+  },
+  {
+   "session": "D02",
+   "idx": 2,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "写作页没有持续可见的保存状态，作者靠换书和重开后重读确认。"
+  },
+  {
+   "session": "D02",
+   "idx": 3,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：多作品作者换书每次要点两下（书名按钮再点菜单项）。"
+  },
+  {
+   "session": "D02",
+   "idx": 4,
+   "finding": "F-07",
+   "role": "occurrence",
+   "why": "一次保存请求返回 503，客户端自动恢复、正文无缺失、作者未察觉；仅见于网络记录，失败时屏幕显示未留证。"
+  },
+  {
+   "session": "D02",
+   "idx": 5,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "屏幕字数 = 字符数 + 段落数 − 1，七个检查点都成立。"
+  },
+  {
+   "session": "D02",
+   "idx": 6,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "想测的“未保存就换书/回复到达时身在另一本书”两种时序因工具停顿没有真正出现。"
+  },
+  {
+   "session": "D02",
+   "idx": 7,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "助手回复没有留存逐字文本，属记录方法缺口。"
+  },
+  {
+   "session": "D03",
+   "idx": 0,
+   "finding": "F-02",
+   "role": "occurrence",
+   "why": "同一章开两个标签页：不同步、无提示、两页字数不同（在 F-02 范围内）；但本会话改的是不同段落，两处修改合并保留，没有出现覆盖或打字被吞。复核者提示无头浏览器切标签页未必触发可见事件。"
+  },
+  {
+   "session": "D03",
+   "idx": 1,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "屏幕字数 = 字符数 + 段落数 − 1，六处吻合。"
+  },
+  {
+   "session": "D03",
+   "idx": 2,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "只有短暂的“保存中”，静止状态下没有“已保存”之类的确认。"
+  },
+  {
+   "session": "D03",
+   "idx": 3,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：删除章节后屏幕上没有可撤销的提示，撤销入口只在“更多”菜单里（Ctrl+Z 实际能完整恢复）。"
+  },
+  {
+   "session": "D03",
+   "idx": 4,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "“更多”菜单的快捷键显示 ⌘Z、⇧⌘Z，作者实际用 Ctrl+Z。"
+  },
+  {
+   "session": "D03",
+   "idx": 5,
+   "finding": "F-01",
+   "role": "related",
+   "why": "撤销“删除章节”后“重做”为灰色；与 F-01 的“章级撤销无重做”相关，但不是跨会话撤销或越过建章删整章的同一现象，复核者不能判定为缺陷。"
+  },
+  {
+   "session": "D03",
+   "idx": 6,
+   "finding": "NP",
+   "role": "occurrence",
+   "why": "切回一本书时打开上次停留的章；复核者认为很可能是有意的“回到上次位置”，作者没有因此出错，只作中性观察。"
+  },
+  {
+   "session": "D03",
+   "idx": 7,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "点正文下方空白段落的点击 8 秒超时是自动化可操作性判断超时，全场一次，复核者判定不应记为产品问题（现象上接近 F-09 的“点末尾空段点不中”）。"
+  },
+  {
+   "session": "D03",
+   "idx": 8,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "“打完立刻切章/切书”没有落在保存窗口内，是工具节奏造成的覆盖缺口。"
+  },
+  {
+   "session": "D03",
+   "idx": 9,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "删除章节后页面又请求了刚删掉的章，得到 404 并在控制台报错，屏幕无可见后果。"
+  },
+  {
+   "session": "D04",
+   "idx": 0,
+   "finding": "F-01",
+   "role": "occurrence",
+   "why": "换章后在第一章按撤销被整体拒绝：“无法撤销：最近的修改在《第二章》里”，即范围里的“跨章撤销被拒”。"
+  },
+  {
+   "session": "D04",
+   "idx": 1,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "段首退格第一次只去掉首行缩进，无提示。"
+  },
+  {
+   "session": "D04",
+   "idx": 2,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "空段落第一次退格无变化，删除所需退格次数不一致；复核者认为与上一条同源，合并统计时不要重复计数。"
+  },
+  {
+   "session": "D04",
+   "idx": 3,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "Shift+方向键选中文字也弹出浮层，遮住选区下方正文。"
+  },
+  {
+   "session": "D04",
+   "idx": 4,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "目录、正文、助手之间只能靠多次 Tab 往返，即“键盘 Tab 路径长”。"
+  },
+  {
+   "session": "D04",
+   "idx": 5,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "字数比实际多“段数减一”。"
+  },
+  {
+   "session": "D04",
+   "idx": 6,
+   "finding": "F-01",
+   "role": "occurrence",
+   "why": "连续撤销没有边界和提示，一路撤到整章为空、有几次看不出撤了什么（范围里的“撤销没有边界和提示”）；但这是同一会话内的撤销，能完整重做，“整段算一步”有自动化输入节奏的成分。"
+  },
+  {
+   "session": "D04",
+   "idx": 7,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "会话开始时研究工具的浏览器已关闭，是测试环境问题。"
+  },
+  {
+   "session": "D04",
+   "idx": 8,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "“逐字一致”核对在格式、未保存就刷新、刷新后第一章三处覆盖不到，是方法限制。"
+  },
+  {
+   "session": "D05",
+   "idx": 0,
+   "finding": "F-11",
+   "role": "occurrence",
+   "why": "撤销一次“接受”之后不能重做，“重做”为灰色。"
+  },
+  {
+   "session": "D05",
+   "idx": 1,
+   "finding": "F-11",
+   "role": "occurrence",
+   "why": "第二次 Ctrl+Z 把更早一轮已拒绝的候选恢复出来。"
+  },
+  {
+   "session": "D05",
+   "idx": 2,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "助手输入框与正文里的“接受”“拒绝”之间只有 Tab 一条键盘路径，11 到 20 次且随对话变长。"
+  },
+  {
+   "session": "D05",
+   "idx": 3,
+   "finding": "F-23",
+   "role": "related",
+   "why": "助手生成期间 Tab 停靠点数量变化，按原次数会越过正文；与“键盘 Tab 路径长”相关但不是同一现象，且作者是一条命令连按、没有看焦点。"
+  },
+  {
+   "session": "D05",
+   "idx": 4,
+   "finding": "F-09",
+   "role": "related",
+   "why": "焦点（自述）在目录栏按钮上时输入的 200 字落到第一段开头，与“焦点不在正文时字写到别处”相符；但复核者归为测试方法限制、假象风险高（自动化输入可能绕过焦点，焦点位置无存档），需真实键盘复现后才能定。"
+  },
+  {
+   "session": "D05",
+   "idx": 5,
+   "finding": "OTHER",
+   "role": "occurrence",
+   "why": "主题：用键盘接受或拒绝候选之后焦点丢失，下一次 Tab 的落点不固定。"
+  },
+  {
+   "session": "D05",
+   "idx": 6,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "“更多”菜单快捷键显示 ⌘Z、⇧⌘Z。"
+  },
+  {
+   "session": "D05",
+   "idx": 7,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手栏为空，四轮对话不直接显示，只有“历史对话”按钮；reopen 换全新上下文，真人表现可能不同。"
+  },
+  {
+   "session": "D05",
+   "idx": 8,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "“生成期间继续打字”只覆盖了前 35 秒，是测试执行的局限。"
+  },
+  {
+   "session": "D05",
+   "idx": 9,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "重复接受只测到界面一侧，是测试方法的局限。"
+  },
+  {
+   "session": "D05",
+   "idx": 10,
+   "finding": "F-18",
+   "role": "occurrence",
+   "why": "一轮助手改写等了 80 秒（其余各 14–15 秒），属范围里的“等待时长”；候选没有涉及等待时的屏幕显示，作者也没有把它列为障碍。"
+  },
+  {
+   "session": "D06",
+   "idx": 0,
+   "finding": "F-21",
+   "role": "occurrence",
+   "why": "连续切章后“正在打开本章…”停留约 13 秒，网络记录显示 anti-forgery-challenges 被限流（429），界面无说明；触发节奏来自自动化。"
+  },
+  {
+   "session": "D06",
+   "idx": 1,
+   "finding": "F-07",
+   "role": "occurrence",
+   "why": "一次保存请求返回 503，界面无提示，内容最终保住；复核者从网络记录补充，作者未察觉。"
+  },
+  {
+   "session": "D06",
+   "idx": 2,
+   "finding": "F-05",
+   "role": "occurrence",
+   "why": "编辑、粘贴 3000 字、切章、刷新全程没有保存状态提示。"
+  },
+  {
+   "session": "D06",
+   "idx": 3,
+   "finding": "F-12",
+   "role": "occurrence",
+   "why": "点“回到原来的章节”回到第九章但候选修改不在视口内，即“回到原章节不定位到候选”；“点卡片也不移动”这一半证据弱。"
+  },
+  {
+   "session": "D06",
+   "idx": 4,
+   "finding": "F-23",
+   "role": "occurrence",
+   "why": "从目录切到另一章时正文不从章首显示。"
+  },
+  {
+   "session": "D06",
+   "idx": 5,
+   "finding": "F-19",
+   "role": "occurrence",
+   "why": "同一章多条搜索结果摘要文字相同、分不出是哪一处（范围里的“搜索摘要难区分”）；复核者提示这是合成长篇重复段落触发的，真实稿件少见，作者未受阻。"
+  },
+  {
+   "session": "D06",
+   "idx": 6,
+   "finding": "F-10",
+   "role": "occurrence",
+   "why": "重开后助手区是空白的新对话，上一次对话要到“历史对话”里找（作者点开后看到该对话还在）。"
+  },
+  {
+   "session": "D06",
+   "idx": 7,
+   "finding": "F-22",
+   "role": "occurrence",
+   "why": "界面字数 = 字符数 + 段落数 − 1，四章精确成立。"
+  },
+  {
+   "session": "D06",
+   "idx": 8,
+   "finding": "TL",
+   "role": "occurrence",
+   "why": "本会话记录方法上的限制汇总。"
+  }
+ ],
+ "uncovered_themes": [
+  "段首手打全角空格与产品自动首行缩进叠加成四格，输入时无提示（D01#3）",
+  "作者没有选技能，助手回复显示“用了技能”，事先无说明（D01#9）",
+  "助手面板顶部固定显示上一条提问气泡，遮住回复一行，被读成重复消息（D01#10）",
+  "多作品作者换书每次要点两下（D02#3）",
+  "删除章节后屏幕上没有可撤销的提示，撤销入口只在“更多”菜单里（D03#3）",
+  "纯键盘操作的焦点管理：接受或拒绝候选后焦点丢失、Tab 落点不固定（D05#5；D05#3 的生成期间 Tab 停靠点变化已按相关归 F-23）"
+ ]
+}

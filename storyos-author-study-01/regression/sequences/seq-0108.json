@@ -1,0 +1,248 @@
+{
+ "id": "seq-0108",
+ "seed": 9701,
+ "profile": "fault_offline",
+ "link": "none",
+ "injected_fault": "offline",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.52,
+  "end": 2.21
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 7774,
+   "chunks": [
+    "卖盐的女人在退潮后的滩涂",
+    "守灯的人在旧仓库的二",
+    "测绘员在挂着铜铃的门"
+   ],
+   "pause_ms": 1012
+  },
+  {
+   "op": "type_fast",
+   "sel": 7856,
+   "where": "end",
+   "body": "她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。"
+  },
+  {
+   "op": "fault_on",
+   "kind": "offline",
+   "delay_ms": 7222,
+   "times": 1
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 2789,
+   "body": "修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。",
+   "gap_ms": 100
+  },
+  {
+   "op": "enter",
+   "sel": 5793,
+   "where": "mid"
+  },
+  {
+   "op": "enter",
+   "sel": 1971,
+   "where": "start"
+  },
+  {
+   "op": "enter",
+   "sel": 3990,
+   "where": "start"
+  },
+  {
+   "op": "fault_off",
+   "kind": "offline"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3611,
+   "where": "end",
+   "body": "送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "signature": "71f7568e55f09b4a",
+ "signature_normalized": "none;offline;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>fault_on|offline|small,p1,c1,hist,nofault|times1>type_then_reload||small,p1,c1,hist,fault:offline|",
+ "result": "blocked",
+ "blocked_reason": "执行器错误：page.reload: net::ERR_INTERNET_DISCONNECTED",
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 415,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2332,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2748,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 4481,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7230,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2248,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "fault_on",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9479,
+   "variant": "offline",
+   "timing": "times1",
+   "resolved": {
+    "kind": "offline"
+   },
+   "ms": 2,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,hist,fault:offline",
+   "t": 9481,
+   "ms": 1932,
+   "save_state_after": null
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 5,
+  "ok": 5,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 11523,
+  "per_op_ms": [
+   2332,
+   4481,
+   2248,
+   2,
+   1932
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 345,
+    "scale": 0,
+    "seq": "0108"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 21.1,
+    "scale": 0,
+    "seq": "0108",
+    "dom_ms": 14.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 33.7,
+    "scale": 36,
+    "seq": "0108"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.7,
+    "scale": 36,
+    "seq": "0108",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24,
+    "scale": 48,
+    "seq": "0108"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.8,
+    "scale": 58,
+    "seq": "0108"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.5,
+    "scale": 74,
+    "seq": "0108"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.7,
+    "scale": 74,
+    "seq": "0108",
+    "dom_ms": 1.9
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 30.7,
+    "scale": 106,
+    "seq": "0108"
+   }
+  ]
+ },
+ "evidence": "evidence/sequences/seq-0108",
+ "started_at": "2026-12-25T15:04:44.827Z",
+ "ended_at": "2026-12-25T15:04:56.350Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 9701 --id 108 --profile fault_offline --force"
+}

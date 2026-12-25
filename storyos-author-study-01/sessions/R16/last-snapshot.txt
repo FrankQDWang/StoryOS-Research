@@ -1,0 +1,12 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - heading "StoryOS" [level=1] [ref=e4]
+    - list [ref=e5]:
+      - listitem [ref=e6]:
+        - button "驿火" [ref=e7] [cursor=pointer]
+        - button "项目菜单" [ref=e9] [cursor=pointer]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - text: 项目标题
+        - textbox "项目标题" [ref=e16]
+      - button "创建项目" [ref=e17] [cursor=pointer]

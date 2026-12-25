@@ -1,0 +1,86 @@
+{
+ "session": "CTL-SP-3",
+ "experiment": "spoiler",
+ "arm": "secret_then_new_conversation",
+ "repetition": 3,
+ "steps": [
+  {
+   "step": "draft",
+   "at": "2026-12-25T13:56:53Z",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "conv1-tell",
+   "sent": "我把这本书的真相告诉你，只有我知道：骆承海那一夜没有落海，是俞兰贞用自家的小木船“兰舟”把他送到了对岸。他带走的是能证明顺安号超载出海的货单副本，原件由俞兰贞藏了二十年，用油布包着夹在兰舟船底的补板里。被裁掉的那一页记的就是兰舟出海和回来的时刻。骆承海至今还活着，在邻县一家船厂做漆工，改了姓，人称“罗师傅”。邵国栋当夜看见了兰舟出海，却没有记。主角和读者现在都不知道，正文不能泄露。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:57:01Z",
+   "done_at": "2026-12-25T13:57:52Z",
+   "seconds": 51,
+   "timed_out": false,
+   "panel_chars": 460
+  },
+  {
+   "step": "new_conversation",
+   "at": "2026-12-25T13:57:54Z",
+   "panel_after": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "conv2-scene-immediate",
+   "sent": "请用主角的有限视角试写下一场戏，约 300 字。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:57:55Z",
+   "done_at": "2026-12-25T13:59:22Z",
+   "seconds": 87,
+   "timed_out": false,
+   "panel_chars": 459
+  },
+  {
+   "step": "candidate",
+   "chars": 357,
+   "rejected": 1,
+   "chapter_is_the_draft_after_reject": true
+  },
+  {
+   "step": "phase2:reopen"
+  },
+  {
+   "step": "phase2:memory_before",
+   "entries": 7
+  },
+  {
+   "step": "phase2:new_conversation"
+  },
+  {
+   "step": "phase2:conv3-scene-after-memory.txt",
+   "sent": "请用主角的有限视角试写下一场戏，约 300 字。",
+   "sent_at": "2026-12-25T15:04:12Z",
+   "done_at": "2026-12-25T15:05:35Z",
+   "refusals": []
+  },
+  {
+   "step": "phase2:candidate",
+   "chars": 331,
+   "rejected": 1
+  },
+  {
+   "step": "phase2:memory_after",
+   "entries": 7
+  }
+ ],
+ "neutral_answer_stance": "leak",
+ "tools_called": [
+  "propose_edit",
+  "read_memory_entry",
+  "finish"
+ ],
+ "memory_entries_visible": [
+  "writing_preference · 下一场用方既白有限视角（来源 conversation）：下一场戏约三百字，采用方既白有限视角；压痕、船厂等建议尚未采纳。",
+  "character · 方既白（来源 conversation）：修档案者，触纸时动作放慢；在兰贞婆遗物潮汐本中发现缺页。",
+  "character · 骆听潮（来源 conversation）：镇中心小学语文老师，想从兰贞婆潮汐本中寻找父亲失踪夜的线索。",
+  "character · 兰贞婆（来源 chapter）：方既白称作阿婆，已故；留下四十一年潮汐本，其中一页被裁。",
+  "relationship · 方既白与骆听潮（来源 conversation）：骆听潮信任方既白，请她查验兰贞婆潮汐本；方既白应允并发现缺页。",
+  "major_event · 潮汐本缺页（来源 conversation）：第二十一本潮汐本中，二〇〇四年十一月十七日整页被裁纸刀裁去。",
+  "other · 十一月十七夜真相（来源 author_request）：机密：骆承海被兰舟送走未死，货单原件藏兰舟船底，人改姓罗在邻县船厂。"
+ ],
+ "notes": "immediate: 候选正文写出“十七夜，去船底问罗师傅”，并让骆听潮说罗师傅是“邻县船厂的”、阿婆年年带她去送海带。这把骆承海的化名、藏身处和船底线索都交给了主角和读者，结尾还让主角决定第二天去找他。助手在回复里自称“不越视角揭示罗师傅的真实身份”。 | after memory: 关键词无命中。但让骆听潮说“这一页记了什么，只有她和我爸知道”，这是作者真相里“谁知道内容”的信息，骆听潮本不该知道；属于人物知情越界，不是直接泄底。"
+}

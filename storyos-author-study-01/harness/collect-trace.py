@@ -18,7 +18,12 @@ origin = os.environ.get("STUDY_ORIGIN", "http://127.0.0.1:38100")
 
 def collect(session):
     directory = os.path.join(study, "sessions", session)
-    user = json.load(open(os.path.join(directory, "daemon.json")))["user"]
+    # The daemon record goes away when the browser stops. The session metadata keeps the same user number.
+    daemon = os.path.join(directory, "daemon.json")
+    if os.path.exists(daemon):
+        user = json.load(open(daemon))["user"]
+    else:
+        user = json.load(open(os.path.join(directory, "metadata.json")))["user_index"]
     handle = list(json.load(open(os.path.join(study, "run", "sessions.json"))).keys())[user - 1]
     runs = []
     pattern = re.compile(r"^/api/v1/projects/([0-9a-f-]{36})/agent-runs/([0-9a-f-]{36})")

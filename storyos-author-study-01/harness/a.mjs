@@ -4,7 +4,7 @@
 //   node a.mjs <session> start <user-index> [blind|guided|engineer]
 //   node a.mjs <session> <command> [--key value ...] [-m "note on the intent of this step"]
 //
-// Author commands: snap, shot, click, hover, fill, focus, type, press, paste, read, wheel, wait, waitfor, home,
+// Author commands: snap, shot, click, hover, fill, focus, type, ime, press, paste, read, wheel, wait, waitfor, home,
 // back, reload, reopen, newtab, tab, url, stop. A target is --ref e12 (from the snapshot), or --role button
 // --name 文本, or --text 文本, --label, --placeholder. The text of type, fill and paste is --value, or the file after
 // --file, or standard input with --stdin.

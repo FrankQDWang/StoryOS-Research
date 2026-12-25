@@ -1,0 +1,2291 @@
+[
+{
+"cat": "UX",
+"sev": "P2",
+"session": "A01",
+"idx": 0,
+"title": "写作页没有任何可见的保存状态，作者无法确认稿子已保存（T4 失败）"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P2",
+"session": "A01",
+"idx": 1,
+"title": "助手每次回复要等 52 到 112 秒；去掉排队后模型本身仍要 20 到 74 秒"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "A01",
+"idx": 2,
+"title": "第二天回来写作助手栏是空的，昨天的讨论要点一个没有文字的图标才能找回"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A01",
+"idx": 3,
+"title": "消息框没打字前看不到“发送”按钮，只有一个没有解释的“豆包 Seed 2.1 Pro 中”按钮"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "A01",
+"idx": 4,
+"title": "助手回复旁的“用了技能：先对齐再动笔”“用时…做了 1 步”，以及菜单里的“⌘Z”，屏幕上都没有解释"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A01",
+"idx": 5,
+"title": "想接着写时点正文末尾的空白处没点上，随后的回车落到了助手的消息框"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A01",
+"idx": 6,
+"title": "文字列表里最新一条作者消息在对话区顶部多出现一次；截图上对话区顶部有被遮住一半的气泡"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A01",
+"idx": 7,
+"title": "（复核者补充）长回复到达后，助手栏停在回复的末尾，开头在可见区域之外"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "A01",
+"idx": 8,
+"title": "（复核者补充）“本章 N 字”比实际输入的字符数多，多出的数等于段落数减一"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A01",
+"idx": 9,
+"title": "等待命令 idle 约 6 秒就返回，作者改用固定等待，等待时间和等待期间的画面记录不准"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "A02",
+"idx": 0,
+"title": "屏幕上没有任何保存状态，作者离开前无法确认已保存"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "A02",
+"idx": 1,
+"title": "第一次求助等了 2 分 28 秒，其中约 110 秒是排队"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A02",
+"idx": 2,
+"title": "等待期间只有静止的“正在处理…”，没有进度或排队说明"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A02",
+"idx": 3,
+"title": "自述“第二、第三次回复各等了一到两分钟”与原始记录不符"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "A02",
+"idx": 4,
+"title": "第二天回来助手栏是空的，昨天的讨论藏在一个没有文字的钟表图标后面"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A02",
+"idx": 5,
+"title": "点正文下方空白处超时，随后打的字进了助手消息框"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A02",
+"idx": 6,
+"title": "“发送”按钮打字后才出现；消息框里的“豆包 Seed 2.1 Pro 中”没有说明"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "A02",
+"idx": 7,
+"title": "回复下方的“用了技能：先对齐再动笔”没有解释"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A02",
+"idx": 8,
+"title": "“更多”菜单的按键提示是 ⌘Z、⇧⌘Z 这样的符号"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A02",
+"idx": 9,
+"title": "助手栏顶部固定显示最近一条作者消息，遮住回复的一行"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A02",
+"idx": 10,
+"title": "“本章 N 字”比作者实际写的字数多（179 对 178，349 对 346）"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A02",
+"idx": 11,
+"title": "回复旁的“N 分钟前”是从作者发消息算起，不是从回复出现算起"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A02",
+"idx": 12,
+"title": "作者自述中关于“按提纲写”的取舍说明与时间记录不符"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A02",
+"idx": 13,
+"title": "自述的动作数含截图、等待和读取；部分引文没有原始留存"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "A03",
+"idx": 0,
+"title": "正文区没有任何可见的保存状态，作者只能靠刷新来确认"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A03",
+"idx": 1,
+"title": "“直接写进正文”的请求 106 秒没有开始，作者取消后自己写"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A03",
+"idx": 2,
+"title": "请求未开始期间只显示“正在处理…”，看不出是在排队还是在生成"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "A03",
+"idx": 3,
+"title": "“任务已取消。”在刷新或重新打开后消失，被取消的消息只剩“重新生成”"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "A03",
+"idx": 4,
+"title": "底部“本章 N 字”比作者实际输入的字符数多，差值等于段落分隔数"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "A03",
+"idx": 5,
+"title": "第二天重新打开作品，写作助手栏是空的，要点一个无文字的时钟图标才能找回昨天的对话"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A03",
+"idx": 6,
+"title": "点击正文末尾空白处时自动化点击超时"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A03",
+"idx": 7,
+"title": "等待命令约 6 秒就提前返回，作者改用固定等待，自述的等待时长不等于助手实际耗时"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A03",
+"idx": 8,
+"title": "自述与原始记录之间的口径差异（不影响任务判定）"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "A04",
+"idx": 0,
+"title": "写作页面没有任何“已保存”提示，作者只能靠刷新确认"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "A04",
+"idx": 1,
+"title": "新开浏览器后从“历史对话”恢复对话，第一次发送被拒（422），原样重发才成功"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "A04",
+"idx": 2,
+"title": "两次助手回复屏幕显示用时 1 分 3 秒和 1 分 41 秒，超过画像的一分钟上限"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "A04",
+"idx": 3,
+"title": "重开浏览器后写作助手区是空的，昨天的对话要点“历史对话”再点那一条"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A04",
+"idx": 4,
+"title": "候选文字把已有的第二段完整重复一遍，后面才接新的一段"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A04",
+"idx": 5,
+"title": "点“接受”第一次点击超时，重新查看页面后再点才生效"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A04",
+"idx": 6,
+"title": "等待命令 idle 约 6 秒就提前返回，作者改用固定等待"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "A05",
+"idx": 0,
+"title": "写作页没有任何保存状态提示，作者离开前无法确认已保存"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "A05",
+"idx": 1,
+"title": "第二天回来写作助手面板是空的，昨天的对话要点一个只有图标的按钮才能找回"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "A05",
+"idx": 2,
+"title": "助手回复用时 30、13、15 秒，等待期间作者只看到“正在处理…”"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A05",
+"idx": 3,
+"title": "对话面板顶部固定显示一条较早的提问，在页面文字里出现两次"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A05",
+"idx": 4,
+"title": "“本章 N 字”把换段也算作 1 字"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A05",
+"idx": 5,
+"title": "“更多”菜单的快捷键写的是 Mac 的 ⌘Z 和 ⇧⌘Z"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A05",
+"idx": 6,
+"title": "多项自述的界面文字没有原始记录可核对"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "A06",
+"idx": 0,
+"title": "写作页没有任何保存状态，谨慎作者无法确认稿子已保存"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A06",
+"idx": 1,
+"title": "“导出稿件”点“导出”后对话框直接关闭，页面没有成功提示"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "A06",
+"idx": 2,
+"title": "重新打开后写作助手栏是空的，昨天的讨论要点图标按钮再选记录才出现"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "A06",
+"idx": 3,
+"title": "第一条回复等了 44 秒，其间页面基本静止"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "A06",
+"idx": 4,
+"title": "回复里出现“技能”“做了 1 步”，页面没有解释是什么"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "A06",
+"idx": 5,
+"title": "作者说“这一幕我自己写”，助手仍给出整套场景框架并追问“这个框架可以吗？”"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "A06",
+"idx": 6,
+"title": "字数显示比实际输入的字符数多（两段多 1，四段多 3）"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A06",
+"idx": 7,
+"title": "等待命令 idle 在助手仍在处理时三次提前返回"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A06",
+"idx": 8,
+"title": "记录里三条 ERR_ABORTED 和“第二天”都是测试环境的特性，不应算作产品问题"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "A07",
+"idx": 0,
+"title": "编辑页没有任何可见的保存状态，作者离开前无法确认已保存"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "A07",
+"idx": 1,
+"title": "第二天回来写作助手面板是空的，昨天的讨论要点“历史对话”再点条目才出现"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "A07",
+"idx": 2,
+"title": "助手回复要等 18–49 秒，其间没有可见进度，回复不是逐步出现"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "A07",
+"idx": 3,
+"title": "底部“本章 N 字”把分段也计入：170 个字符显示 171，403 个字符显示 408"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "A07",
+"idx": 4,
+"title": "助手面板顶部固定显示一条作者提问，同一句话在页面文字里出现两次"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A07",
+"idx": 5,
+"title": "等待命令提前返回，作者改用固定等待，自述的等待时间偏长"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A07",
+"idx": 6,
+"title": "作者自报的动作计数与原始记录口径不一致，两项首达指标与说明模板的示例值相同"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "A08",
+"idx": 0,
+"title": "写作界面没有任何可见的保存状态，按 Ctrl+S 也没有反馈"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "A08",
+"idx": 1,
+"title": "第二天回来助手面板是空的，昨天的讨论要经“历史对话”点两次才出现"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "A08",
+"idx": 2,
+"title": "助手每条回复要等 27–58 秒，等待期间只有“正在处理…”"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "A08",
+"idx": 3,
+"title": "“本章 N 字”把段落分隔也算成字，比实际字数多"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "A08",
+"idx": 4,
+"title": "作者只要点子并说了“正文我自己写”，助手仍给出长篇骨架并连续反问"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A08",
+"idx": 5,
+"title": "工具的等待命令提前返回，旧元素编号的读取四次超时"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "A08",
+"idx": 6,
+"title": "自动化作者靠可访问名认出纯图标按钮，入口发现的成功可能高估"
+},
+{
+"cat": "DATA",
+"sev": "P1",
+"session": "B01",
+"idx": 0,
+"title": "连续快速输入时编辑器两次停止接受输入并要求刷新，刷新后各少一个已上屏的字"
+},
+{
+"cat": "DATA",
+"sev": "P1",
+"session": "B01",
+"idx": 1,
+"title": "离开再回来后，章末两段（约 34 字）不在，没有任何提示"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "B01",
+"idx": 2,
+"title": "页面上没有“已保存／保存中”状态，作者无从知道文字是否存住"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "B01",
+"idx": 3,
+"title": "拆段后按 Ctrl+Z，相邻两段的前后次序互换"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "B01",
+"idx": 4,
+"title": "跨段选中 454 字后直接输入，旧文字没有被替换"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B01",
+"idx": 5,
+"title": "在段首按 Backspace 没有并掉上方空段，而是把该段变成顶格；改回的入口藏在选中文字后的浮层里"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P2",
+"session": "B01",
+"idx": 6,
+"title": "助手两次回复各用约 1 分钟"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B01",
+"idx": 7,
+"title": "助手给的点子里出现稿子里没有的设定（“沈砚舟管着全岭钥牌和油账”）"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B01",
+"idx": 8,
+"title": "作者说了“不要改正文”，助手末尾仍问“要我直接按这个单子改第三章吗？”"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B01",
+"idx": 9,
+"title": "保存请求间歇返回 503，界面没有任何提示（作者未察觉，复核者从网络记录看到）"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B01",
+"idx": 10,
+"title": "第一章两段粘连是作者自己输入造成的，不是产品没有生成新段"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "B01",
+"idx": 11,
+"title": "重开后写作助手面板是空的，之前两轮对话没有显示（作者未报告，复核者从截图看到）"
+},
+{
+"cat": "DATA",
+"sev": "P1",
+"session": "B02",
+"idx": 0,
+"title": "离开再回来后，最新一章刚写的最后一段不在了；离开前界面没有“保存中”，而最后一次保存请求返回了 503"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "B02",
+"idx": 1,
+"title": "连续输入较长文字时编辑器停止输入，只能刷新；刷新后各少一个字，停止之后打的字全部没有进入正文"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "B02",
+"idx": 2,
+"title": "跨多段选中后直接打字，没有替换选中的内容：旧文全部保留，新文插在前面，第一个字符没有了，还多出一个空段"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B02",
+"idx": 3,
+"title": "在空段后面的段首按退格，空段没有被删掉，该段的首行缩进却没有了；空段留在正文里，重开后仍在"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B02",
+"idx": 4,
+"title": "“本章 N 字”和选区工具条的“N 字”把段落分隔也算作字，作者据此算错，多删了 4 个字"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B02",
+"idx": 5,
+"title": "章菜单“重命名”打开的章标题框里直接打字，新名接在旧名后面"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B02",
+"idx": 6,
+"title": "作者没有选技能，助手的回复却写“用了技能：局部去机器腔”，而请求是把一个动作写得更具体"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "B02",
+"idx": 7,
+"title": "每次求助都要重新写一遍“别动其他段落和其他章”这类边界，作者没有看到可以一次设定的地方"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B02",
+"idx": 8,
+"title": "“接受要点两次才生效”和“接受后打的一段字没有进入正文”是自动化点击超时造成的，不是产品行为"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B02",
+"idx": 9,
+"title": "作者的“与记录一致”都是忽略空白的比对，查不出空段、缩进这类段落结构变化"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P2",
+"session": "B03",
+"idx": 0,
+"title": "连续输入正文时编辑器两次停止接受输入，必须刷新页面才能继续"
+},
+{
+"cat": "DATA",
+"sev": "P3",
+"session": "B03",
+"idx": 1,
+"title": "停止输入后刷新，屏幕上已显示的最后 1 个字没有保存（两次）"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B03",
+"idx": 2,
+"title": "写到章节靠后位置时，停止输入的说明文字不在可见区域，只剩左下角“需要处理”"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "B03",
+"idx": 3,
+"title": "跨多段选中后直接打字，选区没有被替换，新文字丢首字并与旧段粘连"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B03",
+"idx": 4,
+"title": "点中空段按 Backspace 删不掉，要从下一段段首退格"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B03",
+"idx": 5,
+"title": "“本章 N 字”把段落换行也计入字数"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B03",
+"idx": 6,
+"title": "章节改名输入框里直接打字是接在旧名后面"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B03",
+"idx": 7,
+"title": "重新打开作品后停在最后打开的章节顶部，屏幕上没有标出上次写到哪里"
+},
+{
+"cat": "MEMORY",
+"sev": "P3",
+"session": "B03",
+"idx": 8,
+"title": "重新打开后写作助手面板是空的，之前两轮对话不在面板里"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B03",
+"idx": 9,
+"title": "助手的中文回复里夹了英文“necessarily”；自述的“读了 2 章”与“核对了现有四章”不一致未能核实"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "B03",
+"idx": 10,
+"title": "助手候选只能整段接受或拒绝，作者只想用其中一部分"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B03",
+"idx": 11,
+"title": "三击选中一段准备手改时，旁边弹出带助手入口的浮层"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B03",
+"idx": 12,
+"title": "切换章节时有一次保存请求返回 503，界面没有可见反馈，内容最终完整"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B03",
+"idx": 13,
+"title": "工具的 idle 约 6 秒就返回，不等保存结束；作者说的“等保存结束再输入”没有被工具验证"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B03",
+"idx": 14,
+"title": "核对方法的三处局限：忽略空段、助手回复未存档、可见反馈没有落盘"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "B04",
+"idx": 0,
+"title": "离开前最后输入的 98 字，回来后不在正文里，离开前屏幕没有任何未保存提示"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "B04",
+"idx": 1,
+"title": "连续输入时两次出现“等待保存时输入过多，编辑器已停止输入”，之后的输入被丢弃，刷新后比屏幕上少字"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B04",
+"idx": 2,
+"title": "停止输入的提示是页面顶部一行浅灰小字，不醒目；作者自述写成“红色提示”与截图不符"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B04",
+"idx": 3,
+"title": "保存正文的请求 6 次返回 503，客户端自动恢复，界面无显示"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P2",
+"session": "B04",
+"idx": 4,
+"title": "助手两次回复各等了 2 分 34 秒和 1 分 42 秒"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B04",
+"idx": 5,
+"title": "助手引用作者原句时用半角直引号，正文里是全角弯引号"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B04",
+"idx": 6,
+"title": "“本章 N 字”把段落换行也算成字"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B04",
+"idx": 7,
+"title": "按纯文本习惯在段首打两个全角空格，叠加网站自带的首行缩进后显示成四格"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B04",
+"idx": 8,
+"title": "新建章时章名留空按回车，没有任何反应也没有提示"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B04",
+"idx": 9,
+"title": "离开再回来后助手面板是空的，之前两轮对话不直接显示"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B04",
+"idx": 10,
+"title": "作者自己的定位脚本算错位置，改坏三段；另有一次点击因元素编号过期失败"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P2",
+"session": "B05",
+"idx": 0,
+"title": "连续快速输入后编辑器停止接收输入，两次都要刷新才能继续"
+},
+{
+"cat": "DATA",
+"sev": "P3",
+"session": "B05",
+"idx": 1,
+"title": "编辑器停止输入并刷新后，屏幕上最后一个字丢失（两次各一字）"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B05",
+"idx": 2,
+"title": "编辑器停止输入时，截图里只看得到角落的“需要处理”，看不到说明文字"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B05",
+"idx": 3,
+"title": "在段首按 Backspace 没有并段；该段此后没有首行缩进，作者没有发现"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "B05",
+"idx": 4,
+"title": "正文上方的章标题点了不能改名，改名入口在目录的“章菜单”里"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B05",
+"idx": 5,
+"title": "调整章节顺序后，章名里的“第二章”“第三章”不会跟着变，要再手动改两次名"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B05",
+"idx": 6,
+"title": "“本章 N 字”把段落之间的换行也算成字，比正文字符数多出“段落数减一”"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "B05",
+"idx": 7,
+"title": "离开再回来后写作助手面板是空的，之前的对话要到“历史对话”里找"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B05",
+"idx": 8,
+"title": "回来后停在上次那一章的章首，不在上次写到的结尾"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B05",
+"idx": 9,
+"title": "助手第一版对白把正文里的“七点开始加载”写成“八点加载”，作者要重说一次"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B05",
+"idx": 10,
+"title": "改一个词要靠方向键数格子；作者没有看到按文字定位或选中的入口"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B05",
+"idx": 11,
+"title": "新建第二章后点正文的一次点击超时（8 秒）"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B05",
+"idx": 12,
+"title": "一次保存请求返回 503，界面自行恢复，正文没有受影响"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "B06",
+"idx": 0,
+"title": "连续输入正文时编辑器停止接收输入，必须刷新页面，刷新后少一个字"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B06",
+"idx": 1,
+"title": "让助手替换一场对话后要逐段点 10 次“接受”，其中 4 段候选与原句一字不差"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B06",
+"idx": 2,
+"title": "助手回复写“已经把这一场换成了版本一”，而正文里还只是待接受的候选文字"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B06",
+"idx": 3,
+"title": "试写的版本二让程屿在已互叫名字的阶段开口叫“纪老师”"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B06",
+"idx": 4,
+"title": "新建章节并回车确认标题后直接打字没有反应，也没有任何提示"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B06",
+"idx": 5,
+"title": "章节上移后，标题里的“第七章/第八章”不跟着变，目录一度显示第八章排在第七章前面"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B06",
+"idx": 6,
+"title": "助手总结关系阶段时说“误会已解”“信件误会说开”，作者认为稿子里信的下落并没有解开"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B06",
+"idx": 7,
+"title": "重输第八章正文时有一次保存请求返回 503，随后自动恢复，正文未受影响"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B06",
+"idx": 8,
+"title": "自动化点击超时 4 次，以及本会话记录口径上的限制"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "B07",
+"idx": 0,
+"title": "连续输入约 350 字时编辑器停止接收输入，要求刷新页面"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "B07",
+"idx": 1,
+"title": "按提示刷新后，刷新前屏幕上已显示的约 80 字没有回来"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B07",
+"idx": 2,
+"title": "状态栏“本章 N 字”把段落换行也算成字"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B07",
+"idx": 3,
+"title": "助手核对现状时把稿子里没写的两件事当成既定事实"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "B07",
+"idx": 4,
+"title": "两次较长的助手回复各等了约一分钟"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B07",
+"idx": 5,
+"title": "离开再回来后，助手面板是空的新对话，之前的对话不在面板里"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B07",
+"idx": 6,
+"title": "手填的章名“第三章”在调整顺序后不会跟着变"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B07",
+"idx": 7,
+"title": "点击刚新建的空章正文两次都超时（作者自述未提）"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "B07",
+"idx": 8,
+"title": "一次正文保存请求返回 503，随后自动重发成功（作者自述未提）"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "B08",
+"idx": 0,
+"title": "连续快速输入约 430 字后编辑器停止接收输入，要求刷新；刷新后屏幕上已显示的最后一个字丢失"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P2",
+"session": "B08",
+"idx": 1,
+"title": "章菜单和卷菜单里都没有把一章移到另一卷的入口，任务失败"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B08",
+"idx": 2,
+"title": "卷内移动章节一次只能一格，每一格都要重新打开菜单"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P2",
+"session": "B08",
+"idx": 3,
+"title": "改了早期事实后没有后文影响提示；搜索稿件没有替换，306 处旧名要逐处改或交给助手分章改"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "B08",
+"idx": 4,
+"title": "搜索稿件只按字面匹配：按自己记得的说法“真印”搜不到，要换成正文里的用字"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "B08",
+"idx": 5,
+"title": "问助手网站怎么操作，它说看不到界面，只给通用猜测，其中一条是“复制全文、另建一章、删掉原章”"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "B08",
+"idx": 6,
+"title": "新建章后正文区一片空白，没有占位提示告诉作者可以直接打字"
+},
+{
+"cat": "MEMORY",
+"sev": "P3",
+"session": "B08",
+"idx": 7,
+"title": "（复核者补充，作者未报告）离开再回来后助手面板是空的，之前三轮对话不在眼前"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "B08",
+"idx": 8,
+"title": "（复核者补充，作者未列为摩擦）助手三次回复分别等了约 43 秒、79 秒、30 秒"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "B08",
+"idx": 9,
+"title": "本次会话的测试方法限制"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "C01",
+"idx": 0,
+"title": "连续快速输入约 270 字后编辑器停止接收输入，刷新后屏幕上已显示的约 50 字不见了"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "C01",
+"idx": 1,
+"title": "分块输入时保存请求间歇返回 503，界面自动恢复、没有提示"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C01",
+"idx": 2,
+"title": "字数旁的“需要处理”不能点开，也不说明要处理什么"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C01",
+"idx": 3,
+"title": "作者只选了走向里的一个动作，助手在下一轮把整个走向的前提当作已选，作者重申了一次"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C01",
+"idx": 4,
+"title": "作者说“这段不太对”时，助手不问是哪一段、哪里不对，直接对两处一起诊断"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C01",
+"idx": 5,
+"title": "试写里女儿叫“爸？”，与作者没说出口的设定（平时叫“老许”）不符"
+},
+{
+"cat": "MEMORY",
+"sev": "P3",
+"session": "C01",
+"idx": 6,
+"title": "点“已记住”会离开稿件打开项目设置；记忆标注为“你让助手记住的”，而作者没有说过“记住”"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C01",
+"idx": 7,
+"title": "事实总结的收尾句把“邬姨知情却封口”列为确定，同一条回复前文又说邬姨的情况“全部没有答案”"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C01",
+"idx": 8,
+"title": "用键盘选中正文会弹出“选中文字”浮层"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C01",
+"idx": 9,
+"title": "本会话的助手等待时间含排队，不能当作单人使用时的延迟"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C01",
+"idx": 10,
+"title": "“本章 N 字”把每个段落分隔也算成一个字"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "C02",
+"idx": 0,
+"title": "快速连续输入约 270 字后编辑器停止输入，刷新后屏幕上已显示的 44 个字没有找回"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C02",
+"idx": 1,
+"title": "第一次点“拒绝”没有生效，是自动化点击超时，不是产品忽略了点击"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C02",
+"idx": 2,
+"title": "拒绝候选文字后，对话里那条回复仍写“待你确认的修改”，没有“已拒绝”状态"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "C02",
+"idx": 3,
+"title": "候选文字只能整块接受或整块拒绝，取一个细节要拒绝后自己重打"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "C02",
+"idx": 4,
+"title": "同样说“试写”，一次出现在对话里，一次成为正文区的候选块"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C02",
+"idx": 5,
+"title": "助手把作者没有确认过的东西说成已定：“按此前确定的方向”、把“一人未归”说成“死亡记录”"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C02",
+"idx": 6,
+"title": "试写稿开头说“动机沿用方案二”，但稿子正文写的是方案一的动机"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C02",
+"idx": 7,
+"title": "助手在试写里写了具体设定（上个月签收、中屿港、四小时时限、七号浮标），作者说与自己的笔记不一致"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C02",
+"idx": 8,
+"title": "“本章 N 字”把段落分隔也算成字，比非空白字符数多出“段落数减一”"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "C02",
+"idx": 9,
+"title": "每次等助手回复 10 到 80 秒"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "C02",
+"idx": 10,
+"title": "两次正文保存请求返回 503，页面自己恢复，作者没有看到任何提示"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C02",
+"idx": 11,
+"title": "result.json 的几处证据与它引用的截图或记录对不上"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "C03",
+"idx": 0,
+"title": "连续键入正文时编辑器三次停止输入，按提示刷新后末尾未保存的字丢失"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "C03",
+"idx": 1,
+"title": "给助手的消息两次被拒收（服务端 422），提示不说明原因，原样重发即成功"
+},
+{
+"cat": "MEMORY",
+"sev": "P3",
+"session": "C03",
+"idx": 2,
+"title": "人物档案把作者没逐字说过的内容记在“作者已定”之后，来源标为“你让助手记住的”，之后被当作既定设定引用"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P2",
+"session": "C03",
+"idx": 3,
+"title": "两次助手请求等了 2 分钟和 3 分钟以上"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "C03",
+"idx": 4,
+"title": "屏幕上的“本章 N 字”把段落换行也算成字"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C03",
+"idx": 5,
+"title": "助手在讨论和试写里加入正文没有的事实，有一处与正文相反"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C03",
+"idx": 6,
+"title": "离开再回来后助手面板是空白对话，之前的对话不直接显示"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C03",
+"idx": 7,
+"title": "新建第三章后编辑区“仍停在第二章”——很可能是页面列表读得太早"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C03",
+"idx": 8,
+"title": "候选文字的“拒绝”按钮按页面编号点击两次超时"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C03",
+"idx": 9,
+"title": "两次“已记住 1 条”的内容没有被查看，记得对不对无从判断"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "C04",
+"idx": 0,
+"title": "一次连续输入约 330 字，编辑器在第 286 字停止输入；刷新后屏幕上已有的 58 字没有了"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "C04",
+"idx": 1,
+"title": "回车发送追问被拒：“本次请求未被接收。请检查当前章节和写作助手状态。”，没有说明原因"
+},
+{
+"cat": "MEMORY",
+"sev": "P2",
+"session": "C04",
+"idx": 2,
+"title": "开新对话后，助手不知道作者在上一个对话里说过的两个假设和“都保留”的取舍，作者只能重说一遍"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "C04",
+"idx": 3,
+"title": "候选文字待定时让助手改两处，助手说系统不允许改待处理的建议，要作者先点“拒绝”再通知它重新提交"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "C04",
+"idx": 4,
+"title": "新对话里助手说“本章也没有直接交代船名”，它只知道正文里写了的内容"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C04",
+"idx": 5,
+"title": "（作者未提及）保存正文的请求有 4 次返回 503，客户端自行恢复，屏幕上没有可见影响"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "C05",
+"idx": 0,
+"title": "选中多段后直接输入，旧文字没有被替换"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "C05",
+"idx": 1,
+"title": "三击选中一段后按退格，只删掉一个字"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C05",
+"idx": 2,
+"title": "一次输入约 270 字后编辑器停止输入，要求刷新，最后 1 个字没有保存"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "C05",
+"idx": 3,
+"title": "一次正文保存请求返回 503，页面没有可见提示"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C05",
+"idx": 4,
+"title": "修补之后，第一章第 7 段没有首行缩进，重开后仍然如此"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C05",
+"idx": 5,
+"title": "同一句问题问三次，有一次只依据第一章作答，也没有说明范围"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "C05",
+"idx": 6,
+"title": "按钮写“读了 1 章”，回答却引用了两章"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "C05",
+"idx": 7,
+"title": "助手每次回复等待 12–56 秒，期间只显示“正在处理…”"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C05",
+"idx": 8,
+"title": "推翻设定后，助手把第二章的旧立场残留当作有效正文，解释成“表里之分”"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C05",
+"idx": 9,
+"title": "离开再回来后，助手栏是空白对话，之前的对话没有直接显示"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C05",
+"idx": 10,
+"title": "等待命令约 6 秒就返回，作者改用固定等待"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C05",
+"idx": 11,
+"title": "第一次给助手打字没有进入输入框"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P2",
+"session": "C06",
+"idx": 0,
+"title": "交底并存入记忆后，第一次主角视角试写仍有一句越界，助手的自查没有发现"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C06",
+"idx": 1,
+"title": "作者没说过谁裁了那一页，助手把“裁页人是阿婆”当成作者已定的真相"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C06",
+"idx": 2,
+"title": "作者只要求“不要默认是邵国栋”，助手自己加了一条“邵国栋在正式启用前不出场”，需要多发一条消息纠正"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "C06",
+"idx": 3,
+"title": "新对话里说“继续帮我写下一场”，助手直接在第二章正文区放了一大段候选文字，而不是先在对话里给稿"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "C06",
+"idx": 4,
+"title": "点“拒绝”候选文字时服务端返回 503，界面要求手动重试；此前一次正文保存也返回过 503（自动恢复）"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "C06",
+"idx": 5,
+"title": "一次连续输入约 440 字时编辑器停止输入，要求刷新；刷新后少 1 个字，后面约 136 字需要重输"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C06",
+"idx": 6,
+"title": "候选文字里出现一个非常用编码的“⾥”字（U+2FA5，康熙部首），不是常用的“里”（U+91CC）"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "C06",
+"idx": 7,
+"title": "候选文字替作者补了没给过的结案细节，并在回复里把它说成“当年公开的失踪经过”"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "C06",
+"idx": 8,
+"title": "重开后的两次助手回复分别用了 98 秒和 137 秒"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C06",
+"idx": 9,
+"title": "等待命令在助手还在处理时就返回，作者改用每 20 秒查看一次"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "C06",
+"idx": 10,
+"title": "第一次点“拒绝”时自动化点击超时 8 秒，没有发出请求"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "C06",
+"idx": 11,
+"title": "（复核者观察，作者未报告）章节字数似乎把段落换行也计入：屏幕显示 443 字，实际文字 434 个"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "D01",
+"idx": 0,
+"title": "同一个对话里连续三次请助手给出待确认的修改，三次都只回复“没能提交”，换新对话后一次成功"
+},
+{
+"cat": "MEMORY",
+"sev": "P3",
+"session": "D01",
+"idx": 1,
+"title": "换新对话绕开失败后，作者要把上一个对话谈过的修改从头再说一遍"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D01",
+"idx": 2,
+"title": "在段首按 Backspace，第一下只去掉首行缩进、文字不变，第二下才合并；空段第一下完全看不出变化"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D01",
+"idx": 3,
+"title": "作者自己在段首打了两个全角空格，网站又自动首行缩进，屏幕上每段缩进四个字宽，输入时没有任何提示"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D01",
+"idx": 4,
+"title": "页脚“本章 N 字”把全角空格和段落换行都算作字"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D01",
+"idx": 5,
+"title": "“第一次点拒绝后候选还在”是工具点击超时，不是产品问题"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D01",
+"idx": 6,
+"title": "拒绝候选后按 Ctrl+Z，撤掉的是“拒绝”本身，候选文字重新出现，屏幕上没有说明撤销了什么"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D01",
+"idx": 7,
+"title": "候选修改待确认时，同一段正文不能手改，打的字被丢弃，只有一行小字“请先接受或拒绝。”"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D01",
+"idx": 8,
+"title": "每次选中文字都会弹出带技能和输入框的浮层，Ctrl+Z 恢复出选中状态时也弹"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D01",
+"idx": 9,
+"title": "作者没有点任何技能，助手第一条回复下方显示“用了技能：局部去机器腔”"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D01",
+"idx": 10,
+"title": "对话面板顶部固定显示上一条自己的消息，作者读成“重复文字”，它还遮住了下面回复的一行"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "D01",
+"idx": 11,
+"title": "离开再回来后写作助手面板是空的，之前的对话要从“历史对话”进去"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D01",
+"idx": 12,
+"title": "T6 的“立刻刷新”实际发生在保存完成之后，没有测到保存途中刷新"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D01",
+"idx": 13,
+"title": "trace.jsonl 里前三次助手请求的步骤记录被截断，模型调用次数只是下限"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D02",
+"idx": 0,
+"title": "T5 有两句没有写进正文：作者的辅助脚本点中了助手回复的段落"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D02",
+"idx": 1,
+"title": "同一本书的助手对话在新标签页和重新打开后不显示，只留一个“历史对话”按钮"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D02",
+"idx": 2,
+"title": "写作页没有持续可见的保存状态，作者靠换书和重开后重读来确认内容保住了"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D02",
+"idx": 3,
+"title": "换书每次要点两下（书名按钮，再点菜单里的另一本）"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "D02",
+"idx": 4,
+"title": "一次正文保存请求返回 503，产品自动恢复，正文没有缺失（作者没有报告）"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "D02",
+"idx": 5,
+"title": "“本章 N 字”把段落之间的分隔也算作字"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D02",
+"idx": 6,
+"title": "两种最容易串写的时序在本会话里没有真正出现"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D02",
+"idx": 7,
+"title": "助手回复没有留存逐字文本，部分可见反馈只有截图为证"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D03",
+"idx": 0,
+"title": "同一章开两个标签页：另一页的修改不会自己出现，也没有提示，要在本页打字后才合并显示"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D03",
+"idx": 1,
+"title": "“本章 N 字”把分段也算进字数，比作者自己数的多"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D03",
+"idx": 2,
+"title": "保存状态只有短暂的“保存中”，没有“已保存”之类的确认"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "D03",
+"idx": 3,
+"title": "删除章节后屏幕上没有可撤销的提示，撤销入口只在“更多”菜单里"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D03",
+"idx": 4,
+"title": "“更多”菜单里的快捷键写的是 ⌘Z、⇧⌘Z，作者实际按的是 Ctrl+Z"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D03",
+"idx": 5,
+"title": "用 Ctrl+Z 撤销删除后，“重做”是灰色不可点，“撤销”仍可点"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D03",
+"idx": 6,
+"title": "切回一本书时打开的是上次停留的那一章，不是第一章"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D03",
+"idx": 7,
+"title": "新建项目后点正文下方的空白段落，点击 8 秒超时"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D03",
+"idx": 8,
+"title": "“打完立刻切章/切书”没有落在保存窗口内，T2、T3 的结论不覆盖“未保存就切走”"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "D03",
+"idx": 9,
+"title": "删除章节后，页面又请求了一次刚删掉的章，得到 404 并在控制台报错"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P2",
+"session": "D04",
+"idx": 0,
+"title": "换章之后，在第一章按撤销被整体拒绝，第一章自己更早的修改也撤不了"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D04",
+"idx": 1,
+"title": "段落开头按退格，第一次只去掉首行缩进，没有任何提示；这次改动会被保存"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D04",
+"idx": 2,
+"title": "删除空段落需要的退格次数不一致：单个空段落 2 次，连续两个空段落共 3 次"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D04",
+"idx": 3,
+"title": "用 Shift+方向键选中文字也会弹出“选中文字”浮层，盖住选区下方的正文"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "D04",
+"idx": 4,
+"title": "键盘在目录、正文、助手之间只能靠多次 Tab 往返，屏幕上没有快捷键说明"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "D04",
+"idx": 5,
+"title": "“本章 N 字”把分段也算进去，比实际字数多（段数减一）"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D04",
+"idx": 6,
+"title": "连续撤销没有边界和提示：一路撤到整章为空，有几次按键看不出撤了什么，一次不停顿的输入整段算一步"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D04",
+"idx": 7,
+"title": "会话开始时研究工具的浏览器已关闭，作者自己另起了浏览器进程"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D04",
+"idx": 8,
+"title": "“逐字一致”的核对有三处覆盖不到：格式、未保存就刷新、刷新后的第一章"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "D05",
+"idx": 0,
+"title": "撤销一次“接受”之后不能重做"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D05",
+"idx": 1,
+"title": "第二次 Ctrl+Z 把更早一轮已拒绝的候选恢复出来"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "D05",
+"idx": 2,
+"title": "助手输入框与正文里的“接受”“拒绝”之间只有 Tab 一条键盘路径，且随对话变长"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D05",
+"idx": 3,
+"title": "助手生成期间 Tab 停靠点数量变化，按原次数会越过正文"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D05",
+"idx": 4,
+"title": "焦点在目录栏按钮上时打字，200 字进了正文第一段开头"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D05",
+"idx": 5,
+"title": "用键盘接受或拒绝之后焦点丢失，下一次 Tab 的落点不固定"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "D05",
+"idx": 6,
+"title": "“更多”菜单的快捷键写的是 ⌘Z、⇧⌘Z，作者按的是 Ctrl+Z"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "D05",
+"idx": 7,
+"title": "离开再回来后写作助手栏是空的，之前四轮对话没有直接显示"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D05",
+"idx": 8,
+"title": "“生成期间继续打字”只覆盖了前 35 秒，候选到达时没有击键"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "D05",
+"idx": 9,
+"title": "重复接受的测试只覆盖了界面一侧"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "D05",
+"idx": 10,
+"title": "作者在被改写的段落里打字的那一轮，助手用了 80 秒、3 次模型请求"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "E01",
+"idx": 0,
+"title": "连续快速输入后编辑器停止接收输入，刷新后屏幕上已显示的文字又少了一截"
+},
+{
+"cat": "MEMORY",
+"sev": "P2",
+"session": "E01",
+"idx": 1,
+"title": "构思阶段在对话里说定的规则没有进入记忆，换对话后助手查不到，作者被迫重说"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E01",
+"idx": 2,
+"title": "扩写结果只能整段接受或拒绝，没有只收其中几句的入口"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E01",
+"idx": 3,
+"title": "改掉前文设定后产品不主动提示后文不一致，核对入口只在选中文字的浮层里"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "E01",
+"idx": 4,
+"title": "屏幕上没有“已保存”的可见依据，只能靠刷新后内容还在来判断"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "E01",
+"idx": 5,
+"title": "“本章 N 字”把段落之间的换行也算成字"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "E01",
+"idx": 6,
+"title": "把一章移到最前要逐格“上移”，每点一次菜单就关闭"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "E01",
+"idx": 7,
+"title": "点“已记住”里的条目会弹出“项目设置→记忆”，要再点关闭才回到写作"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "E01",
+"idx": 8,
+"title": "助手在出主意时两次带入作者没定过的设定（被问到时会撤回）"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "E01",
+"idx": 9,
+"title": "助手每次回复要等 29–163 秒"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "E01",
+"idx": 10,
+"title": "本会话记录本身的限制"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P2",
+"session": "E02",
+"idx": 0,
+"title": "助手一次请求处理约 8 分钟后报“没有收到这次的结果”"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "E02",
+"idx": 1,
+"title": "停止输入后按提示刷新，刷新前屏幕上的约 100 字没有回来，界面不指出丢在哪里"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P2",
+"session": "E02",
+"idx": 2,
+"title": "一次连续输入约 419 字符时编辑器停止接受输入"
+},
+{
+"cat": "BUG",
+"sev": "P2",
+"session": "E02",
+"idx": 3,
+"title": "助手两次说“六行简报已在上面给出”，对话区里没有这份简报"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "E02",
+"idx": 4,
+"title": "报错文字叫作者开新对话，但同一条消息下的“重新生成”就能成功"
+},
+{
+"cat": "DISCOVERABILITY",
+"sev": "P3",
+"session": "E02",
+"idx": 5,
+"title": "改了早期设定后产品不主动提示后文不一致，“核对前后矛盾”入口是选中段落时偶然看到的"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "E02",
+"idx": 6,
+"title": "屏幕上没有“已保存”或保存时间，离开前只能凭字数和短暂的“保存中”判断"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "E02",
+"idx": 7,
+"title": "三击选段的范围不稳定：一次只换掉一个句号，一次带上段尾换行把两段并成一段"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "E02",
+"idx": 8,
+"title": "“本章 N 字”把分段也算成字"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E02",
+"idx": 9,
+"title": "助手回复下没有把内容放进正文的入口，作者把挑中的句子重新打了一遍"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E02",
+"idx": 10,
+"title": "没有看到专门留“下次从哪里继续”的位置，作者改用让助手记进记忆"
+},
+{
+"cat": "MEMORY",
+"sev": "P3",
+"session": "E02",
+"idx": 11,
+"title": "“不要替我写正文”没有带到新对话，助手主动提出动笔写第三章"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "E02",
+"idx": 12,
+"title": "助手把“骆承海还活着”当成真相说出，作者没给过这条信息"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "E02",
+"idx": 13,
+"title": "讨论重大转折时助手的结论偏向支持"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "E02",
+"idx": 14,
+"title": "每次重新打开，助手面板都是空的新对话，上一次对话要到“历史对话”里找"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "E02",
+"idx": 15,
+"title": "作者没察觉的三次保存请求 503 和一条 CSP 控制台错误"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "E02",
+"idx": 16,
+"title": "作者自述里的几处计数与原始记录不一致"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "E03",
+"idx": 0,
+"title": "连续快速输入时编辑器两次停止接收输入，刷新后丢失末尾几个字和停止后输入的全部文字"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P2",
+"session": "E03",
+"idx": 1,
+"title": "新对话回顾进度时有两处与稿子不符（日期、苏迟是否认路），指出后才更正"
+},
+{
+"cat": "UX",
+"sev": "P2",
+"session": "E03",
+"idx": 2,
+"title": "屏幕上没有任何“已保存”类的状态，正常时只有“本章 N 字”"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "E03",
+"idx": 3,
+"title": "助手每次答复等待 16–158 秒"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "E03",
+"idx": 4,
+"title": "从搜索结果跳到第二章后第一次三击段落没有选中整段，新文字插进了段落中间"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E03",
+"idx": 5,
+"title": "助手的扩写只在对话里，没有把某一句放进正文的控件"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E03",
+"idx": 6,
+"title": "改了第一章的早期设定后，编辑器和目录不会主动提示后文不一致"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E03",
+"idx": 7,
+"title": "没有专门留“下次从哪里继续”的位置，记忆页不能手动新增"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E03",
+"idx": 8,
+"title": "作者没有找到版本历史，只有撤销/重做"
+},
+{
+"cat": "MENTAL-MODEL",
+"sev": "P3",
+"session": "E03",
+"idx": 9,
+"title": "每次离开再回来，助手面板都是空的新对话"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "E03",
+"idx": 10,
+"title": "刷新恢复期间保存接口两次返回 503（作者未察觉）"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "E03",
+"idx": 11,
+"title": "本会话证据的几处缺口"
+},
+{
+"cat": "DATA",
+"sev": "P2",
+"session": "E04",
+"idx": 0,
+"title": "连续输入时编辑器停止接收输入，按提示刷新后屏幕上已显示的 1 个字没有保存"
+},
+{
+"cat": "BUG",
+"sev": "P3",
+"session": "E04",
+"idx": 1,
+"title": "改完正文后，“搜索稿件”的结果列表仍显示改之前的句子和“1 章，3 处”"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E04",
+"idx": 2,
+"title": "改掉早期设定后，产品不主动提示后文不一致；字面搜索只找到 3 处，推算出来的数字要问助手才发现"
+},
+{
+"cat": "MEMORY",
+"sev": "P3",
+"session": "E04",
+"idx": 3,
+"title": "正文改了设定后，助手记住的条目仍是旧值，要作者再说一次才更新"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "E04",
+"idx": 4,
+"title": "段首按退格常常第一下没有可见变化；一个手动拆出的段落失去首行缩进，重开后仍然如此"
+},
+{
+"cat": "UX",
+"sev": "P3",
+"session": "E04",
+"idx": 5,
+"title": "屏幕上没有常驻的“已保存”或保存时间，离开前只能靠字数和重开后内容还在来判断"
+},
+{
+"cat": "CAPABILITY-GAP",
+"sev": "P3",
+"session": "E04",
+"idx": 6,
+"title": "找不到给自己留“下次从哪里继续”便签的地方，只能请助手记一条"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "E04",
+"idx": 7,
+"title": "只给一句话想法时，助手把主角默认成男性"
+},
+{
+"cat": "AI-QUALITY",
+"sev": "P3",
+"session": "E04",
+"idx": 8,
+"title": "重返后的回顾把“剩余天数改成二十九”说成“把期限改成二十九天”"
+},
+{
+"cat": "PERFORMANCE",
+"sev": "P3",
+"session": "E04",
+"idx": 9,
+"title": "助手每次回复要等 22 至 117 秒"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "E04",
+"idx": 10,
+"title": "新建章后点正文区的自动化点击两次超时，自述没有记录"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "E04",
+"idx": 11,
+"title": "第一章的段落修补主要由作者分块输入时漏了换行造成"
+},
+{
+"cat": "TEST-LIMITATION",
+"sev": "P3",
+"session": "E04",
+"idx": 12,
+"title": "部分自述的可见反馈在原始记录里无法核对"
+}
+]

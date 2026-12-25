@@ -136,6 +136,45 @@ const commands = {
   async focus(a) { await target(a).focus({ timeout: 8000 }); },
   async type(a) { await page.keyboard.type(a.value ?? '', { delay: a.delay ?? TYPE_DELAY_MS }); },
   async press(a) { for (let i = 0; i < (a.times ?? 1); i += 1) await page.keyboard.press(a.key, { delay: a.delay ?? 0 }); },
+  // Types Chinese text as an input method does: a composition of pinyin letters, then a commit of one phrase.
+  // The "type" command inserts a Chinese character with no key event and no composition, which a person never does.
+  // --delay is the pause after each commit (ms), --letter the time for each pinyin letter (ms), --chunk a fixed phrase length.
+  async ime(a) {
+    const cdp = await context.newCDPSession(page);
+    const text = a.value ?? '';
+    const sizes = a.chunk ? [a.chunk] : [2, 3, 2, 4, 1, 2, 3];
+    const gap = a.delay ?? 300;
+    const letter = a.letter ?? 80;
+    const punct = /[，。！？；：、“”‘’（）《》—…·\s]/;
+    const key = (type) => cdp.send('Input.dispatchKeyEvent', { type, key: 'Process', code: 'KeyA', windowsVirtualKeyCode: 229, nativeVirtualKeyCode: 229 });
+    let i = 0;
+    let n = 0;
+    let commits = 0;
+    while (i < text.length) {
+      const ch = text[i];
+      if (ch === '\n') { await page.keyboard.press('Enter'); i += 1; await page.waitForTimeout(gap); continue; }
+      if (punct.test(ch)) {
+        await key('rawKeyDown'); await cdp.send('Input.insertText', { text: ch }); await key('keyUp');
+        i += 1; commits += 1; await page.waitForTimeout(Math.round(gap / 2)); continue;
+      }
+      const size = sizes[n % sizes.length];
+      n += 1;
+      let phrase = '';
+      while (phrase.length < size && i < text.length && text[i] !== '\n' && !punct.test(text[i])) { phrase += text[i]; i += 1; }
+      const letters = 'zhongwenshuru'.slice(0, Math.max(2, phrase.length * 2));
+      for (let k = 1; k <= letters.length; k += 1) {
+        await key('rawKeyDown');
+        await cdp.send('Input.imeSetComposition', { text: letters.slice(0, k), selectionStart: k, selectionEnd: k });
+        await key('keyUp');
+        await page.waitForTimeout(letter);
+      }
+      await key('rawKeyDown'); await cdp.send('Input.insertText', { text: phrase }); await key('keyUp');
+      commits += 1;
+      await page.waitForTimeout(gap);
+    }
+    await cdp.detach();
+    return { commits };
+  },
   async paste(a) {
     await page.evaluate((value) => navigator.clipboard.writeText(value), a.value ?? '');
     await page.keyboard.press('Control+v');

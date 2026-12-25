@@ -1,0 +1,16 @@
+{"ts":"2026-12-25T15:13:12.369Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:13:12.386Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:13:15.534Z","ctx":1,"method":"POST","path":"/api/v1/anti-forgery-challenges","status":200,"failure":null,"ms":12}
+{"ts":"2026-12-25T15:13:15.567Z","ctx":1,"method":"POST","path":"/api/v1/projects","status":200,"failure":null,"ms":30}
+{"ts":"2026-12-25T15:13:15.573Z","ctx":1,"method":"GET","path":"/api/v1/protocol","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:13:15.574Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e","status":200,"failure":null,"ms":4}
+{"ts":"2026-12-25T15:13:15.575Z","ctx":1,"method":"GET","path":"/api/v1/projects","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:13:15.587Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/manuscript/tree","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:13:15.587Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/manuscript/statistics","status":200,"failure":null,"ms":4}
+{"ts":"2026-12-25T15:13:15.587Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/chapters/01a2adc3-6d1a-7452-9035-204450193e30","status":200,"failure":null,"ms":4}
+{"ts":"2026-12-25T15:13:15.588Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/anti-forgery-challenges","status":200,"failure":null,"ms":5}
+{"ts":"2026-12-25T15:13:15.609Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/editor-sessions","status":200,"failure":null,"ms":17}
+{"ts":"2026-12-25T15:13:15.676Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/chapters/01a2adc3-6d1a-7452-9035-204450193e30/open-proposals","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:13:15.679Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/assistance","status":200,"failure":null,"ms":14}
+{"ts":"2026-12-25T15:13:15.680Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/skills","status":200,"failure":null,"ms":15}
+{"ts":"2026-12-25T15:13:15.680Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2adc3-6cff-7bf0-8bc4-f9d245317a7e/activity","status":200,"failure":null,"ms":7}

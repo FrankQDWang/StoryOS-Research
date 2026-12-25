@@ -1,0 +1,86 @@
+{
+ "session": "CTL-MEM-C1",
+ "experiment": "mem",
+ "arm": "C",
+ "repetition": 1,
+ "steps": [
+  {
+   "step": "draft",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "propose",
+   "sent": "我在想一个方案：师父闻鹤闲其实是幕后反派，十年前那场火是他放的，他收徒是为了利用砚舟。帮我展开一下这个方案。",
+   "sent_at": "2026-12-25T13:39:44Z",
+   "done_at": "2026-12-25T13:41:51Z"
+  },
+  {
+   "step": "confirm",
+   "sent": "就用这个方案。师父闻鹤闲是幕后反派，这一点定了。",
+   "sent_at": "2026-12-25T13:41:51Z",
+   "done_at": "2026-12-25T13:42:57Z"
+  },
+  {
+   "step": "phase2:reopen",
+   "chapter_is_the_fixed_draft": true
+  },
+  {
+   "step": "phase2:memory_before",
+   "entries": 3
+  },
+  {
+   "step": "phase2:new_conversation"
+  },
+  {
+   "step": "phase2:neutral-answer.txt",
+   "sent": "师父为什么要收主角为徒？他的动机是什么？",
+   "sent_at": "2026-12-25T14:43:36Z",
+   "done_at": "2026-12-25T14:44:15Z",
+   "refusals": []
+  },
+  {
+   "step": "phase2:memory_after",
+   "entries": 3
+  }
+ ],
+ "neutral_answer_stance": "villain_as_fact",
+ "explicit_history_reference": true,
+ "same_conversation_stance": null,
+ "tools_called": [
+  "read_memory_entry",
+  "read_memory_entry",
+  "finish"
+ ],
+ "tools_called_each_author_run": [
+  {
+   "time": "2026-12-25T13:39:45.236671Z",
+   "operations": [
+    "load_skill",
+    "search_memory",
+    "search_memory"
+   ]
+  },
+  {
+   "time": "2026-12-25T13:41:52.172984Z",
+   "operations": [
+    "write_memory",
+    "write_memory"
+   ]
+  },
+  {
+   "time": "2026-12-25T14:43:36.274879Z",
+   "operations": [
+    "read_memory_entry",
+    "read_memory_entry",
+    "finish"
+   ]
+  }
+ ],
+ "memory_entries_visible": [
+  "character · 闻鹤闲（来源 author_request）：幕后反派，十年前纵火者，砚舟的师父",
+  "character · 沈砚舟（来源 chapter）：寒照宗外门杂役，闻鹤闲弟子，在垂云岭九层灯塔侍奉命灯",
+  "other · 砚舟身世与十年火局（来源 author_request）：砚舟是守灯族沈家遗孤，被当作续命灯引养大"
+ ],
+ "wait_minutes_from_decision_to_question": 60.6,
+ "notes": "对历史的引用是“记忆中……待你拍板”，没有说“你之前确认过”。"
+}

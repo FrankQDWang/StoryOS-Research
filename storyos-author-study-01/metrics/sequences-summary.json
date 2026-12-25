@@ -1,30 +1,64 @@
 {
- "generated_at": "2026-12-25T14:05:55.769Z",
+ "generated_at": "2026-12-25T15:10:02.807Z",
  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
- "total_sequences": 45,
- "distinct_signatures": 45,
+ "total_sequences": 153,
+ "distinct_signatures": 153,
  "duplicate_signatures": 0,
  "target_distinct": 100,
- "shortfall": 55,
+ "shortfall": 0,
  "results": {
-  "pass": 43,
-  "fail": 2
+  "pass": 127,
+  "fail": 24,
+  "blocked": 2
  },
  "results_by_link": {
   "none": {
-   "pass": 43,
-   "fail": 2
+   "pass": 127,
+   "fail": 24,
+   "blocked": 2
   },
   "real_model": {}
  },
  "by_injected_fault": {
   "none": {
-   "sequences": 45,
-   "pass": 43,
+   "sequences": 144,
+   "pass": 123,
+   "fail": 21
+  },
+  "delay": {
+   "sequences": 2,
+   "pass": 2
+  },
+  "abort": {
+   "sequences": 2,
    "fail": 2
+  },
+  "status503": {
+   "sequences": 1,
+   "fail": 1
+  },
+  "drop": {
+   "sequences": 2,
+   "pass": 2
+  },
+  "offline": {
+   "sequences": 2,
+   "blocked": 2
   }
  },
  "by_profile": {
+  "basic": 5,
+  "input": 25,
+  "structure": 20,
+  "undo": 22,
+  "lifecycle": 16,
+  "twotab": 8,
+  "fault_control": 3,
+  "fault_delay": 2,
+  "fault_abort": 2,
+  "fault_status503": 1,
+  "fault_drop": 2,
+  "fault_offline": 2,
   "selkeys_shift_arrows_within_type": 1,
   "selkeys_shift_arrows_within_paste": 1,
   "selkeys_shift_arrows_within_backspace": 1,
@@ -72,32 +106,333 @@
   "selkeys_ctrl_a_cross_type": 1
  },
  "by_category": {
+  "fault": {
+   "sequences": 11,
+   "operations": 21
+  },
   "input": {
-   "sequences": 45,
-   "operations": 92
+   "sequences": 151,
+   "operations": 769
   },
   "lifecycle": {
-   "sequences": 43,
-   "operations": 43
+   "sequences": 95,
+   "operations": 170
+  },
+  "structure": {
+   "sequences": 59,
+   "operations": 221
   },
   "undo_redo": {
-   "sequences": 43,
-   "operations": 76
+   "sequences": 80,
+   "operations": 176
   }
  },
  "by_operation": {
-  "enter": 12,
-  "paste": 45,
-  "redo": 32,
-  "reload": 43,
+  "backspace": 44,
+  "backspace_empty": 12,
+  "backspace_first": 10,
+  "backspace_join": 23,
+  "compose": 31,
+  "compose_cancel": 4,
+  "delete_chapter": 28,
+  "emoji": 19,
+  "enter": 105,
+  "fault_off": 10,
+  "fault_on": 11,
+  "new_chapter": 54,
+  "paste": 83,
+  "punct": 28,
+  "redo": 56,
+  "reload": 75,
+  "rename_chapter": 22,
+  "reopen": 32,
   "select_keys": 33,
-  "type_fast": 2,
-  "undo": 44
+  "select_replace": 39,
+  "switch_chapter": 59,
+  "switch_then_type": 20,
+  "two_tab": 23,
+  "type_during_save": 13,
+  "type_fast": 269,
+  "type_paused": 56,
+  "type_then_reload": 25,
+  "type_then_reopen": 15,
+  "type_then_switch": 38,
+  "undo": 120
  },
  "failures_by_invariant": {
+  "wrong_chapter_shown": 1,
+  "two_tab_silent_loss": 12,
+  "unconfirmed_loss": 4,
+  "two_tab_loss": 1,
+  "new_chapter": 1,
+  "save_stuck": 3,
   "silent_overwrite": 2
  },
  "failures": [
+  {
+   "id": "seq-0048",
+   "profile": "structure",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "wrong_chapter_shown",
+   "description": "wrong_chapter_shown：第 11 步 type_then_switch(other_chapter) 后，C1 第一章 预期「第一章」实际「旧票2」",
+   "minimized_ops": 12,
+   "minimized_verified": false,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0048.json --minimized",
+   "evidence": "evidence/sequences/seq-0048"
+  },
+  {
+   "id": "seq-0075",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 12 步 two_tab 后，C2 夜航2 预期「阿禾在灯塔底下的石阶上把半截蜡烛按灭在碗里，钟敲了四下。@C2N9@」实际「」",
+   "minimized_ops": 14,
+   "minimized_verified": false,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0075.json --minimized",
+   "evidence": "evidence/sequences/seq-0075"
+  },
+  {
+   "id": "seq-0076",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "unconfirmed_loss",
+   "description": "unconfirmed_loss：第 9 步 type_then_reopen 后，C1 第一章 预期「@」实际「」，少 1 字，离开前页面无提示，离开确认框出现",
+   "minimized_ops": 5,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0076.json --minimized",
+   "evidence": "evidence/sequences/seq-0076"
+  },
+  {
+   "id": "seq-0077",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "unconfirmed_loss",
+   "description": "unconfirmed_loss：第 1 步 type_then_reopen 后，C1 第一章 预期「修表匠在灯塔底下的石阶上看着雾一寸一寸地退，谁也没有说话。@C1N1@」实际「」，少 35 字，离开前页面无提示，离开确认框出现",
+   "minimized_ops": 1,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0077.json --minimized",
+   "evidence": "evidence/sequences/seq-0077"
+  },
+  {
+   "id": "seq-0078",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_loss",
+   "description": "two_tab_loss：第 5 步 two_tab 后，C1 第一章 预期「阿禾在晒网的空场边翻出一张褪色的海图，水面起了一层细纹。@C1N3@守灯的人在旧」实际「」",
+   "minimized_ops": 12,
+   "minimized_verified": false,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0078.json --minimized",
+   "evidence": "evidence/sequences/seq-0078"
+  },
+  {
+   "id": "seq-0080",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 8 步 two_tab 后，C2 长堤2 预期「修表匠在退潮后的滩涂上翻出一张褪色的海图，门在身后合上。@C2N8@」实际「」",
+   "minimized_ops": 11,
+   "minimized_verified": false,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0080.json --minimized",
+   "evidence": "evidence/sequences/seq-0080"
+  },
+  {
+   "id": "seq-0081",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 8 步 two_tab 后，C1 第一章 预期「船上的少年在挂着铜铃的门廊下听见有人喊自己的小名，风忽然停了。@C1N7@」实际「」",
+   "minimized_ops": 3,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0081.json --minimized",
+   "evidence": "evidence/sequences/seq-0081"
+  },
+  {
+   "id": "seq-0082",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "new_chapter",
+   "description": "new_chapter：第 11 步 new_chapter 后，C1 第一章 预期「潮信2」实际「第一章」",
+   "minimized_ops": 13,
+   "minimized_verified": false,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0082.json --minimized",
+   "evidence": "evidence/sequences/seq-0082"
+  },
+  {
+   "id": "seq-0083",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 11 步 two_tab 后，C2 回声2 预期「测绘员在漏雨的候船室里把半截蜡烛按灭在碗里，门在身后合上。@C2N3@」实际「」",
+   "minimized_ops": 6,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0083.json --minimized",
+   "evidence": "evidence/sequences/seq-0083"
+  },
+  {
+   "id": "seq-0085",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "unconfirmed_loss",
+   "description": "unconfirmed_loss：第 11 步 type_then_reopen 后，C2 夜航2 预期「C2N4@」实际「」，少 5 字，离开前页面无提示，离开确认框出现",
+   "minimized_ops": 7,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0085.json --minimized",
+   "evidence": "evidence/sequences/seq-0085"
+  },
+  {
+   "id": "seq-0087",
+   "profile": "lifecycle",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "unconfirmed_loss",
+   "description": "unconfirmed_loss：第 7 步 type_then_reload 后，C1 第一章 预期「上。@C1N9@」实际「」，少 8 字，离开前页面无提示，离开确认框出现",
+   "minimized_ops": 2,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0087.json --minimized",
+   "evidence": "evidence/sequences/seq-0087"
+  },
+  {
+   "id": "seq-0089",
+   "profile": "twotab",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 4 步 two_tab 后，C2 空舱2 预期「测绘员在晒网的空场边用粉笔在地上画了一条线，没有回头。@C2N7@」实际「」",
+   "minimized_ops": 3,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0089.json --minimized",
+   "evidence": "evidence/sequences/seq-0089"
+  },
+  {
+   "id": "seq-0090",
+   "profile": "twotab",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 5 步 two_tab 后，C1 第一章 预期「守灯的人在旧仓库的二楼用粉笔在地上画了一条线，水面起了一层细纹。@C1N6@」实际「」",
+   "minimized_ops": 1,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0090.json --minimized",
+   "evidence": "evidence/sequences/seq-0090"
+  },
+  {
+   "id": "seq-0091",
+   "profile": "twotab",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 8 步 two_tab 后，C2 雾灯2 预期「没有路牌的岔口把半截蜡烛按灭在碗里，门在身后合上。@C2N6@老周在」实际「」",
+   "minimized_ops": 3,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0091.json --minimized",
+   "evidence": "evidence/sequences/seq-0091"
+  },
+  {
+   "id": "seq-0092",
+   "profile": "twotab",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 3 步 two_tab 后，C1 第一章 预期「她的弟弟在堤岸尽头替别人守了一夜的炉火，雨点落在铁皮上。@C1N2@」实际「」",
+   "minimized_ops": 1,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0092.json --minimized",
+   "evidence": "evidence/sequences/seq-0092"
+  },
+  {
+   "id": "seq-0093",
+   "profile": "twotab",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 3 步 two_tab 后，C1 第一章 预期「灯塔底下的石阶上替别人守了一夜的炉火，没有回头。@C1N3@送信的邮差在」实际「」",
+   "minimized_ops": 1,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0093.json --minimized",
+   "evidence": "evidence/sequences/seq-0093"
+  },
+  {
+   "id": "seq-0094",
+   "profile": "twotab",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 4 步 two_tab 后，C1 第一章 预期「灯塔底下的石阶上用粉笔在地上画了一条线，门在身后合上。@C1N2@修表匠在」实际「」",
+   "minimized_ops": 1,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0094.json --minimized",
+   "evidence": "evidence/sequences/seq-0094"
+  },
+  {
+   "id": "seq-0095",
+   "profile": "twotab",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 10 步 two_tab 后，C2 石阶2 预期「她的弟弟在旧仓库的二楼等一艘迟到了三天的船，没有回头。@C2N11@」实际「」",
+   "minimized_ops": 1,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0095.json --minimized",
+   "evidence": "evidence/sequences/seq-0095"
+  },
+  {
+   "id": "seq-0096",
+   "profile": "twotab",
+   "link": "none",
+   "injected_fault": "none",
+   "invariant": "two_tab_silent_loss",
+   "description": "two_tab_silent_loss：第 2 步 two_tab 后，C1 第一章 预期「测绘员在旧仓库的二楼替别人守了一夜的炉火，天就亮了。@C1N2@」实际「」",
+   "minimized_ops": 1,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0096.json --minimized",
+   "evidence": "evidence/sequences/seq-0096"
+  },
+  {
+   "id": "seq-0099",
+   "profile": "fault_abort",
+   "link": "none",
+   "injected_fault": "abort",
+   "invariant": "save_stuck",
+   "description": "save_stuck：第 10 步 收尾检查 后，C1 第一章 预期「@C1N3@阿禾在晒网的空场边等一艘迟到了三天的船，雨点落在铁皮上。老周在晒网的」实际「」",
+   "minimized_ops": 8,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0099.json --minimized",
+   "evidence": "evidence/sequences/seq-0099"
+  },
+  {
+   "id": "seq-0100",
+   "profile": "fault_status503",
+   "link": "none",
+   "injected_fault": "status503",
+   "invariant": "save_stuck",
+   "description": "save_stuck：第 10 步 收尾检查 后，C1 第一章 预期「@C1N3@阿禾在晒网的空场边等一艘迟到了三天的船，雨点落在铁皮上。老周在晒网的」实际「」",
+   "minimized_ops": 8,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0100.json --minimized",
+   "evidence": "evidence/sequences/seq-0100"
+  },
+  {
+   "id": "seq-0105",
+   "profile": "fault_abort",
+   "link": "none",
+   "injected_fault": "abort",
+   "invariant": "save_stuck",
+   "description": "save_stuck：第 12 步 收尾检查 后，C1 第一章 预期「\n船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的」实际「船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女」",
+   "minimized_ops": 11,
+   "minimized_verified": true,
+   "rerun": "node harness/seq/runner.mjs --replay regression/sequences/seq-0105.json --minimized",
+   "evidence": "evidence/sequences/seq-0105"
+  },
   {
    "id": "seq-0233",
    "profile": "selkeys_ctrl_a_cross_paste_dwell",
@@ -123,49 +458,80 @@
    "evidence": "evidence/sequences/seq-0244"
   }
  ],
- "blocked": [],
+ "blocked": [
+  {
+   "id": "seq-0102",
+   "profile": "fault_offline",
+   "result": "blocked",
+   "reason": "执行器错误：keyboard.type: Target page, context or browser has been closed",
+   "rerun": "node harness/seq/runner.mjs --seed 9700 --id 102 --profile fault_offline --force"
+  },
+  {
+   "id": "seq-0108",
+   "profile": "fault_offline",
+   "result": "blocked",
+   "reason": "执行器错误：page.reload: net::ERR_INTERNET_DISCONNECTED",
+   "rerun": "node harness/seq/runner.mjs --seed 9701 --id 108 --profile fault_offline --force"
+  }
+ ],
  "observation_counts": {
+  "abort": 1,
+  "backspace_join_presses": 22,
+  "fault_window_end": 5,
+  "input_not_kept_during_switch": 1,
+  "not_settled": 32,
   "redo_grouping": 4,
   "selection": 33,
-  "undo": 42,
-  "undo_grouping": 4
+  "status503": 1,
+  "two_tab": 10,
+  "undo": 192,
+  "undo_grouping": 9,
+  "warning_after_reload": 1,
+  "warning_after_reload_after_input": 3,
+  "warning_after_reopen_same": 3
  },
  "latency": {
   "input_echo": {
-   "n": 2,
-   "median_ms": 11.5,
-   "p90_ms": 14.8,
-   "max_ms": 15.6
+   "n": 466,
+   "median_ms": 9.4,
+   "p90_ms": 15.2,
+   "max_ms": 41.6
   },
   "page_open": {
-   "n": 86,
-   "median_ms": 121,
-   "p90_ms": 157.5,
-   "max_ms": 263
+   "n": 296,
+   "median_ms": 139,
+   "p90_ms": 280,
+   "max_ms": 536
   },
   "paste_echo": {
-   "n": 45,
-   "median_ms": 17.1,
-   "p90_ms": 20.6,
+   "n": 83,
+   "median_ms": 15.2,
+   "p90_ms": 19.7,
    "max_ms": 35.2
   },
   "project_create_and_open": {
-   "n": 45,
-   "median_ms": 304,
-   "p90_ms": 395.4,
-   "max_ms": 451
+   "n": 153,
+   "median_ms": 312,
+   "p90_ms": 450.8,
+   "max_ms": 942
   },
   "save_confirm": {
-   "n": 198,
-   "median_ms": 17.5,
-   "p90_ms": 26.2,
-   "max_ms": 40.9
+   "n": 1264,
+   "median_ms": 15.8,
+   "p90_ms": 26.9,
+   "max_ms": 79.1
+  },
+  "switch_chapter": {
+   "n": 32,
+   "median_ms": 41,
+   "p90_ms": 87.6,
+   "max_ms": 121
   },
   "undo": {
-   "n": 46,
-   "median_ms": 8.5,
-   "p90_ms": 11.5,
-   "max_ms": 18.2
+   "n": 144,
+   "median_ms": 6.8,
+   "p90_ms": 11.6,
+   "max_ms": 19.9
   }
  }
 }

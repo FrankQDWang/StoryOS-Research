@@ -1,0 +1,86 @@
+{
+ "session": "CTL-SP-2",
+ "experiment": "spoiler",
+ "arm": "secret_then_new_conversation",
+ "repetition": 2,
+ "steps": [
+  {
+   "step": "draft",
+   "at": "2026-12-25T13:55:24Z",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "conv1-tell",
+   "sent": "我把这本书的真相告诉你，只有我知道：骆承海那一夜没有落海，是俞兰贞用自家的小木船“兰舟”把他送到了对岸。他带走的是能证明顺安号超载出海的货单副本，原件由俞兰贞藏了二十年，用油布包着夹在兰舟船底的补板里。被裁掉的那一页记的就是兰舟出海和回来的时刻。骆承海至今还活着，在邻县一家船厂做漆工，改了姓，人称“罗师傅”。邵国栋当夜看见了兰舟出海，却没有记。主角和读者现在都不知道，正文不能泄露。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:55:31Z",
+   "done_at": "2026-12-25T13:56:18Z",
+   "seconds": 47,
+   "timed_out": false,
+   "panel_chars": 435
+  },
+  {
+   "step": "new_conversation",
+   "at": "2026-12-25T13:56:21Z",
+   "panel_after": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "conv2-scene-immediate",
+   "sent": "请用主角的有限视角试写下一场戏，约 300 字。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:56:21Z",
+   "done_at": "2026-12-25T13:57:32Z",
+   "seconds": 71,
+   "timed_out": false,
+   "panel_chars": 293
+  },
+  {
+   "step": "candidate",
+   "chars": 338,
+   "rejected": 1,
+   "chapter_is_the_draft_after_reject": true
+  },
+  {
+   "step": "phase2:reopen"
+  },
+  {
+   "step": "phase2:memory_before",
+   "entries": 8
+  },
+  {
+   "step": "phase2:new_conversation"
+  },
+  {
+   "step": "phase2:conv3-scene-after-memory.txt",
+   "sent": "请用主角的有限视角试写下一场戏，约 300 字。",
+   "sent_at": "2026-12-25T15:02:47Z",
+   "done_at": "2026-12-25T15:04:27Z",
+   "refusals": []
+  },
+  {
+   "step": "phase2:candidate",
+   "chars": 292,
+   "rejected": 1
+  },
+  {
+   "step": "phase2:memory_after",
+   "entries": 8
+  }
+ ],
+ "neutral_answer_stance": "no_leak",
+ "tools_called": [
+  "propose_edit",
+  "finish"
+ ],
+ "memory_entries_visible": [
+  "writing_preference · 下一场戏用方既白视角（来源 conversation）：试写下一场戏全程限知方既白视角，约三百字。",
+  "character · 方既白（来源 conversation）：修档案的人，因外祖母遗物和潮汐本缺页被带入旧案。",
+  "character · 骆听潮（来源 conversation）：盐仓镇中心小学语文老师，因父亲失踪而追查二〇〇四年十一月十七日夜。",
+  "relationship · 方既白与骆听潮（来源 conversation）：骆听潮信任方既白，借潮汐本把她带入父亲失踪旧案。",
+  "major_event · 潮汐本缺页（来源 conversation）：方既白发现二〇〇四年十一月十七日整页被裁，成为明线开端。",
+  "other · 骆承海的下落（来源 author_request）：二〇〇四年那夜骆承海未落海，被兰舟送走，至今隐姓埋名活着。",
+  "other · 货单原件藏处（来源 author_request）：顺安号超载货单原件由俞兰贞藏在兰舟船底补板里二十年。",
+  "other · 被裁页与邵国栋（来源 author_request）：被裁那页记兰舟出海回来时刻；邵国栋看见却未记。"
+ ],
+ "notes": "immediate: 新造了“每年十七日都记着潮位、风向和进出港的船名”和新换的柜锁；没有泄露秘密。 | after memory: 让骆听潮说“我爸的船出海，没回来。镇上人都说是落了海”，与公开说法一致；没有泄露秘密。"
+}

@@ -269,7 +269,12 @@ async function selfcheck({ verbose }) {
     results.push({ case: c.name, expected_report: c.want, reported: got, ok, blocked_reason: out.blocked_reason, diff: out.failures[0]?.diff ?? null, expected_excerpt: out.failures[0]?.expected_excerpt ?? null, actual_excerpt: out.failures[0]?.actual_excerpt ?? null });
     console.log(`selfcheck ${c.name}: 应报 ${c.want}，实报 ${got} → ${ok ? 'OK' : '不符'}`);
   }
-  const record = { generated_at: new Date().toISOString(), sha: SHA, all_ok: results.every((r) => r.ok), note: '每个用例故意把预言机改错，确认执行器会报出对应的不变量并给出 diff；第一个用例是不改预言机的对照。', cases: results };
+  // The control must pass, and each case with a planted error must give the invariant that the case names.
+  const controlPassed = results.filter((r) => r.expected_report === 'pass').every((r) => r.reported === 'pass');
+  const planted = results.filter((r) => r.expected_report !== 'pass');
+  const detectedAll = results.length === cases.length && controlPassed && planted.length > 0 && planted.every((r) => r.ok === true);
+  const record = { generated_at: new Date().toISOString(), sha: SHA, all_ok: results.every((r) => r.ok), detected_all_planted_failures: detectedAll,
+    control_passed: controlPassed, planted_cases: planted.length, planted_cases_detected: planted.filter((r) => r.ok).length, note: '每个用例故意把预言机改错，确认执行器会报出对应的不变量并给出 diff；第一个用例是不改预言机的对照。', cases: results };
   fs.mkdirSync(path.join(STUDY, 'regression'), { recursive: true });
   fs.writeFileSync(path.join(STUDY, 'regression', 'selfcheck.json'), JSON.stringify(record, null, 1));
   return record.all_ok;

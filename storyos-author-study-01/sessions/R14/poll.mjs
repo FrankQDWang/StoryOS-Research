@@ -44,26 +44,29 @@ if (opt.msg) {
 const before = run('eval', '--script', READ, '-m', `[${name}] 发送前读助手栏`);
 write({ kind: 'before', s: 0, ...before.value });
 let sent;
-if (opt.msg) sent = run('click', '--role', 'button', '--name', '发送', '--quiet', '-m', `[${name}] 点发送`);
-else if (opt.button) sent = run('click', '--role', 'button', '--name', opt.button, '--quiet', '-m', `[${name}] 点${opt.button}`);
+if (opt.msg) sent = run('click', '--role', 'button', '--name', '发送', '--exact', 'true', '--quiet', '-m', `[${name}] 点发送`);
+else if (opt.button) sent = run('click', '--role', 'button', '--name', opt.button, '--exact', 'true', '--quiet', '-m', `[${name}] 点${opt.button}`);
 const t0 = Date.now();
 write({ kind: 'sent', t0, ok: sent?.ok, error: sent?.error, load: load() });
 const timeout = Number(opt.timeout ?? 600) * 1000;
 const stopAt = opt['stop-at'] ? Number(opt['stop-at']) * 1000 : null;
 let stopped = false;
+const shotAt = (opt['shot-at'] ?? '').split(',').filter(Boolean).map(Number);
 let quiet = 0;
 let lastText = before.value?.text ?? '';
 let tick = 0;
+let prevText = lastText;
 while (Date.now() - t0 < timeout) {
   const due = t0 + tick * 2000;
   const waitMs = due - Date.now();
   if (waitMs > 0) await new Promise((resolve) => setTimeout(resolve, waitMs));
   tick += 1;
   if (stopAt !== null && !stopped && Date.now() - t0 >= stopAt) {
-    const r = run('click', '--role', 'button', '--name', '停止', '--quiet', '-m', `[${name}] ${opt['stop-at']} 秒时点停止`);
+    const r = run('click', '--role', 'button', '--name', '停止', '--exact', 'true', '--quiet', '-m', `[${name}] ${opt['stop-at']} 秒时点停止`);
     stopped = true;
     write({ kind: 'stop-click', s: (Date.now() - t0) / 1000, ok: r.ok, error: r.error });
   }
+  while (shotAt.length && (Date.now() - t0) / 1000 >= shotAt[0]) { const at = shotAt.shift(); const sh = run('shot', '--name', `${name}-t${at}`, '-m', `[${name}] ${at} 秒时截图`); write({ kind: 'shot', s: (Date.now() - t0) / 1000, file: sh.screenshot }); }
   const r = run('eval', '--script', READ, '-m', `[${name}] 轮询 ${tick}`);
   const v = r.value ?? {};
   const s = Math.round((Date.now() - t0) / 100) / 10;
@@ -71,8 +74,10 @@ while (Date.now() - t0 < timeout) {
   write({ kind: 'poll', s, changed, load: tick % 5 === 0 ? load() : undefined, dispatch: v.dispatch, run: v.run, request: v.request,
     len: v.text?.length, buttons: v.buttons, count: v.count, text: changed ? v.text : undefined, error: r.error });
   lastText = v.text;
-  const busy = v.dispatch !== 'idle' || /正在处理/.test(v.text ?? '') || (v.buttons ?? []).includes('停止');
-  quiet = busy || changed ? 0 : quiet + 1;
+  const busy = /正在处理/.test(v.text ?? '') || (v.buttons ?? []).includes('停止') || ['sending', 'queued', 'claimed', 'running'].includes(v.dispatch);
+  const strip = (t) => (t ?? '').replace(/(刚刚|\d+ (分钟|小时)前)/g, '');
+  quiet = busy || strip(v.text) !== strip(prevText) ? 0 : quiet + 1;
+  prevText = v.text;
   if (quiet >= 4 && s > 6) break;
 }
 const obs = run('eval', '--script', `window.__r14.map((e) => ({ s: Math.round((e.t - ${t0}) / 100) / 10, dispatch: e.dispatch, len: e.len, tail: e.tail }))`, '-m', `[${name}] 取页面变化记录`);

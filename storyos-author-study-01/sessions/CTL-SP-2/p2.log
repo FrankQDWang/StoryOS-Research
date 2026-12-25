@@ -1,0 +1,8 @@
+started CTL-SP-2
+{"session": "CTL-SP-2", "refusals": [], "sent_at": "2026-12-25T15:02:47Z", "done_at": "2026-12-25T15:04:27Z", "seconds": 99, "timed_out": false}
+CTL-SP-2 conv3-scene-after-memory.txt done 2026-12-25T15:04:27Z
+": 9823, "kind": "reported", "output_tokens": 374}]
+CTL-SP-2 01a2ad7d-0636-71c2-bde9-fffbfdb9475d author completed answer_recorded attempts=2 [None, None] [{"input_tokens": 8728, "kind": "reported", "output_tokens": 1826}, {"input_tokens": 10425, "kind": "reported", "output_tokens": 214}]
+CTL-SP-2 01a2adb9-d90f-7ab1-804f-36357f60a833 author completed answer_recorded attempts=3 [None, None, None] [{"input_tokens": 9037, "kind": "reported", "output_tokens": 1893}, {"input_tokens": 11397, "kind": "reported", "output_tokens": 865}, {"input_tokens": 11608, "kind": "reported", "output_tokens": 387}
+ 
+CTL-SP-2 phase2 complete 2026-12-25T15:04:29Z

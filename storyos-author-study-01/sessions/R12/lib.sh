@@ -35,3 +35,7 @@ print(' '.join(out))")
   local st=$($A eval --script "$(cat $S/msg.js)" -m "op $1 之后读提示与目录" | python3 -c "import sys,json; print(json.dumps(json.loads(sys.stdin.readline())['value'],ensure_ascii=False))")
   echo "[$(date +%H:%M:%S.%N | cut -c1-12)] OP $1 | $reqs | $st"
 }
+bodyref(){ $A snap | awk '/heading .*\[level=2\]/{f=1;next} f && /paragraph \[ref=/{match($0,/ref=[a-z0-9]+/); print substr($0,RSTART+4,RLENGTH-4); exit}'; }
+mk(){ opstart; newchap; $A type --value "$1" --delay 20 --quiet true >/dev/null; $A press --key Enter --quiet true -m "建章 $1 回车" >/dev/null; opend "$2 建章 $1" 0.35; }
+waitsec(){ while [ $(date +%-S) -lt $1 ] || [ $(date +%-S) -gt $2 ]; do sleep 0.3; done; }
+jstate(){ state "$1" | python3 -c "import sys,json; v=json.loads(sys.stdin.readline())['value']; v['log']=v['log'][-${2:-4}:]; print(json.dumps(v,ensure_ascii=False))"; }

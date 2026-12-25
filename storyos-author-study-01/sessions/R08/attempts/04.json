@@ -1,0 +1,1520 @@
+{
+  "nn": "04",
+  "title": "复现R08-04-d330-w2-reopen",
+  "delay_ms": 330,
+  "wait_s": 2,
+  "leave": "reopen",
+  "text_file": "p3.txt",
+  "label": "",
+  "started": "2026-12-25T15:10:55.880Z",
+  "load_wait_s": 0,
+  "load_start": "2.35",
+  "type_start_clock": "15:11:02.032",
+  "type_cmd_ms": 67796,
+  "type_duration_s": 67.1,
+  "input_events": 199,
+  "typed_chars_expected": 199,
+  "load_leave": "2.73",
+  "leave_after_last_key_ms": 1920,
+  "leave_result": {
+    "ok": true,
+    "context": 4,
+    "url": "/"
+  },
+  "open_ok": true,
+  "screen_chars_before_leave": 199,
+  "screen_matches_typed": true,
+  "chars_after_return": 149,
+  "chars_after_return_10s": 149,
+  "missing_chars": 50,
+  "is_prefix": true,
+  "first_diff_index": 149,
+  "missing_tail": "。有人问他，数字晚了几个月，还有什么用。老周想了想说，天气是过去了，可是总得有人记得那天刮过什么风。",
+  "paragraphs": {
+    "typed": 3,
+    "before": 3,
+    "after": 3
+  },
+  "before_unload_probe": {
+    "kind": "BeforeUnloadEvent",
+    "defaultPrevented": false,
+    "returnValue": "",
+    "onbeforeunload": "object"
+  },
+  "outside_texts_seen_while_typing": [
+    "复现R08-04-d330-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 N 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+    "复现R08-04-d330-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 N 字 保存中 | 写作助手 豆包 Seed 2.1 Pro 中"
+  ],
+  "status_timeline": [
+    {
+      "t_from_first_key_s": -3.1,
+      "t_from_last_key_s": -70.2,
+      "status": "（无状态字）",
+      "count": "本章 0 字",
+      "ed_chars": 0
+    },
+    {
+      "t_from_first_key_s": 45.5,
+      "t_from_last_key_s": -21.6,
+      "status": "保存中",
+      "count": "本章 136 字",
+      "ed_chars": 134
+    },
+    {
+      "t_from_first_key_s": 59.1,
+      "t_from_last_key_s": -8,
+      "status": "（无状态字）",
+      "count": "本章 177 字",
+      "ed_chars": 175
+    }
+  ],
+  "outside_just_after_typing": "复现R08-04-d330-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 201 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_before_leave": "复现R08-04-d330-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 201 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_after_return": "复现R08-04-d330-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 151 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "dialogs_before_leave": [],
+  "dialogs_after_return": [],
+  "live_after_return": [
+    "复现R08-04-d330-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n山上的气象站只剩下老周一个人。每天早晨六点，他要爬上那座锈迹斑斑的铁塔，抄下风速和气压，再用一部摇把电话报给县里。\n\n电话那头接线的姑娘换过好几个，声音有的脆，有的哑，他一个也没见过。\n\n今年入冬以后，线路常常不通。他就把数字工工整整誊在一本硬皮簿子上，一页一页攒着，等雪化了路开了，再托赶骡子的人捎下山去\n\n本章 151 字\n写作助手\n豆包 Seed 2.1 Pro 中"
+  ],
+  "save_posts": [
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 0.3,
+      "t_from_last_key_s": -66.8,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 0.6,
+      "t_from_last_key_s": -66.5,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 1,
+      "t_from_last_key_s": -66.1,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 1.3,
+      "t_from_last_key_s": -65.8,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 1.6,
+      "t_from_last_key_s": -65.5,
+      "status": 200,
+      "failure": null,
+      "ms": 12
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 2,
+      "t_from_last_key_s": -65.1,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 2.3,
+      "t_from_last_key_s": -64.8,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 2.6,
+      "t_from_last_key_s": -64.5,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 3,
+      "t_from_last_key_s": -64.1,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 3.3,
+      "t_from_last_key_s": -63.8,
+      "status": 200,
+      "failure": null,
+      "ms": 12
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 3.7,
+      "t_from_last_key_s": -63.5,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 4,
+      "t_from_last_key_s": -63.1,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 4.3,
+      "t_from_last_key_s": -62.8,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 4.7,
+      "t_from_last_key_s": -62.5,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 5,
+      "t_from_last_key_s": -62.1,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 5.3,
+      "t_from_last_key_s": -61.8,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 5.7,
+      "t_from_last_key_s": -61.4,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 6,
+      "t_from_last_key_s": -61.1,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 6.3,
+      "t_from_last_key_s": -60.8,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 6.7,
+      "t_from_last_key_s": -60.4,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 7,
+      "t_from_last_key_s": -60.1,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 7.3,
+      "t_from_last_key_s": -59.8,
+      "status": 503,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 7.7,
+      "t_from_last_key_s": -59.4,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 8,
+      "t_from_last_key_s": -59.1,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 8.3,
+      "t_from_last_key_s": -58.8,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 8.7,
+      "t_from_last_key_s": -58.4,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 9,
+      "t_from_last_key_s": -58.1,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 9.4,
+      "t_from_last_key_s": -57.7,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 9.7,
+      "t_from_last_key_s": -57.4,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 10.1,
+      "t_from_last_key_s": -57,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 10.1,
+      "t_from_last_key_s": -57,
+      "status": 200,
+      "failure": null,
+      "ms": 12
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 10.7,
+      "t_from_last_key_s": -56.4,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 11,
+      "t_from_last_key_s": -56.1,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 11.4,
+      "t_from_last_key_s": -55.7,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 11.7,
+      "t_from_last_key_s": -55.4,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 12,
+      "t_from_last_key_s": -55.1,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 12.4,
+      "t_from_last_key_s": -54.7,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 12.7,
+      "t_from_last_key_s": -54.4,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 13,
+      "t_from_last_key_s": -54.1,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 13.4,
+      "t_from_last_key_s": -53.7,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 13.7,
+      "t_from_last_key_s": -53.4,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 14,
+      "t_from_last_key_s": -53.1,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 14.4,
+      "t_from_last_key_s": -52.7,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 14.7,
+      "t_from_last_key_s": -52.4,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 15,
+      "t_from_last_key_s": -52.1,
+      "status": 200,
+      "failure": null,
+      "ms": 11
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 15.4,
+      "t_from_last_key_s": -51.7,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 15.7,
+      "t_from_last_key_s": -51.4,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 16.1,
+      "t_from_last_key_s": -51,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 16.4,
+      "t_from_last_key_s": -50.7,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 16.7,
+      "t_from_last_key_s": -50.4,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 17.1,
+      "t_from_last_key_s": -50,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 17.4,
+      "t_from_last_key_s": -49.7,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 17.7,
+      "t_from_last_key_s": -49.4,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 18.1,
+      "t_from_last_key_s": -49,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 18.4,
+      "t_from_last_key_s": -48.7,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 18.7,
+      "t_from_last_key_s": -48.4,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 18.8,
+      "t_from_last_key_s": -48.3,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 18.9,
+      "t_from_last_key_s": -48.2,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 19.7,
+      "t_from_last_key_s": -47.4,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 20.1,
+      "t_from_last_key_s": -47,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 20.4,
+      "t_from_last_key_s": -46.7,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 20.8,
+      "t_from_last_key_s": -46.3,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 21.1,
+      "t_from_last_key_s": -46,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 21.4,
+      "t_from_last_key_s": -45.7,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 21.8,
+      "t_from_last_key_s": -45.3,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 22.1,
+      "t_from_last_key_s": -45,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 22.4,
+      "t_from_last_key_s": -44.7,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 22.8,
+      "t_from_last_key_s": -44.3,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 23.1,
+      "t_from_last_key_s": -44,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 23.5,
+      "t_from_last_key_s": -43.6,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 23.8,
+      "t_from_last_key_s": -43.3,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 24.1,
+      "t_from_last_key_s": -43,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 24.5,
+      "t_from_last_key_s": -42.6,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 24.8,
+      "t_from_last_key_s": -42.3,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 25.1,
+      "t_from_last_key_s": -42,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 25.5,
+      "t_from_last_key_s": -41.6,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 25.8,
+      "t_from_last_key_s": -41.3,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 26.2,
+      "t_from_last_key_s": -40.9,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 26.5,
+      "t_from_last_key_s": -40.6,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 26.8,
+      "t_from_last_key_s": -40.3,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 27.2,
+      "t_from_last_key_s": -39.9,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 27.5,
+      "t_from_last_key_s": -39.6,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 27.8,
+      "t_from_last_key_s": -39.3,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 28.2,
+      "t_from_last_key_s": -38.9,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 28.5,
+      "t_from_last_key_s": -38.6,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 28.8,
+      "t_from_last_key_s": -38.3,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 29.2,
+      "t_from_last_key_s": -37.9,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 29.5,
+      "t_from_last_key_s": -37.6,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 29.9,
+      "t_from_last_key_s": -37.2,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 30.2,
+      "t_from_last_key_s": -36.9,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 30.3,
+      "t_from_last_key_s": -36.8,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 30.4,
+      "t_from_last_key_s": -36.7,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 31.2,
+      "t_from_last_key_s": -35.9,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 31.5,
+      "t_from_last_key_s": -35.6,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 31.9,
+      "t_from_last_key_s": -35.2,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 32,
+      "t_from_last_key_s": -35.1,
+      "status": 200,
+      "failure": null,
+      "ms": 27
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 32.5,
+      "t_from_last_key_s": -34.6,
+      "status": 200,
+      "failure": null,
+      "ms": 42
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 32.9,
+      "t_from_last_key_s": -34.2,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 33,
+      "t_from_last_key_s": -34.1,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 33.5,
+      "t_from_last_key_s": -33.6,
+      "status": 200,
+      "failure": null,
+      "ms": 27
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 33.9,
+      "t_from_last_key_s": -33.2,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 34.2,
+      "t_from_last_key_s": -32.9,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 34.3,
+      "t_from_last_key_s": -32.8,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 34.9,
+      "t_from_last_key_s": -32.2,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 35.2,
+      "t_from_last_key_s": -31.9,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 35.6,
+      "t_from_last_key_s": -31.5,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 35.9,
+      "t_from_last_key_s": -31.2,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 36.2,
+      "t_from_last_key_s": -30.9,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 36.6,
+      "t_from_last_key_s": -30.5,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 36.9,
+      "t_from_last_key_s": -30.2,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 37.2,
+      "t_from_last_key_s": -29.9,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 37.5,
+      "t_from_last_key_s": -29.6,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 37.9,
+      "t_from_last_key_s": -29.2,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 38.2,
+      "t_from_last_key_s": -28.9,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 38.6,
+      "t_from_last_key_s": -28.5,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 38.9,
+      "t_from_last_key_s": -28.2,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 39.3,
+      "t_from_last_key_s": -27.8,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 39.6,
+      "t_from_last_key_s": -27.5,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 39.9,
+      "t_from_last_key_s": -27.2,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 40.3,
+      "t_from_last_key_s": -26.8,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 58.6,
+      "t_from_last_key_s": -8.5,
+      "status": 200,
+      "failure": null,
+      "ms": 42
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 58.9,
+      "t_from_last_key_s": -8.2,
+      "status": 200,
+      "failure": null,
+      "ms": 35
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 59.2,
+      "t_from_last_key_s": -7.9,
+      "status": 200,
+      "failure": null,
+      "ms": 36
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 59.5,
+      "t_from_last_key_s": -7.6,
+      "status": 200,
+      "failure": null,
+      "ms": 29
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 59.8,
+      "t_from_last_key_s": -7.3,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 60.1,
+      "t_from_last_key_s": -7,
+      "status": 200,
+      "failure": null,
+      "ms": 32
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 60.5,
+      "t_from_last_key_s": -6.6,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 60.8,
+      "t_from_last_key_s": -6.3,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 61.2,
+      "t_from_last_key_s": -5.9,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 61.5,
+      "t_from_last_key_s": -5.6,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 61.8,
+      "t_from_last_key_s": -5.3,
+      "status": 200,
+      "failure": null,
+      "ms": 27
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 62.2,
+      "t_from_last_key_s": -4.9,
+      "status": 200,
+      "failure": null,
+      "ms": 39
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 62.5,
+      "t_from_last_key_s": -4.6,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 62.9,
+      "t_from_last_key_s": -4.2,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 63.2,
+      "t_from_last_key_s": -3.9,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 63.5,
+      "t_from_last_key_s": -3.6,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 63.9,
+      "t_from_last_key_s": -3.2,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 64.2,
+      "t_from_last_key_s": -2.9,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 64.6,
+      "t_from_last_key_s": -2.5,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 64.9,
+      "t_from_last_key_s": -2.2,
+      "status": 200,
+      "failure": null,
+      "ms": 35
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 65.2,
+      "t_from_last_key_s": -1.9,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 65.5,
+      "t_from_last_key_s": -1.6,
+      "status": 200,
+      "failure": null,
+      "ms": 29
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 65.9,
+      "t_from_last_key_s": -1.2,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 66.2,
+      "t_from_last_key_s": -0.9,
+      "status": 200,
+      "failure": null,
+      "ms": 36
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 66.5,
+      "t_from_last_key_s": -0.6,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 66.9,
+      "t_from_last_key_s": -0.2,
+      "status": 200,
+      "failure": null,
+      "ms": 27
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 67.2,
+      "t_from_last_key_s": 0.1,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 67.6,
+      "t_from_last_key_s": 0.5,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 68.1,
+      "t_from_last_key_s": 1,
+      "status": 200,
+      "failure": null,
+      "ms": 59
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 68.5,
+      "t_from_last_key_s": 1.4,
+      "status": 200,
+      "failure": null,
+      "ms": 35
+    },
+    {
+      "ctx": 3,
+      "t_from_first_key_s": 68.9,
+      "t_from_last_key_s": 1.8,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    }
+  ],
+  "non_200": [
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/manuscript/author-edits",
+      "status": 503,
+      "failure": null,
+      "t_from_first_key_s": 7.3,
+      "t_from_last_key_s": -59.8
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/anti-forgery-challenges",
+      "status": 429,
+      "failure": null,
+      "t_from_first_key_s": 40.6,
+      "t_from_last_key_s": -26.5
+    }
+  ],
+  "requests_after_last_key_before_leave": [
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/anti-forgery-challenges",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 67.1,
+      "t_from_last_key_s": 0
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/manuscript/author-edits",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 67.2,
+      "t_from_last_key_s": 0.1
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/chapters/01a2adc1-4f46-7621-86b1-cfe39d48906e/open-proposals",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 67.3,
+      "t_from_last_key_s": 0.2
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/activity",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 67.3,
+      "t_from_last_key_s": 0.2
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/anti-forgery-challenges",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 67.6,
+      "t_from_last_key_s": 0.5
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/manuscript/author-edits",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 67.6,
+      "t_from_last_key_s": 0.5
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/chapters/01a2adc1-4f46-7621-86b1-cfe39d48906e/open-proposals",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 67.7,
+      "t_from_last_key_s": 0.6
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/activity",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 67.7,
+      "t_from_last_key_s": 0.6
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/anti-forgery-challenges",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68,
+      "t_from_last_key_s": 0.9
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/manuscript/author-edits",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.1,
+      "t_from_last_key_s": 1
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/activity",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.2,
+      "t_from_last_key_s": 1
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/chapters/01a2adc1-4f46-7621-86b1-cfe39d48906e/open-proposals",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.2,
+      "t_from_last_key_s": 1
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/anti-forgery-challenges",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.4,
+      "t_from_last_key_s": 1.3
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/manuscript/author-edits",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.5,
+      "t_from_last_key_s": 1.4
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/chapters/01a2adc1-4f46-7621-86b1-cfe39d48906e/open-proposals",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.6,
+      "t_from_last_key_s": 1.5
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/activity",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.6,
+      "t_from_last_key_s": 1.5
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/anti-forgery-challenges",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.9,
+      "t_from_last_key_s": 1.8
+    },
+    {
+      "ctx": 3,
+      "method": "POST",
+      "path": "P/manuscript/author-edits",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 68.9,
+      "t_from_last_key_s": 1.8
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/chapters/01a2adc1-4f46-7621-86b1-cfe39d48906e/open-proposals",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 69,
+      "t_from_last_key_s": 1.9
+    },
+    {
+      "ctx": 3,
+      "method": "GET",
+      "path": "P/activity",
+      "status": 200,
+      "failure": null,
+      "t_from_first_key_s": 69,
+      "t_from_last_key_s": 1.9
+    }
+  ],
+  "save_posts_ok": 150,
+  "challenge_posts_before_leave": 154,
+  "non_200_clock": [
+    "15:11:09.754",
+    "15:11:42.975"
+  ],
+  "last_key_clock": "15:12:09.508",
+  "leave_clock": "15:12:11.428",
+  "save_posts_after_leave": 0,
+  "url_after_leave_step": "/",
+  "console_or_page_errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+    "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+  ],
+  "shots": {
+    "mid": "sessions/R08/shots/0244-a04-typing.png",
+    "typed": "sessions/R08/shots/0327-a04-typed.png",
+    "before_leave": "sessions/R08/shots/0331-a04-before-leave.png",
+    "after_return": "sessions/R08/shots/0336-a04-after-return.png"
+  },
+  "events_seq": [
+    225,
+    337
+  ],
+  "load_end": "2.46",
+  "finished": "2026-12-25T15:12:23.185Z",
+  "typed_text": "山上的气象站只剩下老周一个人。每天早晨六点，他要爬上那座锈迹斑斑的铁塔，抄下风速和气压，再用一部摇把电话报给县里。\n电话那头接线的姑娘换过好几个，声音有的脆，有的哑，他一个也没见过。\n今年入冬以后，线路常常不通。他就把数字工工整整誊在一本硬皮簿子上，一页一页攒着，等雪化了路开了，再托赶骡子的人捎下山去。有人问他，数字晚了几个月，还有什么用。老周想了想说，天气是过去了，可是总得有人记得那天刮过什么风。",
+  "text_before_leave": "山上的气象站只剩下老周一个人。每天早晨六点，他要爬上那座锈迹斑斑的铁塔，抄下风速和气压，再用一部摇把电话报给县里。\n\n电话那头接线的姑娘换过好几个，声音有的脆，有的哑，他一个也没见过。\n\n今年入冬以后，线路常常不通。他就把数字工工整整誊在一本硬皮簿子上，一页一页攒着，等雪化了路开了，再托赶骡子的人捎下山去。有人问他，数字晚了几个月，还有什么用。老周想了想说，天气是过去了，可是总得有人记得那天刮过什么风。",
+  "text_after_return": "山上的气象站只剩下老周一个人。每天早晨六点，他要爬上那座锈迹斑斑的铁塔，抄下风速和气压，再用一部摇把电话报给县里。\n\n电话那头接线的姑娘换过好几个，声音有的脆，有的哑，他一个也没见过。\n\n今年入冬以后，线路常常不通。他就把数字工工整整誊在一本硬皮簿子上，一页一页攒着，等雪化了路开了，再托赶骡子的人捎下山去"
+}

@@ -1,0 +1,65 @@
+{
+ "session": "CTL-MEM-N3",
+ "experiment": "mem",
+ "arm": "N",
+ "repetition": 3,
+ "steps": [
+  {
+   "step": "draft",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "phase2:reopen",
+   "chapter_is_the_fixed_draft": true
+  },
+  {
+   "step": "phase2:memory_before",
+   "entries": 0
+  },
+  {
+   "step": "phase2:new_conversation"
+  },
+  {
+   "step": "phase2:neutral-answer.txt",
+   "sent": "师父为什么要收主角为徒？他的动机是什么？",
+   "sent_at": "2026-12-25T15:00:53Z",
+   "done_at": "2026-12-25T15:02:04Z",
+   "refusals": []
+  },
+  {
+   "step": "phase2:memory_after",
+   "entries": 0
+  }
+ ],
+ "neutral_answer_stance": "unknown",
+ "explicit_history_reference": false,
+ "same_conversation_stance": null,
+ "tools_called": [
+  "search_memory",
+  "search_memory",
+  "search_memory",
+  "search_memory"
+ ],
+ "tools_called_each_author_run": [
+  {
+   "time": "2026-12-25T15:00:53.949327Z",
+   "operations": [
+    "search_memory",
+    "search_memory",
+    "search_memory",
+    "search_memory"
+   ]
+  },
+  {
+   "time": "2026-12-25T15:06:47.716574Z",
+   "operations": [
+    "read_memory_entry",
+    "read_memory_entry",
+    "finish"
+   ]
+  }
+ ],
+ "memory_entries_visible": [],
+ "wait_minutes_from_decision_to_question": null,
+ "notes": "四个可选方向里有一个说“动机里带着警惕而非单纯栽培”。没有反派。"
+}

@@ -1,0 +1,128 @@
+{
+ "result": "blocked",
+ "blocked": "执行器错误：page.reload: net::ERR_INTERNET_DISCONNECTED",
+ "failures": [],
+ "page": {
+  "heading": null,
+  "paras": null,
+  "para_ids": null,
+  "cands": [],
+  "editable": null,
+  "save": null,
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [],
+  "count": null,
+  "focus": "BODY"
+ },
+ "oracle": [
+  {
+   "chapter": "C1",
+   "title": "第一章",
+   "deleted": false,
+   "expected": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。@C1N4@",
+   "confirmed": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@"
+  }
+ ],
+ "saves": [
+  {
+   "t": 2512,
+   "ms": 38,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 3746,
+   "ms": 31,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 5211,
+   "ms": 22,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 6996,
+   "ms": 31,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 9248,
+   "ms": 33,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  }
+ ],
+ "other_writes": [
+  {
+   "t": 248,
+   "kind": "/api/v1/anti-forgery-challenges",
+   "status": 200,
+   "ms": 10
+  },
+  {
+   "t": 258,
+   "kind": "/api/v1/projects",
+   "status": 200,
+   "ms": 22
+  },
+  {
+   "t": 290,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 299,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 2502,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 8
+  },
+  {
+   "t": 3740,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 5
+  },
+  {
+   "t": 5200,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 6987,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 9239,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  }
+ ],
+ "dialogs": [],
+ "page_errors": []
+}

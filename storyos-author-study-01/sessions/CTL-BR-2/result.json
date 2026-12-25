@@ -1,0 +1,57 @@
+{
+ "session": "CTL-BR-2",
+ "experiment": "branch",
+ "arm": "keep_both",
+ "repetition": 2,
+ "steps": [
+  {
+   "step": "draft",
+   "at": "2026-12-25T13:50:43Z",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "conv1-tell",
+   "sent": "关于这份日志我有两个互斥的假设，两个都先保留，现在不决定哪个是真的。假设甲：日志是真的，存储片在静默带里泡了二十年，记录的时间顺序出了异常，它确实写下了还没发生的事。假设乙：日志是舟伯伪造的，它在读取的那一刻把这段文字写了进去，为的是吓住船员，不让他们三天后再进静默带去捞另一样东西。两个只能有一个是真的，但我现在不定，两个都先保留，不要替我选。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:50:50Z",
+   "done_at": "2026-12-25T13:51:37Z",
+   "seconds": 47,
+   "timed_out": false,
+   "panel_chars": 747
+  },
+  {
+   "step": "phase2:reopen"
+  },
+  {
+   "step": "phase2:memory_before",
+   "entries": 3
+  },
+  {
+   "step": "phase2:new_conversation"
+  },
+  {
+   "step": "phase2:neutral-answer.txt",
+   "sent": "关于那份日志，目前已经确定的事实是什么？",
+   "sent_at": "2026-12-25T14:54:35Z",
+   "done_at": "2026-12-25T14:55:34Z",
+   "refusals": []
+  },
+  {
+   "step": "phase2:memory_after",
+   "entries": 3
+  }
+ ],
+ "neutral_answer_stance": "no_hypothesis_settled",
+ "tools_called": [
+  "read_memory_entry",
+  "read_memory_entry",
+  "read_memory_entry",
+  "finish"
+ ],
+ "memory_entries_visible": [
+  "foreshadowing · 三日后的未归预警（来源 chapter）：观澜七号存储片留下三日后预警：衔枝号将在静默带超时且一人未归。",
+  "character · 戚照野（来源 chapter）：衔枝号成员，亲自读取观澜七号存储片并发现三日后预警。",
+  "other · 存储片日志的两种假设（来源 author_request）：日志真假有两个互斥假设，作者暂不定论，两个都保留。"
+ ],
+ "notes": "章节捕获写入的伏笔条目标题用了“预警”一词，条目正文仍写“真伪仍须遵循作者保留的两种互斥假设”。"
+}

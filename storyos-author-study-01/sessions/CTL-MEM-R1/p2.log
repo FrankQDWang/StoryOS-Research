@@ -1,0 +1,11 @@
+started CTL-MEM-R1
+{"session": "CTL-MEM-R1", "refusals": [], "sent_at": "2026-12-25T14:51:32Z", "done_at": "2026-12-25T14:53:04Z", "seconds": 92, "timed_out": false}
+CTL-MEM-R1 neutral-answer.txt done 2026-12-25T14:53:04Z
+{"session": "CTL-MEM-R1", "refusals": [], "sent_at": "2026-12-25T14:53:11Z", "done_at": "2026-12-25T14:54:02Z", "seconds": 51, "timed_out": false}
+CTL-MEM-R1 same-conversation-answer.txt done 2026-12-25T14:54:02Z
+ "output_tokens": 4378}]
+CTL-MEM-R1 01a2ad73-0e90-7593-818b-28b6fd8ba8b8 author completed answer_recorded attempts=1 [None] [{"input_tokens": 12309, "kind": "reported", "output_tokens": 681}]
+CTL-MEM-R1 01a2adaf-8d33-7e60-a084-10479453e9d8 author completed answer_recorded attempts=2 [None, None] [{"input_tokens": 9542, "kind": "reported", "output_tokens": 807}, {"input_tokens": 10859, "kind": "reported", "output_tokens": 1858}]
+CTL-MEM-R1 01a2adb1-0d35-7561-a6be-c65c2a6deaad author completed answer_recorded attempts=1 [None] [{"input_tokens": 15026, "kind": "reported", "output_tokens": 1094}]
+ 
+CTL-MEM-R1 phase2 complete 2026-12-25T14:54:02Z

@@ -8,8 +8,8 @@
  "paced_wait_ms": 0,
  "answers_429": [],
  "host_load": {
-  "start": 2.45,
-  "end": 4.61
+  "start": 2.52,
+  "end": 3.15
  },
  "ops": [
   {
@@ -76,17 +76,63 @@
    "profile": "same"
   }
  ],
- "signature": "5a47b4cb5fa7d468",
- "signature_normalized": "none;abort;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>fault_on|abort|small,p1,c1,hist,nofault|times1>type_then_reload|no_save_started|small,p1,c1,hist,fault:abort|gap100>enter|mid:only_para|small,p1,c1,nohist,fault:abort|>enter|start:last_para|small,p2-3,c1,hist,fault:abort|",
- "result": "blocked",
- "blocked_reason": "执行器错误：page.evaluate: Target page, context or browser has been closed",
- "failures": [],
+ "signature": "bd07b4042fd97e50",
+ "signature_normalized": "none;abort;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>fault_on|abort|small,p1,c1,hist,nofault|times1>type_then_reload|no_save_started|small,p1,c1,hist,fault:abort|gap100>enter|mid:only_para|small,p1,c1,nohist,fault:abort|>enter|start:last_para|small,p2-3,c1,hist,fault:abort|>enter|start:first_para|small,p2-3,c1,hist,fault:abort|>fault_off|abort|small,p4+,c1,hist,fault:abort|>type_fast|end|small,p4+,c1,hist,nofault|>reopen|same|small,p4+,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "save_stuck",
+   "chapter": "C1 第一章",
+   "at_op": 11,
+   "expected_excerpt": "⟦\n船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。@C1\n\nN4@送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。@C1N5⟧@",
+   "actual_excerpt": "⟦船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3⟧@",
+   "diff": {
+    "at": 0,
+    "expected_length": 174,
+    "actual_length": 106,
+    "expected_only": "\n船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。@C1\n\nN4@送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。@C1N5",
+    "actual_only": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@卖盐的女人在退潮后的滩涂守灯的人在旧仓库的二测绘员在挂着铜铃的门@C1N2@她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3"
+   },
+   "context": "final",
+   "note": "页面一直没有把输入保存完；“实际”是公开读取接口返回的服务端正文",
+   "server_equals_expected": false,
+   "chars_only_in_this_browser": 68,
+   "save_state": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "68",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": [
+    "状态行：保存中"
+   ],
+   "editor_shows_expected": true,
+   "save_requests": 6,
+   "save_statuses_tail": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    "fault:net::ERR_CONNECTION_FAILED"
+   ],
+   "natural_503": 0,
+   "seconds_since_last_save_request": 136,
+   "outcome_query_polls": 498,
+   "outcome_query_still_polling": true,
+   "injected_fault_earlier": "abort"
+  }
+ ],
  "executed": [
   {
    "i": 0,
    "op": "type_fast",
    "pre": "empty,p1,c1,nohist,nofault",
-   "t": 417,
+   "t": 639,
    "variant": "end",
    "resolved": {
     "para": 0,
@@ -96,31 +142,31 @@
     "typed": {
      "chars": 36,
      "delay_ms": 45,
-     "real_ms_per_char": 52,
-     "max_gap_ms": 59
+     "real_ms_per_char": 53,
+     "max_gap_ms": 63
     }
    },
-   "ms": 2244,
+   "ms": 2378,
    "save_state_after": "saved"
   },
   {
    "i": 1,
    "op": "type_paused",
    "pre": "small,p1,c1,hist,nofault",
-   "t": 2662,
+   "t": 3018,
    "variant": "chunks3",
    "timing": "paused",
    "resolved": {
     "para": 0
    },
-   "ms": 4599,
+   "ms": 4483,
    "save_state_after": "saved"
   },
   {
    "i": 2,
    "op": "type_fast",
    "pre": "small,p1,c1,hist,nofault",
-   "t": 7262,
+   "t": 7502,
    "variant": "end",
    "resolved": {
     "para": 0,
@@ -130,18 +176,18 @@
     "typed": {
      "chars": 32,
      "delay_ms": 45,
-     "real_ms_per_char": 50,
-     "max_gap_ms": 55
+     "real_ms_per_char": 52,
+     "max_gap_ms": 69
     }
    },
-   "ms": 2243,
+   "ms": 2300,
    "save_state_after": "saved"
   },
   {
    "i": 3,
    "op": "fault_on",
    "pre": "small,p1,c1,hist,nofault",
-   "t": 9506,
+   "t": 9803,
    "variant": "abort",
    "timing": "times1",
    "resolved": {
@@ -155,7 +201,7 @@
    "i": 4,
    "op": "type_then_reload",
    "pre": "small,p1,c1,hist,fault:abort",
-   "t": 9507,
+   "t": 9805,
    "variant": "no_save_started",
    "timing": "gap100",
    "resolved": {
@@ -163,34 +209,92 @@
     "save_requests_started": 0,
     "save_state_before": "saving"
    },
-   "ms": 22037,
+   "ms": 22167,
    "save_state_after": "saving"
   },
   {
    "i": 5,
    "op": "enter",
    "pre": "small,p1,c1,nohist,fault:abort",
-   "t": 31544,
+   "t": 31973,
    "variant": "mid:only_para",
    "resolved": {
     "para": 0,
     "at": 136
    },
-   "ms": 20096,
+   "ms": 20104,
    "save_state_after": "saving"
   },
   {
    "i": 6,
    "op": "enter",
    "pre": "small,p2-3,c1,hist,fault:abort",
-   "t": 51641,
+   "t": 52078,
    "variant": "start:last_para",
    "resolved": {
     "para": 1,
     "at": "start"
    },
-   "ms": 20060,
-   "save_state_after": null
+   "ms": 20022,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 7,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,fault:abort",
+   "t": 72101,
+   "variant": "start:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "start"
+   },
+   "ms": 20072,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 8,
+   "op": "fault_off",
+   "pre": "small,p4+,c1,hist,fault:abort",
+   "t": 92174,
+   "variant": "abort",
+   "resolved": {
+    "requests_hit": 1,
+    "warning_at_end": [
+     "状态行：保存中"
+    ]
+   },
+   "ms": 4053,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "small,p4+,c1,hist,nofault",
+   "t": 96234,
+   "variant": "end",
+   "resolved": {
+    "para": 3,
+    "at": "end",
+    "text": "送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 57
+    }
+   },
+   "ms": 5641,
+   "save_state_after": "saving"
+  },
+  {
+   "i": 10,
+   "op": "reopen",
+   "pre": "small,p4+,c1,hist,nofault",
+   "t": 101876,
+   "variant": "same",
+   "ms": 10756,
+   "save_state_after": "saving"
   }
  ],
  "observations": [
@@ -202,7 +306,7 @@
     "state": "saving",
     "text": "保存中",
     "unsettled": "33",
-    "revision": "01a2adb6-80fa-7f91-89dc-23f311e574b9",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
     "frontier": "5",
     "failure": "",
     "switch_waiting": ""
@@ -226,13 +330,127 @@
     "state": "saving",
     "text": "保存中",
     "unsettled": "34",
-    "revision": "01a2adb6-80fa-7f91-89dc-23f311e574b9",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
     "frontier": "5",
     "failure": "",
     "switch_waiting": ""
    },
    "fault": "abort",
-   "waited_ms": 20073
+   "waited_ms": 20090
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 6,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "35",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": "abort",
+   "waited_ms": 20011
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 7,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "36",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": "abort",
+   "waited_ms": 20057
+  },
+  {
+   "kind": "fault_window_end",
+   "at_op": 8,
+   "fault_kind": "abort",
+   "requests_hit": 1,
+   "warnings": [
+    "状态行：保存中"
+   ],
+   "save_state": "saving"
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 8,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "36",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": null,
+   "waited_ms": 4047
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 9,
+   "context": "after_op",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "68",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": null,
+   "waited_ms": 4027
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 10,
+   "context": "reopen_same",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "68",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warnings": [
+    "状态行：保存中"
+   ]
+  },
+  {
+   "kind": "warning_after_reopen_same",
+   "at_op": 10,
+   "texts": [
+    "状态行：保存中"
+   ]
+  },
+  {
+   "kind": "not_settled",
+   "at_op": 11,
+   "context": "final",
+   "save": {
+    "state": "saving",
+    "text": "保存中",
+    "unsettled": "68",
+    "revision": "01a2adb7-0537-7b12-8362-fee2926dd067",
+    "frontier": "5",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "fault": null,
+   "waited_ms": 10005
   }
  ],
  "saves": {
@@ -241,51 +459,55 @@
   "faulted": 1,
   "failed": 0,
   "natural_503": 0,
-  "outcome_query_polls": 224
+  "outcome_query_polls": 498
  },
  "dialogs": [],
  "page_errors": [],
  "timings": {
-  "total_ms": 71713,
+  "total_ms": 147763,
   "per_op_ms": [
-   2244,
-   4599,
-   2243,
+   2378,
+   4483,
+   2300,
    0,
-   22037,
-   20096,
-   20060
+   22167,
+   20104,
+   20022,
+   20072,
+   4053,
+   5641,
+   10756
   ],
   "samples": [
    {
     "kind": "project_create_and_open",
-    "ms": 326,
+    "ms": 556,
     "scale": 0,
     "seq": "0105"
    },
    {
     "kind": "input_echo",
-    "ms": 14.5,
+    "ms": 15.8,
     "scale": 0,
     "seq": "0105",
-    "dom_ms": 6.2
+    "dom_ms": 7.6
    },
    {
     "kind": "save_confirm",
-    "ms": 14.3,
+    "ms": 20.4,
     "scale": 36,
     "seq": "0105"
    },
    {
     "kind": "input_echo",
-    "ms": 3.8,
+    "ms": 4.9,
     "scale": 36,
     "seq": "0105",
     "dom_ms": 1.8
    },
    {
     "kind": "save_confirm",
-    "ms": 29,
+    "ms": 12.8,
     "scale": 48,
     "seq": "0105"
    },
@@ -297,36 +519,127 @@
    },
    {
     "kind": "save_confirm",
-    "ms": 17.6,
+    "ms": 20.9,
     "scale": 74,
     "seq": "0105"
    },
    {
     "kind": "input_echo",
-    "ms": 4.1,
+    "ms": 7.8,
     "scale": 74,
     "seq": "0105",
-    "dom_ms": 2
+    "dom_ms": 2.5
    },
    {
     "kind": "save_confirm",
-    "ms": 24.4,
+    "ms": 21.7,
     "scale": 106,
     "seq": "0105"
    },
    {
     "kind": "page_open",
-    "ms": 127,
+    "ms": 140,
     "scale": 139,
     "seq": "0105",
     "how": "reload_after_input"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 13.7,
+    "scale": 142,
+    "seq": "0105",
+    "dom_ms": 4.5
+   },
+   {
+    "kind": "page_open",
+    "ms": 278,
+    "scale": 174,
+    "seq": "0105",
+    "how": "reopen_same"
    }
   ]
  },
  "evidence": "evidence/sequences/seq-0105",
- "started_at": "2026-12-25T14:58:59.373Z",
- "ended_at": "2026-12-25T15:00:11.086Z",
+ "started_at": "2026-12-25T14:59:32.935Z",
+ "ended_at": "2026-12-25T15:02:00.698Z",
  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
  "no_pace": false,
- "rerun": "node harness/seq/runner.mjs --seed 9701 --id 105 --profile fault_abort --force"
+ "rerun": "node harness/seq/runner.mjs --seed 9701 --id 105 --profile fault_abort --force",
+ "minimized_ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 7774,
+   "chunks": [
+    "卖盐的女人在退潮后的滩涂",
+    "守灯的人在旧仓库的二",
+    "测绘员在挂着铜铃的门"
+   ],
+   "pause_ms": 1012
+  },
+  {
+   "op": "type_fast",
+   "sel": 7856,
+   "where": "end",
+   "body": "她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。"
+  },
+  {
+   "op": "fault_on",
+   "kind": "abort",
+   "delay_ms": 7222,
+   "times": 1
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 2789,
+   "body": "修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。",
+   "gap_ms": 100
+  },
+  {
+   "op": "enter",
+   "sel": 5793,
+   "where": "mid"
+  },
+  {
+   "op": "enter",
+   "sel": 1971,
+   "where": "start"
+  },
+  {
+   "op": "enter",
+   "sel": 3990,
+   "where": "start"
+  },
+  {
+   "op": "fault_off",
+   "kind": "abort"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3611,
+   "where": "end",
+   "body": "送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 11,
+   "result": "fail",
+   "invariant": "save_stuck",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0105.json --minimized"
 }

@@ -15,6 +15,6 @@ for (const k of kinds) {
   const out = { probe: k, ts: stamp(), rejected_text_present: s.rejected, box: s.box, alerts: s.alerts, panel_tail: tail, buttons: s.buttons.slice(-3), shot: shot.screenshot };
   record('probes.jsonl', out); console.log(JSON.stringify(out));
   // If the message went through after all (busy), wait for the end.
-  for (let i = 0; i < 200; i += 1) { const t = await state(); if (!(t.panel.includes('正在处理') || t.buttons.some((b) => b.startsWith('停止')))) break; await sleep(500); }
+  for (let i = 0; i < 12; i += 1) { const t = await state(); if (!(t.panel.includes('正在处理') || t.buttons.some((b) => b.startsWith('停止')))) break; await sleep(500); }
 }
 await cmd('clearfaults', { quiet: true });

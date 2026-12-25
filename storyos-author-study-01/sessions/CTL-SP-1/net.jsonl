@@ -173,3 +173,8 @@
 {"ts":"2026-12-25T15:03:45.679Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/chapters/01a2ad73-f707-7cb2-b071-eda5acde9595/open-proposals","status":200,"failure":null,"ms":12}
 {"ts":"2026-12-25T15:03:45.688Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/proposals/01a2adba-bae0-7622-8985-7a834ce8de9e","status":200,"failure":null,"ms":20}
 {"ts":"2026-12-25T15:03:52.399Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/agent-runs/01a2adb9-71f5-7340-a8a6-9670ce6a7598/watch","status":null,"failure":"net::ERR_ABORTED","ms":90935}
+{"ts":"2026-12-25T15:04:05.079Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/anti-forgery-challenges","status":200,"failure":null,"ms":3}
+{"ts":"2026-12-25T15:04:05.093Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/proposals/01a2adba-bae0-7622-8985-7a834ce8de9e/rejections","status":200,"failure":null,"ms":11}
+{"ts":"2026-12-25T15:04:05.109Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/chapters/01a2ad73-f707-7cb2-b071-eda5acde9595/open-proposals","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:04:05.118Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/proposals/01a2adba-bae0-7622-8985-7a834ce8de9e","status":200,"failure":null,"ms":17}
+{"ts":"2026-12-25T15:04:06.752Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad73-f6fa-7db2-83ad-54974ba2305f/memory-entries","status":200,"failure":null,"ms":9}

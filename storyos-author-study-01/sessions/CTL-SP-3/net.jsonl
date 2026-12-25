@@ -156,3 +156,15 @@
 {"ts":"2026-12-25T15:04:01.341Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/memory-entries","status":200,"failure":null,"ms":11}
 {"ts":"2026-12-25T15:04:01.465Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/instruction","status":200,"failure":null,"ms":5}
 {"ts":"2026-12-25T15:04:01.480Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/memory-entries","status":200,"failure":null,"ms":19}
+{"ts":"2026-12-25T15:04:12.485Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/manuscript/tree","status":200,"failure":null,"ms":9}
+{"ts":"2026-12-25T15:04:12.485Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/anti-forgery-challenges","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:04:12.503Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/agent-runs","status":202,"failure":null,"ms":17}
+{"ts":"2026-12-25T15:04:12.512Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/agent-runs/01a2adbb-23c4-72a2-9473-15431fe76a73","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:05:09.226Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/chapters/01a2ad7d-022c-7aa3-ad6a-69edde73b641/open-proposals","status":200,"failure":null,"ms":6}
+{"ts":"2026-12-25T15:05:09.237Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/proposals/01a2adbc-0146-74a3-a9b0-6057e487a0d5","status":200,"failure":null,"ms":16}
+{"ts":"2026-12-25T15:05:23.585Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/agent-runs/01a2adbb-23c4-72a2-9473-15431fe76a73/watch","status":null,"failure":"net::ERR_ABORTED","ms":71072}
+{"ts":"2026-12-25T15:05:36.028Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/anti-forgery-challenges","status":200,"failure":null,"ms":4}
+{"ts":"2026-12-25T15:05:36.046Z","ctx":1,"method":"POST","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/proposals/01a2adbc-0146-74a3-a9b0-6057e487a0d5/rejections","status":200,"failure":null,"ms":12}
+{"ts":"2026-12-25T15:05:36.056Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/chapters/01a2ad7d-022c-7aa3-ad6a-69edde73b641/open-proposals","status":200,"failure":null,"ms":2}
+{"ts":"2026-12-25T15:05:36.063Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/proposals/01a2adbc-0146-74a3-a9b0-6057e487a0d5","status":200,"failure":null,"ms":8}
+{"ts":"2026-12-25T15:05:37.711Z","ctx":1,"method":"GET","path":"/api/v1/projects/01a2ad7d-021f-7bd1-aaee-3ef11919dcac/memory-entries","status":200,"failure":null,"ms":8}

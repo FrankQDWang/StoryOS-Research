@@ -1,0 +1,5 @@
+started CTL-MEM-C1
+FAILED CTL-MEM-C1 ('click', '--role', 'button', '--name') {"ok":false,"ms":8000,"error":"locator.click: Timeout 8000ms exceeded."}
+{"session": "CTL-MEM-C1", "refusals": [], "sent_at": "2026-12-25T14:43:36Z", "done_at": "2026-12-25T14:44:15Z", "seconds": 39, "timed_out": false}
+CTL-MEM-C1 neutral-answer.txt done 2026-12-25T14:44:15Z
+CTL-MEM-C1 phase2 complete 2026-12-25T14:44:16Z

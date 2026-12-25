@@ -8,8 +8,8 @@
  "paced_wait_ms": 0,
  "answers_429": [],
  "host_load": {
-  "start": 2.84,
-  "end": 2.84
+  "start": 3.76,
+  "end": 4.02
  },
  "ops": [
   {
@@ -92,25 +92,85 @@
    "where": "mid"
   }
  ],
- "signature": "bff49ca15f90ed9e",
- "signature_normalized": "none;none;type45ms;type_fast||empty,p1,c1,nohist,nofault|",
- "result": "blocked",
- "blocked_reason": "执行器错误：keyboard.type: Target page, context or browser has been closed",
- "failures": [],
+ "signature": "a06acb416bb070a3",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>two_tab||small,p1,c1,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 1,
+   "expected_excerpt": "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。@C1N1@⟦测绘员在旧仓库的二楼替别人守了一夜的炉火，天就亮了。@C1N2@⟧送信的邮差在晒网的空场边替别人守了一夜的炉火，门在身后合上。@C1N3@",
+   "actual_excerpt": "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。@C1N1@⟦⟧送信的邮差在晒网的空场边替别人守了一夜的炉火，门在身后合上。@C1N3@",
+   "diff": {
+    "at": 36,
+    "expected_length": 104,
+    "actual_length": 72,
+    "expected_only": "测绘员在旧仓库的二楼替别人守了一夜的炉火，天就亮了。@C1N2@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adc0-0c53-7b83-9950-1a9059cbfafc",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
  "executed": [
   {
    "i": 0,
    "op": "type_fast",
    "pre": "empty,p1,c1,nohist,nofault",
-   "t": 599,
-   "ms": 336,
-   "save_state_after": null
+   "t": 409,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 54
+    }
+   },
+   "ms": 2190,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "two_tab",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2600,
+   "ms": 6279,
+   "save_state_after": "saved"
   }
  ],
  "observations": [],
  "saves": {
-  "requests": 0,
-  "ok": 0,
+  "requests": 4,
+  "ok": 4,
   "faulted": 0,
   "failed": 0,
   "natural_503": 0,
@@ -119,30 +179,98 @@
  "dialogs": [],
  "page_errors": [],
  "timings": {
-  "total_ms": 943,
+  "total_ms": 8936,
   "per_op_ms": [
-   336
+   2190,
+   6279
   ],
   "samples": [
    {
     "kind": "project_create_and_open",
-    "ms": 424,
+    "ms": 332,
     "scale": 0,
     "seq": "0096"
    },
    {
     "kind": "input_echo",
-    "ms": 15.5,
+    "ms": 9.9,
     "scale": 0,
     "seq": "0096",
-    "dom_ms": 10
+    "dom_ms": 7.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.8,
+    "scale": 36,
+    "seq": "0096"
+   },
+   {
+    "kind": "page_open",
+    "ms": 162,
+    "scale": 36,
+    "seq": "0096",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.8,
+    "scale": 36,
+    "seq": "0096"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.8,
+    "scale": 36,
+    "seq": "0096"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.8,
+    "scale": 36,
+    "seq": "0096"
    }
   ]
  },
  "evidence": "evidence/sequences/seq-0096",
- "started_at": "2026-12-25T14:58:15.749Z",
- "ended_at": "2026-12-25T14:58:16.692Z",
+ "started_at": "2026-12-25T15:09:29.267Z",
+ "ended_at": "2026-12-25T15:09:38.203Z",
  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
  "no_pace": false,
- "rerun": "node harness/seq/runner.mjs --seed 96 --id 96 --profile twotab --force"
+ "rerun": "node harness/seq/runner.mjs --seed 96 --id 96 --profile twotab --force",
+ "minimized_ops": [
+  {
+   "op": "two_tab",
+   "sel": 3844,
+   "same": true,
+   "concurrent": false,
+   "body": "测绘员在旧仓库的二楼替别人守了一夜的炉火，天就亮了。",
+   "body2": "送信的邮差在晒网的空场边替别人守了一夜的炉火，门在身后合上。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 12,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 2,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "failing_operation_alone",
+   "ops": 1,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0096.json --minimized"
 }

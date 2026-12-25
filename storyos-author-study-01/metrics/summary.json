@@ -37,9 +37,17 @@
    "C03",
    "C04",
    "C05",
-   "C06"
+   "C06",
+   "CTL-MEM-C2",
+   "CTL-MEM-C3",
+   "CTL-MEM-R1",
+   "CTL-MEM-R2",
+   "CTL-MEM-R3",
+   "CTL-SP-1",
+   "CTL-SP-2",
+   "CTL-SP-3"
   ],
-  "count": 6,
+  "count": 14,
   "scenarios_covered": [
    "S1",
    "S10",
@@ -55,13 +63,13 @@
   "agent_runs_with_reported_usage": 161
  },
  "sequences": {
-  "files": 150,
-  "with_result": 150,
-  "distinct_signatures": 150,
+  "files": 153,
+  "with_result": 153,
+  "distinct_signatures": 153,
   "by_result": {
-   "pass": 125,
-   "fail": 21,
-   "blocked": 4
+   "pass": 127,
+   "fail": 24,
+   "blocked": 2
   },
   "real_model": 0
  },
@@ -73,34 +81,39 @@
  },
  "latency": {
   "input_echo": {
-   "n": 2,
-   "median_ms": 11.5,
-   "p90_ms": 15.6
+   "n": 466,
+   "median_ms": 9.4,
+   "p90_ms": 15.1
   },
   "page_open": {
-   "n": 86,
-   "median_ms": 121.0,
-   "p90_ms": 156
+   "n": 296,
+   "median_ms": 139.0,
+   "p90_ms": 282
   },
   "paste_echo": {
-   "n": 45,
-   "median_ms": 17.1,
-   "p90_ms": 20.7
+   "n": 83,
+   "median_ms": 15.2,
+   "p90_ms": 19.7
   },
   "project_create_and_open": {
-   "n": 45,
-   "median_ms": 304,
-   "p90_ms": 397
+   "n": 153,
+   "median_ms": 312,
+   "p90_ms": 451
   },
   "save_confirm": {
-   "n": 198,
-   "median_ms": 17.4,
-   "p90_ms": 26.2
+   "n": 1264,
+   "median_ms": 15.8,
+   "p90_ms": 26.9
+  },
+  "switch_chapter": {
+   "n": 32,
+   "median_ms": 41.0,
+   "p90_ms": 88
   },
   "undo": {
-   "n": 46,
-   "median_ms": 8.4,
-   "p90_ms": 11.5
+   "n": 144,
+   "median_ms": 6.8,
+   "p90_ms": 11.6
   }
  },
  "sessions": [
@@ -2865,7 +2878,7 @@
      "actions": 7,
      "valid": true,
      "reported_outcome": "success",
-     "review_verdict": null,
+     "review_verdict": "confirmed",
      "rescued": false,
      "misoperations": 0,
      "reported_actions": 9
@@ -2876,7 +2889,7 @@
      "actions": 39,
      "valid": true,
      "reported_outcome": "success",
-     "review_verdict": null,
+     "review_verdict": "confirmed",
      "rescued": false,
      "misoperations": 0,
      "reported_actions": 48
@@ -2887,7 +2900,7 @@
      "actions": 6,
      "valid": true,
      "reported_outcome": "success",
-     "review_verdict": null,
+     "review_verdict": "confirmed",
      "rescued": false,
      "misoperations": 0,
      "reported_actions": 12
@@ -2898,7 +2911,7 @@
      "actions": 9,
      "valid": true,
      "reported_outcome": "success",
-     "review_verdict": null,
+     "review_verdict": "confirmed",
      "rescued": false,
      "misoperations": 0,
      "reported_actions": 14
@@ -2909,7 +2922,7 @@
      "actions": 18,
      "valid": true,
      "reported_outcome": "success",
-     "review_verdict": null,
+     "review_verdict": "confirmed",
      "rescued": false,
      "misoperations": 1,
      "reported_actions": 35
@@ -2920,7 +2933,7 @@
      "actions": 12,
      "valid": true,
      "reported_outcome": "success",
-     "review_verdict": null,
+     "review_verdict": "confirmed",
      "rescued": false,
      "misoperations": 0,
      "reported_actions": 44

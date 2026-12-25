@@ -1,0 +1,1216 @@
+{
+  "nn": "02",
+  "title": "复现R08-02-d250-w2-reopen",
+  "delay_ms": 250,
+  "wait_s": 2,
+  "leave": "reopen",
+  "text_file": "p1.txt",
+  "label": "",
+  "started": "2026-12-25T15:05:52.491Z",
+  "load_wait_s": 0,
+  "load_start": "1.82",
+  "type_cmd_ms": 52896,
+  "type_duration_s": 52.3,
+  "input_events": 203,
+  "typed_chars_expected": 203,
+  "load_leave": "3.20",
+  "leave_after_last_key_ms": 1921,
+  "leave_result": {
+    "ok": true,
+    "context": 2,
+    "url": "/"
+  },
+  "open_ok": true,
+  "screen_chars_before_leave": 203,
+  "screen_matches_typed": true,
+  "chars_after_return": 132,
+  "chars_after_return_10s": 132,
+  "missing_chars": 71,
+  "is_prefix": true,
+  "first_diff_index": 132,
+  "missing_tail": "穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，如今还出水吗？",
+  "paragraphs": {
+    "typed": 3,
+    "before": 3,
+    "after": 3
+  },
+  "before_unload_probe": {
+    "defaultPrevented": false,
+    "returnValue": true
+  },
+  "outside_texts_seen_while_typing": [
+    "复现R08-02-d250-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 N 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 N 字 保存中 | 写作助手 豆包 Seed 2.1 Pro 中"
+  ],
+  "live_regions_seen": [
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n\n\n\n本章 0 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口\n\n本章 2 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是\n\n本章 5 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半\n\n本章 8 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的\n\n本章 11 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到\n\n本章 14 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老\n\n本章 17 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑\n\n本章 20 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆\n\n本章 23 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对\n\n本章 26 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯\n\n本章 29 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一\n\n本章 32 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不\n\n本章 36 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n本章 39 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲\n\n本章 42 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板\n\n本章 45 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完\n\n本章 48 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟\n\n本章 51 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见\n\n本章 54 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传\n\n本章 57 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨\n\n本章 60 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的\n\n本章 63 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，\n\n本章 66 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，\n\n本章 69 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下\n\n本章 72 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧\n\n本章 75 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，\n\n本章 78 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有\n\n本章 81 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数\n\n本章 84 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么\n\n本章 87 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“\n\n本章 90 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟\n\n本章 93 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有\n\n本章 96 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”\n\n本章 99 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言\n\n本章 102 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，\n\n本章 105 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅\n\n本章 108 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底\n\n本章 111 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了\n\n本章 114 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾\n\n本章 117 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢\n\n本章 120 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一\n\n本章 123 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷\n\n本章 126 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，\n\n本章 129 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立\n\n本章 132 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿\n\n本章 135 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫\n\n本章 138 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人\n\n本章 141 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里\n\n本章 144 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一\n\n本章 147 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝\n\n本章 150 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包\n\n本章 153 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严\n\n本章 156 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的\n\n本章 159 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。\n\n本章 162 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有\n\n本章 165 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老\n\n本章 167 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只\n\n本章 170 字\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着\n\n本章 173 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵\n\n本章 177 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子\n\n本章 180 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，\n\n本章 183 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问\n\n本章 186 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句\n\n本章 189 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树\n\n本章 192 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那\n\n本章 195 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，\n\n本章 198 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，如今还\n\n本章 201 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中",
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，如今还出水吗\n\n本章 204 字\n保存中\n写作助手\n豆包 Seed 2.1 Pro 中"
+  ],
+  "outside_just_after_typing": "复现R08-02-d250-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 205 字 保存中 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_before_leave": "复现R08-02-d250-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 205 字 保存中 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "outside_after_return": "复现R08-02-d250-w2-reopen 第一卷 第一章 导出稿件 | 第一章 | 本章 134 字 | 写作助手 豆包 Seed 2.1 Pro 中",
+  "dialogs_before_leave": [],
+  "dialogs_after_return": [],
+  "live_after_return": [
+    "复现R08-02-d250-w2-reopen\n第一卷\n第一章\n导出稿件\n第一章\n\n渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个\n\n本章 134 字\n写作助手\n豆包 Seed 2.1 Pro 中"
+  ],
+  "save_posts": [
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 0.3,
+      "t_from_last_key_s": -52,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 0.5,
+      "t_from_last_key_s": -51.7,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 0.8,
+      "t_from_last_key_s": -51.5,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 1.1,
+      "t_from_last_key_s": -51.2,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 1.3,
+      "t_from_last_key_s": -51,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 1.6,
+      "t_from_last_key_s": -50.7,
+      "status": 200,
+      "failure": null,
+      "ms": 10
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 1.8,
+      "t_from_last_key_s": -50.5,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 2.1,
+      "t_from_last_key_s": -50.2,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 2.3,
+      "t_from_last_key_s": -49.9,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 2.6,
+      "t_from_last_key_s": -49.7,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 2.8,
+      "t_from_last_key_s": -49.4,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 3.1,
+      "t_from_last_key_s": -49.2,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 3.4,
+      "t_from_last_key_s": -48.9,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 3.6,
+      "t_from_last_key_s": -48.6,
+      "status": 200,
+      "failure": null,
+      "ms": 32
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 3.9,
+      "t_from_last_key_s": -48.4,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 4.1,
+      "t_from_last_key_s": -48.1,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 4.4,
+      "t_from_last_key_s": -47.9,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 4.7,
+      "t_from_last_key_s": -47.6,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 4.9,
+      "t_from_last_key_s": -47.4,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 5.2,
+      "t_from_last_key_s": -47.1,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 5.4,
+      "t_from_last_key_s": -46.9,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 5.7,
+      "t_from_last_key_s": -46.6,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 5.9,
+      "t_from_last_key_s": -46.4,
+      "status": 200,
+      "failure": null,
+      "ms": 13
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 6.2,
+      "t_from_last_key_s": -46.1,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 6.4,
+      "t_from_last_key_s": -45.8,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 6.7,
+      "t_from_last_key_s": -45.6,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 7,
+      "t_from_last_key_s": -45.3,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 7.2,
+      "t_from_last_key_s": -45.1,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 7.5,
+      "t_from_last_key_s": -44.8,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 7.7,
+      "t_from_last_key_s": -44.6,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 8,
+      "t_from_last_key_s": -44.3,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 8.3,
+      "t_from_last_key_s": -44,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 8.5,
+      "t_from_last_key_s": -43.8,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 8.8,
+      "t_from_last_key_s": -43.5,
+      "status": 200,
+      "failure": null,
+      "ms": 30
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 9,
+      "t_from_last_key_s": -43.2,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 9.3,
+      "t_from_last_key_s": -43,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 9.5,
+      "t_from_last_key_s": -42.7,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 9.9,
+      "t_from_last_key_s": -42.4,
+      "status": 200,
+      "failure": null,
+      "ms": 35
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 10,
+      "t_from_last_key_s": -42.3,
+      "status": 200,
+      "failure": null,
+      "ms": 42
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 10.3,
+      "t_from_last_key_s": -42,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 10.6,
+      "t_from_last_key_s": -41.7,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 10.9,
+      "t_from_last_key_s": -41.4,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 11.1,
+      "t_from_last_key_s": -41.2,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 11.4,
+      "t_from_last_key_s": -40.9,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 11.6,
+      "t_from_last_key_s": -40.7,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 11.9,
+      "t_from_last_key_s": -40.4,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 12.2,
+      "t_from_last_key_s": -40.1,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 12.4,
+      "t_from_last_key_s": -39.9,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 12.7,
+      "t_from_last_key_s": -39.6,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 12.9,
+      "t_from_last_key_s": -39.4,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 13.2,
+      "t_from_last_key_s": -39.1,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 13.4,
+      "t_from_last_key_s": -38.9,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 13.7,
+      "t_from_last_key_s": -38.6,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 14,
+      "t_from_last_key_s": -38.3,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 14.3,
+      "t_from_last_key_s": -38,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 14.5,
+      "t_from_last_key_s": -37.8,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 14.7,
+      "t_from_last_key_s": -37.5,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 15,
+      "t_from_last_key_s": -37.3,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 15.3,
+      "t_from_last_key_s": -37,
+      "status": 200,
+      "failure": null,
+      "ms": 47
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 15.5,
+      "t_from_last_key_s": -36.8,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 15.8,
+      "t_from_last_key_s": -36.5,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 16,
+      "t_from_last_key_s": -36.3,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 16.4,
+      "t_from_last_key_s": -35.9,
+      "status": 200,
+      "failure": null,
+      "ms": 23
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 16.6,
+      "t_from_last_key_s": -35.7,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 16.8,
+      "t_from_last_key_s": -35.4,
+      "status": 200,
+      "failure": null,
+      "ms": 34
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 17.1,
+      "t_from_last_key_s": -35.2,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 17.3,
+      "t_from_last_key_s": -34.9,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 17.6,
+      "t_from_last_key_s": -34.7,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 17.8,
+      "t_from_last_key_s": -34.4,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 18.1,
+      "t_from_last_key_s": -34.2,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 18.4,
+      "t_from_last_key_s": -33.9,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 18.6,
+      "t_from_last_key_s": -33.7,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 18.9,
+      "t_from_last_key_s": -33.4,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 19.1,
+      "t_from_last_key_s": -33.2,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 19.4,
+      "t_from_last_key_s": -32.9,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 19.6,
+      "t_from_last_key_s": -32.7,
+      "status": 200,
+      "failure": null,
+      "ms": 14
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 19.9,
+      "t_from_last_key_s": -32.4,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 20.1,
+      "t_from_last_key_s": -32.1,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 20.4,
+      "t_from_last_key_s": -31.9,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 20.6,
+      "t_from_last_key_s": -31.6,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 20.9,
+      "t_from_last_key_s": -31.4,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 21.2,
+      "t_from_last_key_s": -31.1,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 21.4,
+      "t_from_last_key_s": -30.9,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 21.7,
+      "t_from_last_key_s": -30.6,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 21.9,
+      "t_from_last_key_s": -30.4,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 22.2,
+      "t_from_last_key_s": -30.1,
+      "status": 200,
+      "failure": null,
+      "ms": 28
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 22.5,
+      "t_from_last_key_s": -29.7,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 22.8,
+      "t_from_last_key_s": -29.5,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 23.1,
+      "t_from_last_key_s": -29.2,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 23.4,
+      "t_from_last_key_s": -28.9,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 23.6,
+      "t_from_last_key_s": -28.7,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 23.9,
+      "t_from_last_key_s": -28.3,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 24.2,
+      "t_from_last_key_s": -28.1,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 24.4,
+      "t_from_last_key_s": -27.8,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 24.7,
+      "t_from_last_key_s": -27.5,
+      "status": 200,
+      "failure": null,
+      "ms": 32
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 25,
+      "t_from_last_key_s": -27.3,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 25.3,
+      "t_from_last_key_s": -27,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 25.6,
+      "t_from_last_key_s": -26.7,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 25.8,
+      "t_from_last_key_s": -26.5,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 26.1,
+      "t_from_last_key_s": -26.2,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 26.4,
+      "t_from_last_key_s": -25.9,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 26.7,
+      "t_from_last_key_s": -25.6,
+      "status": 200,
+      "failure": null,
+      "ms": 31
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 27,
+      "t_from_last_key_s": -25.3,
+      "status": 200,
+      "failure": null,
+      "ms": 15
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 27.3,
+      "t_from_last_key_s": -25,
+      "status": 200,
+      "failure": null,
+      "ms": 16
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 27.6,
+      "t_from_last_key_s": -24.7,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 27.9,
+      "t_from_last_key_s": -24.4,
+      "status": 200,
+      "failure": null,
+      "ms": 27
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 28.3,
+      "t_from_last_key_s": -24,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 28.6,
+      "t_from_last_key_s": -23.7,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 28.9,
+      "t_from_last_key_s": -23.4,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 29.2,
+      "t_from_last_key_s": -23,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 29.6,
+      "t_from_last_key_s": -22.7,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 29.9,
+      "t_from_last_key_s": -22.3,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 30.3,
+      "t_from_last_key_s": -22,
+      "status": 200,
+      "failure": null,
+      "ms": 26
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 30.7,
+      "t_from_last_key_s": -21.6,
+      "status": 200,
+      "failure": null,
+      "ms": 24
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 31,
+      "t_from_last_key_s": -21.3,
+      "status": 200,
+      "failure": null,
+      "ms": 21
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 31.4,
+      "t_from_last_key_s": -20.9,
+      "status": 200,
+      "failure": null,
+      "ms": 17
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 31.7,
+      "t_from_last_key_s": -20.6,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 32,
+      "t_from_last_key_s": -20.2,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 32.4,
+      "t_from_last_key_s": -19.8,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 32.8,
+      "t_from_last_key_s": -19.5,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 33.1,
+      "t_from_last_key_s": -19.2,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 33.5,
+      "t_from_last_key_s": -18.8,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 33.8,
+      "t_from_last_key_s": -18.5,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 34.2,
+      "t_from_last_key_s": -18,
+      "status": 200,
+      "failure": null,
+      "ms": 22
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 34.6,
+      "t_from_last_key_s": -17.7,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 35,
+      "t_from_last_key_s": -17.3,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 35.5,
+      "t_from_last_key_s": -16.8,
+      "status": 200,
+      "failure": null,
+      "ms": 29
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 36,
+      "t_from_last_key_s": -16.3,
+      "status": 200,
+      "failure": null,
+      "ms": 42
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 36.4,
+      "t_from_last_key_s": -15.9,
+      "status": 200,
+      "failure": null,
+      "ms": 18
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 36.9,
+      "t_from_last_key_s": -15.4,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 37.3,
+      "t_from_last_key_s": -14.9,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 37.7,
+      "t_from_last_key_s": -14.6,
+      "status": 200,
+      "failure": null,
+      "ms": 20
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 38.2,
+      "t_from_last_key_s": -14.1,
+      "status": 200,
+      "failure": null,
+      "ms": 19
+    },
+    {
+      "ctx": 1,
+      "t_from_first_key_s": 38.6,
+      "t_from_last_key_s": -13.7,
+      "status": 200,
+      "failure": null,
+      "ms": 25
+    }
+  ],
+  "console_or_page_errors": [
+    "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+  ],
+  "shots": {
+    "mid": "sessions/R08/shots/0029-a02-typing.png",
+    "typed": "sessions/R08/shots/0088-a02-typed.png",
+    "before_leave": "sessions/R08/shots/0091-a02-before-leave.png",
+    "after_return": "sessions/R08/shots/0096-a02-after-return.png"
+  },
+  "events_seq": [
+    10,
+    97
+  ],
+  "load_end": "4.00",
+  "finished": "2026-12-25T15:07:02.183Z",
+  "typed_text": "渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，如今还出水吗？",
+  "text_before_leave": "渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个穿青布衫的女人，怀里抱着一只用蓝花布包得严严实实的匣子。她没有看老蔡，只是望着岸上那棵歪脖子柳树，轻声问了一句：柳树底下那口井，如今还出水吗？",
+  "text_after_return": "渡口的雾是从后半夜起的，等到船工老蔡摸黑去解缆绳，对岸的灯已经一盏也看不见了。\n\n他蹲在跳板上抽完半袋烟，听见上游传来木桨拍水的声音，一下，又一下，不紧不慢，像是有人在数着什么。\n\n“这个钟点还有船？”他自言自语，把烟锅在鞋底上磕了磕。雾里慢慢浮出一只乌篷小船，船头立着个"
+}

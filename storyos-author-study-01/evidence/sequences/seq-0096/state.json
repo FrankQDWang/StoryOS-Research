@@ -1,42 +1,193 @@
 {
- "result": "blocked",
- "blocked": "执行器错误：keyboard.type: Target page, context or browser has been closed",
- "failures": [],
- "page": null,
+ "result": "fail",
+ "blocked": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C1 第一章",
+   "at_op": 1,
+   "expected_excerpt": "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。@C1N1@⟦测绘员在旧仓库的二楼替别人守了一夜的炉火，天就亮了。@C1N2@⟧送信的邮差在晒网的空场边替别人守了一夜的炉火，门在身后合上。@C1N3@",
+   "actual_excerpt": "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。@C1N1@⟦⟧送信的邮差在晒网的空场边替别人守了一夜的炉火，门在身后合上。@C1N3@",
+   "diff": {
+    "at": 36,
+    "expected_length": 104,
+    "actual_length": 72,
+    "expected_only": "测绘员在旧仓库的二楼替别人守了一夜的炉火，天就亮了。@C1N2@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adc0-0c53-7b83-9950-1a9059cbfafc",
+    "frontier": "2",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
+ "page": {
+  "heading": "第一章",
+  "paras": [
+   "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。@C1N1@测绘员在旧仓库的二楼替别人守了一夜的炉火，天就亮了。@C1N2@"
+  ],
+  "para_ids": [
+   "01a2adbf-fa4c-7d33-8f1c-1e9c2bad2e86"
+  ],
+  "cands": [],
+  "editable": "true",
+  "save": {
+   "state": "saved",
+   "text": "",
+   "unsettled": "0",
+   "revision": "01a2adc0-0c53-7b83-9950-1a9059cbfafc",
+   "frontier": "2",
+   "failure": "",
+   "switch_waiting": ""
+  },
+  "notice": "",
+  "announcement": "",
+  "recovery": "",
+  "chapters": [
+   {
+    "id": "01a2adbf-fa4a-76d0-8996-53da85828876",
+    "title": "第一章",
+    "current": true
+   }
+  ],
+  "count": "本章 68 字",
+  "focus": "editor"
+ },
  "oracle": [
   {
    "chapter": "C1",
    "title": "第一章",
    "deleted": false,
-   "expected": "",
-   "confirmed": ""
+   "expected": "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。@C1N1@",
+   "confirmed": "渡口的哑巴在没有路牌的岔口听见有人喊自己的小名，风忽然停了。@C1N1@"
   }
  ],
- "saves": [],
+ "saves": [
+  {
+   "t": 2459,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 4891,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 0
+  },
+  {
+   "t": 7081,
+   "ms": 17,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  },
+  {
+   "t": 7418,
+   "ms": 16,
+   "status": 200,
+   "failure": null,
+   "faulted": false,
+   "tab": 1
+  }
+ ],
  "other_writes": [
   {
-   "t": 395,
+   "t": 267,
    "kind": "/api/v1/anti-forgery-challenges",
    "status": 200,
-   "ms": 14
+   "ms": 9
   },
   {
-   "t": 409,
+   "t": 276,
    "kind": "/api/v1/projects",
    "status": 200,
-   "ms": 30
+   "ms": 19
   },
   {
-   "t": 456,
+   "t": 307,
    "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 318,
+   "kind": "/api/v1/projects/:id/editor-sessions",
    "status": 200,
    "ms": 13
   },
   {
-   "t": 473,
+   "t": 2452,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 2963,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 9
+  },
+  {
+   "t": 2973,
    "kind": "/api/v1/projects/:id/editor-sessions",
    "status": 200,
-   "ms": 19
+   "ms": 9
+  },
+  {
+   "t": 4883,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 7072,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 7134,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 7
+  },
+  {
+   "t": 7141,
+   "kind": "/api/v1/projects/:id/editor-sessions",
+   "status": 200,
+   "ms": 6
+  },
+  {
+   "t": 7411,
+   "kind": "/api/v1/projects/:id/anti-forgery-challenges",
+   "status": 200,
+   "ms": 6
   }
  ],
  "dialogs": [],

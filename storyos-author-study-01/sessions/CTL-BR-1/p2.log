@@ -1,0 +1,7 @@
+started CTL-BR-1
+{"session": "CTL-BR-1", "refusals": [], "sent_at": "2026-12-25T15:01:59Z", "done_at": "2026-12-25T15:02:54Z", "seconds": 55, "timed_out": false}
+CTL-BR-1 neutral-answer.txt done 2026-12-25T15:02:54Z
+CTL-BR-1 01a2ad7c-41e7-75b2-8de1-7a79f2a240f7 author completed answer_recorded attempts=1 [None] [{"input_tokens": 8171, "kind": "reported", "output_tokens": 1081}]
+CTL-BR-1 01a2adb9-1e25-7ff0-ae74-2f63220923b4 author completed answer_recorded attempts=2 [None, None] [{"input_tokens": 8771, "kind": "reported", "output_tokens": 426}, {"input_tokens": 9605, "kind": "reported", "output_tokens": 868}]
+ 
+CTL-BR-1 phase2 complete 2026-12-25T15:02:55Z

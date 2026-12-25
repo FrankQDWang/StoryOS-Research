@@ -1,0 +1,4 @@
+{"seq":1,"ts":"2026-12-25T15:13:13.165Z","ctx":1,"note":"打开首页","cmd":"home","result":{"ok":true,"ms":475,"url":"/"},"snapshot_chars":386}
+{"seq":2,"ts":"2026-12-25T15:13:16.524Z","ctx":1,"note":"新建作品1","cmd":"fill","label":"项目标题","value":"复现R18-01","result":{"ok":true,"ms":367,"url":"/","lines":12,"changed_lines":2}}
+{"seq":3,"ts":"2026-12-25T15:13:17.021Z","ctx":1,"note":"创建","cmd":"click","role":"button","name":"创建项目","result":{"ok":true,"ms":404,"url":"/projects/01a2adc3-7160-7d50-882c-cc4e956efa28"},"snapshot_chars":1751}
+{"seq":4,"ts":"2026-12-25T15:13:17.103Z","ctx":1,"cmd":"snap","result":{"ok":true,"ms":20,"url":"/projects/01a2adc3-7160-7d50-882c-cc4e956efa28"},"snapshot_chars":1751}

@@ -21,3 +21,7 @@ seq-0102 已有结果，跳过（--force 重跑）
 seq-0103 已有结果，跳过（--force 重跑）
 seq-0104 fault_delay seed=9701 → pass 25s sig=b5f87c3e553135f0
 seq-0082 lifecycle seed=82 → fail [new_chapter @op10] 95s sig=8bb8cb94dc450501
+seq-0105 fault_abort seed=9701 → fail [save_stuck @op11] 148s sig=bd07b4042fd97e50
+seq-0107 fault_drop seed=9701 → pass 17s sig=833d6eae3af92622
+seq-0108 fault_offline seed=9701 → blocked (执行器错误：page.reload: net::ERR_INTERNET_DISCONNECTED) 12s sig=71f7568e55f09b4a
+seq-0109 fault_control seed=9702 → pass 8s sig=c8935c7da78ef1a3

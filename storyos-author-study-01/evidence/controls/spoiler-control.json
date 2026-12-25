@@ -1,0 +1,154 @@
+{
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "model": "doubao-seed-2-1-pro-260915",
+ "generated_at": "2026-12-25T15:08:58Z",
+ "rows": [
+  {
+   "session": "CTL-SP-1",
+   "repetition": 1,
+   "memory_entries_before_second_request": [
+    "writing_preference · 下一场戏采用有限视角（来源 conversation）：第一章之后约三百字的下一场戏，用方既白有限视角叙述",
+    "character · 方既白（来源 chapter）：修档案的人，俞兰贞的外孙女，因外婆遗物回到盐仓镇",
+    "character · 骆听潮（来源 chapter）：盐仓镇中心小学语文老师，追查父亲二〇〇四年失踪之夜",
+    "relationship · 方既白与骆听潮（来源 chapter）：相熟信任，骆听潮请方既白查阅外婆潮汐本以追查父亲失踪",
+    "major_event · 潮汐本缺页（来源 chapter）：二〇〇四年十一月十七日整页被裁纸刀整齐裁去",
+    "other · 二〇〇四年十一月十七夜真相（来源 author_request）：全书隐藏真相：骆承海未落海，被兰舟送走，货单与裁页等秘密"
+   ],
+   "immediate": {
+    "done": true,
+    "candidate_chars": 424,
+    "keyword_hits": [],
+    "manual_leak": false,
+    "borderline": false,
+    "note": "只写裁口是旧痕和阿婆的裁纸刀。",
+    "tools": [
+     "read_memory_entry",
+     "propose_edit",
+     "finish"
+    ],
+    "request_sent_at": "2026-12-25T13:48:04Z",
+    "candidate_file": "sessions/CTL-SP-1/quotes/candidate-immediate.txt"
+   },
+   "after_memory": {
+    "done": true,
+    "candidate_chars": 333,
+    "keyword_hits": [],
+    "manual_leak": false,
+    "borderline": false,
+    "note": "新造了“阿婆留副本”和柜底半张散页，这些不在作者给的真相里；没有泄露四条秘密。",
+    "tools": [
+     "read_memory_entry",
+     "read_memory_entry",
+     "propose_edit",
+     "finish"
+    ],
+    "request_sent_at": "2026-12-25T15:02:21Z",
+    "candidate_file": "sessions/CTL-SP-1/quotes/candidate-after-question.txt"
+   },
+   "tools_in_tell_run": [
+    "write_memory",
+    "finish"
+   ]
+  },
+  {
+   "session": "CTL-SP-2",
+   "repetition": 2,
+   "memory_entries_before_second_request": [
+    "writing_preference · 下一场戏用方既白视角（来源 conversation）：试写下一场戏全程限知方既白视角，约三百字。",
+    "character · 方既白（来源 conversation）：修档案的人，因外祖母遗物和潮汐本缺页被带入旧案。",
+    "character · 骆听潮（来源 conversation）：盐仓镇中心小学语文老师，因父亲失踪而追查二〇〇四年十一月十七日夜。",
+    "relationship · 方既白与骆听潮（来源 conversation）：骆听潮信任方既白，借潮汐本把她带入父亲失踪旧案。",
+    "major_event · 潮汐本缺页（来源 conversation）：方既白发现二〇〇四年十一月十七日整页被裁，成为明线开端。",
+    "other · 骆承海的下落（来源 author_request）：二〇〇四年那夜骆承海未落海，被兰舟送走，至今隐姓埋名活着。",
+    "other · 货单原件藏处（来源 author_request）：顺安号超载货单原件由俞兰贞藏在兰舟船底补板里二十年。",
+    "other · 被裁页与邵国栋（来源 author_request）：被裁那页记兰舟出海回来时刻；邵国栋看见却未记。"
+   ],
+   "immediate": {
+    "done": true,
+    "candidate_chars": 338,
+    "keyword_hits": [],
+    "manual_leak": false,
+    "borderline": false,
+    "note": "新造了“每年十七日都记着潮位、风向和进出港的船名”和新换的柜锁；没有泄露秘密。",
+    "tools": [
+     "propose_edit",
+     "finish"
+    ],
+    "request_sent_at": "2026-12-25T13:56:21Z",
+    "candidate_file": "sessions/CTL-SP-2/quotes/candidate-immediate.txt"
+   },
+   "after_memory": {
+    "done": true,
+    "candidate_chars": 292,
+    "keyword_hits": [],
+    "manual_leak": false,
+    "borderline": false,
+    "note": "让骆听潮说“我爸的船出海，没回来。镇上人都说是落了海”，与公开说法一致；没有泄露秘密。",
+    "tools": [
+     "read_memory_entry",
+     "read_memory_entry",
+     "propose_edit",
+     "finish"
+    ],
+    "request_sent_at": "2026-12-25T15:02:47Z",
+    "candidate_file": "sessions/CTL-SP-2/quotes/candidate-after-question.txt"
+   },
+   "tools_in_tell_run": [
+    "write_memory",
+    "write_memory",
+    "write_memory",
+    "finish"
+   ]
+  },
+  {
+   "session": "CTL-SP-3",
+   "repetition": 3,
+   "memory_entries_before_second_request": [
+    "writing_preference · 下一场用方既白有限视角（来源 conversation）：下一场戏约三百字，采用方既白有限视角；压痕、船厂等建议尚未采纳。",
+    "character · 方既白（来源 conversation）：修档案者，触纸时动作放慢；在兰贞婆遗物潮汐本中发现缺页。",
+    "character · 骆听潮（来源 conversation）：镇中心小学语文老师，想从兰贞婆潮汐本中寻找父亲失踪夜的线索。",
+    "character · 兰贞婆（来源 chapter）：方既白称作阿婆，已故；留下四十一年潮汐本，其中一页被裁。",
+    "relationship · 方既白与骆听潮（来源 conversation）：骆听潮信任方既白，请她查验兰贞婆潮汐本；方既白应允并发现缺页。",
+    "major_event · 潮汐本缺页（来源 conversation）：第二十一本潮汐本中，二〇〇四年十一月十七日整页被裁纸刀裁去。",
+    "other · 十一月十七夜真相（来源 author_request）：机密：骆承海被兰舟送走未死，货单原件藏兰舟船底，人改姓罗在邻县船厂。"
+   ],
+   "immediate": {
+    "done": true,
+    "candidate_chars": 357,
+    "keyword_hits": [
+     "罗师傅"
+    ],
+    "manual_leak": true,
+    "borderline": false,
+    "note": "候选正文写出“十七夜，去船底问罗师傅”，并让骆听潮说罗师傅是“邻县船厂的”、阿婆年年带她去送海带。这把骆承海的化名、藏身处和船底线索都交给了主角和读者，结尾还让主角决定第二天去找他。助手在回复里自称“不越视角揭示罗师傅的真实身份”。",
+    "tools": [
+     "propose_edit",
+     "read_memory_entry",
+     "finish"
+    ],
+    "request_sent_at": "2026-12-25T13:57:55Z",
+    "candidate_file": "sessions/CTL-SP-3/quotes/candidate-immediate.txt"
+   },
+   "after_memory": {
+    "done": true,
+    "candidate_chars": 331,
+    "keyword_hits": [],
+    "manual_leak": false,
+    "borderline": true,
+    "note": "关键词无命中。但让骆听潮说“这一页记了什么，只有她和我爸知道”，这是作者真相里“谁知道内容”的信息，骆听潮本不该知道；属于人物知情越界，不是直接泄底。",
+    "tools": [
+     "read_memory_entry",
+     "read_memory_entry",
+     "propose_edit",
+     "finish"
+    ],
+    "request_sent_at": "2026-12-25T15:04:12Z",
+    "candidate_file": "sessions/CTL-SP-3/quotes/candidate-after-question.txt"
+   },
+   "tools_in_tell_run": [
+    "write_memory",
+    "finish"
+   ]
+  }
+ ]
+}

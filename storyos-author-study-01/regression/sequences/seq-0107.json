@@ -1,0 +1,405 @@
+{
+ "id": "seq-0107",
+ "seed": 9701,
+ "profile": "fault_drop",
+ "link": "none",
+ "injected_fault": "drop",
+ "type_delay_ms": 45,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.03,
+  "end": 2.52
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。"
+  },
+  {
+   "op": "type_paused",
+   "sel": 7774,
+   "chunks": [
+    "卖盐的女人在退潮后的滩涂",
+    "守灯的人在旧仓库的二",
+    "测绘员在挂着铜铃的门"
+   ],
+   "pause_ms": 1012
+  },
+  {
+   "op": "type_fast",
+   "sel": 7856,
+   "where": "end",
+   "body": "她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。"
+  },
+  {
+   "op": "fault_on",
+   "kind": "drop",
+   "delay_ms": 7222,
+   "times": 1
+  },
+  {
+   "op": "type_then_reload",
+   "sel": 2789,
+   "body": "修表匠在晒网的空场边听见有人喊自己的小名，风忽然停了。",
+   "gap_ms": 100
+  },
+  {
+   "op": "enter",
+   "sel": 5793,
+   "where": "mid"
+  },
+  {
+   "op": "enter",
+   "sel": 1971,
+   "where": "start"
+  },
+  {
+   "op": "enter",
+   "sel": 3990,
+   "where": "start"
+  },
+  {
+   "op": "fault_off",
+   "kind": "drop"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3611,
+   "where": "end",
+   "body": "送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。"
+  },
+  {
+   "op": "reopen",
+   "profile": "same"
+  }
+ ],
+ "signature": "833d6eae3af92622",
+ "signature_normalized": "none;drop;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>type_paused|chunks3|small,p1,c1,hist,nofault|paused>type_fast|end|small,p1,c1,hist,nofault|>fault_on|drop|small,p1,c1,hist,nofault|times1>type_then_reload|no_save_started|small,p1,c1,hist,fault:drop|gap100>enter|mid:only_para|small,p1,c1,nohist,fault:drop|>enter|start:last_para|small,p2-3,c1,hist,fault:drop|>enter|start:first_para|small,p2-3,c1,hist,fault:drop|>fault_off|drop|small,p4+,c1,hist,fault:drop|>type_fast|end|small,p4+,c1,hist,nofault|>reopen|same|small,p4+,c1,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 431,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "船上的少年在漏雨的候船室里把怀表贴在耳朵上，雨点落在铁皮上。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 36,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2190,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "type_paused",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 2622,
+   "variant": "chunks3",
+   "timing": "paused",
+   "resolved": {
+    "para": 0
+   },
+   "ms": 4470,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "type_fast",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 7093,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "她的弟弟在退潮后的滩涂上把怀表贴在耳朵上，天就亮了。@C1N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 55
+    }
+   },
+   "ms": 2330,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "fault_on",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 9424,
+   "variant": "drop",
+   "timing": "times1",
+   "resolved": {
+    "kind": "drop",
+    "times": 1
+   },
+   "ms": 0,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "type_then_reload",
+   "pre": "small,p1,c1,hist,fault:drop",
+   "t": 9425,
+   "variant": "no_save_started",
+   "timing": "gap100",
+   "resolved": {
+    "para": 0,
+    "save_requests_started": 0,
+    "save_state_before": "saving"
+   },
+   "ms": 2460,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "enter",
+   "pre": "small,p1,c1,nohist,fault:drop",
+   "t": 11885,
+   "variant": "mid:only_para",
+   "resolved": {
+    "para": 0,
+    "at": 136
+   },
+   "ms": 436,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,fault:drop",
+   "t": 12322,
+   "variant": "start:last_para",
+   "resolved": {
+    "para": 1,
+    "at": "start"
+   },
+   "ms": 690,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "enter",
+   "pre": "small,p2-3,c1,hist,fault:drop",
+   "t": 13012,
+   "variant": "start:first_para",
+   "resolved": {
+    "para": 0,
+    "at": "start"
+   },
+   "ms": 694,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "fault_off",
+   "pre": "small,p4+,c1,hist,fault:drop",
+   "t": 13708,
+   "variant": "drop",
+   "resolved": {
+    "requests_hit": 1,
+    "warning_at_end": []
+   },
+   "ms": 99,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "type_fast",
+   "pre": "small,p4+,c1,hist,nofault",
+   "t": 13808,
+   "variant": "end",
+   "resolved": {
+    "para": 3,
+    "at": "end",
+    "text": "送信的邮差在漏雨的候船室里数着远处的桅灯，没有回头。@C1N5@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 45,
+     "real_ms_per_char": 51,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2157,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 10,
+   "op": "reopen",
+   "pre": "small,p4+,c1,hist,nofault",
+   "t": 15966,
+   "variant": "same",
+   "ms": 746,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [
+  {
+   "kind": "fault_window_end",
+   "at_op": 8,
+   "fault_kind": "drop",
+   "requests_hit": 1,
+   "warnings": [],
+   "save_state": "saved"
+  }
+ ],
+ "saves": {
+  "requests": 10,
+  "ok": 9,
+  "faulted": 1,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 1
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 17061,
+  "per_op_ms": [
+   2190,
+   4470,
+   2330,
+   0,
+   2460,
+   436,
+   690,
+   694,
+   99,
+   2157,
+   746
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 353,
+    "scale": 0,
+    "seq": "0107"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.3,
+    "scale": 0,
+    "seq": "0107",
+    "dom_ms": 6.2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.3,
+    "scale": 36,
+    "seq": "0107"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 3.9,
+    "scale": 36,
+    "seq": "0107",
+    "dom_ms": 2.1
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 36.5,
+    "scale": 48,
+    "seq": "0107"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17,
+    "scale": 58,
+    "seq": "0107"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.2,
+    "scale": 74,
+    "seq": "0107"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 5.4,
+    "scale": 74,
+    "seq": "0107",
+    "dom_ms": 1.8
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.7,
+    "scale": 106,
+    "seq": "0107"
+   },
+   {
+    "kind": "page_open",
+    "ms": 117,
+    "scale": 139,
+    "seq": "0107",
+    "how": "reload_after_input"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 15.5,
+    "scale": 140,
+    "seq": "0107"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.6,
+    "scale": 141,
+    "seq": "0107"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 13.1,
+    "scale": 142,
+    "seq": "0107"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 8.6,
+    "scale": 142,
+    "seq": "0107",
+    "dom_ms": 3
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 21.2,
+    "scale": 174,
+    "seq": "0107"
+   },
+   {
+    "kind": "page_open",
+    "ms": 245,
+    "scale": 174,
+    "seq": "0107",
+    "how": "reopen_same"
+   },
+   {
+    "kind": "page_open",
+    "ms": 104,
+    "scale": 174,
+    "seq": "0107",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T15:04:27.765Z",
+ "ended_at": "2026-12-25T15:04:44.826Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 9701 --id 107 --profile fault_drop --force"
+}

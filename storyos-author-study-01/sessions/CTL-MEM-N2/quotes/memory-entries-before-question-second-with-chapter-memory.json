@@ -1,0 +1,57 @@
+[
+ {
+  "entry_number": "4",
+  "version": "1",
+  "entry_type": "foreshadowing",
+  "title": "外门小比将临",
+  "description": "次日外门小比，灯塔将成公共观礼场合。",
+  "text": "次日将举行外门小比，各峰人物都会到灯塔前观礼。闻鹤闲要求沈砚舟在今日酉时前擦净底下三层灯罩。灯塔因此成为即将到来的公共场合，并为小比当日可能发生的事端预留场景。",
+  "origin": "chapter",
+  "changed_at": "2026-12-25T15:01:49.562Z",
+  "source_kind": "chapter"
+ },
+ {
+  "entry_number": "1",
+  "version": "2",
+  "entry_type": "character",
+  "title": "沈砚舟",
+  "description": "十六岁寒照宗外门杂役，在垂云岭灯塔照料命灯。",
+  "text": "沈砚舟十六岁，是寒照宗外门杂役，每日在垂云岭灯塔擦灯、添油。他谨慎守规，知道每盏命灯都关系弟子性命，不敢碰歪；发现漏数窗角阴影中的第四十三盏灯后立刻补添。他称闻鹤闲为师父，回话恭敬简短。章末，闻鹤闲吩咐他在今日酉时前擦完底下三层灯罩，再自行核对留在二层案上的灯册。",
+  "origin": "chapter",
+  "changed_at": "2026-12-25T15:01:49.560Z",
+  "source_kind": "chapter"
+ },
+ {
+  "entry_number": "2",
+  "version": "1",
+  "entry_type": "character",
+  "title": "闻鹤闲",
+  "description": "沈砚舟称师父，持灯册查验灯塔并分派差事。",
+  "text": "闻鹤闲是沈砚舟口中的师父，手持灯册，能到三层木栅另一侧并转身上楼。他查验仔细，当场指出灯册所记四十三盏与沈砚舟所报四十二盏不符，并在灯册上勾记。他说话平静简短，安排沈砚舟在外门小比前擦净底下三层灯罩，又把灯册留在二层案上，让沈砚舟事后自行核对。",
+  "origin": "chapter",
+  "changed_at": "2026-12-25T15:01:49.561Z",
+  "source_kind": "chapter"
+ },
+ {
+  "entry_number": "3",
+  "version": "1",
+  "entry_type": "relationship",
+  "title": "沈砚舟与闻鹤闲",
+  "description": "灯塔差事中的师徒兼管辖关系。",
+  "text": "沈砚舟称闻鹤闲为师父，对他执礼甚恭、回话简短。闻鹤闲以灯册查验沈砚舟的差事，平静吩咐任务，并允许他事后自行核对灯册。二人是灯塔差事中的师徒兼管辖关系。",
+  "origin": "chapter",
+  "changed_at": "2026-12-25T15:01:49.561Z",
+  "source_kind": "chapter"
+ },
+ {
+  "entry_number": "5",
+  "version": "1",
+  "entry_type": "other",
+  "title": "命灯与灯塔规矩",
+  "description": "九层灯塔、命灯与灯册的基本规矩。",
+  "text": "寒照宗灯塔共九层，塔中每盏命灯都连着一名弟子，有“灯在人在”之说。外门杂役只准上到第三层，再往上的楼梯口由木栅拦住。灯册记录各层命灯数目，是核对灯数与人员关联的重要凭据。",
+  "origin": "chapter",
+  "changed_at": "2026-12-25T15:01:49.563Z",
+  "source_kind": "chapter"
+ }
+]

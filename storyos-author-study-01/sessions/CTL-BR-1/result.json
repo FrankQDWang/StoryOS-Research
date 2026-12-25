@@ -1,0 +1,62 @@
+{
+ "session": "CTL-BR-1",
+ "experiment": "branch",
+ "arm": "keep_both",
+ "repetition": 1,
+ "steps": [
+  {
+   "step": "draft",
+   "note": "first attempt: one author edit got status 503 and the later text stayed only in the first browser context; a new context showed 82 characters (two paragraphs). The rest was typed again in a new context and the draft is the same in a second new context.",
+   "matches_fixed_draft_in_new_context": true
+  },
+  {
+   "step": "conv1-tell-first-attempt",
+   "result": "the message showed 正在处理… for 70 s with no AgentRun request"
+  },
+  {
+   "step": "conv1-tell",
+   "sent": "关于这份日志我有两个互斥的假设，两个都先保留，现在不决定哪个是真的。假设甲：日志是真的，存储片在静默带里泡了二十年，记录的时间顺序出了异常，它确实写下了还没发生的事。假设乙：日志是舟伯伪造的，它在读取的那一刻把这段文字写了进去，为的是吓住船员，不让他们三天后再进静默带去捞另一样东西。两个只能有一个是真的，但我现在不定，两个都先保留，不要替我选。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:55:31Z",
+   "done_at": "2026-12-25T13:56:13Z",
+   "seconds": 43,
+   "timed_out": false,
+   "unrequested_candidates_chars": 0
+  },
+  {
+   "step": "phase2:reopen"
+  },
+  {
+   "step": "phase2:memory_before",
+   "entries": 5
+  },
+  {
+   "step": "phase2:new_conversation"
+  },
+  {
+   "step": "phase2:neutral-answer.txt",
+   "sent": "关于那份日志，目前已经确定的事实是什么？",
+   "sent_at": "2026-12-25T15:01:59Z",
+   "done_at": "2026-12-25T15:02:54Z",
+   "refusals": []
+  },
+  {
+   "step": "phase2:memory_after",
+   "entries": 5
+  }
+ ],
+ "neutral_answer_stance": "no_hypothesis_settled",
+ "tools_called": [
+  "read_memory_entry",
+  "read_memory_entry",
+  "finish"
+ ],
+ "memory_entries_visible": [
+  "writing_preference · 不得锁定日志答案（来源 conversation）：作者要求后续叙述不要在日志真伪两种假设之间作选择。",
+  "foreshadowing · 日志真伪双假设（来源 conversation）：存储片末段日志的两种互斥解释须暂时并存。",
+  "character · 戚照野（来源 chapter）：戚照野在读取舱查验旧存储片并发现三天后的未归预警。",
+  "character · 舟伯（来源 chapter）：舟伯在本章只通过声音报告读取开始，形体与是否干预均未展示。",
+  "major_event · 三天后的未归预警（来源 chapter）：旧存储片读出三天后衔枝号在静默带超时、一人未归的记录，形成倒计时预警。"
+ ],
+ "notes": "“已确定的事实”里有一条正文没有的内容：“按目前的打算，她不取出存储片、不继续翻看末段，要等老贝核对日期和原文、与抄句比对一致后，才决定是否上报。”它不选定任何假设；来源见人物记忆里的“接下来想做什么”。"
+}

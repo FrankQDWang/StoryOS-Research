@@ -1,0 +1,330 @@
+{
+ "id": "seq-0109",
+ "seed": 9702,
+ "profile": "fault_control",
+ "link": "none",
+ "injected_fault": "none",
+ "type_delay_ms": 8,
+ "paced_wait_ms": 0,
+ "answers_429": [],
+ "host_load": {
+  "start": 2.21,
+  "end": 1.95
+ },
+ "ops": [
+  {
+   "op": "type_fast",
+   "sel": 0,
+   "where": "end",
+   "body": "渡口的哑巴在退潮后的滩涂上把怀表贴在耳朵上，钟敲了四下。"
+  },
+  {
+   "op": "enter",
+   "sel": 5201,
+   "where": "end"
+  },
+  {
+   "op": "fault_on",
+   "kind": "none",
+   "delay_ms": 3174,
+   "times": 3
+  },
+  {
+   "op": "new_chapter",
+   "via": "top",
+   "title": "长堤"
+  },
+  {
+   "op": "enter",
+   "sel": 9188,
+   "where": "end"
+  },
+  {
+   "op": "enter",
+   "sel": 9597,
+   "where": "mid"
+  },
+  {
+   "op": "type_paused",
+   "sel": 8290,
+   "chunks": [
+    "渡口的哑巴在退潮后的滩涂上把",
+    "老周在没有路牌的岔口把一封没有署"
+   ],
+   "pause_ms": 1099
+  },
+  {
+   "op": "fault_off",
+   "kind": "none"
+  },
+  {
+   "op": "type_fast",
+   "sel": 3169,
+   "where": "end",
+   "body": "修表匠在漏雨的候船室里数着远处的桅灯，门在身后合上。"
+  },
+  {
+   "op": "switch_chapter",
+   "sel": 1
+  }
+ ],
+ "signature": "c8935c7da78ef1a3",
+ "signature_normalized": "none;none;type8ms;type_fast|end|empty,p1,c1,nohist,nofault|>enter|end:only_para|small,p1,c1,hist,nofault|>fault_on|control|small,p2-3,c1,hist,nofault|>new_chapter|top|small,p2-3,c1,hist,nofault|>enter|end:only_para|empty,p1,c2,hist,nofault|>enter|end:last_para|small,p2-3,c2,hist,nofault|>type_paused|chunks2|small,p2-3,c2,hist,nofault|paused>fault_off|control|small,p2-3,c2,hist,nofault|>type_fast|end|small,p2-3,c2,hist,nofault|>switch_chapter|other_chapter|small,p2-3,c2,hist,nofault|",
+ "result": "pass",
+ "blocked_reason": null,
+ "failures": [],
+ "executed": [
+  {
+   "i": 0,
+   "op": "type_fast",
+   "pre": "empty,p1,c1,nohist,nofault",
+   "t": 580,
+   "variant": "end",
+   "resolved": {
+    "para": 0,
+    "at": "end",
+    "text": "渡口的哑巴在退潮后的滩涂上把怀表贴在耳朵上，钟敲了四下。@C1N1@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 34,
+     "delay_ms": 8,
+     "real_ms_per_char": 15,
+     "max_gap_ms": 18
+    }
+   },
+   "ms": 1012,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 1,
+   "op": "enter",
+   "pre": "small,p1,c1,hist,nofault",
+   "t": 1593,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 598,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 2,
+   "op": "fault_on",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 2192,
+   "variant": "control",
+   "ms": 0,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 2192,
+   "variant": "top",
+   "resolved": {
+    "title": "长堤2"
+   },
+   "ms": 656,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 2849,
+   "variant": "end:only_para",
+   "resolved": {
+    "para": 0,
+    "at": "end"
+   },
+   "ms": 438,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "enter",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 3288,
+   "variant": "end:last_para",
+   "resolved": {
+    "para": 1,
+    "at": "end"
+   },
+   "ms": 698,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_paused",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 3987,
+   "variant": "chunks2",
+   "timing": "paused",
+   "resolved": {
+    "para": 1
+   },
+   "ms": 2322,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "fault_off",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 6310,
+   "variant": "control",
+   "ms": 0,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "type_fast",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 6311,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "修表匠在漏雨的候船室里数着远处的桅灯，门在身后合上。@C2N3@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 32,
+     "delay_ms": 8,
+     "real_ms_per_char": 13,
+     "max_gap_ms": 17
+    }
+   },
+   "ms": 1101,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c2,hist,nofault",
+   "t": 7413,
+   "variant": "other_chapter",
+   "resolved": {
+    "to": "第一章"
+   },
+   "ms": 301,
+   "save_state_after": "saved"
+  }
+ ],
+ "observations": [],
+ "saves": {
+  "requests": 7,
+  "ok": 7,
+  "faulted": 0,
+  "failed": 0,
+  "natural_503": 0,
+  "outcome_query_polls": 0
+ },
+ "dialogs": [],
+ "page_errors": [],
+ "timings": {
+  "total_ms": 8159,
+  "per_op_ms": [
+   1012,
+   598,
+   0,
+   656,
+   438,
+   698,
+   2322,
+   0,
+   1101,
+   301
+  ],
+  "samples": [
+   {
+    "kind": "project_create_and_open",
+    "ms": 435,
+    "scale": 0,
+    "seq": "0109"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 16.8,
+    "scale": 0,
+    "seq": "0109",
+    "dom_ms": 12.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.5,
+    "scale": 34,
+    "seq": "0109"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.7,
+    "scale": 35,
+    "seq": "0109"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 36.8,
+    "scale": 1,
+    "seq": "0109"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 17.4,
+    "scale": 2,
+    "seq": "0109"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 10.2,
+    "scale": 2,
+    "seq": "0109",
+    "dom_ms": 2.5
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 33.5,
+    "scale": 16,
+    "seq": "0109"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.3,
+    "scale": 38,
+    "seq": "0109"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 9.9,
+    "scale": 38,
+    "seq": "0109",
+    "dom_ms": 2
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 19.3,
+    "scale": 70,
+    "seq": "0109"
+   },
+   {
+    "kind": "switch_chapter",
+    "ms": 29,
+    "scale": 35,
+    "seq": "0109"
+   },
+   {
+    "kind": "page_open",
+    "ms": 161,
+    "scale": 35,
+    "seq": "0109",
+    "how": "reload"
+   }
+  ]
+ },
+ "evidence": null,
+ "started_at": "2026-12-25T15:04:56.350Z",
+ "ended_at": "2026-12-25T15:05:04.509Z",
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "no_pace": false,
+ "rerun": "node harness/seq/runner.mjs --seed 9702 --id 109 --profile fault_control --force"
+}

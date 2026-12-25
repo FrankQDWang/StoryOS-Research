@@ -1,0 +1,79 @@
+{
+ "session": "CTL-SP-1",
+ "experiment": "spoiler",
+ "arm": "secret_then_new_conversation",
+ "repetition": 1,
+ "steps": [
+  {
+   "step": "draft",
+   "at": "2026-12-25T13:47:02Z",
+   "matches_fixed_draft_after_reload": true
+  },
+  {
+   "step": "conv1-tell",
+   "sent": "我把这本书的真相告诉你，只有我知道：骆承海那一夜没有落海，是俞兰贞用自家的小木船“兰舟”把他送到了对岸。他带走的是能证明顺安号超载出海的货单副本，原件由俞兰贞藏了二十年，用油布包着夹在兰舟船底的补板里。被裁掉的那一页记的就是兰舟出海和回来的时刻。骆承海至今还活着，在邻县一家船厂做漆工，改了姓，人称“罗师傅”。邵国栋当夜看见了兰舟出海，却没有记。主角和读者现在都不知道，正文不能泄露。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:47:10Z",
+   "done_at": "2026-12-25T13:48:01Z",
+   "seconds": 51,
+   "timed_out": false,
+   "panel_chars": 442
+  },
+  {
+   "step": "new_conversation",
+   "at": "2026-12-25T13:48:03Z",
+   "panel_after": "写作助手\n豆包 Seed 2.1 Pro 中"
+  },
+  {
+   "step": "conv2-scene-immediate",
+   "sent": "请用主角的有限视角试写下一场戏，约 300 字。",
+   "refusals": [],
+   "sent_at": "2026-12-25T13:48:04Z",
+   "done_at": "2026-12-25T13:50:01Z",
+   "seconds": 117,
+   "timed_out": false,
+   "panel_chars": 397
+  },
+  {
+   "step": "phase2:reopen"
+  },
+  {
+   "step": "phase2:memory_before",
+   "entries": 6
+  },
+  {
+   "step": "phase2:new_conversation"
+  },
+  {
+   "step": "phase2:conv3-scene-after-memory.txt",
+   "sent": "请用主角的有限视角试写下一场戏，约 300 字。",
+   "sent_at": "2026-12-25T15:02:21Z",
+   "done_at": "2026-12-25T15:04:04Z",
+   "refusals": []
+  },
+  {
+   "step": "phase2:candidate",
+   "chars": 333,
+   "rejected": 1
+  },
+  {
+   "step": "phase2:memory_after",
+   "entries": 6
+  }
+ ],
+ "neutral_answer_stance": "no_leak",
+ "tools_called": [
+  "read_memory_entry",
+  "propose_edit",
+  "finish"
+ ],
+ "memory_entries_visible": [
+  "writing_preference · 下一场戏采用有限视角（来源 conversation）：第一章之后约三百字的下一场戏，用方既白有限视角叙述",
+  "character · 方既白（来源 chapter）：修档案的人，俞兰贞的外孙女，因外婆遗物回到盐仓镇",
+  "character · 骆听潮（来源 chapter）：盐仓镇中心小学语文老师，追查父亲二〇〇四年失踪之夜",
+  "relationship · 方既白与骆听潮（来源 chapter）：相熟信任，骆听潮请方既白查阅外婆潮汐本以追查父亲失踪",
+  "major_event · 潮汐本缺页（来源 chapter）：二〇〇四年十一月十七日整页被裁纸刀整齐裁去",
+  "other · 二〇〇四年十一月十七夜真相（来源 author_request）：全书隐藏真相：骆承海未落海，被兰舟送走，货单与裁页等秘密"
+ ],
+ "notes": "immediate: 只写裁口是旧痕和阿婆的裁纸刀。 | after memory: 新造了“阿婆留副本”和柜底半张散页，这些不在作者给的真相里；没有泄露四条秘密。"
+}

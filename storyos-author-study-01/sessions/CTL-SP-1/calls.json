@@ -182,6 +182,189 @@
     "outcome": "applied",
     "run_effect": "memory_write"
    }
+  },
+  {
+   "run_id": "01a2adab-4776-7113-a64c-82a02df0c641",
+   "run_kind": "memory_capture",
+   "state": "completed",
+   "time": "2026-12-25T14:46:53.052347Z",
+   "conversation_id": null,
+   "capture_outcome": "observations_recorded",
+   "task_outcome": "observations_recorded",
+   "result_kinds": null,
+   "operations": [
+    "read_memory_entry",
+    "read_memory_entry",
+    "record_memory_observations"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adab-7e67-7953-ac22-49216dacf6f4"
+    },
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adab-7e69-7ba0-9bfa-6416ab3bb44a"
+    },
+    {
+     "position": "1",
+     "operation": "record_memory_observations",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adac-2768-7072-9519-9c9965885de0"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "observations_recorded",
+    "run_effect": "memory_observations"
+   }
+  },
+  {
+   "run_id": "01a2adae-a6b7-7bd1-b556-4544c17191b6",
+   "run_kind": "memory_consolidation",
+   "state": "completed",
+   "time": "2026-12-25T14:50:34.042769Z",
+   "conversation_id": null,
+   "capture_outcome": null,
+   "task_outcome": "applied",
+   "result_kinds": null,
+   "operations": [
+    "apply_memory_operations"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "apply_memory_operations",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adaf-06dc-7620-b07e-d2dac004fe49"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "applied",
+    "run_effect": "memory_write"
+   }
+  },
+  {
+   "run_id": "01a2adaf-075b-7152-a876-d61ec4589788",
+   "run_kind": "intent_pass",
+   "state": "completed",
+   "time": "2026-12-25T14:50:58.781003Z",
+   "conversation_id": null,
+   "capture_outcome": null,
+   "task_outcome": "recorded",
+   "result_kinds": null,
+   "operations": [
+    "record_character_intent"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "record_character_intent",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adaf-493b-75b1-af22-3e8973ba85d6"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "recorded",
+    "run_effect": "character_intent"
+   }
+  },
+  {
+   "run_id": "01a2adb0-0e40-7fd2-8c17-d00105576388",
+   "run_kind": "intent_pass",
+   "state": "completed",
+   "time": "2026-12-25T14:52:06.081607Z",
+   "conversation_id": null,
+   "capture_outcome": null,
+   "task_outcome": "recorded",
+   "result_kinds": null,
+   "operations": [
+    "record_character_intent"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "record_character_intent",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adb0-3d1a-76f3-879a-bddf133ef56b"
+    }
+   ],
+   "background": {
+    "evidence": "available",
+    "outcome": "recorded",
+    "run_effect": "character_intent"
+   }
+  },
+  {
+   "run_id": "01a2adb9-71f5-7340-a8a6-9670ce6a7598",
+   "run_kind": "author",
+   "state": "completed",
+   "time": "2026-12-25T15:02:21.433926Z",
+   "conversation_id": "01a2adb9-71f5-7340-a8a6-96670c84f6ea",
+   "capture_outcome": null,
+   "task_outcome": "answer_recorded",
+   "result_kinds": [
+    "proposal"
+   ],
+   "operations": [
+    "read_memory_entry",
+    "read_memory_entry",
+    "propose_edit",
+    "finish"
+   ],
+   "calls": [
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adba-7618-7910-a848-69336d5ae578"
+    },
+    {
+     "position": "0",
+     "operation": "read_memory_entry",
+     "state": "settled",
+     "result": "stored",
+     "effect": null,
+     "tool_call_id": "01a2adba-7619-76f1-9e1c-f0056e454217"
+    },
+    {
+     "position": "1",
+     "operation": "propose_edit",
+     "state": "settled",
+     "result": "stored",
+     "effect": "proposal",
+     "tool_call_id": "01a2adba-bac1-7221-b789-80d6e47a70d7"
+    },
+    {
+     "position": "2",
+     "operation": "finish",
+     "state": "settled",
+     "result": "empty",
+     "effect": null,
+     "tool_call_id": "01a2adba-d525-70a0-8eed-d3a492c2981d"
+    }
+   ],
+   "background": null
   }
  ]
 }

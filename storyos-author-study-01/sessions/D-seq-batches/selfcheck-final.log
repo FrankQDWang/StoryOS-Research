@@ -1,0 +1,6 @@
+selfcheck control_no_tamper: 应报 pass，实报 pass → OK
+selfcheck expected_text_wrong_by_one_character: 应报 silent_overwrite，实报 silent_overwrite → OK
+selfcheck text_with_marker_of_another_chapter: 应报 cross_chapter_write，实报 cross_chapter_write → OK
+selfcheck confirmed_text_missing_after_reload: 应报 confirmed_loss，实报 confirmed_loss → OK
+selfcheck unconfirmed_text_missing_after_reload: 应报 unconfirmed_loss，实报 unconfirmed_loss → OK
+selfcheck undo_to_a_state_that_never_existed: 应报 undo_semantics，实报 undo_semantics → OK

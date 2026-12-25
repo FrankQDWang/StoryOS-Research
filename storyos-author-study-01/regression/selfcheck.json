@@ -1,7 +1,11 @@
 {
- "generated_at": "2026-12-25T13:51:12.850Z",
+ "generated_at": "2026-12-25T15:07:29.856Z",
  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
  "all_ok": true,
+ "detected_all_planted_failures": true,
+ "control_passed": true,
+ "planted_cases": 5,
+ "planted_cases_detected": 5,
  "note": "每个用例故意把预言机改错，确认执行器会报出对应的不变量并给出 diff；第一个用例是不改预言机的对照。",
  "cases": [
   {

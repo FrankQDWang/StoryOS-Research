@@ -1,0 +1,3 @@
+{"seq":1,"ts":"2026-12-25T15:13:15.262Z","ctx":1,"note":"打开首页","cmd":"home","result":{"ok":true,"ms":457,"url":"/"},"snapshot_chars":385}
+{"seq":2,"ts":"2026-12-25T15:13:18.050Z","ctx":1,"note":"新建作品","cmd":"fill","label":"项目标题","value":"复现R17-01普通速度","result":{"ok":true,"ms":377,"url":"/","lines":12,"changed_lines":2}}
+{"seq":3,"ts":"2026-12-25T15:13:18.529Z","ctx":1,"note":"创建","cmd":"click","role":"button","name":"创建项目","result":{"ok":true,"ms":397,"url":"/projects/01a2adc3-774a-70c2-ac0e-5a8d181a5eaa"},"snapshot_chars":1755}

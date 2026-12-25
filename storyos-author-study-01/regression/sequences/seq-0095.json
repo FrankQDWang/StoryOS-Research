@@ -5,11 +5,11 @@
  "link": "none",
  "injected_fault": "none",
  "type_delay_ms": 45,
- "paced_wait_ms": 0,
+ "paced_wait_ms": 42489,
  "answers_429": [],
  "host_load": {
-  "start": 3.46,
-  "end": 2.84
+  "start": 1.69,
+  "end": 3.22
  },
  "ops": [
   {
@@ -89,17 +89,56 @@
    "op": "reload"
   }
  ],
- "signature": "a81e28a086ad1c66",
- "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>two_tab|diff_para:both_kept|small,p1,c1,hist,nofault|sequential>two_tab||small,p2-3,c1,nohist,nofault|",
- "result": "blocked",
- "blocked_reason": "执行器错误：apiRequestContext.get: Target page, context or browser has been closed",
- "failures": [],
+ "signature": "00f394707ebc7c88",
+ "signature_normalized": "none;none;type45ms;type_fast|end|empty,p1,c1,nohist,nofault|>two_tab|diff_para:both_kept|small,p1,c1,hist,nofault|sequential>two_tab|diff_para:both_kept|small,p2-3,c1,nohist,nofault|sequential>switch_chapter|same_chapter|small,p2-3,c1,nohist,nofault|>enter|mid:last_para|small,p2-3,c1,nohist,nofault|>two_tab|diff_para:both_kept|small,p2-3,c1,hist,nofault|concurrent>type_fast|end|small,p2-3,c1,nohist,nofault|>type_fast|end|small,p2-3,c1,hist,nofault|>new_chapter|menu_below|small,p2-3,c1,hist,nofault|>two_tab||empty,p1,c2,hist,nofault|",
+ "result": "fail",
+ "blocked_reason": null,
+ "failures": [
+  {
+   "invariant": "two_tab_silent_loss",
+   "chapter": "C2 石阶2",
+   "at_op": 9,
+   "expected_excerpt": "⟦她的弟弟在旧仓库的二楼等一艘迟到了三天的船，没有回头。@C2N11@⟧船上的少年在旧仓库的二楼把半截蜡烛按灭在碗里，谁也没有说话。@C2N12@",
+   "actual_excerpt": "⟦⟧船上的少年在旧仓库的二楼把半截蜡烛按灭在碗里，谁也没有说话。@C2N12@",
+   "diff": {
+    "at": 0,
+    "expected_length": 71,
+    "actual_length": 37,
+    "expected_only": "她的弟弟在旧仓库的二楼等一艘迟到了三天的船，没有回头。@C2N11@",
+    "actual_only": ""
+   },
+   "lost_input_of_tab": "a",
+   "losing_tab_still_shows_its_text": true,
+   "losing_tab_save_state": {
+    "state": "saved",
+    "text": "",
+    "unsettled": "0",
+    "revision": "01a2adbd-6423-7c02-8741-fb9a88fed6c9",
+    "frontier": "15",
+    "failure": "",
+    "switch_waiting": ""
+   },
+   "warning_tab_a": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "warning_tab_b": {
+    "shown": false,
+    "texts": [],
+    "save_state": "saved"
+   },
+   "second_tab_was_stale": true,
+   "concurrent": false,
+   "note": "ADR 0107：同一段后写的胜出，但不得无提示丢字"
+  }
+ ],
  "executed": [
   {
    "i": 0,
    "op": "type_fast",
    "pre": "empty,p1,c1,nohist,nofault",
-   "t": 436,
+   "t": 586,
    "variant": "end",
    "resolved": {
     "para": 0,
@@ -110,17 +149,17 @@
      "chars": 37,
      "delay_ms": 45,
      "real_ms_per_char": 51,
-     "max_gap_ms": 59
+     "max_gap_ms": 58
     }
    },
-   "ms": 2290,
+   "ms": 2370,
    "save_state_after": "saved"
   },
   {
    "i": 1,
    "op": "two_tab",
    "pre": "small,p1,c1,hist,nofault",
-   "t": 2728,
+   "t": 2958,
    "variant": "diff_para:both_kept",
    "timing": "sequential",
    "resolved": {
@@ -128,16 +167,122 @@
     "para_b": 1,
     "second_tab_was_stale": true
    },
-   "ms": 8532,
+   "ms": 8282,
    "save_state_after": "saved"
   },
   {
    "i": 2,
    "op": "two_tab",
    "pre": "small,p2-3,c1,nohist,nofault",
-   "t": 11261,
-   "ms": 6042,
-   "save_state_after": null
+   "t": 11241,
+   "variant": "diff_para:both_kept",
+   "timing": "sequential",
+   "resolved": {
+    "para_a": 1,
+    "para_b": 0,
+    "second_tab_was_stale": true
+   },
+   "ms": 6298,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 3,
+   "op": "switch_chapter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 17540,
+   "variant": "same_chapter",
+   "ms": 455,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 4,
+   "op": "enter",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 17999,
+   "variant": "mid:last_para",
+   "resolved": {
+    "para": 1,
+    "at": 72
+   },
+   "ms": 437,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 5,
+   "op": "two_tab",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 18437,
+   "variant": "diff_para:both_kept",
+   "timing": "concurrent",
+   "resolved": {
+    "para_a": 1,
+    "para_b": 2,
+    "second_tab_was_stale": true
+   },
+   "ms": 6279,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 6,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,nohist,nofault",
+   "t": 24716,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "卖盐的女人在退潮后的滩涂上等一艘迟到了三天的船，雨点落在铁皮上。@C1N9@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 38,
+     "delay_ms": 45,
+     "real_ms_per_char": 50,
+     "max_gap_ms": 53
+    }
+   },
+   "ms": 2375,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 7,
+   "op": "type_fast",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 27092,
+   "variant": "end",
+   "resolved": {
+    "para": 1,
+    "at": "end",
+    "text": "修表匠在漏雨的候船室里把半截蜡烛按灭在碗里，钟敲了四下。@C1N10@",
+    "caret": "mouse",
+    "typed": {
+     "chars": 35,
+     "delay_ms": 45,
+     "real_ms_per_char": 52,
+     "max_gap_ms": 60
+    }
+   },
+   "ms": 2355,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 8,
+   "op": "new_chapter",
+   "pre": "small,p2-3,c1,hist,nofault",
+   "t": 29448,
+   "variant": "menu_below",
+   "resolved": {
+    "title": "石阶2"
+   },
+   "ms": 41644,
+   "save_state_after": "saved"
+  },
+  {
+   "i": 9,
+   "op": "two_tab",
+   "pre": "empty,p1,c2,hist,nofault",
+   "t": 71093,
+   "ms": 7870,
+   "save_state_after": "saved"
   }
  ],
  "observations": [
@@ -152,11 +297,35 @@
    "tab_b_shows_server_text": true,
    "warning_tab_a": [],
    "warning_tab_b": []
+  },
+  {
+   "kind": "two_tab",
+   "at_op": 2,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": false,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
+  },
+  {
+   "kind": "two_tab",
+   "at_op": 5,
+   "outcome": "both_kept",
+   "same_paragraph": false,
+   "concurrent": true,
+   "second_tab_was_stale": true,
+   "tab_a_shows_server_text": false,
+   "tab_b_shows_server_text": true,
+   "warning_tab_a": [],
+   "warning_tab_b": []
   }
  ],
  "saves": {
-  "requests": 9,
-  "ok": 9,
+  "requests": 18,
+  "ok": 18,
   "faulted": 0,
   "failed": 0,
   "natural_503": 0,
@@ -165,107 +334,232 @@
  "dialogs": [],
  "page_errors": [],
  "timings": {
-  "total_ms": 17322,
+  "total_ms": 79047,
   "per_op_ms": [
-   2290,
-   8532,
-   6042
+   2370,
+   8282,
+   6298,
+   455,
+   437,
+   6279,
+   2375,
+   2355,
+   41644,
+   7870
   ],
   "samples": [
    {
     "kind": "project_create_and_open",
-    "ms": 316,
+    "ms": 458,
     "scale": 0,
     "seq": "0095"
    },
    {
     "kind": "input_echo",
-    "ms": 10,
+    "ms": 12.8,
     "scale": 0,
     "seq": "0095",
-    "dom_ms": 6.8
+    "dom_ms": 7.5
    },
    {
     "kind": "save_confirm",
-    "ms": 21.7,
+    "ms": 29,
     "scale": 37,
     "seq": "0095"
    },
    {
     "kind": "save_confirm",
-    "ms": 24.5,
+    "ms": 16.9,
     "scale": 38,
     "seq": "0095"
    },
    {
     "kind": "input_echo",
-    "ms": 16.5,
+    "ms": 4.4,
     "scale": 38,
     "seq": "0095",
-    "dom_ms": 9.9
+    "dom_ms": 2.4
    },
    {
     "kind": "save_confirm",
-    "ms": 15.1,
+    "ms": 18.6,
     "scale": 52,
     "seq": "0095"
    },
    {
     "kind": "page_open",
-    "ms": 266,
+    "ms": 172,
     "scale": 52,
     "seq": "0095",
     "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 25.4,
+    "scale": 52,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 9.1,
+    "scale": 52,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 18.4,
+    "scale": 52,
+    "seq": "0095"
+   },
+   {
+    "kind": "page_open",
+    "ms": 178,
+    "scale": 118,
+    "seq": "0095",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 16.1,
+    "scale": 118,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 8.4,
+    "scale": 118,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 22.2,
+    "scale": 118,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 24.2,
+    "scale": 186,
+    "seq": "0095"
+   },
+   {
+    "kind": "page_open",
+    "ms": 184,
+    "scale": 186,
+    "seq": "0095",
+    "how": "second_tab"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.5,
+    "scale": 186,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 12.7,
+    "scale": 186,
+    "seq": "0095"
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 14.9,
+    "scale": 186,
+    "seq": "0095"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.9,
+    "scale": 256,
+    "seq": "0095",
+    "dom_ms": 2.7
+   },
+   {
+    "kind": "save_confirm",
+    "ms": 27.9,
+    "scale": 294,
+    "seq": "0095"
+   },
+   {
+    "kind": "input_echo",
+    "ms": 7.9,
+    "scale": 294,
+    "seq": "0095",
+    "dom_ms": 2
    },
    {
     "kind": "save_confirm",
     "ms": 23,
-    "scale": 52,
-    "seq": "0095"
-   },
-   {
-    "kind": "save_confirm",
-    "ms": 8,
-    "scale": 52,
-    "seq": "0095"
-   },
-   {
-    "kind": "save_confirm",
-    "ms": 12,
-    "scale": 52,
+    "scale": 329,
     "seq": "0095"
    },
    {
     "kind": "page_open",
-    "ms": 264,
-    "scale": 118,
+    "ms": 191,
+    "scale": 0,
     "seq": "0095",
     "how": "second_tab"
    },
    {
     "kind": "save_confirm",
-    "ms": 17.8,
-    "scale": 118,
+    "ms": 26.3,
+    "scale": 0,
     "seq": "0095"
    },
    {
     "kind": "save_confirm",
-    "ms": 10,
-    "scale": 118,
+    "ms": 12.6,
+    "scale": 0,
     "seq": "0095"
    },
    {
     "kind": "save_confirm",
-    "ms": 16.8,
-    "scale": 118,
+    "ms": 15.7,
+    "scale": 0,
     "seq": "0095"
    }
   ]
  },
  "evidence": "evidence/sequences/seq-0095",
- "started_at": "2026-12-25T14:57:58.426Z",
- "ended_at": "2026-12-25T14:58:15.748Z",
+ "started_at": "2026-12-25T15:05:25.216Z",
+ "ended_at": "2026-12-25T15:06:44.263Z",
  "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
  "no_pace": false,
- "rerun": "node harness/seq/runner.mjs --seed 95 --id 95 --profile twotab --force"
+ "rerun": "node harness/seq/runner.mjs --seed 95 --id 95 --profile twotab --force",
+ "minimized_ops": [
+  {
+   "op": "two_tab",
+   "sel": 7123,
+   "same": true,
+   "concurrent": false,
+   "body": "她的弟弟在旧仓库的二楼等一艘迟到了三天的船，没有回头。",
+   "body2": "船上的少年在旧仓库的二楼把半截蜡烛按灭在碗里，谁也没有说话。"
+  }
+ ],
+ "minimize_trials": [
+  {
+   "note": "same_sequence_again",
+   "ops": 13,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "truncate_after_failure",
+   "ops": 10,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  },
+  {
+   "note": "failing_operation_alone",
+   "ops": 1,
+   "result": "fail",
+   "invariant": "two_tab_silent_loss",
+   "same": true
+  }
+ ],
+ "minimized_verified": true,
+ "flaky": false,
+ "rerun_minimized": "node harness/seq/runner.mjs --replay regression/sequences/seq-0095.json --minimized"
 }

@@ -1,5 +1,5 @@
 {
- "status": "PARTIAL",
+ "status": "COMPLETE",
  "minimum_valid_study_reached": true,
  "checks": [
   {
@@ -60,7 +60,7 @@
   {
    "check": "p0_p1_independent_reproduction",
    "pass": true,
-   "detail": "0 / 0"
+   "detail": "4 / 4"
   },
   {
    "check": "no_duplicate_ids",
@@ -79,8 +79,8 @@
   },
   {
    "check": "report_numbers_consistent",
-   "pass": false,
-   "detail": "no marked numbers in REPORT.md"
+   "pass": true,
+   "detail": "22 numbers match"
   },
   {
    "check": "regression_selfcheck",
@@ -94,22 +94,11 @@
   },
   {
    "check": "deliverables_present",
-   "pass": false,
-   "detail": "missing: ['REPORT.md', 'PRODUCT-INSIGHTS.md', 'FINDINGS.md', 'findings.json', 'NEXT.md', 'StoryOS-Study-Results.zip']"
+   "pass": true,
+   "detail": "all present"
   }
  ],
- "shortfall": [
-  {
-   "check": "report_numbers_consistent",
-   "pass": false,
-   "detail": "no marked numbers in REPORT.md"
-  },
-  {
-   "check": "deliverables_present",
-   "pass": false,
-   "detail": "missing: ['REPORT.md', 'PRODUCT-INSIGHTS.md', 'FINDINGS.md', 'findings.json', 'NEXT.md', 'StoryOS-Study-Results.zip']"
-  }
- ],
+ "shortfall": [],
  "measured": {
   "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
   "instances": {
@@ -186,10 +175,16 @@
    "real_model": 0
   },
   "findings": {
-   "total": 0,
-   "by_severity": {},
-   "p0_p1": 0,
-   "p0_p1_with_independent_reproduction_attempt": 0
+   "total": 36,
+   "by_severity": {
+    "P0": 1,
+    "P1": 3,
+    "P2": 13,
+    "P3": 11,
+    "—": 8
+   },
+   "p0_p1": 4,
+   "p0_p1_with_independent_reproduction_attempt": 4
   },
   "latency": {
    "input_echo": {

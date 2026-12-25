@@ -74,16 +74,16 @@
   "real_model": 0
  },
  "findings": {
-  "total": 34,
+  "total": 36,
   "by_severity": {
    "P0": 1,
-   "P1": 2,
-   "P2": 12,
+   "P1": 3,
+   "P2": 13,
    "P3": 11,
    "—": 8
   },
-  "p0_p1": 3,
-  "p0_p1_with_independent_reproduction_attempt": 3
+  "p0_p1": 4,
+  "p0_p1_with_independent_reproduction_attempt": 4
  },
  "latency": {
   "input_echo": {

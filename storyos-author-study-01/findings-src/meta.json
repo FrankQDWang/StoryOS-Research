@@ -1,26 +1,28 @@
 {
  "order": [
-  "F-01",
   "F-02",
+  "F-01",
   "F-03",
+  "F-28",
   "F-04",
   "F-05",
   "F-06",
-  "F-07",
-  "F-08",
-  "F-09",
+  "F-27",
   "F-10",
   "F-11",
-  "F-12",
   "F-13",
   "F-14",
   "F-15",
   "F-16",
-  "F-17",
   "F-18",
-  "F-19",
   "F-20",
   "F-21",
+  "F-07",
+  "F-08",
+  "F-09",
+  "F-12",
+  "F-17",
+  "F-19",
   "F-22",
   "F-23",
   "F-24",
@@ -40,138 +42,172 @@
    "rq": [
     1,
     3
-   ]
+   ],
+   "severity_note": "定为 P1（控制权严重受损）而不是 P0：丢失由作者自己按撤销键引发，每按一次屏幕上看得见变化。复现者主张 P0（已保存的整章被删且找不回）。这是有记录的有意设计，需要作者决定是否保留。",
+   "handoff": "handoff/H-02-undo-after-reopen.md"
   },
   "F-02": {
    "rq": [
     3
-   ]
+   ],
+   "severity_note": "按级别定义（已确认保存的劳动成果丢失）定为 P0。减轻因素：需要同一章同时开在两处并改同一段；发现后刷新再撤销一次可以找回。若把 P0 限定为“不可恢复的丢失”，则为 P1。",
+   "handoff": "handoff/H-01-two-pages-one-chapter.md"
   },
   "F-03": {
    "rq": [
     3
-   ]
+   ],
+   "handoff": "handoff/H-03-failed-save-not-sent-again.md"
   },
   "F-04": {
    "rq": [
     3
-   ]
+   ],
+   "severity_note": "两位复现者都主张 P1（屏幕上有字、没有提示、回来少字）。协调者定 P2：需要三个条件同时成立，丢的是当时没有被标示为已保存的字，同一浏览器里会补传。单字上屏的输入方式或经常换设备的作者应按 P1 看待。",
+   "handoff": "handoff/H-04-save-lag-and-saved-state.md"
   },
   "F-05": {
    "rq": [
     1,
     3
-   ]
+   ],
+   "handoff": "handoff/H-04-save-lag-and-saved-state.md"
   },
   "F-06": {
    "rq": [
     3
-   ]
+   ],
+   "handoff": "handoff/H-04-save-lag-and-saved-state.md"
   },
   "F-07": {
    "rq": [
     3
-   ]
+   ],
+   "handoff": "handoff/H-06-assistant-panel-on-return.md"
   },
   "F-08": {
    "rq": [
     3
-   ]
+   ],
+   "severity": "P3",
+   "severity_note": "暂定 P3：现象只在测试工具的“直接上屏”输入方式下确认。若在真实输入法下确认前引号也是直接上屏，应升为 P2。",
+   "handoff": "handoff/H-05-paste-and-select-all.md"
   },
   "F-09": {
    "rq": [
     1
-   ]
+   ],
+   "handoff": "handoff/H-05-paste-and-select-all.md"
   },
   "F-10": {
    "rq": [
     1
-   ]
+   ],
+   "severity_note": "核对者认为按已测到的结果只够 P3（已测到的损害是多两次点击；真人能否找到入口没有测）。协调者保留 P2，理由是：回来时面板空白且没有一个字说明原来的讨论在哪里，4 个作者会话在空白面板里直接接着说而没有察觉这是一段新对话；这直接关系到“第二天能否接着写”。真人测试后可按结果调整。",
+   "handoff": "handoff/H-06-assistant-panel-on-return.md"
   },
   "F-11": {
    "rq": [
     2,
     3
-   ]
+   ],
+   "handoff": "handoff/H-07-candidates.md"
   },
   "F-12": {
    "rq": [
     2
-   ]
+   ],
+   "handoff": "handoff/H-07-candidates.md"
   },
   "F-13": {
    "rq": [
     2
-   ]
+   ],
+   "handoff": "handoff/H-07-candidates.md"
   },
   "F-14": {
    "rq": [
     2
-   ]
+   ],
+   "handoff": "handoff/H-08-memory.md"
   },
   "F-15": {
    "rq": [
     1,
     2
-   ]
+   ],
+   "handoff": "handoff/H-08-memory.md"
   },
   "F-16": {
    "rq": [
     2
-   ]
+   ],
+   "handoff": "handoff/H-08-memory.md"
   },
   "F-17": {
    "rq": [
     2
-   ]
+   ],
+   "handoff": "handoff/H-08-memory.md"
   },
   "F-18": {
    "rq": [
     1
-   ]
+   ],
+   "handoff": "handoff/H-06-assistant-panel-on-return.md"
   },
   "F-19": {
    "rq": [
     2,
     3
-   ]
+   ],
+   "handoff": "handoff/H-09-structure-commands.md"
   },
   "F-20": {
    "rq": [
     1,
     3
-   ]
+   ],
+   "severity": "P2",
+   "severity_note": "P2 只针对其中“没有办法把一章移到另一卷”这一项（带这个任务的会话里任务失败，没有验证过的绕行办法）；其余几项单看都是 P3。原定整条 P3，核对者提出异议后上调。",
+   "handoff": "handoff/H-09-structure-commands.md"
   },
   "F-21": {
    "rq": [
     3
-   ]
+   ],
+   "handoff": "handoff/H-09-structure-commands.md"
   },
   "F-22": {
    "rq": [
     3
-   ]
+   ],
+   "handoff": "handoff/H-10-small-frictions.md"
   },
   "F-23": {
    "rq": [
     3
-   ]
+   ],
+   "handoff": "handoff/H-05-paste-and-select-all.md"
   },
   "F-24": {
    "rq": [
     1
-   ]
+   ],
+   "handoff": "handoff/H-06-assistant-panel-on-return.md"
   },
   "F-25": {
    "rq": [
     1
-   ]
+   ],
+   "handoff": "handoff/H-10-small-frictions.md"
   },
   "F-26": {
    "rq": [
     1,
     3
-   ]
+   ],
+   "handoff": "handoff/H-10-small-frictions.md"
   },
   "RH-01": {
    "rq": [
@@ -212,6 +248,19 @@
    "rq": [
     3
    ]
+  },
+  "F-27": {
+   "rq": [
+    3
+   ],
+   "handoff": "handoff/H-05-paste-and-select-all.md"
+  },
+  "F-28": {
+   "rq": [
+    1,
+    3
+   ],
+   "handoff": "handoff/H-05-paste-and-select-all.md"
   }
  }
 }

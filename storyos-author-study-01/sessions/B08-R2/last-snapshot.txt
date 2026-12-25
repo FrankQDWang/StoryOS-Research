@@ -1,0 +1,202 @@
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - separator "调整目录宽度" [ref=f1e4]
+    - separator "调整写作助手宽度" [ref=f1e5]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e8]:
+        - heading [level=1] [ref=f1e10]:
+          - button "驿火" [ref=f1e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f1e15] [cursor=pointer]
+        - button "新建" [ref=f1e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f1e23]:
+        - list [ref=f1e24]:
+          - listitem [ref=f1e25]:
+            - generic [ref=f1e26]:
+              - button "折叠卷" [expanded] [ref=f1e27] [cursor=pointer]
+              - generic [ref=f1e30]:
+                - generic "卷一 青石" [ref=f1e31]
+                - button "卷菜单" [ref=f1e32] [cursor=pointer]
+            - list [ref=f1e37]:
+              - listitem [ref=f1e38]:
+                - button "第一章 夜火" [ref=f1e39] [cursor=pointer]
+                - button "章菜单" [ref=f1e40] [cursor=pointer]
+              - listitem [ref=f1e45]:
+                - button "第二章 马厩" [ref=f1e46] [cursor=pointer]
+                - button "章菜单" [ref=f1e47] [cursor=pointer]
+              - listitem [ref=f1e52]:
+                - button "第三章 候信" [ref=f1e53] [cursor=pointer]
+                - button "章菜单" [ref=f1e54] [cursor=pointer]
+              - listitem [ref=f1e59]:
+                - button "第四章 晒料" [ref=f1e60] [cursor=pointer]
+                - button "章菜单" [ref=f1e61] [cursor=pointer]
+              - listitem [ref=f1e66]:
+                - button "第五章 渡黑水" [ref=f1e67] [cursor=pointer]
+                - button "章菜单" [ref=f1e68] [cursor=pointer]
+              - listitem [ref=f1e73]:
+                - button "第六章 白草黄芦" [ref=f1e74] [cursor=pointer]
+                - button "章菜单" [ref=f1e75] [cursor=pointer]
+              - listitem [ref=f1e80]:
+                - button "第七章 野狐驿" [ref=f1e81] [cursor=pointer]
+                - button "章菜单" [ref=f1e82] [cursor=pointer]
+              - listitem [ref=f1e87]:
+                - button "第八章 临朔" [ref=f1e88] [cursor=pointer]
+                - button "章菜单" [ref=f1e89] [cursor=pointer]
+              - listitem [ref=f1e94]:
+                - button "第九章 朔庭城" [ref=f1e95] [cursor=pointer]
+                - button "章菜单" [ref=f1e96] [cursor=pointer]
+          - listitem [ref=f1e101]:
+            - generic [ref=f1e102]:
+              - button "折叠卷" [expanded] [ref=f1e103] [cursor=pointer]
+              - generic [ref=f1e106]:
+                - generic "卷二 朔庭" [ref=f1e107]
+                - button "卷菜单" [ref=f1e108] [cursor=pointer]
+            - list [ref=f1e113]:
+              - listitem [ref=f1e114]:
+                - button "第十章 槐荫馆" [ref=f1e115] [cursor=pointer]
+                - button "章菜单" [ref=f1e116] [cursor=pointer]
+              - listitem [ref=f1e121]:
+                - button "第十一章 墙外市声" [ref=f1e122] [cursor=pointer]
+                - button "章菜单" [ref=f1e123] [cursor=pointer]
+              - listitem [ref=f1e128]:
+                - button "第十二章 换药" [ref=f1e129] [cursor=pointer]
+                - button "章菜单" [ref=f1e130] [cursor=pointer]
+              - listitem [ref=f1e135]:
+                - button "第十三章 候节帅" [ref=f1e136] [cursor=pointer]
+                - button "章菜单" [ref=f1e137] [cursor=pointer]
+              - listitem [ref=f1e142]:
+                - button "第十四章 节堂" [ref=f1e143] [cursor=pointer]
+                - button "章菜单" [ref=f1e144] [cursor=pointer]
+              - listitem [ref=f1e149]:
+                - button "第十五章 添岗" [ref=f1e150] [cursor=pointer]
+                - button "章菜单" [ref=f1e151] [cursor=pointer]
+              - listitem [ref=f1e156]:
+                - button "第十六章 城南消息" [ref=f1e157] [cursor=pointer]
+                - button "章菜单" [ref=f1e158] [cursor=pointer]
+              - listitem [ref=f1e163]:
+                - button "第十七章 馆中长日" [ref=f1e164] [cursor=pointer]
+                - button "章菜单" [ref=f1e165] [cursor=pointer]
+              - listitem [ref=f1e170]:
+                - button "第十八章 秋鼓" [ref=f1e171] [cursor=pointer]
+                - button "章菜单" [ref=f1e172] [cursor=pointer]
+          - listitem [ref=f1e177]:
+            - generic [ref=f1e178]:
+              - button "折叠卷" [expanded] [ref=f1e179] [cursor=pointer]
+              - generic [ref=f1e182]:
+                - generic "卷三 南行" [ref=f1e183]
+                - button "卷菜单" [ref=f1e184] [cursor=pointer]
+            - list [ref=f1e189]:
+              - listitem [ref=f1e190]:
+                - button "第十九章 槐叶" [ref=f1e191] [cursor=pointer]
+                - button "章菜单" [ref=f1e192] [cursor=pointer]
+              - listitem [ref=f1e197]:
+                - button "第二十章 旧图" [ref=f1e198] [cursor=pointer]
+                - button "章菜单" [ref=f1e199] [cursor=pointer]
+              - listitem [ref=f1e204]:
+                - button "第二十一章 东柳堡" [ref=f1e205] [cursor=pointer]
+                - button "章菜单" [ref=f1e206] [cursor=pointer]
+              - listitem [ref=f1e211]:
+                - button "第二十二章 苦水铺" [ref=f1e212] [cursor=pointer]
+                - button "章菜单" [ref=f1e213] [cursor=pointer]
+              - listitem [ref=f1e218]:
+                - button "第二十三章 盐池" [ref=f1e219] [cursor=pointer]
+                - button "章菜单" [ref=f1e220] [cursor=pointer]
+              - listitem [ref=f1e225]:
+                - button "第二十四章 三眼井" [ref=f1e226] [cursor=pointer]
+                - button "章菜单" [ref=f1e227] [cursor=pointer]
+              - listitem [ref=f1e232]:
+                - button "第二十五章 石炭沟" [ref=f1e233] [cursor=pointer]
+                - button "章菜单" [ref=f1e234] [cursor=pointer]
+              - listitem [ref=f1e239]:
+                - button "第二十六章 沙蒿坡" [ref=f1e240] [cursor=pointer]
+                - button "章菜单" [ref=f1e241] [cursor=pointer]
+              - listitem [ref=f1e246]:
+                - button "第二十七章 饮马川" [ref=f1e247] [cursor=pointer]
+                - button "章菜单" [ref=f1e248] [cursor=pointer]
+          - listitem [ref=f1e253]:
+            - generic [ref=f1e254]:
+              - button "折叠卷" [expanded] [ref=f1e255] [cursor=pointer]
+              - generic [ref=f1e258]:
+                - generic "卷四 归驿" [ref=f1e259]
+                - button "卷菜单" [ref=f1e260] [cursor=pointer]
+            - list [ref=f1e265]:
+              - listitem [ref=f1e266]:
+                - button "第二十八章 饮马驿" [ref=f1e267] [cursor=pointer]
+                - button "章菜单" [ref=f1e268] [cursor=pointer]
+              - listitem [ref=f1e273]:
+                - button "第二十九章 牛栏驿" [ref=f1e274] [cursor=pointer]
+                - button "章菜单" [ref=f1e275] [cursor=pointer]
+              - listitem [ref=f1e280]:
+                - button "第三十章 长亭驿" [ref=f1e281] [cursor=pointer]
+                - button "章菜单" [ref=f1e282] [cursor=pointer]
+              - listitem [ref=f1e287]:
+                - button "第三十一章 清水驿" [ref=f1e288] [cursor=pointer]
+                - button "章菜单" [ref=f1e289] [cursor=pointer]
+              - listitem [ref=f1e294]:
+                - button "第三十二章 三岔驿" [ref=f1e295] [cursor=pointer]
+                - button "章菜单" [ref=f1e296] [cursor=pointer]
+              - listitem [ref=f1e301]:
+                - button "第三十三章 落雁驿" [ref=f1e302] [cursor=pointer]
+                - button "章菜单" [ref=f1e303] [cursor=pointer]
+              - listitem [ref=f1e308]:
+                - button "第三十四章 板桥驿" [ref=f1e309] [cursor=pointer]
+                - button "章菜单" [ref=f1e310] [cursor=pointer]
+              - listitem [ref=f1e315]:
+                - button "第三十五章 柳林驿" [ref=f1e316] [cursor=pointer]
+                - button "章菜单" [ref=f1e317] [cursor=pointer]
+              - listitem [ref=f1e322]:
+                - button "第三十六章 驿火" [ref=f1e323] [cursor=pointer]
+                - button "章菜单" [ref=f1e324] [cursor=pointer]
+              - listitem [ref=f1e329]:
+                - button "第三十七章 接火" [ref=f1e330] [cursor=pointer]
+                - button "章菜单" [ref=f1e331] [cursor=pointer]
+              - listitem [ref=f1e336]:
+                - button "第三十八章 数里堠" [ref=f1e337] [cursor=pointer]
+                - button "章菜单" [ref=f1e338] [cursor=pointer]
+              - listitem [ref=f1e343]:
+                - button "第三十九章 上马" [ref=f1e344] [cursor=pointer]
+                - button "章菜单" [ref=f1e345] [cursor=pointer]
+      - generic [ref=f1e350]:
+        - link "项目设置" [ref=f1e351] [cursor=pointer]:
+          - /url: /projects/01a2ad91-c472-7a83-ab28-1227b98f03b1/settings
+        - button "导出稿件" [ref=f1e357] [cursor=pointer]
+    - generic [ref=f1e360]:
+      - button "更多" [ref=f1e361] [cursor=pointer]
+      - heading "第三十九章 上马" [level=2] [ref=f1e367]
+      - generic [aria-hidden] [ref=f1e369] [cursor=pointer]
+      - generic [ref=f1e394]:
+        - paragraph [ref=f1e395]: 窦文简开门的时候，身上穿得整整齐齐。
+        - paragraph [ref=f1e396]: 绯色的圆领袍，腰间系着印囊。他两天没有吃东西，脸颊陷了下去，袍子显得大了一圈，可是前襟一道褶子也没有。门后头斜着一张书案，是他方才自己挪开的。
+        - paragraph [ref=f1e397]: “韩驿丞。”他的嗓子还是又尖又细，只是没有力气，“你那句话，是谁教你的？”
+        - paragraph [ref=f1e398]: “没有人教。”韩拾说，“下官只会照着纸上的字，一句一句地对。”
+        - paragraph [ref=f1e399]: 窦文简低下头，看着自己的两只手。那两只手在节堂上抖得连印囊也解不开，这会儿倒不抖了。
+        - paragraph [ref=f1e400]: “尉迟岌是什么东西，也配叫我去？”他说，“我是天子的使臣。”
+        - paragraph [ref=f1e401]: “所以才要监军自己骑着马去。”韩拾说，“捆了去的是犯人，押了去的是人质。自己骑着马进营门的，才是使臣。”
+        - paragraph [ref=f1e402]: 墙外头有更夫走过去，梆子敲了三下。
+        - paragraph [ref=f1e403]: “有粥没有？”窦文简说。
+        - paragraph [ref=f1e404]: 十月十四日一早，天放晴了。南门里头站了两排人。霍崇训没有披甲，背着手立在门洞底下，看亲兵牵出一匹枣骝马来。
+        - paragraph [ref=f1e405]: 窦文简看了看马镫，又看了看马背，脸色又青了。
+        - paragraph [ref=f1e406]: “他不会骑。”苏迟在韩拾耳朵边上说。
+        - paragraph [ref=f1e407]: “会。”窦文简尖着嗓子说。他听见了。“十年以前骑过。”
+        - paragraph [ref=f1e408]: 有人噗的一声笑出来，又赶紧收住了。是耿怀恩。这黑脸膛的大汉走上前，蹲下身，把两只手叠在一处，托在马镫旁边：“监军，踩这里。我这颗脑袋还长在脖子上，得劳你去替我说一声。”
+        - paragraph [ref=f1e409]: 窦文简踩着他的手上了马。头一下没有踩稳，第二下才坐住。他两只手死死抓着鞍桥，绯袍的下摆铺在马背上，让晨光一照，红得扎眼。
+        - paragraph [ref=f1e410]: “韩驿丞。”霍崇训开了口，“五百六十里，十一天。老夫一个兵也不派。派了兵，就是押。”
+        - paragraph [ref=f1e411]: “下官明白。”
+        - paragraph [ref=f1e412]: 季孟昭递过来一张新开的程单，发驿一栏已经填好了，盖着朔庭的印，“使”字的右上角缺着米粒大的一块。韩拾看了那个缺角一眼，折好，揣进怀里。
+        - paragraph [ref=f1e413]: “一驿一驿地签。”季孟昭说，“少一格，就有人替你们填。”
+        - paragraph [ref=f1e414]: 城门开了。苏迟走在头里，窦文简走在当中，韩拾跟在后头。出门洞的时候，枣骝马打了个响鼻，窦文简的身子往前一栽，又自己直了起来。
+        - paragraph [ref=f1e415]: 谁也没有伸手去扶他。
+        - paragraph [ref=f1e416]: 城楼旁边的烽台上，昨夜的柴已经烧尽了，只剩一缕细烟。守台的兵正往上头码新柴，一根一根，码得很齐。
+        - paragraph [ref=f1e417]: 走出半里地，窦文简忽然松开一只手，把歪了的领子正了正。“驿丞，”他说，“前头第一驿，叫什么？”
+      - paragraph [ref=f1e418]
+      - generic [ref=f1e419]: 本章 907 字
+    - complementary "写作助手对话" [ref=f1e423]:
+      - generic [ref=f1e424]:
+        - generic [ref=f1e425]:
+          - strong [ref=f1e426]: 写作助手
+          - button "新对话" [disabled] [ref=f1e427]
+          - button "历史对话" [ref=f1e430] [cursor=pointer]
+        - generic [ref=f1e436]:
+          - textbox "给写作助手的消息" [ref=f1e437]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f1e439] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f1e440] [cursor=pointer]

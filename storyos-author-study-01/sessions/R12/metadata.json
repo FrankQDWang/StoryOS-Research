@@ -9,9 +9,9 @@
  "browser_contexts": 1,
  "browser": "Chromium via Playwright, private context, zh-CN; headless",
  "link_type": "real_model",
- "assistant_requests_in_trace": 0,
+ "assistant_requests_in_trace": 2,
  "assistant_requests_in_net": 2,
- "usage_recorded": false,
+ "usage_recorded": true,
  "model": "app default (see BASELINE.md)",
  "findings_that_name_this_session": [
   "F-09",

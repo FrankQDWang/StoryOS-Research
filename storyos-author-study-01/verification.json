@@ -1,5 +1,5 @@
 {
- "status": "PARTIAL",
+ "status": "COMPLETE",
  "minimum_valid_study_reached": true,
  "checks": [
   {
@@ -104,17 +104,11 @@
   },
   {
    "check": "package_current",
-   "pass": false,
-   "detail": "NEXT.md in the package is older than the file; README.md in the package is older than the file"
+   "pass": true,
+   "detail": "the package has the reports as they are now and the 269 evidence files of the findings; no run state"
   }
  ],
- "shortfall": [
-  {
-   "check": "package_current",
-   "pass": false,
-   "detail": "NEXT.md in the package is older than the file; README.md in the package is older than the file"
-  }
- ],
+ "shortfall": [],
  "measured": {
   "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
   "instances": {

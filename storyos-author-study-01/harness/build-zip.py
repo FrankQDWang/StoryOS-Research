@@ -100,7 +100,10 @@ def main():
     if scan.returncode != 0 or ", 0 hits" not in last:
         print("secret scan did not pass; no package built:", last)
         return 1
-    files = [f for f in tracked() if f != NAME and f != "PACKAGE.md" and not f.startswith(NEVER) and not f.endswith(".env")]
+    # A stopped run can leave the temporary file. Without this step, the package reads the file that it writes.
+    if os.path.exists(os.path.join(STUDY, NAME + ".tmp")):
+        os.remove(os.path.join(STUDY, NAME + ".tmp"))
+    files = [f for f in tracked() if f not in (NAME, NAME + ".tmp", "PACKAGE.md") and not f.startswith(NEVER) and not f.endswith(".env")]
     cited = cited_screenshots()
     kept, left_out, raw_bytes = [], [], 0
     target = os.path.join(STUDY, NAME)

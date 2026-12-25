@@ -7,5 +7,5 @@
 {"id": "Q-050", "title": "B 组持续创作（8 个实例）", "status": "done", "evidence": "sessions/B01..B08"}
 {"id": "Q-060", "title": "E 组长期使用（4 个实例，压缩时间）", "status": "done", "evidence": "sessions/E01..E04"}
 {"id": "Q-070", "title": "第二轮独立复核：全部 P0/P1 与抽样成功案例", "status": "done", "evidence": "sessions/R01..R23, evidence/diagnosis/design-intent/", "note": "23 项独立复现（R01–R23），每项另有第二位读者核对；设计意图与原因核对 7 个主题"}
-{"id": "Q-080", "title": "verify.py、统计、Dashboard、报告、交接、结果包", "status": "running", "note": "36 条发现的短卡片与完整记录、报告及其审读、11 份交接草稿、3 个回归脚本、产品仓库已知情况检索、Dashboard；验证结果 COMPLETE；结果包在最后一步生成", "evidence": "REPORT.md, FINDINGS.md, findings/, handoff/, regression/scripts/, evidence/notes/known-issues.md, dashboard/index.html, verification.json"}
-{"id": "Q-090", "title": "最后一轮核对、结果包、停止临时服务", "status": "running"}
+{"id": "Q-080", "title": "verify.py、统计、Dashboard、报告、交接、结果包", "status": "done", "note": "36 条发现的短卡片与完整记录、报告及其审读、11 份交接草稿、3 个回归脚本、产品仓库已知情况检索、Dashboard；验证结果 COMPLETE；结果包在最后一步生成", "evidence": "REPORT.md, FINDINGS.md, findings/, handoff/, regression/scripts/, evidence/notes/known-issues.md, dashboard/index.html, verification.json"}
+{"id": "Q-090", "title": "最后一轮核对、结果包、停止临时服务", "status": "done", "evidence": "evidence/notes/final-check.json, sessions/B06-R2, sessions/B08-R2, regression/rerun-check.json, verification.json, PACKAGE.md"}

@@ -27,7 +27,7 @@
 | `findings-src/` | 每条发现的草稿、核对后的记录、短卡片；`meta.json` 是顺序、研究问题和定级备注 |
 | `handoff/` | 给开发的交接草稿（英文，候选文件，没有发布到 GitHub 成为任务单） |
 | `protocol/`、`personas/`、`scenarios/`、`fixtures/` | 实验方法、16 种画像和 32 个实例、任务与情境、原创素材 |
-| `sessions/<编号>/` | 每个会话的原始记录：`metadata.json`（版本号、会话类型、模型链路类型；作者会话还有画像和任务定义）、`events.jsonl`（每一步操作和页面变化）、`net.jsonl`（请求记录，已脱敏）、`trace.jsonl`（助手链路；第二轮复现会话没有采集这一项）、`shots/`（截图）、`result.json`（作者自述）、`review.json`（独立复核）。`A01–E04` 是作者会话，`R01–R23` 是第二轮独立复现（`repro.json` 及第二位读者的 `repro-check.json`），`CTL-*` 是对照实验（只改一个条件、其余不变的成组测试）。另有几个不单独计数的文件夹：`R21-B`（R21 的第二个浏览器的记录）、`CTL-MEM-R1-void`（作废的一次对照）、`D-seq-*`（固定种子序列的批量运行日志和试探）、`pilot-00`、`seedcheck-00`、`selftest-00`（工具的试跑和自检） |
+| `sessions/<编号>/` | 每个会话的原始记录：`metadata.json`（版本号、会话类型、模型链路类型；作者会话还有画像和任务定义）、`events.jsonl`（每一步操作和页面变化）、`net.jsonl`（请求记录，已脱敏）、`trace.jsonl`（助手链路：每次助手请求的状态和用量；没有向助手发过请求的会话没有这个文件）、`shots/`（截图）、`result.json`（作者自述）、`review.json`（独立复核）。`A01–E04` 是作者会话，`R01–R23` 是第二轮独立复现（`repro.json` 及第二位读者的 `repro-check.json`），`CTL-*` 是对照实验（只改一个条件、其余不变的成组测试）。另有几个不单独计数的文件夹：`R21-B`（R21 的第二个浏览器的记录）、`CTL-MEM-R1-void`（作废的一次对照）、`D-seq-*`（固定种子序列的批量运行日志和试探）、`pilot-00`、`seedcheck-00`、`selftest-00`（工具的试跑和自检）；`B06-R2`、`B08-R2` 是事后补做的返场，不计入作者实例和有效任务 |
 | `evidence/` | 跨会话证据：对照实验（`controls/`）、设计意图与原因核对（`diagnosis/design-intent/`）、失败序列的现场（`sequences/`）、三个回归脚本的说明和运行记录（`regression-scripts/`）、候选问题与归并（`notes/`）。`notes/known-issues.md` 是“产品仓库里是否已知”的逐条核对（实验结束后做的只读文字检索，不是证明），`notes/final-check.json` 是最后一次检查提出的问题 |
 | `regression/` | 152 条固定种子操作序列（由一个编号决定、可以原样重跑的一串编辑操作）、失败清单、比对程序的自检、回归样本的一次真实重跑记录（`rerun-check.json`）；三个针对单条发现的回归脚本（`scripts/`，对应 F-28、F-01、F-03；回归脚本是修好之后用来确认问题没有再回来的自动检查程序） |
 | `metrics/` | 由原始记录生成的统计 |

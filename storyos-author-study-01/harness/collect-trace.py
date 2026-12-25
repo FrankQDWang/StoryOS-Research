@@ -23,8 +23,8 @@ def collect(session):
     if os.path.exists(daemon):
         user = json.load(open(daemon))["user"]
     else:
-        user = json.load(open(os.path.join(directory, "metadata.json")))["user_index"]
-    handle = list(json.load(open(os.path.join(study, "run", "sessions.json"))).keys())[user - 1]
+        user = json.load(open(os.path.join(directory, "metadata.json"))).get("user_index")
+    handles = list(json.load(open(os.path.join(study, "run", "sessions.json"))).keys())
     runs = []
     pattern = re.compile(r"^/api/v1/projects/([0-9a-f-]{36})/agent-runs/([0-9a-f-]{36})")
     for line in open(os.path.join(directory, "net.jsonl")):
@@ -32,8 +32,25 @@ def collect(session):
         match = pattern.match(record.get("path", ""))
         if match and match.groups() not in runs:
             runs.append(match.groups())
+    if user is None and runs:
+        # A reproduction session has no user number in its metadata: find the synthetic user that can read each Run.
+        owner = {}
+        for project, run in runs:
+            for index in ([owner[p] for p in owner if p == project] or range(len(handles), 0, -1)):
+                probe = subprocess.run(["python3", os.path.join(repo, "scripts", "agent-trace.py"), os.path.join(study, "run", "trace"),
+                                        origin, "summary", project, run], input=handles[index - 1], capture_output=True, text=True, timeout=60)
+                if any(l.startswith("{") for l in probe.stdout.splitlines()):
+                    owner[project] = index
+                    break
+    else:
+        owner = {project: user for project, _ in runs}
     out = []
     for project, run in runs:
+        if project not in owner:
+            out.append({"project_id": project, "run_id": run, "summary": {"error": "no synthetic user can read this Run"},
+                        "steps": {}, "model_attempts": 0, "usage": [], "observations": []})
+            continue
+        handle = handles[owner[project] - 1]
         entry = {"project_id": project, "run_id": run}
         for kind in ("summary", "steps"):
             result = subprocess.run(

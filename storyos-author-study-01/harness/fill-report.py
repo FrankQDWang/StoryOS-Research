@@ -175,7 +175,7 @@ def block_model(s):
     out = [
         f"- {len(authors)} 个作者会话的链路记录里共有 {a['runs']} 次写作助手请求：{states(a)}。",
         f"- 这些请求共调用模型 {a['attempts']} 次，其中 {a['reported']} 次带有用量：输入 {a['in']:,} 个 token，输出 {a['out']:,} 个 token（token 是模型计量文字的单位，和字数不是一一对应）。",
-        f"- 对照实验、试跑和补做的返场会话（{len(others)} 个有链路记录）另有 {o['runs']} 次请求、{o['attempts']} 次模型调用：输入 {o['in']:,} 个 token，输出 {o['out']:,} 个 token。复现会话也向写作助手发过请求，但没有采集链路记录，用量不在这里的合计内。",
+        f"- 对照实验、独立复现、试跑和补做的返场会话（{len(others)} 个有链路记录）另有 {o['runs']} 次请求、{o['attempts']} 次模型调用：输入 {o['in']:,} 个 token，输出 {o['out']:,} 个 token。这些不计入“真实模型多轮协作实验”的个数（其中 8 个对照实验除外）。",
         f"- 费用和模型一侧的用时：N/A。链路记录里这两栏是空的（作者会话 {a['attempts']} 次调用里费用为空 {a['no_cost']} 次，用时为空 {a['no_duration']} 次）。",
         (f"- 作者等回复的时间（从发出消息到回复完成，含模型思考和排队，页面一侧测得）：{len(wait)} 次有记录，中位数 {seconds(median(wait))}，"
          f"九成在 {seconds(p90)}以内，最长 {seconds(max(wait))}。" if wait else "- 作者等回复的时间：N/A。"),

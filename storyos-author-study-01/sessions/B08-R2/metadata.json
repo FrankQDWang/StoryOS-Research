@@ -1,0 +1,63 @@
+{
+ "session": "B08-R2",
+ "group": "B-supplement",
+ "persona": "P15",
+ "persona_name": "长篇中后期作者",
+ "user_index": 16,
+ "sha": "b0cbd8b71d29df349525a7ddd1b8c6b97f50ea7a",
+ "created_at": "2026-12-25T18:23:42.236318+00:00",
+ "browser": "headless Chromium via Playwright 1.63.0, private context, 1440x900, zh-CN",
+ "model": "doubao-seed-2-1-pro-260915 (app default, effort 中)",
+ "link_type": "real_model",
+ "mode": "strict_blind",
+ "context_independence": "fresh subagent with no access to the task book, the source, or other sessions",
+ "injected_context": [
+  "repository AGENTS.md/CLAUDE.md operating rules are injected into every agent automatically; they name no UI path",
+  "the manual of the browser tool"
+ ],
+ "goal": "这是你隔了一段时间后的又一次返场：接着写，并且认真回修。",
+ "material": "jiakong",
+ "preload": null,
+ "abandon_condition": "查一个早期事实超过五步仍找不到就改用别的办法并记录",
+ "tasks": [
+  {
+   "id": "U1",
+   "intent": "打开你的长篇《驿火》，找到上次写到的最新一章，读一遍，记下你想改的地方。",
+   "completion": "你读完了这一章，并写下至少四处想改的地方。"
+  },
+  {
+   "id": "U2",
+   "intent": "按你刚记下的想法回修这一章：至少改六处（换词、删句、补一句、改对话的语气、拆段或并段都算），每处都要有理由。",
+   "completion": "六处修改都在正文里；没打算动的段落没有变。"
+  },
+  {
+   "id": "U3",
+   "intent": "新建第三十八章接着写，正文不少于 1100 字，至少用上一处前面章节里的具体事实（先回查原文再写）。边写边改，不要一口气贴进去。",
+   "completion": "新章在目录末尾，正文可读，字数达标，用到的事实和原文一致。"
+  },
+  {
+   "id": "U4",
+   "intent": "你拿不准接下来怎么走，问助手要两三个走向，明确要一个、否掉其余，并把要的那个落成自己写的一段。",
+   "completion": "正文里只有你选的走向；被否掉的没有写进正文。"
+  },
+  {
+   "id": "U5",
+   "intent": "写着写着你改了主意：把新章里一个情节换成另一个（删掉原来那段，重写一段不少于 250 字）。",
+   "completion": "旧情节不在正文里，新情节在；前后读得通。"
+  },
+  {
+   "id": "U6",
+   "intent": "再新建第三十九章，写不少于 800 字，给它起个章名，再改一次章名。",
+   "completion": "新章正文可读，目录和标题显示你最后定的章名。"
+  },
+  {
+   "id": "U7",
+   "intent": "离开再回来（reopen）。检查这次写的和改的都还在，再在最新一章末尾续写两句。",
+   "completion": "所有修改都在；续写的两句在末尾。"
+  }
+ ],
+ "budget_actions": 260,
+ "supplement_of": "B08",
+ "counts_as_author_instance": false,
+ "note": "A supplementary return visit of the same simulated author in the same Project. It closes the writing amount that the task book sets for each author of group B. Its tasks are not in the task counts of the study."
+}

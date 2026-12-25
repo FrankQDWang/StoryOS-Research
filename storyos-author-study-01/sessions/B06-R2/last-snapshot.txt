@@ -1,0 +1,91 @@
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - separator "调整目录宽度" [ref=f1e4]
+    - separator "调整写作助手宽度" [ref=f1e5]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e8]:
+        - heading [level=1] [ref=f1e10]:
+          - button "迟到的回信" [ref=f1e11] [cursor=pointer]
+        - button "搜索稿件" [ref=f1e15] [cursor=pointer]
+        - button "新建" [ref=f1e20] [cursor=pointer]
+      - navigation "稿件目录" [ref=f1e23]:
+        - list [ref=f1e24]:
+          - listitem [ref=f1e25]:
+            - generic [ref=f1e26]:
+              - button "折叠卷" [expanded] [ref=f1e27] [cursor=pointer]
+              - generic [ref=f1e30]:
+                - generic "第一卷" [ref=f1e31]
+                - button "卷菜单" [ref=f1e32] [cursor=pointer]
+            - list [ref=f1e37]:
+              - listitem [ref=f1e38]:
+                - button "第一章 启动会" [ref=f1e39] [cursor=pointer]
+                - button "章菜单" [ref=f1e40] [cursor=pointer]
+              - listitem [ref=f1e45]:
+                - button "第二章 伸缩缝" [ref=f1e46] [cursor=pointer]
+                - button "章菜单" [ref=f1e47] [cursor=pointer]
+              - listitem [ref=f1e52]:
+                - button "第三章 听锤的人" [ref=f1e53] [cursor=pointer]
+                - button "章菜单" [ref=f1e54] [cursor=pointer]
+              - listitem [ref=f1e59]:
+                - button "第四章 板房" [ref=f1e60] [cursor=pointer]
+                - button "章菜单" [ref=f1e61] [cursor=pointer]
+              - listitem [ref=f1e66]:
+                - button "第五章 阳台" [ref=f1e67] [cursor=pointer]
+                - button "章菜单" [ref=f1e68] [cursor=pointer]
+              - listitem [ref=f1e73]:
+                - button "第六章 封桥" [ref=f1e74] [cursor=pointer]
+                - button "章菜单" [ref=f1e75] [cursor=pointer]
+              - listitem [ref=f1e80]:
+                - button "第七章 礼拜天的枇杷" [ref=f1e81] [cursor=pointer]
+                - button "章菜单" [ref=f1e82] [cursor=pointer]
+              - listitem [ref=f1e87]:
+                - button "第八章 第三孔" [ref=f1e88] [cursor=pointer]
+                - button "章菜单" [ref=f1e89] [cursor=pointer]
+              - listitem [ref=f1e94]:
+                - button "第九章 六月八日" [ref=f1e95] [cursor=pointer]
+                - button "章菜单" [ref=f1e96] [cursor=pointer]
+              - listitem [ref=f1e101]:
+                - button "第十章 挂账" [ref=f1e102] [cursor=pointer]
+                - button "章菜单" [ref=f1e103] [cursor=pointer]
+      - generic [ref=f1e108]:
+        - link "项目设置" [ref=f1e109] [cursor=pointer]:
+          - /url: /projects/01a2ad90-99f4-7f33-b489-377e9b77d12a/settings
+        - button "导出稿件" [ref=f1e115] [cursor=pointer]
+    - generic [ref=f1e118]:
+      - button "更多" [ref=f1e119] [cursor=pointer]
+      - heading "第十章 挂账" [level=2] [ref=f1e125]
+      - generic [aria-hidden] [ref=f1e127] [cursor=pointer]
+      - generic [ref=f1e149]:
+        - paragraph [ref=f1e150]: 六月十日，星期一，端午。
+        - paragraph [ref=f1e151]: 冯佩云五点就起来了。糯米是昨天夜里泡上的，粽叶在盆里压着一块洗干净的石头。她包粽子不用秤，每一只都是四颗枣，拎在手里一样沉。
+        - paragraph [ref=f1e152]: 七点差五分，她擦干手，把手机从充电线上拔下来。那个听节目的软件是青禾上个月给她装的，教了两遍，她说学不会。其实头一遍就会了。
+        - paragraph [ref=f1e153]: 节目准时出来了。先是一阵风，再是青禾的声音：你听，桥也会说话。
+        - paragraph [ref=f1e154]: 她把声音调到最小，搁在灶台边上，接着包。锅里的水慢慢地开了。青禾在里头说，修桥的人告诉她，他们不说拆，说卸载。它扛了五十年，现在不用扛了。冯佩云听着，手上没有停。
+        - paragraph [ref=f1e155]: 节目快完的时候，青禾念了几个名字。守桥人，葛守业。录音，阮棠。最后一个是：桥梁顾问，程屿。
+        - paragraph [ref=f1e156]: 粽叶在她手里散开了，米撒了半个水池。
+        - paragraph [ref=f1e157]: 她没有去捡。她把节目关了，站在那里，听着锅盖被蒸汽顶得一下一下地响。
+        - paragraph [ref=f1e158]: 过了一阵，她搬了一张方凳进卧室，踩上去，从衣柜顶上取下来一只饼干铁盒。盒盖上印的牡丹掉了一半的漆，边角锈了一圈。她拿抹布把灰擦了，坐在床沿上，把盒子搁在膝盖上。
+        - paragraph [ref=f1e159]: 她没有打开。里面有什么，她比谁都清楚。一封信，信封上四个字，纪青禾收，没有贴邮票，封口还是好好的。十年了，她没有拆过，也没有敢扔。
+        - paragraph [ref=f1e160]: 她做了一辈子账，哪一笔进，哪一笔出，都要有个去处。只有这一笔，一直挂着。
+        - paragraph [ref=f1e161]: 手机响了。
+        - paragraph [ref=f1e162]: “妈，粽子包了没有？我中午回来。”
+        - paragraph [ref=f1e163]: “包了。”冯佩云说，“红枣的。”
+        - paragraph [ref=f1e164]: “节目您听了吗？”
+        - paragraph [ref=f1e165]: 她看着膝盖上的铁盒。“锅上烧着水呢，没顾上。”
+        - paragraph [ref=f1e166]: “没事，能回放的。”青禾停了一下，“妈，您嗓子怎么了？”
+        - paragraph [ref=f1e167]: “蒸汽呛的。”她说，“青禾，路上慢点。”
+        - paragraph [ref=f1e168]: 挂了电话，她又踩上方凳，把铁盒放回衣柜顶上。放好了，手没有收回来，把它往外挪了一寸。
+        - paragraph [ref=f1e169]: 楼下的信报箱响了一声，不知道是谁家开了锁。她在方凳上站着，锅里的水快要烧干了。
+      - paragraph [ref=f1e170]
+      - generic [ref=f1e171]: 本章 744 字
+    - complementary "写作助手对话" [ref=f1e175]:
+      - generic [ref=f1e176]:
+        - generic [ref=f1e177]:
+          - strong [ref=f1e178]: 写作助手
+          - button "新对话" [disabled] [ref=f1e179]
+          - button "历史对话" [ref=f1e182] [cursor=pointer]
+        - generic [ref=f1e188]:
+          - textbox "给写作助手的消息" [ref=f1e189]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=f1e191] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=f1e192] [cursor=pointer]

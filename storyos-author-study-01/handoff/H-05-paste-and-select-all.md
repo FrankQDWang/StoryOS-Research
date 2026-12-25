@@ -82,7 +82,7 @@ Source: `evidence/notes/known-issues.md`, entries F-28, F-27, F-08, F-09, and F-
   - Second reader (`sessions/R22/repro-check.json`): reproduced, record partly supported, low risk that the core effect comes from the test tool. A paste with an effect sent a save request approximately 60 ms after the key. A failed paste sent no request.
   - Fixed-seed sequences 0233 and 0244 failed in 6 of 6 runs (`findings/F-27.md`, `regression/failures.md`). The 6 runs are 2 initial runs, 2 identical runs, and 2 runs with only the first 2 steps.
   - The 9 sequences that paste after a different selection method passed.
-- F-08: 4 of 32 author sessions, 1 occurrence each, all with direct insert.
+- F-08: 4 of 32 author sessions, 1 occurrence each, all with direct insert. A supplementary visit showed it 1 more time (`sessions/B06-R2/review.json`). In the same visit, 1 selection with the same conditions was replaced correctly. Thus the full set of conditions is not known.
   - R01: 26 attempts, 13 abnormal, 13 correct controls. Second reader: reproduced.
   - R15: 27 attempts, 13 abnormal, 14 correct controls. Second reader: partly reproduced. The record uses this result.
   - In each of R01 and R15, 11 of the 13 abnormal attempts agree with this finding. These are designed tests, not a rate.

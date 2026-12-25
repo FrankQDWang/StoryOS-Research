@@ -1,0 +1,10 @@
+{"id":"Q-000","title":"环境就绪检查与基线冻结","status":"done"}
+{"id":"Q-001","title":"Pilot：真实模型、采纳、重开比对","status":"done","evidence":"sessions/pilot-00"}
+{"id":"Q-010","title":"协议、画像、素材、评分表","status":"running"}
+{"id":"Q-020","title":"A 组首次使用（8 个盲测实例）","status":"pending"}
+{"id":"Q-030","title":"C 组共同发现剧情（6 个真实多轮实验，10 个情境）","status":"pending"}
+{"id":"Q-040","title":"D 组可靠性：自然编辑 6 个实例 + 固定种子序列 ≥100 条","status":"pending"}
+{"id":"Q-050","title":"B 组持续创作（8 个实例）","status":"pending"}
+{"id":"Q-060","title":"E 组长期使用（4 个实例，压缩时间）","status":"pending"}
+{"id":"Q-070","title":"第二轮独立复核：全部 P0/P1 与抽样成功案例","status":"pending"}
+{"id":"Q-080","title":"verify.py、统计、Dashboard、报告、交接、结果包","status":"pending"}

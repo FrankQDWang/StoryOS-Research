@@ -1,0 +1,50 @@
+- main [ref=e2]:
+  - generic [ref=e26]:
+    - separator "调整目录宽度" [ref=e27]
+    - separator "调整写作助手宽度" [ref=e28]
+    - complementary [ref=e29]:
+      - generic [ref=e31]:
+        - heading [level=1] [ref=e33]:
+          - button "雾港来信" [ref=e34] [cursor=pointer]
+        - button "搜索稿件" [ref=e38] [cursor=pointer]
+        - button "新建" [ref=e43] [cursor=pointer]
+      - navigation "稿件目录" [ref=e46]:
+        - list [ref=e47]:
+          - listitem [ref=e48]:
+            - generic [ref=e49]:
+              - button "折叠卷" [expanded] [ref=e50] [cursor=pointer]
+              - generic [ref=e53]:
+                - generic "第一卷" [ref=e54]
+                - button "卷菜单" [ref=e55] [cursor=pointer]
+            - list [ref=e60]:
+              - listitem [ref=e61]:
+                - button "第一章" [ref=e62] [cursor=pointer]
+                - button "章菜单" [ref=e63] [cursor=pointer]
+      - generic [ref=e68]:
+        - link "项目设置" [ref=e69] [cursor=pointer]:
+          - /url: /projects/01a2ad5a-ceac-7f23-b88b-666ec379ebaa/settings
+        - button "导出稿件" [ref=e75] [cursor=pointer]
+    - generic [ref=e78]:
+      - button "更多" [ref=e79] [cursor=pointer]
+      - heading "第一章" [level=2] [ref=e85]
+      - generic [aria-hidden] [ref=e87] [cursor=pointer]
+      - generic [ref=e95]:
+        - paragraph [ref=e96]: 凌晨四点，雾港的最后一班渡轮没有靠岸。沈砚在码头值班室里等到天亮，只等来一只被潮水推上石阶的铁皮信箱，箱盖上用红漆写着她失踪七年的姐姐的名字。
+        - paragraph [ref=e97]: 她没有立刻打开。值班簿上，昨夜的潮位被人用铅笔改过，改动的笔迹和信箱上的红漆一样，收笔时都往左上挑。
+        - paragraph [ref=e98]: 她回屋拿了螺丝刀，把信箱撬开。箱里没有信，只有一张船票，纸面发黄，印着七年前的日期——姐姐走的那天。航线是雾港到青屿，那年冬天就停了。
+        - paragraph [ref=e99]: 她把票翻过来。检票口的缺口是新的，断茬发白；背面用铅笔写着一个泊位号，最后一笔往左上挑。
+        - paragraph [ref=e100]: 调度在电话里说，青屿航线昨夜临时复航，末班船凌晨四点离岸。她报出票号，那边敲了一阵键盘：这张票昨夜已检票核销，乘客签名是沈琦。
+        - paragraph [ref=e101]: 沈砚抓起外套往外跑。雾还没散，写着那个号码的泊位上停着青屿号，停航后再没动过的船。舷梯口站着一个人，背对着她。那人的右手垂在身侧，食指上有一圈没洗掉的红漆。
+      - paragraph [ref=e102]
+      - generic [ref=e103]: 本章 378 字
+    - complementary "写作助手对话" [ref=e107]:
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - strong [ref=e110]: 写作助手
+          - button "新对话" [disabled] [ref=e111]
+          - button "历史对话" [ref=e114] [cursor=pointer]
+        - generic [ref=e120]:
+          - textbox "给写作助手的消息" [ref=e121]:
+            - /placeholder: 给写作助手发消息…
+          - button "豆包 Seed 2.1 Pro 中" [ref=e123] [cursor=pointer]
+    - button "收起写作助手" [expanded] [ref=e124] [cursor=pointer]

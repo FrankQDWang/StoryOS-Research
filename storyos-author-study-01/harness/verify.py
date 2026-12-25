@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Verifies author study 01 from its raw records and writes verification.json.
+
+  python3 harness/verify.py             checks the study; exit 0 only when each full target and deliverable passes
+  python3 harness/verify.py --selftest  proves that the checker reports failures on a known-bad sample
+
+The thresholds are the full targets of the task book. They are not lowered to pass.
+"""
+import glob
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import metrics  # noqa: E402
+
+STUDY = metrics.STUDY
+FULL = {"instances": 32, "personas": 16, "valid_tasks": 200, "real_multi_turn": 6, "sequences": 100,
+        "by_group": {"A": 8, "B": 8, "C": 6, "D": 6, "E": 4}, "scenarios": 10}
+MINIMUM = {"instances": 12, "valid_tasks": 60, "real_multi_turn": 3}
+DELIVERABLES = ["README.md", "BASELINE.md", "progress.md", "queue.jsonl", "BLOCKED.md", "REPORT.md",
+                "PRODUCT-INSIGHTS.md", "FINDINGS.md", "findings.json", "NEXT.md", "dashboard/index.html",
+                "protocol", "personas", "scenarios", "fixtures", "sessions", "evidence", "metrics", "harness",
+                "regression", "handoff", "StoryOS-Study-Results.zip"]
+
+
+def check(checks, name, ok, detail):
+    checks.append({"check": name, "pass": bool(ok), "detail": detail})
+
+
+def evidence_paths(study):
+    """Each evidence path that a finding or a session result names, relative to the study folder."""
+    paths = []
+    findings = metrics.load_json(os.path.join(study, "findings.json"), {"findings": []}) or {"findings": []}
+    for finding in findings.get("findings", []):
+        for path in finding.get("evidence", []):
+            paths.append((finding.get("id"), path))
+    for result_path in glob.glob(os.path.join(study, "sessions", "*", "result.json")):
+        session = os.path.basename(os.path.dirname(result_path))
+        result = metrics.load_json(result_path, {}) or {}
+        items = list(result.get("tasks") or []) + list(result.get("mismatches") or []) + list(result.get("frictions") or [])
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            listed = item.get("evidence") or []
+            for path in [listed] if isinstance(listed, str) else listed:
+                if isinstance(path, str) and path:
+                    full = path if path.startswith("sessions/") else os.path.join("sessions", session, path)
+                    paths.append((session, full))
+    return paths
+
+
+def run(study=STUDY, quiet=False):
+    metrics.STUDY = study
+    data = metrics.summary()
+    checks = []
+    inst = data["instances"]
+    check(checks, "instances_total", inst["total"] >= FULL["instances"], f"{inst['total']} / {FULL['instances']}")
+    check(checks, "personas", inst["personas"] >= FULL["personas"], f"{inst['personas']} / {FULL['personas']}")
+    for group, target in FULL["by_group"].items():
+        got = inst["by_group"].get(group, 0)
+        check(checks, f"group_{group}_instances", got >= target, f"{got} / {target}")
+    check(checks, "valid_tasks", data["tasks"]["valid"] >= FULL["valid_tasks"], f"{data['tasks']['valid']} / {FULL['valid_tasks']}")
+    check(checks, "real_multi_turn_experiments", data["real_model"]["count"] >= FULL["real_multi_turn"],
+          f"{data['real_model']['count']} / {FULL['real_multi_turn']}")
+    covered = [s for s in data["real_model"]["scenarios_covered"] if re.fullmatch(r"S(10|[1-9])", s)]
+    check(checks, "collaboration_scenarios_covered", len(covered) >= FULL["scenarios"], f"{len(covered)} / 10: {covered}")
+    check(checks, "distinct_sequences", data["sequences"]["distinct_signatures"] >= FULL["sequences"],
+          f"{data['sequences']['distinct_signatures']} / {FULL['sequences']}")
+    f = data["findings"]
+    check(checks, "p0_p1_independent_reproduction", f["p0_p1"] == f["p0_p1_with_independent_reproduction_attempt"],
+          f"{f['p0_p1_with_independent_reproduction_attempt']} / {f['p0_p1']}")
+    # No duplicate IDs.
+    findings = metrics.load_json(os.path.join(study, "findings.json"), {"findings": []}) or {"findings": []}
+    ids = [x.get("id") for x in findings.get("findings", [])]
+    seq_ids = [s["id"] for s in metrics.sequences()]
+    session_ids = [r["session"] for r in data["sessions"]]
+    dup = sorted({i for i in ids + seq_ids + session_ids if (ids + seq_ids + session_ids).count(i) > 1})
+    check(checks, "no_duplicate_ids", not dup, f"duplicates: {dup}" if dup else "none")
+    # Each evidence path exists and is readable.
+    missing = [(owner, path) for owner, path in evidence_paths(study) if not os.path.exists(os.path.join(study, path))]
+    check(checks, "evidence_readable", not missing, f"{len(missing)} missing: {missing[:8]}" if missing else "all present")
+    # Each finding has the required fields.
+    required = ["id", "title", "affected", "category", "severity", "confidence", "preconditions", "steps", "expected",
+                "actual", "evidence", "occurrences", "reproduction", "workaround", "possible_cause", "acceptance", "regression"]
+    lacking = [(x.get("id"), [k for k in required if k not in x]) for x in findings.get("findings", [])]
+    lacking = [item for item in lacking if item[1]]
+    check(checks, "finding_fields", not lacking, f"{lacking[:5]}" if lacking else "all fields present")
+    # The numbers in the report equal the computed numbers.
+    report = ""
+    try:
+        report = open(os.path.join(study, "REPORT.md"), encoding="utf-8").read()
+    except FileNotFoundError:
+        pass
+    quoted = dict(re.findall(r"<!--n:([a-z_]+)-->\s*(\d+)\s*<!--/n-->", report))
+    actual = {"instances": inst["total"], "personas": inst["personas"], "valid_tasks": data["tasks"]["valid"],
+              "real_multi_turn": data["real_model"]["count"], "sequences": data["sequences"]["distinct_signatures"],
+              "findings": f["total"], "p0_p1": f["p0_p1"]}
+    wrong = {k: (v, actual.get(k)) for k, v in quoted.items() if k in actual and int(v) != actual[k]}
+    check(checks, "report_numbers_consistent", bool(quoted) and not wrong,
+          "no marked numbers in REPORT.md" if not quoted else (f"mismatch: {wrong}" if wrong else f"{len(quoted)} numbers match"))
+    # The regression self-check ran and reported its deliberate failures.
+    selfcheck = metrics.load_json(os.path.join(study, "regression", "selfcheck.json"))
+    check(checks, "regression_selfcheck", bool(selfcheck) and selfcheck.get("detected_all_planted_failures") is True,
+          "regression/selfcheck.json reports that each planted failure was detected" if selfcheck else "missing")
+    # The dashboard opens offline with its data.
+    dashboard = os.path.join(study, "dashboard", "index.html")
+    ok = False
+    detail = "missing"
+    if os.path.exists(dashboard):
+        html = open(dashboard, encoding="utf-8").read()
+        external = re.findall(r"(?:src|href)=[\"'](https?:)?//", html)
+        ok = "STUDY_DATA" in html and not external
+        detail = "embedded data, no external resource" if ok else f"external resources: {len(external)} or no embedded data"
+        probe = os.path.join(study, "harness", "open-dashboard.mjs")
+        if ok and os.path.exists(probe) and shutil.which("node"):
+            done = subprocess.run(["node", probe], capture_output=True, text=True, timeout=120)
+            ok = done.returncode == 0
+            detail += "; browser open: " + (done.stdout.strip() or done.stderr.strip())[:200]
+    check(checks, "dashboard_opens", ok, detail)
+    absent = [d for d in DELIVERABLES if not os.path.exists(os.path.join(study, d))]
+    check(checks, "deliverables_present", not absent, f"missing: {absent}" if absent else "all present")
+
+    passed = all(c["pass"] for c in checks)
+    minimum = (inst["total"] >= MINIMUM["instances"] and len(inst["by_group"]) == 5
+               and data["tasks"]["valid"] >= MINIMUM["valid_tasks"] and data["real_model"]["count"] >= MINIMUM["real_multi_turn"])
+    status = "COMPLETE" if passed else "PARTIAL"
+    out = {"status": status, "minimum_valid_study_reached": minimum, "checks": checks,
+           "shortfall": [c for c in checks if not c["pass"]],
+           "measured": {k: v for k, v in data.items() if k != "sessions"}}
+    if study == STUDY_REAL:
+        with open(os.path.join(study, "verification.json"), "w", encoding="utf-8") as file:
+            json.dump(out, file, ensure_ascii=False, indent=1)
+    if not quiet:
+        print(f"STATUS: {status}   (minimum valid study reached: {minimum})")
+        for c in checks:
+            print(f"  [{'PASS' if c['pass'] else 'FAIL'}] {c['check']}: {c['detail']}")
+        m = out["measured"]
+        print(f"measured: instances={m['instances']['total']} {m['instances']['by_group']} personas={m['instances']['personas']} "
+              f"valid_tasks={m['tasks']['valid']} outcomes={m['tasks']['by_outcome']} real_multi_turn={m['real_model']['count']} "
+              f"sequences={m['sequences']['distinct_signatures']} {m['sequences']['by_result']} findings={m['findings']['by_severity']}")
+    return out
+
+
+def selftest():
+    """Builds a small known-bad study and confirms that the checker fails the checks that it must fail."""
+    root = tempfile.mkdtemp(prefix="verify-selftest-")
+    try:
+        session = os.path.join(root, "sessions", "A01")
+        os.makedirs(session)
+        json.dump({"session": "A01", "group": "A", "persona": "P07",
+                   "tasks": [{"id": "T1", "intent": "x", "completion": "y"}, {"id": "T2", "intent": "x", "completion": "y"}]},
+                  open(os.path.join(session, "metadata.json"), "w"))
+        # T1 has real actions. T2 is a single click, which must not count. T9 is not a defined task.
+        events = [{"cmd": "mark", "task": "T1", "state": "start"}, {"cmd": "click"}, {"cmd": "type"},
+                  {"cmd": "mark", "task": "T1", "state": "success"}, {"cmd": "mark", "task": "T2", "state": "start"},
+                  {"cmd": "click"}, {"cmd": "mark", "task": "T2", "state": "success"}]
+        with open(os.path.join(session, "events.jsonl"), "w") as file:
+            file.write("\n".join(json.dumps(e) for e in events))
+        json.dump({"tasks": [{"id": "T1", "outcome": "success", "evidence": ["shots/missing.png"]},
+                             {"id": "T2", "outcome": "success"}, {"id": "T9", "outcome": "success"}]},
+                  open(os.path.join(session, "result.json"), "w"))
+        os.makedirs(os.path.join(root, "regression", "sequences"))
+        for name in ("seq-0001", "seq-0002"):
+            json.dump({"id": "seq-0001", "signature": "same", "result": "pass"},
+                      open(os.path.join(root, "regression", "sequences", name + ".json"), "w"))
+        json.dump({"findings": [{"id": "F-1", "severity": "P1", "evidence": ["evidence/none.txt"]},
+                                {"id": "F-1", "severity": "P0", "reproduction": {"status": "reproduced", "independent": False}}]},
+                  open(os.path.join(root, "findings.json"), "w"))
+        open(os.path.join(root, "REPORT.md"), "w").write("<!--n:valid_tasks-->999<!--/n-->")
+        out = run(root, quiet=True)
+        by = {c["check"]: c["pass"] for c in out["checks"]}
+        measured = out["measured"]
+        expect = {
+            "only the task with real actions counts": measured["tasks"]["valid"] == 1,
+            "duplicate signatures count once": measured["sequences"]["distinct_signatures"] == 1,
+            "duplicate IDs fail": by["no_duplicate_ids"] is False,
+            "missing evidence fails": by["evidence_readable"] is False,
+            "a non-independent reproduction does not cover a P0": by["p0_p1_independent_reproduction"] is False,
+            "a wrong report number fails": by["report_numbers_consistent"] is False,
+            "missing finding fields fail": by["finding_fields"] is False,
+            "the status is PARTIAL": out["status"] == "PARTIAL",
+        }
+        for name, ok in expect.items():
+            print(f"  [{'OK' if ok else 'BROKEN'}] {name}")
+        return all(expect.values())
+    finally:
+        shutil.rmtree(root, ignore_errors=True)
+
+
+STUDY_REAL = STUDY
+if __name__ == "__main__":
+    if "--selftest" in sys.argv:
+        good = selftest()
+        print("verify.py selftest:", "the checker reports each planted failure" if good else "THE CHECKER IS BROKEN")
+        sys.exit(0 if good else 2)
+    result = run()
+    if result["status"] != "COMPLETE":
+        print("PARTIAL: " + "; ".join(f"{c['check']} ({c['detail']})" for c in result["shortfall"]))
+    sys.exit(0 if result["status"] == "COMPLETE" else 1)

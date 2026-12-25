@@ -17,6 +17,23 @@ users=${STUDY_USERS:-48}
 
 user_id() { printf '018f5d01-0000-7001-8000-%012d' "$1"; }
 
+# One Worker settles one AgentRun at a time. The study drives several authors at the same time, so it starts some
+# Worker processes: without them an author would wait for the Runs of other authors, which a single author never does.
+start_workers() {
+  database_url=$(postgres_runtime_url "$container")
+  n=1
+  while [ "$n" -le "${STUDY_WORKERS:-4}" ]; do
+    if ! { [ -s "$run/worker$n.pid" ] && kill -0 "$(cat "$run/worker$n.pid")" 2>/dev/null; }; then
+      STORYOS_DATABASE_URL="$database_url" STORYOS_ENV_FILE="$run/worker-empty.env" \
+        STORYOS_MODEL_DESTINATION=volcengine_agent_plan STORYOS_EMBEDDING_DESTINATION=volcengine_agent_plan \
+        STORYOS_AGENT_PLAN_API_KEY=proxy-injected STORYOS_LOG="${STUDY_LOG:-info}" \
+        nohup "$package/storyos-worker" >"$run/worker$n.out" 2>"$run/worker$n.err" &
+      echo $! >"$run/worker$n.pid"
+    fi
+    n=$((n + 1))
+  done
+}
+
 up() {
   mkdir -p "$run"
   pgrep -x dockerd >/dev/null || { nohup dockerd >"$run/dockerd.log" 2>&1 & sleep 6; }
@@ -61,17 +78,13 @@ PY
   echo $! >"$run/server.pid"
   # An explicit empty env file: the Worker otherwise looks for a .env beside the Git directory of its folder.
   : >"$run/worker-empty.env"
-  STORYOS_DATABASE_URL="$database_url" STORYOS_ENV_FILE="$run/worker-empty.env" \
-    STORYOS_MODEL_DESTINATION=volcengine_agent_plan STORYOS_EMBEDDING_DESTINATION=volcengine_agent_plan \
-    STORYOS_AGENT_PLAN_API_KEY=proxy-injected STORYOS_LOG="${STUDY_LOG:-info}" \
-    nohup "$package/storyos-worker" >"$run/worker.out" 2>"$run/worker.err" &
-  echo $! >"$run/worker.pid"
+  start_workers
   sleep 2
   status
 }
 
 down() {
-  for name in server worker; do
+  for name in server worker worker1 worker2 worker3 worker4 worker5 worker6; do
     [ -s "$run/$name.pid" ] && kill "$(cat "$run/$name.pid")" 2>/dev/null || true
     rm -f "$run/$name.pid"
   done
@@ -82,7 +95,7 @@ down() {
 }
 
 status() {
-  for name in server worker; do
+  for name in server worker1 worker2 worker3 worker4; do
     if [ -s "$run/$name.pid" ] && kill -0 "$(cat "$run/$name.pid")" 2>/dev/null; then
       echo "$name: running pid $(cat "$run/$name.pid")"
     else
@@ -97,6 +110,7 @@ case "${1:-}" in
   up) up ;;
   down) shift; down "$@" ;;
   restart-app) down --keep-db; up ;;
+  workers) start_workers; status ;;
   status) status ;;
   *) echo "usage: stack.sh up | down [--keep-db] | restart-app | status" >&2; exit 2 ;;
 esac

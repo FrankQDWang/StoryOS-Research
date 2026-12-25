@@ -43,7 +43,7 @@ for (let i = 0; i < rest.length; i += 1) {
   const next = rest[i + 1];
   if (next === undefined || next.startsWith('--') || next === '-m') { args[key] = true; continue; }
   i += 1;
-  args[key] = /^-?\d+$/.test(next) && !['value', 'name', 'text', 'key', 'ref', 'label', 'placeholder'].includes(key) ? Number(next)
+  args[key] = /^-?\d+$/.test(next) && !['value', 'name', 'text', 'key', 'ref', 'label', 'placeholder', 'task', 'state', 'note'].includes(key) ? Number(next)
     : next === 'true' ? true : next === 'false' ? false : next;
 }
 if (typeof args.value === 'string' && cmd !== 'paste') args.value = args.value.replace(/\n$/, '');
@@ -51,7 +51,8 @@ if (typeof args.value === 'string' && cmd !== 'paste') args.value = args.value.r
 const { port } = JSON.parse(fs.readFileSync(daemonFile, 'utf8'));
 const response = await fetch(`http://127.0.0.1:${port}/`, { method: 'POST', body: JSON.stringify(args) });
 const result = await response.json();
-const { snapshot, ...summary } = result;
+const { snapshot, changed, ...summary } = result;
 console.log(JSON.stringify(summary));
 if (snapshot) console.log(snapshot);
+if (changed) console.log('页面变化（- 消失的行，+ 出现的行；要看整页用 snap）：\n' + changed);
 process.exit(result.ok ? 0 : 1);

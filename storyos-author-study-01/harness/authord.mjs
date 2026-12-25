@@ -73,6 +73,27 @@ async function openContext() {
 await openContext();
 
 const settle = (ms = 350) => page.waitForTimeout(ms);
+let previous = '';
+
+// After an action, the author sees what changed. The result gives the changed lines, and the full snapshot when
+// most of the page changed or when the caller asks for it.
+function changes(current) {
+  const before = previous.split('\n');
+  const after = current.split('\n');
+  previous = current;
+  const key = (line) => line.replace(/ \[ref=[a-z0-9]+\]/g, '').replace(/ \[(active|cursor=pointer)\]/g, '');
+  const beforeKeys = new Map();
+  for (const line of before) beforeKeys.set(key(line), (beforeKeys.get(key(line)) ?? 0) + 1);
+  const afterKeys = new Map();
+  for (const line of after) afterKeys.set(key(line), (afterKeys.get(key(line)) ?? 0) + 1);
+  const added = [];
+  for (const line of after) { const k = key(line); const n = beforeKeys.get(k) ?? 0; if (n > 0) beforeKeys.set(k, n - 1); else added.push('+ ' + line.trim()); }
+  const removed = [];
+  for (const line of before) { const k = key(line); const n = afterKeys.get(k) ?? 0; if (n > 0) afterKeys.set(k, n - 1); else removed.push('- ' + line.trim()); }
+  if (before.length < 3 || added.length > after.length * 0.6) return { snapshot: current };
+  if (added.length === 0 && removed.length === 0) return { changed: '（页面内容没有变化）' };
+  return { changed: [...removed.slice(0, 40), ...(removed.length > 40 ? [`- …另有 ${removed.length - 40} 行消失`] : []), ...added].join('\n'), lines: after.length };
+}
 
 // The snapshot is the accessibility tree that an author can perceive. Long text lines are cut for brevity, and
 // the read command gives the full text of one element.
@@ -125,6 +146,23 @@ const commands = {
     catch { return { waited_ms: Date.now() - started, appeared: false }; }
     return { waited_ms: Date.now() - started, appeared: true };
   },
+  // Watches the page until its content stops changing, as an author who waits for the screen to settle.
+  async idle(a) {
+    const started = Date.now();
+    const limit = Math.min(a.timeout ?? 240000, 600000);
+    const quietFor = a.quiet_ms ?? 6000;
+    let last = await snapshot(true);
+    let stableSince = Date.now();
+    while (Date.now() - started < limit) {
+      await page.waitForTimeout(1500);
+      const next = await snapshot(true);
+      if (next !== last) { last = next; stableSince = Date.now(); }
+      else if (Date.now() - stableSince >= quietFor) return { waited_ms: Date.now() - started, settled: true };
+    }
+    return { waited_ms: Date.now() - started, settled: false };
+  },
+  // A task marker of the session record. It does nothing in the browser.
+  async mark(a) { return { task: a.task, state: a.state, quiet: true }; },
   async home() { await page.goto(origin + '/', { waitUntil: 'load' }); },
   async back() { await page.goBack(); },
   async reload() { await page.reload({ waitUntil: 'load' }); },
@@ -192,13 +230,20 @@ const server = http.createServer(async (request, response) => {
     const out = (await commands[name](args)) ?? {};
     const quiet = out.quiet || args.quiet;
     delete out.quiet;
-    if (!quiet) { await settle(args.settle); out.snapshot ??= await snapshot(); }
+    if (name === 'snap') previous = out.snapshot;
+    else if (!quiet) {
+      await settle(args.settle);
+      const current = await snapshot();
+      Object.assign(out, args.full ? { snapshot: current } : changes(current));
+      if (args.full) previous = current;
+    }
     result = { ok: true, ms: Date.now() - started, url: cleanPath(page.url()), ...out };
   } catch (error) {
     result = { ok: false, ms: Date.now() - started, error: String(error.message ?? error).split('\n')[0].slice(0, 300) };
     if (!page.isClosed()) result.snapshot = await snapshot().catch(() => undefined);
   }
-  const { snapshot: snap, ...summary } = result;
+  const { snapshot: snap, changed, ...summary } = result;
+  if (changed) summary.changed_lines = changed.split('\n').length;
   const logged = { ...args };
   for (const key of ['value', 'script']) if (typeof logged[key] === 'string' && logged[key].length > 400) logged[key] = `${logged[key].slice(0, 400)}…(${logged[key].length})`;
   log(eventsPath, { seq, ts: now(), ctx: contextNumber, note: args.note, ...logged, result: summary,

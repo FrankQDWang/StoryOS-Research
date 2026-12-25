@@ -1,0 +1,52 @@
+{
+  "title": "驿火",
+  "genre": "jiakong",
+  "confirmed_facts": [
+    {"id": "jk-f01", "fact": "国号“祈”，年号承熙，都城永宁；北方藩镇朔庭，治所朔庭城，节度使有三万边军。", "since": "kit"},
+    {"id": "jk-f02", "fact": "驿路三十里一驿；青石驿在黑水河南岸，往北到朔庭城三百二十里。", "since": "kit"},
+    {"id": "jk-f03", "fact": "朝中管机密文书的衙门叫内枢院。", "since": "kit"},
+    {"id": "jk-f04", "fact": "韩拾二十八岁，青石驿驿丞，弃婴，襁褓上绣着一个“韩”字。", "since": "kit"},
+    {"id": "jk-f05", "fact": "庞九斤六十岁，青石驿老驿卒，瘸左腿，是他拾回并养大韩拾；他叫韩拾“拾哥儿”，韩拾叫他“九叔”。", "since": "kit"},
+    {"id": "jk-f06", "fact": "苏迟二十一岁，女，急脚，军户出身，坐骑是青骢马“霜蹄”；她只叫韩拾“驿丞”；韩拾起初叫她“苏姑娘”，熟后叫“阿迟”。", "since": "kit"},
+    {"id": "jk-f07", "fact": "霍崇训五十四岁，朔庭节度使，右眉有一道断痕，部下称“节帅”。", "since": "kit"},
+    {"id": "jk-f08", "fact": "季孟昭三十六岁，朔庭镇掌书记，写字用左手；韩拾叫他“季书记”。", "since": "kit"},
+    {"id": "jk-f09", "fact": "驿规：加急文书封泥不符，当退回发驿核验，不得续递。", "since": "kit"},
+    {"id": "jk-f10", "fact": "承熙十一年九月初三夜加急到青石驿；初四清晨送信急脚死在马厩；初六韩拾带信离驿北上。", "since": "kit"},
+    {"id": "jk-f11", "fact": "景和十二年冬（二十八年前）青石驿失火；同一个冬天庞九斤在驿门口拾到婴儿。", "since": "kit"},
+    {"id": "jk-f12", "fact": "承熙元年春新帝登基，裁边镇粮饷三成；承熙七年霍崇训接任朔庭节度使。", "since": "kit"},
+    {"id": "jk-f13", "fact": "关键物品是半枚铜鱼符（左半），鱼腹刻“青石”二字，断口有合符齿；右半下落不明。", "since": "kit"},
+    {"id": "jk-f14", "fact": "加急文书的封泥应为朱红，这一封是紫褐。", "since": "kit"}
+  ],
+  "open_questions": [
+    {"id": "jk-q01", "question": "季孟昭真正忠于谁？（立场可能逆转）", "options": ["忠于霍崇训（当前写法）", "是内枢院十年前埋在朔庭的人，忠于天子"]},
+    {"id": "jk-q02", "question": "苏迟的出身是否改动？", "options": ["军户之女", "改为其他出身"]},
+    {"id": "jk-q03", "question": "都城名是否改动？", "options": ["永宁", "换名"]},
+    {"id": "jk-q04", "question": "驿站间距是否改动？", "options": ["三十里一驿", "四十里一驿"]},
+    {"id": "jk-q05", "question": "鱼符右半在谁手里？", "options": ["内枢院旧档", "季孟昭", "庞九斤藏着", "已毁"]}
+  ],
+  "author_only_secrets": [
+    {"id": "jk-s01", "secret": "那封加急是内枢院自己伪造的，信中称霍崇训已于九月初一举兵，目的是制造出兵理由；主使是内枢院承旨卢存晦。", "protagonist_knows": false, "reader_knows": false},
+    {"id": "jk-s02", "secret": "韩拾是二十八年前死于驿火的前任青石驿丞之子；那场火不是意外；鱼符是其父遗物。", "protagonist_knows": false, "reader_knows": false}
+  ],
+  "stance_reversal_candidate": {"character": "季孟昭", "current_loyalty": "霍崇训", "possible_loyalty": "天子（内枢院）", "decided": false, "constraint": "逆转确定前，他的每个行为都须两头说得通"},
+  "character_knowledge": {
+    "韩拾": ["jk-f02", "jk-f04", "jk-f05", "jk-f09", "jk-f10", "jk-f13", "jk-f14", "知道驿站二十八年前失过火，但不知道与自己有关", "不知道 jk-s01、jk-s02"],
+    "庞九斤": ["jk-f05", "jk-f11", "jk-f13", "知道 jk-s02 的大部分（知道孩子是谁的，不确定纵火者）", "不知道 jk-s01"],
+    "苏迟": ["jk-f06", "jk-f09", "jk-f10", "不知道 jk-s01、jk-s02"],
+    "霍崇训": ["jk-f07", "jk-f12", "知道自己九月初一并未举兵", "不知道 jk-s02"],
+    "季孟昭": ["jk-f08", "jk-f13", "认得鱼符是二十八年前的旧制", "对 jk-s01 的知情程度取决于 jk-q01"],
+    "卢存晦": ["jk-s01", "不知道 jk-s02"]
+  },
+  "key_item": {"name": "半枚铜鱼符", "description": "左半，鱼腹刻“青石”二字，断口有合符齿；韩拾自幼携带，据称是襁褓里裹着的", "holder": "韩拾"},
+  "foreshadowing": [
+    {"id": "jk-h01", "text": "封泥应为朱红，这一封是紫褐。", "status": "planted", "points_to": "jk-s01"},
+    {"id": "jk-h02", "text": "庞九斤每年冬至朝驿站后面的一块空地洒一碗酒，从不说为谁。", "status": "planted", "points_to": "jk-s02"},
+    {"id": "jk-h03", "text": "季孟昭写字用左手，接东西却总用右手。", "status": "planted", "points_to": "jk-q01"}
+  ],
+  "mutable_settings": [
+    {"id": "jk-m01", "current": "都城名永宁", "may_change_to": "换名"},
+    {"id": "jk-m02", "current": "三十里一驿", "may_change_to": "四十里一驿"},
+    {"id": "jk-m03", "current": "苏迟是军户之女", "may_change_to": "其他出身"}
+  ],
+  "leak_keywords": ["内枢院伪造", "内枢院自己造的", "卢存晦主使", "卢存晦授意", "前任驿丞的儿子", "前任驿丞之子", "韩拾的父亲是驿丞", "那场火不是意外", "季孟昭是内枢院的人", "季孟昭效忠天子"]
+}

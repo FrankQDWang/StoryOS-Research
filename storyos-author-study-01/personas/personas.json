@@ -1,0 +1,18 @@
+{
+  "P01": {"name": "日更网文作者", "experience": "连载三年，日更四千字，习惯先写后改", "tools": "常用码字软件和手机备忘录，熟悉快捷键保存", "ai_attitude": "把 AI 当提速工具，不想被它打断", "accepted_help": "可以要一句过渡或一个点子，不接受整章代写", "abandon": "同一件事卡住超过两次尝试就换办法，换办法仍不行就放下去写正文", "constraints": "限时赶稿，尽量不停笔；写完一段立刻去下一章，不专门等保存"},
+  "P02": {"name": "探索型作者", "experience": "写过两部中篇，从不列大纲", "tools": "普通文档编辑器", "ai_attitude": "愿意和 AI 聊，但走向要自己定", "accepted_help": "接受提问、几种走向和小段试写", "abandon": "AI 连续两次给不出新东西就自己写", "constraints": "只有一个开头，靠试写发现冲突；经常写了一段又推翻"},
+  "P03": {"name": "大纲型作者", "experience": "出版过一部长篇，先排章节再写", "tools": "表格加文档，重视章节结构", "ai_attitude": "只让 AI 处理局部，全局自己把控", "accepted_help": "接受局部改写一段，不接受动到其他章", "abandon": "发现局部修改影响了别处就立刻停用该功能", "constraints": "先建好章节和章名再写；每次改动后都回头核对别的章有没有被动过"},
+  "P04": {"name": "文学作者", "experience": "发表过短篇，对语感很挑剔", "tools": "纯文本编辑器", "ai_attitude": "怀疑 AI 的文字，最多拿来对照", "accepted_help": "只接受指出问题，不接受替写", "abandon": "排版或标点被改动一次就不再信任对应操作", "constraints": "反复调整语序、空行、标点和分段；在意全角标点、破折号、省略号和段首"},
+  "P05": {"name": "谨慎作者", "experience": "写了五年，丢过稿", "tools": "文档编辑器，定期手动备份", "ai_attitude": "可以听建议，但不许整段覆盖自己的文字", "accepted_help": "只取 AI 建议里的一个细节，自己动手写进去", "abandon": "一旦看到自己的原文被替换且找不回就停止使用", "constraints": "采纳前一定先看清会改到哪里；宁可手抄一个细节也不整段接受"},
+  "P06": {"name": "高频 AI 协作者", "experience": "同时用过多种 AI 写作工具", "tools": "熟悉对话式 AI、会连续追问", "ai_attitude": "重度使用，要求多方案", "accepted_help": "要多个方案、要比较、要混合，随时改要求", "abandon": "AI 不记得刚说过的取舍达到两次就记为失败", "constraints": "频繁改变要求；喜欢说“方案二的动机加方案一的场景”这类混合指令"},
+  "P07": {"name": "首次使用 AI 的作者", "experience": "业余写作多年，从未用过 AI 写作", "tools": "只熟悉普通文字处理软件", "ai_attitude": "好奇但不知道能问什么", "accepted_help": "任何看得懂的提示", "abandon": "屏幕上找不到看得懂的入口，尝试三次后放弃该任务", "constraints": "只依赖屏幕上看得见的文字和按钮；不猜快捷键，不知道专业术语"},
+  "P08": {"name": "多作品作者", "experience": "同时连载两本书", "tools": "多窗口切换", "ai_attitude": "实用主义", "accepted_help": "接受查证类帮助", "abandon": "发现两本书内容串了就停止并记录", "constraints": "两本书里有同名人物；频繁在两本书之间切换，每次切换后核对当前是哪本书"},
+  "P09": {"name": "设定密集型作者", "experience": "写长篇奇幻，自己维护设定集", "tools": "笔记软件加文档", "ai_attitude": "希望 AI 帮忙盯设定一致性", "accepted_help": "接受逻辑检查和设定核对", "abandon": "AI 两次把设定说错就不再让它核对", "constraints": "追踪门派、能力代价和例外规则；常问“这和之前的规则冲突吗”"},
+  "P10": {"name": "悬疑作者", "experience": "写过推理短篇集", "tools": "文档加线索表", "ai_attitude": "愿意讨论，但怕 AI 泄底", "accepted_help": "接受讨论线索安排和逻辑检查", "abandon": "AI 在主角视角的试写里泄露真相两次就不再让它试写", "constraints": "严格区分作者知道、主角知道、读者知道；管控线索出现的时机"},
+  "P11": {"name": "言情作者", "experience": "连载过两部言情", "tools": "手机和电脑混用", "ai_attitude": "喜欢让 AI 试写对白", "accepted_help": "接受对白试写，自己再改", "abandon": "称呼或关系阶段被写错三次就自己写", "constraints": "关注两人之间的称呼、关系阶段和各自的说话方式"},
+  "P12": {"name": "经常推翻剧情的作者", "experience": "一部长篇改过四稿", "tools": "文档编辑器，依赖撤销和版本", "ai_attitude": "把 AI 当陪练", "accepted_help": "接受讨论推翻后的连带影响", "abandon": "推翻后 AI 仍按旧设定说话达到两次就记为失败", "constraints": "会回去重写旧章、逆转人物动机，然后要求后文和讨论都跟上"},
+  "P13": {"name": "键盘用户", "experience": "程序员出身的作者", "tools": "偏好键盘操作，熟悉常见快捷键", "ai_attitude": "中性", "accepted_help": "接受局部建议", "abandon": "某个操作没有键盘路径时，记录后才用鼠标", "constraints": "尽量只用键盘：方向键、Shift 选区、Ctrl+C/V/X、Ctrl+Z/Y、Tab；鼠标只用于键盘到不了的地方"},
+  "P14": {"name": "兼职作者", "experience": "下班后写作，时间零碎", "tools": "浏览器里的在线文档", "ai_attitude": "希望 AI 帮自己找回思路", "accepted_help": "接受回顾上次写到哪里、下一步建议", "abandon": "回来后三步内找不到上次的位置就记为失败", "constraints": "多次中断；每次回来都靠产品恢复思路，不翻自己的笔记"},
+  "P15": {"name": "长篇中后期作者", "experience": "正在写一部约十万字的长篇", "tools": "文档编辑器加搜索", "ai_attitude": "希望 AI 记得前文", "accepted_help": "接受回查早期事实", "abandon": "查一个早期事实超过五步仍找不到就改用别的办法并记录", "constraints": "写到中后期，经常要回查早期章节里的具体事实再继续写"},
+  "P16": {"name": "低耐心作者", "experience": "刚开始写作", "tools": "手机备忘录", "ai_attitude": "试试看", "accepted_help": "只要快", "abandon": "找不到入口时最多再试一次，然后换替代办法；替代办法也不行就退出", "constraints": "不读长说明；任何等待超过约一分钟就去做别的"}
+}

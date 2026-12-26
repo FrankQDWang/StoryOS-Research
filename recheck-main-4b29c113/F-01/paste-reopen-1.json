@@ -1,0 +1,159 @@
+{
+ "label": "paste-reopen-1",
+ "mode": "paste-reopen",
+ "steps": [
+  {
+   "name": "chapter 1 written",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。",
+   "count": "本章 28 字",
+   "status": "",
+   "notices": []
+  },
+  {
+   "name": "chapter 2 written",
+   "title": "第二章",
+   "chapters": [
+    "第一章",
+    "第二章"
+   ],
+   "text": "第二天集市很早就散了。⏎卖盐的人留下一只空筐。⏎筐底写着一个地名。",
+   "count": "本章 33 字",
+   "status": "",
+   "notices": [],
+   "server": [
+    "第二天集市很早就散了。",
+    "卖盐的人留下一只空筐。",
+    "筐底写着一个地名。"
+   ]
+  },
+  {
+   "name": "before the first undo",
+   "title": "第二章",
+   "chapters": [
+    "第一章",
+    "第二章"
+   ],
+   "text": "第二天集市很早就散了。⏎卖盐的人留下一只空筐。⏎筐底写着一个地名。",
+   "count": "本章 33 字",
+   "status": "",
+   "notices": []
+  },
+  {
+   "name": "Ctrl+Z 1",
+   "title": "第二章",
+   "chapters": [
+    "第一章",
+    "第二章"
+   ],
+   "text": "",
+   "count": "本章 0 字",
+   "status": "",
+   "notices": [],
+   "seen": [
+    "正在撤销…"
+   ],
+   "undoing_ms": 53
+  },
+  {
+   "name": "Ctrl+Z 2",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。",
+   "count": "本章 28 字",
+   "status": "",
+   "notices": [],
+   "seen": [
+    "正在撤销…"
+   ],
+   "undoing_ms": 21
+  },
+  {
+   "name": "Ctrl+Shift+Z",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。",
+   "count": "本章 28 字",
+   "status": "",
+   "notices": []
+  },
+  {
+   "name": "Ctrl+Y",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。",
+   "count": "本章 28 字",
+   "status": "",
+   "notices": []
+  },
+  {
+   "name": "Ctrl+Z 3",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "",
+   "count": "本章 0 字",
+   "status": "",
+   "notices": [],
+   "seen": [
+    "正在撤销…"
+   ],
+   "undoing_ms": 47
+  },
+  {
+   "name": "one more undo, then Ctrl+Shift+Z",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "",
+   "count": "本章 0 字",
+   "status": "",
+   "notices": []
+  },
+  {
+   "name": "after a reload",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "",
+   "count": "本章 0 字",
+   "status": "",
+   "notices": []
+  }
+ ],
+ "chapter_gone_at_press": 2,
+ "menu_after_gone": [
+  [
+   "撤销⌘Z",
+   false
+  ],
+  [
+   "重做⇧⌘Z",
+   true
+  ]
+ ],
+ "chapter_back_after_redo": false,
+ "menu_at_end": [
+  [
+   "撤销⌘Z",
+   true
+  ],
+  [
+   "重做⇧⌘Z",
+   true
+  ]
+ ],
+ "words_of_a_way_back": []
+}

@@ -1,0 +1,8 @@
+{"t":7538,"name":"reload-then-type-1","input":"qwe","active_before":"BODY","focus_in_body_before":false,"active_after":"BODY","body_changed":false,"after":["驿站的灯火在风里摇晃。","老马夫把缰绳递给少年。"],"other_fields":[],"open_menus":0,"message":[],"writes":0}
+{"t":9152,"name":"reload-then-ime-1","input":"申酉戌亥","active_before":"BODY","focus_in_body_before":false,"active_after":"BODY","body_changed":false,"after":["驿站的灯火在风里摇晃。","老马夫把缰绳递给少年。"],"other_fields":[],"open_menus":0,"message":[],"writes":0}
+{"t":10324,"name":"control-click-then-type-1","after":["驿站的灯火在风里摇晃。ok","老马夫把缰绳递给少年。"]}
+{"t":17376,"name":"reload-then-type-2","input":"qwe","active_before":"BODY","focus_in_body_before":false,"active_after":"BODY","body_changed":false,"after":["驿站的灯火在风里摇晃。","老马夫把缰绳递给少年。"],"other_fields":[],"open_menus":0,"message":[],"writes":0}
+{"t":18986,"name":"reload-then-ime-2","input":"申酉戌亥","active_before":"BODY","focus_in_body_before":false,"active_after":"BODY","body_changed":false,"after":["驿站的灯火在风里摇晃。","老马夫把缰绳递给少年。"],"other_fields":[],"open_menus":0,"message":[],"writes":0}
+{"t":20156,"name":"control-click-then-type-2","after":["驿站的灯火在风里摇晃。ok","老马夫把缰绳递给少年。"]}
+{"t":27243,"name":"reopen-address-then-type","input":"qwe","active_before":"BODY","focus_in_body_before":false,"active_after":"BODY","body_changed":false,"after":["驿站的灯火在风里摇晃。","老马夫把缰绳递给少年。"],"other_fields":[],"open_menus":0,"message":[],"writes":0}
+{"t":61869,"name":"tool-error","text":"TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[href*=\"01a2b07b-78eb-7e53-9263-e8e899459e37\"]').first()\u001b[22m\n"}

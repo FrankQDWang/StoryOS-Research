@@ -1,0 +1,112 @@
+{
+ "label": "word-3-early",
+ "chunk": 2,
+ "gap": 215,
+ "letter": 45,
+ "leave_after_ms": 2000,
+ "commits": 161,
+ "seconds": 59.048,
+ "commits_per_minute": 164,
+ "before_leave": {
+  "chars": 281,
+  "count": "本章 281 字",
+  "status": "",
+  "save_state": "saved",
+  "unsettled": "0",
+  "notices": [],
+  "editable": "true",
+  "server_chars": 281,
+  "second_of_minute": 4
+ },
+ "status_changes": [
+  [
+   20965,
+   "",
+   "true"
+  ],
+  [
+   21770,
+   "",
+   "true"
+  ],
+  [
+   22172,
+   "",
+   "true"
+  ],
+  [
+   31444,
+   "",
+   "true"
+  ],
+  [
+   31850,
+   "",
+   "true"
+  ],
+  [
+   32655,
+   "",
+   "true"
+  ],
+  [
+   33458,
+   "",
+   "true"
+  ],
+  [
+   35071,
+   "",
+   "true"
+  ],
+  [
+   35876,
+   "",
+   "true"
+  ],
+  [
+   40706,
+   "",
+   "true"
+  ],
+  [
+   41510,
+   "",
+   "true"
+  ],
+  [
+   49971,
+   "保存中",
+   "true"
+  ],
+  [
+   58031,
+   "",
+   "true"
+  ],
+  [
+   59253,
+   "",
+   "true"
+  ]
+ ],
+ "http_429": [
+  "47.7"
+ ],
+ "http_503": 0,
+ "saves_per_clock_minute": [
+  120,
+  5
+ ],
+ "leave_dialog": false,
+ "after": {
+  "chars": 281,
+  "count": "本章 281 字",
+  "status": "",
+  "notices": [],
+  "recovery": false
+ },
+ "missing_chars": 0,
+ "is_prefix": true,
+ "missing_text": ""
+}

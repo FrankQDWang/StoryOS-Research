@@ -1,0 +1,81 @@
+{
+ "id": "F-09",
+ "verdict": "still_present",
+ "tries": "20 of 20 tries with real key events outside the manuscript lost the letters; new Chapter at a normal speed 0 of 3",
+ "what_was_done": "In new Projects with two saved paragraphs: moved the focus away from the manuscript in 11 ways, then typed qwe with real key events at 200 ms for each key. Also the simulated input method after a load. For the new Chapter: Enter in the title field, then letters at different times. One model request gave the answer text for the click on the answer of the assistant.",
+ "what_was_seen": "The letters went to no place: the manuscript and the message field did not change, no write request went (counted in 15 of the 20 tries), and the page showed no message about it. After a load, a rename, and a click on empty space or on an answer, the focus was on the page body. After Tab it was on 历史对话, and Space opened that menu. After a click in the manuscript, input was normal (4 of 4). New Chapter: the editor got the focus 72 to 101 ms after Enter. With the first key 150 ms after Enter no letter was lost; with a faster first key 1 or 2 letters were lost. With an injected delay of 2 s for the create request, 14 of 26 letters were lost, and the page showed no waiting message.",
+ "items": [
+  {
+   "item": "Load the page again, then type",
+   "result": "2 of 2 lost; the simulated input method also 2 of 2 lost"
+  },
+  {
+   "item": "Open the address in a new browser context, then type",
+   "result": "1 of 1 lost"
+  },
+  {
+   "item": "Open an existing Project from the home page, then type (not a named entry in the record)",
+   "result": "2 of 2 lost"
+  },
+  {
+   "item": "Rename the Project, Enter, then type",
+   "result": "2 of 2 lost"
+  },
+  {
+   "item": "Click on the answer text of the assistant, then type",
+   "result": "2 of 2 lost"
+  },
+  {
+   "item": "Tab in the manuscript, then type",
+   "result": "2 of 2 lost; Space opens 历史对话 (2 of 2)"
+  },
+  {
+   "item": "Click on the Chapter row in the contents, then type",
+   "result": "2 of 2 lost"
+  },
+  {
+   "item": "Click on 本章 N 字, on the empty part of the assistant, or of the contents, then type",
+   "result": "2 of 2 lost each"
+  },
+  {
+   "item": "Enter on a Chapter row with the keyboard, then type",
+   "result": "1 of 1 lost"
+  },
+  {
+   "item": "New Chapter, first key 150 ms after Enter, 150 ms for each key",
+   "result": "0 of 3 lost a letter"
+  },
+  {
+   "item": "New Chapter, first key 100 ms after Enter",
+   "result": "1 of 3 lost one letter"
+  },
+  {
+   "item": "New Chapter, first key directly at Enter (faster than a person)",
+   "result": "3 of 3 lost 1 or 2 letters"
+  },
+  {
+   "item": "New Chapter, create request delayed 2 s by the script",
+   "result": "1 of 1: 14 of 26 letters lost, no waiting message"
+  },
+  {
+   "item": "The 48 s case of the romance author session (B06)",
+   "result": "not tested: the study did not find its cause and could not repeat it"
+  }
+ ],
+ "code_changes": "none that I found. The changes to stage1-view.tsx and boot.ts are about saves and recovery; a search of the diff found no changed line about the focus or the caret.",
+ "evidence_files": [
+  "results/F-09/focus.mjs",
+  "results/F-09/focus-a.jsonl",
+  "results/F-09/focus-b.jsonl",
+  "results/F-09/focus-b2.jsonl",
+  "results/F-09/focus-c.jsonl",
+  "results/F-09/focus2.mjs",
+  "results/F-09/focus2.jsonl",
+  "results/F-09/home-open.mjs",
+  "results/F-09/home-open.log",
+  "results/F-23/keyboard-run2.jsonl",
+  "results/F-09/1-reload-after.png",
+  "results/F-09/3-new-chapter-slow-while-waiting.png",
+  "results/F-09/4-click-answer-then-type.png"
+ ]
+}

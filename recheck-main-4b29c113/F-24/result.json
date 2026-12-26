@@ -1,0 +1,47 @@
+{
+ "id": "F-24",
+ "verdict": "still_present",
+ "tries": "任务已取消。 gone after a reload 2 of 2, and also gone from 历史对话 2 of 2. New message in the stopped conversation refused 1 of 1.",
+ "what_was_done": "In 2 new Projects (about 300 characters), the author sent the heavy request and clicked 停止 after 11.3 s (nothing but 正在处理… had shown) and after 26.3 s (text and 搜索了 3 次 had shown). Then a reload. Try 1: a new message in the same conversation 18 s after the stop, then 重新生成 on the refused message. Try 2: 重新生成 on the stopped message. Later both conversations were opened from 历史对话 in a new browser context.",
+ "what_was_seen": "At the stop, 任务已取消。 showed. After the reload it was gone: in try 1 only the message, the time, and 重新生成; in try 2 also 用时 26 秒 · 搜索了 3 次. From 历史对话 it did not come back; in try 1 the stopped message then has nothing below it. The new message in try 1 got 上一条请求还没有结果，请开始新对话。 after 0.2 s. 重新生成 below this refused message gave the same refusal after 0.1 s, with 2/2.",
+ "items": [
+  {
+   "item": "任务已取消。 after a reload",
+   "result": "Gone, 2 of 2."
+  },
+  {
+   "item": "任务已取消。 from 历史对话 in a new browser context",
+   "result": "Not there, 2 of 2."
+  },
+  {
+   "item": "New message in the stopped conversation",
+   "result": "Refused, 1 of 1 (stop at 11.3 s). The study had one refused and one accepted, so it depends on the moment of the stop. Try 2 did not send a new message."
+  },
+  {
+   "item": "重新生成 below the refused message (the study did not test it)",
+   "result": "Refused again with the same sentence, 1 of 1. The control is visible and does not help."
+  },
+  {
+   "item": "重新生成 below the stopped message",
+   "result": "Works, 1 of 1: 135 s, 5 candidates, version switch 1/2 and 2/2, the manuscript kept 本章 301 字."
+  },
+  {
+   "item": "Text of the manuscript after the stop",
+   "result": "Not changed, 2 of 2."
+  }
+ ],
+ "code_changes": "None touches this finding. The sentences 任务已取消。 and 上一条请求还没有结果，请开始新对话。 and the check behind the refusal did not change. Pull request 2625 changes a message that is on its way when the view of the Project changes, not a stopped request.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-24/try-1.jsonl",
+  "/home/user/storyos-recheck/results/F-24/try-2.jsonl",
+  "/home/user/storyos-recheck/results/F-24/from-history.jsonl",
+  "/home/user/storyos-recheck/results/F-24/try-2-after-stop.png",
+  "/home/user/storyos-recheck/results/F-24/try-2-after-reload.png",
+  "/home/user/storyos-recheck/results/F-24/try-1-regenerate-refused.png",
+  "/home/user/storyos-recheck/results/F-24/scripts/lib.mjs",
+  "/home/user/storyos-recheck/results/F-24/scripts/f24.mjs",
+  "/home/user/storyos-recheck/results/F-24/scripts/ask.mjs",
+  "/home/user/storyos-recheck/results/F-24/scripts/heavy.mjs",
+  "/home/user/storyos-recheck/results/F-24/scripts/closed-tab.mjs"
+ ]
+}

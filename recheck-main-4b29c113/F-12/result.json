@@ -1,0 +1,48 @@
+{
+ "id": "F-12",
+ "verdict": "still_present",
+ "tries": "Held paragraph 2 of 2; no visible hint that the candidate text takes input 2 of 2; candidate not in the view after 回到原来的章节 1 of 1; a candidate with the same text as its paragraph 0 of 1 (one request, other wording than the study)",
+ "what_was_done": "In 2 Projects with a new candidate: typing at 200 ms, Backspace, Enter, paste, and a simulated input-method composition in the paragraph above the candidate; typing in a paragraph with no candidate (control); typing in the candidate text. One changed candidate was accepted, and the page was loaded again. In a third Project (24 filler paragraphs and a scene of 6 paragraphs): a rewrite of the scene with the words \"已经够克制的句子保留原句，别的段落不要动\"; in the wait the author opened chapter 2; after the answer the author clicked 回到原来的章节.",
+ "what_was_seen": "The paragraph with a candidate took none of the 5 kinds of input: the text and the count stayed, no save request went, and 请先接受或拒绝。 showed at the right of 拒绝. The candidate text took typed characters, and nothing on the screen says so. Each candidate has only 接受 and 拒绝. After 回到原来的章节, chapter 1 showed from its top; the two candidates were about 2,300 px and 2,510 px from the top of a view of 900 px.",
+ "items": [
+  {
+   "item": "Input in the paragraph that has a candidate",
+   "result": "Refused, 2 of 2, for typing, Backspace, Enter, paste, and the composition. The hint shows only after the first input."
+  },
+  {
+   "item": "Only 接受 or 拒绝; no control for a part",
+   "result": "Present in each candidate seen (12 candidates in 4 Projects)."
+  },
+  {
+   "item": "The candidate text takes input",
+   "result": "2 of 2, with no visible hint. 接受 of a candidate that the author changed puts the changed text in the manuscript, and it stays after a page load, 1 of 1 (the study did not test this)."
+  },
+  {
+   "item": "One candidate for each paragraph; paragraphs with no change also get a candidate",
+   "result": "Each changed paragraph has its own candidate (2 in the scene, 5 in a rewrite of a chapter). The 4 paragraphs with no change got no candidate in this one run. The author message asked to keep them, so this does not prove that the fault is gone. No source file for it changed."
+  },
+  {
+   "item": "The answer says that the text is already changed",
+   "result": "The wording changes with each answer. In 6 answers with candidates, 1 said 已把第一章整章重写并扩写至约两千字 while the manuscript still had 本章 301 字. All 6 also told the author to decide on the suggestion."
+  },
+  {
+   "item": "回到原来的章节 does not bring the candidate into the view",
+   "result": "1 of 1."
+  }
+ ],
+ "code_changes": "None changes these behaviours. The card code changed only for input that is not saved at the click on 接受 or 拒绝 (new refusal sentence 请先完成当前输入。, pull request 2626).",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-12/held-paragraph-try-1.jsonl",
+  "/home/user/storyos-recheck/results/F-12/held-paragraph-try-2.jsonl",
+  "/home/user/storyos-recheck/results/F-12/scene-rewrite.jsonl",
+  "/home/user/storyos-recheck/results/F-12/accept-changed-candidate.jsonl",
+  "/home/user/storyos-recheck/results/F-12/input-refused-in-held-paragraph.png",
+  "/home/user/storyos-recheck/results/F-12/input-in-candidate.png",
+  "/home/user/storyos-recheck/results/F-12/after-return-candidate-not-in-view.png",
+  "/home/user/storyos-recheck/results/F-12/scripts/lib.mjs",
+  "/home/user/storyos-recheck/results/F-12/scripts/f12.mjs",
+  "/home/user/storyos-recheck/results/F-12/scripts/f12b.mjs",
+  "/home/user/storyos-recheck/results/F-12/scripts/f12c.mjs",
+  "/home/user/storyos-recheck/results/F-12/scripts/f12d.mjs"
+ ]
+}

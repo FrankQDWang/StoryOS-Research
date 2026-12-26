@@ -1,0 +1,4 @@
+{"t":23352,"name":"8ms","typed":360,"type_ms":5069,"slow_save_ms":0,"states_and_sentences_seen":["||","保存中||"],"in_body":360,"same":true,"settled":true}
+{"t":52166,"name":"8ms-slow-save","typed":360,"type_ms":4441,"slow_save_ms":4000,"states_and_sentences_seen":["||","保存中||"],"in_body":360,"same":true,"settled":true}
+{"t":55291,"name":"new-chapter-focus-1","active":"DIV","focus_in_body":true}
+{"t":58251,"name":"new-chapter-focus-2","active":"DIV","focus_in_body":true}

@@ -1,0 +1,71 @@
+{
+ "id": "F-03",
+ "verdict": "changed",
+ "tries": "main case (one failed save, then a normal network): problem present in 0 of 13 tries. No save for more than 5 minutes: lock present in 0 of 5 tries.",
+ "what_was_done": "All faults were injected in the browser, so the failed request did not reach the Server. (1) The ready script f03-failed-save-not-sent-again.mjs 5 times: 3 with an answer 503, 1 with a broken connection, 1 with a lost answer. (2) once.mjs 2 times, 4 failures each (4 times 503, 4 times a broken connection): one save fails, the author types 3 characters at 250 ms each and stops; also a page that closes after a failed save. (3) once-260-250ms of F-06: one failed save, then 260 inputs at 250 ms. (4) No save for more than 5 minutes, 5 tries with the simulated IME: each save request 503 for 400 s (A) and for 330 s (D, E), the browser offline for 345 s (B), each Command Challenge request 503 for 345 s (C). In each try the author typed at the start, at 2 minutes, and after 5 minutes 12 s; in A, C, and E the page was loaded again while the fault was on. Then the fault ended. (5) A message to 写作助手 during the wait: assistant-wait.mjs 1 time, assistant-reload.mjs 2 times, and tries A and D. (6) A new Chapter during the wait, 1 time.",
+ "what_was_seen": "After one failed save (503 or a broken connection) the page sent the save again by itself. The full text was on the Server 0.5 to 0.8 s after the failure (8 of 8 measured tries), the status line stayed empty, and a new browser context showed the same text (5 of 5 script runs). With no save for more than 5 minutes, the editor took input for the full time, also after a load of the page. The status line showed 保存中 from about 5 s on, and it never showed 需要处理. The page tried again each 5 s. After the fault ended, all text was on the Server in 0.6 to 4 s with no action of the author, and a new context showed it (all tries). What stays on the screen while saves keep failing: only 保存中, with no reason, no sentence that this text is only in this browser, and no way to copy or to try again. A new browser context showed only the text from before the failure (5 of 5). A message to 写作助手 in this time showed 正在处理… and did not go (0 requests), with no sign of the reason. When saves worked again it went by itself and got its answer (2 of 2, after a wait of 25 s and of 330 s). When the page was loaded before that, the message was in no place: not in the conversation, not in the field, and it was not sent (3 of 3). A new Chapter that the author made in this time came into the directory, but the page did not open it and showed 无法切换章节：请先完成当前输入。 (1 of 1); this sentence was still there 7 s after the save worked again.",
+ "items": [
+  {
+   "item": "One save fails (503 or a broken connection), the network is normal after that: the save goes again",
+   "result": "Repaired. 13 of 13 tries saved all text with no action, in 0.5 to 0.8 s where it was measured"
+  },
+  {
+   "item": "保存中 shows from about 5 s and stays for 5 minutes after one failed save",
+   "result": "Gone. The status line stayed empty after one failure (8 of 8)"
+  },
+  {
+   "item": "After 5 minutes the Chapter shows 需要处理 and takes no input",
+   "result": "Gone. 0 of 5 tries, with the save requests, the Challenge requests, or the full network off for 330 to 400 s"
+  },
+  {
+   "item": "A load of the page does not help, and only 1 more character goes in",
+   "result": "Gone. After a load with the fault still on, all text was there and the editor took 4 more characters (3 of 3)"
+  },
+  {
+   "item": "A new Chapter cannot be opened after the failure",
+   "result": "Only while saves keep failing: the page stays at the first Chapter with 无法切换章节：请先完成当前输入。 (1 of 1). After one failed save this wait is less than 1 s"
+  },
+  {
+   "item": "A message to 写作助手 shows 正在处理… and does not go",
+   "result": "Still so while saves keep failing: 0 requests in 5 of 5, and 正在处理… with no reason in the 3 tries where the panel was read. New: when no load of the page came between, it went by itself when the save worked, and it got its answer (2 of 2: a wait of 25 s and a wait of 330 s)"
+  },
+  {
+   "item": "The waiting message after a load of the page",
+   "result": "It is lost: not on the page, not in the field, not sent (3 of 3). The study did not give this as a separate point"
+  },
+  {
+   "item": "The screen tells the author in some seconds that text is only in this browser, and gives a way (acceptance criterion 2)",
+   "result": "Not there. Only 保存中 shows, for as long as the saves fail. ADR 0159 records this as a decision of the author"
+  },
+  {
+   "item": "The author leaves after a failed last save and comes back",
+   "result": "No sign and no question at the close (2 of 2). In the same browser the text came back and was saved (2 of 2). A different browser did not have it before that return (2 of 2)"
+  },
+  {
+   "item": "Control: the Server saved the text, but the answer was lost",
+   "result": "The page finds the result and goes on (1 of 1)"
+  },
+  {
+   "item": "A save that the Server refuses goes to 本地恢复内容 (ADR 0158)",
+   "result": "Not tested: no real refusal was made"
+  }
+ ],
+ "code_changes": "#2618 (f8e7504, ADR 0159): a save with no answer waits and the stored request goes again, 250 ms to 5 s between tries. #2616 (3280d9c, ADR 0158): after an expired Challenge the page opens again and the text goes in a new save, or to 本地恢复内容. #2626 (4b29c11): input that is only in memory gets a row in 本地恢复内容 when no save can go. #2625 (74d53e4) keeps a waiting message to 写作助手 at a change of the view, but not at a load of the page.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-03/script-f03.log",
+  "/home/user/storyos-recheck/results/F-03/once-1.json",
+  "/home/user/storyos-recheck/results/F-03/once-2.json",
+  "/home/user/storyos-recheck/results/F-03/fivemin-save503-A.json",
+  "/home/user/storyos-recheck/results/F-03/fivemin-offline-B.json",
+  "/home/user/storyos-recheck/results/F-03/fivemin-challenge503-C.json",
+  "/home/user/storyos-recheck/results/F-03/fivemin-save503-D.json",
+  "/home/user/storyos-recheck/results/F-03/fivemin-save503-E.json",
+  "/home/user/storyos-recheck/results/F-03/assistant-1.json",
+  "/home/user/storyos-recheck/results/F-03/assistant-reload-1.json",
+  "/home/user/storyos-recheck/results/F-03/assistant-reload-2.json",
+  "/home/user/storyos-recheck/results/F-03/save503-A-4-typed-after-5min.png",
+  "/home/user/storyos-recheck/results/F-03/save503-A-5-reload.png",
+  "/home/user/storyos-recheck/results/F-03/assistant-1-3-new-chapter.png",
+  "/home/user/storyos-recheck/results/F-03/scripts/"
+ ]
+}

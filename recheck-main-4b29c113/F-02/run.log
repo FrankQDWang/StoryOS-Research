@@ -1,0 +1,64 @@
+{"label":"try-1-letter","variant":"letter","server_after_A":["雨停在天亮之前。","沈砚把伞靠在门边。","桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"],"sentence_of_A_kept":false,"typed_in_B":"A","input_of_B_complete":true,"caret_in_text_after_input":true,"caret_in_text_5s":false,"any_notice":[],"undo_once_brings_A_back":true}
+   B opened | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   A saved its sentence | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B 12 s later, not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   B clicked, before input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus true DIV 
+   B right after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。a | 本章 29 字  focus true DIV 
+   B 5 s after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。a | 本章 29 字  focus false BODY 
+   A not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B after a reload | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。a | 本章 29 字  focus false BODY 
+   B after 更多 -> 撤销 one time | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+[{"ms":2,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":104,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":715,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}]
+{"label":"try-2-ime-same","variant":"ime-same","server_after_A":["雨停在天亮之前。","沈砚把伞靠在门边。","桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"],"sentence_of_A_kept":false,"typed_in_B":"她没有急着去拆那封信。","input_of_B_complete":false,"caret_in_text_after_input":false,"caret_in_text_5s":false,"any_notice":[],"undo_once_brings_A_back":true}
+   B opened | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   A saved its sentence | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B 12 s later, not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   B clicked, before input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus true DIV 
+   B right after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。她没 | 本章 30 字  focus false BODY 
+   B 5 s after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。她没 | 本章 30 字  focus false BODY 
+   A not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B after a reload | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。她没 | 本章 30 字  focus false BODY 
+   B after 更多 -> 撤销 one time | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+[{"ms":2,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":105,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":412,"status":"","save_state":"saving","editable":"false","stop":false,"recovery":false,"notices":""},{"ms":515,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":722,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}]
+{"label":"try-3-ime-start","variant":"ime-start","server_after_A":["雨停在天亮之前。","沈砚把伞靠在门边。","桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"],"sentence_of_A_kept":false,"typed_in_B":"她没有急着去拆那封信。","input_of_B_complete":false,"caret_in_text_after_input":false,"caret_in_text_5s":false,"any_notice":[],"undo_once_brings_A_back":true}
+   B opened | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   A saved its sentence | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B 12 s later, not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   B clicked, before input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus true DIV 
+   B right after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎她没桌上的信还没有拆。 | 本章 30 字  focus false BODY 
+   B 5 s after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎她没桌上的信还没有拆。 | 本章 30 字  focus false BODY 
+   A not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B after a reload | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎她没桌上的信还没有拆。 | 本章 30 字  focus false BODY 
+   B after 更多 -> 撤销 one time | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+[{"ms":2,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":104,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":414,"status":"","save_state":"saving","editable":"false","stop":false,"recovery":false,"notices":""},{"ms":516,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":822,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}]
+{"label":"try-4-letter","variant":"letter","server_after_A":["雨停在天亮之前。","沈砚把伞靠在门边。","桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"],"sentence_of_A_kept":false,"typed_in_B":"A","input_of_B_complete":true,"caret_in_text_after_input":true,"caret_in_text_5s":false,"any_notice":[],"undo_once_brings_A_back":true}
+   B opened | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   A saved its sentence | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B 12 s later, not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   B clicked, before input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus true DIV 
+   B right after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。a | 本章 29 字  focus true DIV 
+   B 5 s after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。a | 本章 29 字  focus false BODY 
+   A not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B after a reload | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。a | 本章 29 字  focus false BODY 
+   B after 更多 -> 撤销 one time | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+[{"ms":2,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":103,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":714,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}]
+{"label":"try-5-ime-other","variant":"ime-other","server_after_A":["雨停在天亮之前。","沈砚把伞靠在门边。","桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"],"sentence_of_A_kept":true,"typed_in_B":"他听见楼上有人慢慢地走过去又走回来。","input_of_B_complete":false,"caret_in_text_after_input":false,"caret_in_text_5s":false,"any_notice":[]}
+   B opened | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   A saved its sentence | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B 12 s later, not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   B clicked, before input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus true DIV 
+   B right after its input | 雨停在天亮之前。他听⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 45 字  focus false BODY 
+   B 5 s after its input | 雨停在天亮之前。他听⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 45 字  focus false BODY 
+   A not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B after a reload | 雨停在天亮之前。他听⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 45 字  focus false BODY 
+[{"ms":4,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":106,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":820,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}]
+{"label":"try-6-ime-other","variant":"ime-other","server_after_A":["雨停在天亮之前。","沈砚把伞靠在门边。","桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"],"sentence_of_A_kept":true,"typed_in_B":"他听见楼上有人慢慢地走过去又走回来。","input_of_B_complete":false,"caret_in_text_after_input":false,"caret_in_text_5s":false,"any_notice":[]}
+   B opened | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   A saved its sentence | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B 12 s later, not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   B clicked, before input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus true DIV 
+   B right after its input | 雨停在天亮之前。他听⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 45 字  focus false BODY 
+   B 5 s after its input | 雨停在天亮之前。他听⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 45 字  focus false BODY 
+   A not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B after a reload | 雨停在天亮之前。他听⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 45 字  focus false BODY 
+[{"ms":2,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":105,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":411,"status":"","save_state":"saving","editable":"false","stop":false,"recovery":false,"notices":""},{"ms":513,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":717,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}]

@@ -1,0 +1,44 @@
+{
+  "id": "F-20",
+  "verdict": "still_present",
+  "tries": "3 of 3 (item 5: 2 of 2 replies)",
+  "what_was_done": "User 27, 3 new Projects with two volumes; user 28, 2 new Projects with one message to the assistant each (2 model requests, the message of step 6 of F-19). The script opened each menu and each settings page and recorded all rows and words. It also made a real mouse drag, which the study could not do, and it deleted a chapter and opened the Project again in a new browser context.",
+  "what_was_seen": "All six abilities are still absent. The one difference from the record is new knowledge and not a change: after a chapter was deleted and the Project was opened in a new browser context, Ctrl+Z put the chapter back in its place with the same text (3 of 3). That is the undo of the latest action, and not a trash or a version history.",
+  "items": [
+    {
+      "item": "1. move a chapter to a different volume (the P2 part)",
+      "result": "still absent, 3 of 3. Chapter menu and right-click menu: 在上方创建章, 在下方创建章, 重命名, 上移, 下移, 删除章节. 上移 is grey for the first chapter of volume 2, and 下移 is grey for the last chapter of volume 1. Volume menu: 创建章, 重命名, 上移, 下移, 删除卷. A real mouse drag from volume 1 to volume 2 and back changed nothing and sent no request (3 of 3); no row can be dragged."
+    },
+    {
+      "item": "2. version history or trash",
+      "result": "still absent, 3 of 3. 更多: only 撤销 and 重做. Title menu: the other Projects, 全部项目, 重命名. Home menu: 重命名, 归档, 删除. Not in the export card, 历史对话, or the four settings pages. Ctrl+Z after a reopen brought a deleted chapter back when the delete was the latest action (3 of 3)."
+    },
+    {
+      "item": "3. own note for 'where do I continue', and a manual entry in 记忆",
+      "result": "still absent, 3 of 3. 记忆 and 人物 have only the sentence 助手会在与你的对话和书稿中记下人物和事实；你也可以在对话中告诉助手要记住什么。 and no control to add an entry (the pages had no entry in these tries). No place for a note was found. 项目指令 has a text field, but it is an instruction to the assistant."
+    },
+    {
+      "item": "4. the number in a chapter title does not follow the order",
+      "result": "still present, 3 of 3: after 上移 the directory shows 第八章 枇杷 before 第七章 第三孔"
+    },
+    {
+      "item": "5. no control under a reply that puts text into the manuscript",
+      "result": "still absent, 2 of 2 replies: only 复制, 重新生成, 从这里分出新对话. A selection of a sentence in the reply opens no menu (1 of 1)."
+    },
+    {
+      "item": "6. one place to set a limit for all requests",
+      "result": "still present as recorded, 3 of 3: the assistant panel has no such setting and does not name 项目指令; the only place is 项目设置, 项目指令. If a limit that is written there holds in a request was not tested."
+    }
+  ],
+  "code_changes": "None. The menus, the directory, the memory page, the settings and the reply buttons are equal in the two commits. #2625 changed only the reads in memory-entries.ts and one saved sentence of 项目指令.",
+  "evidence_files": [
+    "/home/user/storyos-recheck/results/F-20/f20.mjs",
+    "/home/user/storyos-recheck/results/F-20/f20-reply.mjs",
+    "/home/user/storyos-recheck/results/F-20/tries.jsonl",
+    "/home/user/storyos-recheck/results/F-20/tries-reply.jsonl",
+    "/home/user/storyos-recheck/results/F-20/f20.log",
+    "/home/user/storyos-recheck/results/F-20/shots/1-first-of-volume-2.png",
+    "/home/user/storyos-recheck/results/F-20/shots/1-settings-记忆.png",
+    "/home/user/storyos-recheck/results/F-20/shots/reply-2.png"
+  ]
+}

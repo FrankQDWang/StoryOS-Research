@@ -1,0 +1,14 @@
+{"t":7529,"name":"backspace-start-1","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","33px"],"count":"本章 43 字","message":[]}
+{"t":8214,"name":"backspace-1-1","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","0px"],"count":"本章 43 字","message":[],"saves":1}
+{"t":8940,"name":"undo-after-first-backspace","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","33px"],"count":"本章 43 字","message":[]}
+{"t":10312,"name":"backspace-2-1","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px"],"count":"本章 42 字","message":[]}
+{"t":17854,"name":"ctrl-up-1","paras":["第二段：摆渡人数了数缆绳。","第一段：渡口的木牌刷了新漆。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","33px"],"count":"本章 43 字","message":[],"saves":1}
+{"t":18425,"name":"ctrl-up-server-1","server":["第二段：摆渡人数了数缆绳。","第一段：渡口的木牌刷了新漆。","第三段：对岸的炊烟晚了一刻。"]}
+{"t":19109,"name":"ctrl-z-after-ctrl-up","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","33px"],"count":"本章 43 字","message":[]}
+{"t":26412,"name":"backspace-start-2","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","33px"],"count":"本章 43 字","message":[]}
+{"t":27095,"name":"backspace-1-2","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","0px"],"count":"本章 43 字","message":[],"saves":1}
+{"t":27778,"name":"backspace-2-2","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px"],"count":"本章 42 字","message":[]}
+{"t":35247,"name":"ctrl-up-2","paras":["第二段：摆渡人数了数缆绳。","第一段：渡口的木牌刷了新漆。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","33px"],"count":"本章 43 字","message":[],"saves":1}
+{"t":35778,"name":"ctrl-up-server-2","server":["第二段：摆渡人数了数缆绳。","第一段：渡口的木牌刷了新漆。","第三段：对岸的炊烟晚了一刻。"]}
+{"t":36460,"name":"ctrl-down-after-ctrl-up","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","33px"],"count":"本章 43 字","message":[]}
+{"t":44085,"name":"tool-error","text":"Error: locator.click: Error: strict mode violation: getByRole('button', { name: '更多' }) resolved to 2 elements:\n    1) <button type=\"button\" data-project-menu=\"\" aria-haspopup=\"menu\" aria-expanded=\"false\" title=\"复查F23-更多菜单-29826\">…</button> aka getByRole('button', { name: '复查F23-更多菜单-' })\n    2) <button type=\"button\" aria-label=\"更多\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-manuscript-more=\"\" class=\"symbol-button manuscript-more\">…</button> aka getByRole('button', { name: '更多', exact: true"}

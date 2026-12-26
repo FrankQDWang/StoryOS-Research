@@ -1,0 +1,12 @@
+{"t":29413,"name":"triple-click-10","whole_paragraph_selected":10,"whole_text_deleted":10,"bad":[]}
+{"t":29953,"name":"selection-float","boxes":{"paras":[[336,170,648,33],[336,220,648,33],[336,269,648,33]]}}
+{"t":32137,"name":"chapter-2-end","heading":"第二章","heading_top":91,"heading_in_view":true,"scroll_top":0,"scroll_max":1586,"first_visible_paragraph":1}
+{"t":33070,"name":"switch-from-end-of-2-to-1","heading":"第一章","heading_top":91,"heading_in_view":true,"scroll_top":0,"scroll_max":1586,"first_visible_paragraph":1}
+{"t":34140,"name":"chapter-1-middle","heading":"第一章","heading_top":-609,"heading_in_view":false,"scroll_top":700,"scroll_max":1586,"first_visible_paragraph":12}
+{"t":35069,"name":"switch-from-middle-of-1-to-2","heading":"第二章","heading_top":-609,"heading_in_view":false,"scroll_top":700,"scroll_max":1586,"first_visible_paragraph":12}
+{"t":35588,"name":"chapter-2-end-again","heading":"第二章","heading_top":-1495,"heading_in_view":false,"scroll_top":1586,"scroll_max":1586,"first_visible_paragraph":29}
+{"t":36517,"name":"switch-from-end-of-2-to-1-again","heading":"第一章","heading_top":-1495,"heading_in_view":false,"scroll_top":1586,"scroll_max":1586,"first_visible_paragraph":29}
+{"t":37022,"name":"chapter-1-top","heading":"第一章","heading_top":-1495,"heading_in_view":false,"scroll_top":1586,"scroll_max":1586,"first_visible_paragraph":29}
+{"t":37951,"name":"switch-from-top-of-1-to-2","heading":"第二章","heading_top":-1495,"heading_in_view":false,"scroll_top":1586,"scroll_max":1586,"first_visible_paragraph":29}
+{"t":38429,"name":"chapter-menu","menu":["在上方创建章\n在下方创建章\n重命名\n上移\n下移\n删除章节"]}
+{"t":41466,"name":"delete-current-chapter","requests":[" GET /api/v1/projects/2588/manuscript/tree"," POST /api/v1/projects/2588/anti-forgery-challenges"," DELETE /api/v1/projects/2588/chapters/4777"," GET /api/v1/projects/2588/chapters/4777"," GET /api/v1/projects/2588"," GET /api/v1/projects"," GET /api/v1/projects/2588/editor-sessions/de54","404 GET /api/v1/projects/2588/chapters/4777"," GET /api/v1/projects/2588/editor-sessions/de54"," GET /api/v1/projects/2588/chapters/828c"," GET /api/v1/projects/2588/chapters/828c/open-proposals"," GET /api/v1/projects/2588/manuscript/statistics"," GET /api/v1/projects/2588/manuscript/tree"," GET /api/v1/projects/2588/activity"],"console":["Failed to load resource: the server responded with a status of 404 (Not Found)"],"heading":"第一章","message":[]}

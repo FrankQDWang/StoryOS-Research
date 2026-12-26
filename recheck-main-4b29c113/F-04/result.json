@@ -1,0 +1,45 @@
+{
+ "id": "F-04",
+ "verdict": "still_present",
+ "tries": "4 of 4 lost the end of the text when the author left after the 120th save of the clock minute. 0 of 1 when the author left 4 s after the start of the next minute.",
+ "what_was_done": "The simulated IME wrote with no pause from second 3 of a clock minute for about 109 s: 2 characters for each commit (tries word-1 and word-2) and 1 character for each commit (tries char-1 and char-2), 154 to 164 commits a minute. The page closed 0 or 2 s after the last commit (second 52 to 54 of the second minute), and a new browser context opened the Project at once. Try word-3-early wrote for 59 s, stopped at second 2 of the next minute, and left 2 s later.",
+ "what_was_seen": "The new context did not have the last 31, 35, 23, and 25 characters (word-1: 本章 489 字 became 本章 458 字). The lost part was always the end of the text. The Server answered 429 to the request before a save at about second 43 to 52, and the page waited for the next clock minute. Before the author left, the status line showed 保存中 in 4 of 4 tries; it came about 5 s after the last save that worked. No question came at the close, and the new context showed no sign. The rate here was a little higher than in the study (154 to 164 commits a minute, and 137 to 142 there), so the waiting part was larger. What is better: when the next minute starts, all waiting input goes in one save. In word-3-early nothing was lost and 保存中 went away in about 1 s. In a separate F-05 run 41 waiting inputs were saved 6.1 s after the last input. In the study they went one by one for up to about a minute.",
+ "items": [
+  {
+   "item": "More than 120 commits in one clock minute, leave after 0 to 2 s, open in a new context: the end is missing",
+   "result": "Still present, 4 of 4 (23 to 35 characters)"
+  },
+  {
+   "item": "A sign before the author leaves",
+   "result": "保存中 in 4 of 4, with no word that text can be lost. In the first 5 s of the wait there is no sign"
+  },
+  {
+   "item": "A question of the browser at the close",
+   "result": "None, 4 of 4"
+  },
+  {
+   "item": "A sign in the new context",
+   "result": "None, 4 of 4"
+  },
+  {
+   "item": "Waiting input after the start of the next minute",
+   "result": "Better: one save takes all of it. 0 of 1 lost when the author left at second 4"
+  },
+  {
+   "item": "Stay in the same browser: the text is saved later",
+   "result": "Not tested again with this speed. In F-03 the same browser saved such text after the return (2 of 2)"
+  }
+ ],
+ "code_changes": "#2618 (f8e7504, ADR 0159, rule 4): input that waits behind a save goes in one run, so the wait after the start of the next minute is short. The limit of 120 saves in a clock minute and the rule for the question at the close did not change.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-04/run.log",
+  "/home/user/storyos-recheck/results/F-04/word-1.json",
+  "/home/user/storyos-recheck/results/F-04/word-2.json",
+  "/home/user/storyos-recheck/results/F-04/char-1.json",
+  "/home/user/storyos-recheck/results/F-04/char-2.json",
+  "/home/user/storyos-recheck/results/F-04/word-3-early.json",
+  "/home/user/storyos-recheck/results/F-04/word-1-1-before-leave.png",
+  "/home/user/storyos-recheck/results/F-04/word-1-2-new-context.png",
+  "/home/user/storyos-recheck/results/F-04/scripts/fast-ime-leave.mjs"
+ ]
+}

@@ -1,0 +1,7 @@
+{"t":5838,"name":"new-chapter-first-key-150ms-after-enter-1","heading":"第二章","after":["abcdefghijklmnop"],"lost":0,"ms_from_enter_to_body_focus":74}
+{"t":11293,"name":"new-chapter-first-key-150ms-after-enter-2","heading":"第二章","after":["abcdefghijklmnop"],"lost":0,"ms_from_enter_to_body_focus":79}
+{"t":16757,"name":"new-chapter-first-key-150ms-after-enter-3","heading":"第二章","after":["abcdefghijklmnop"],"lost":0,"ms_from_enter_to_body_focus":85}
+{"t":21398,"name":"new-chapter-first-key-100ms-after-enter-1","heading":"第二章","after":["bcdefghijklmnop"],"lost":1,"ms_from_enter_to_body_focus":101}
+{"t":26387,"name":"new-chapter-first-key-100ms-after-enter-2","heading":"第二章","after":["abcdefghijklmnop"],"lost":0,"ms_from_enter_to_body_focus":72}
+{"t":31022,"name":"new-chapter-first-key-100ms-after-enter-3","heading":"第二章","after":["abcdefghijklmnop"],"lost":0,"ms_from_enter_to_body_focus":79}
+{"t":36234,"name":"open-from-home-then-type","active_before":"BODY","changed":false,"after":["驿站的灯火。"]}

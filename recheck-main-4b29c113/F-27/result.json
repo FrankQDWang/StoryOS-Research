@@ -1,0 +1,54 @@
+{
+ "id": "F-27",
+ "verdict": "still_present",
+ "tries": "5 of 5 for Ctrl+A then a plain Ctrl+V; 2 of 2 for each of letter, digit, space, Enter, Ctrl+X",
+ "what_was_done": "In new Projects: three short paragraphs (or one paragraph, or an empty Chapter), a click in the text, Ctrl+A with real key events, then Ctrl+V with a clipboard that has only plain text, or one letter, one digit, Space, Enter, or Ctrl+X. One try waited 3 s between Ctrl+A and Ctrl+V and loaded the page again after it. Controls: Backspace then paste; the same range selected with Ctrl+Home and Ctrl+Shift+End; the simulated input method after Ctrl+A.",
+ "what_was_seen": "After Ctrl+A the text did not change, all text stayed selected, no save request went, and the page showed no message. Ctrl+X put the full text in the clipboard, but the text stayed in the manuscript (2 of 2). One Ctrl+Z after such a cut took away the earlier typed text of paragraph 3 (1 of 1; 56 characters became 44). Controls were correct: Backspace then Ctrl+V 1 of 1; Ctrl+Shift+End then paste, letter, and cut 1 of 1 each; the simulated input method after Ctrl+A replaced all text 1 of 1.",
+ "items": [
+  {
+   "item": "Ctrl+A, Ctrl+V plain text, three paragraphs",
+   "result": "3 of 3: nothing changes, no message; the text is the same after a load (1 of 1)"
+  },
+  {
+   "item": "Ctrl+A, Ctrl+V, one paragraph",
+   "result": "1 of 1: nothing changes"
+  },
+  {
+   "item": "Ctrl+A, Ctrl+V, empty Chapter",
+   "result": "1 of 1: nothing changes"
+  },
+  {
+   "item": "Ctrl+A, letter / digit / Space / Enter",
+   "result": "2 of 2 each: nothing changes"
+  },
+  {
+   "item": "Ctrl+A, Ctrl+X",
+   "result": "2 of 2: the clipboard gets the full text, the manuscript keeps it"
+  },
+  {
+   "item": "Ctrl+Z after the cut with no effect",
+   "result": "1 of 1: it takes back earlier input"
+  },
+  {
+   "item": "Control: Ctrl+A, Backspace, Ctrl+V",
+   "result": "1 of 1 correct"
+  },
+  {
+   "item": "Control: Ctrl+Home, Ctrl+Shift+End, then paste / letter / Ctrl+X",
+   "result": "1 of 1 correct each"
+  },
+  {
+   "item": "Control: Ctrl+A, then the simulated input method",
+   "result": "1 of 1: all text is replaced"
+  }
+ ],
+ "code_changes": "none. manuscript-tiptap-adapter.ts has no change between b0cbd8b7 and 4b29c113.",
+ "evidence_files": [
+  "results/F-27/ctrl-a.mjs",
+  "results/F-27/ctrl-a-run1.jsonl",
+  "results/F-27/more.mjs",
+  "results/F-27/keys-run2.jsonl",
+  "results/F-27/1-ctrl-a-then-ctrl-v-nothing.png",
+  "results/F-27/2-ctrl-a-then-ctrl-x-text-stays.png"
+ ]
+}

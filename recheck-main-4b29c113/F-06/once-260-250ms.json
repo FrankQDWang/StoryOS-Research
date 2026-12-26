@@ -1,0 +1,131 @@
+{
+ "label": "once-260-250ms",
+ "chars": 260,
+ "delay_ms": 250,
+ "fault": "once",
+ "hold_seconds": 0,
+ "typing_seconds": 65.477,
+ "at_end_of_input": {
+  "equal_to_typed": true,
+  "shown_chars": 277,
+  "typed_chars": 277,
+  "editable": "true",
+  "status": "",
+  "stop_sentence": false,
+  "notices": [],
+  "unsettled": "0"
+ },
+ "server_chars_at_end_of_input": 277,
+ "fault_hits": 1,
+ "shown_text_on_server_ms": 41,
+ "at_end": {
+  "editable": "true",
+  "status": "",
+  "stop": false,
+  "recovery": false,
+  "chars": 277
+ },
+ "new_context_equal_to_page": true,
+ "new_context_equal_to_typed": true,
+ "reload_equal_to_typed": true,
+ "timeline": [
+  {
+   "ms": 4,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 207,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 34570,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 34776,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 66086,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 67728,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 68553,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 71644,
+   "status": null,
+   "save_state": null,
+   "editable": null,
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 71854,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  }
+ ],
+ "requests": {
+  "POST anti-forgery-challenges 200": 218,
+  "POST manuscript/author-edits 503": 9,
+  "GET manuscript/author-edit-outcomes/ID 200": 9,
+  "POST manuscript/author-edits 200": 210,
+  "GET chapters/ID/open-proposals 200": 219,
+  "GET activity 200": 219,
+  "GET editor-sessions/ID 200": 9,
+  "GET manuscript/statistics 200": 7,
+  "GET /api/v1/protocol 200": 1,
+  "GET /api/v1/projects/ID 200": 1,
+  "GET /api/v1/projects 200": 1,
+  "GET assistance 200": 1,
+  "GET skills 200": 1,
+  "GET manuscript/tree 200": 1,
+  "GET chapters/ID 200": 1
+ }
+}

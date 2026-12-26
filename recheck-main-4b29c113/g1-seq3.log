@@ -1,0 +1,93 @@
+{"label":"queue-1","commits":162,"last_input_ms":54015,"all_saved_ms_after_last_input":6129,"samples_with_more_than_5_unsaved_chars_and_no_sign":16,"samples":197,"gap_log":[[15,"",0,0],[41009,"",6,2],[42258,"",13,6],[43819,"",20,11],[45706,"保存中",29,17],[59826,"",71,41],[60144,"",0,41]],"http_429":1}
+{"label":"signs-2","stop_typing_ms":5884,"timeline":[{"ms":3,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":57,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":534,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":644,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":1187,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":1293,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":1817,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":1922,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":2465,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":2569,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":3106,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":3157,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":3746,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":3798,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":5078,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":5133,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":5660,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":5765,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":6156,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}],"saved_word_on_page":false,"status_row":"","count":"本章 20 字","on_server":["灯塔下的灰猫在等晚归的船，船一直没有来。"],"ctrl_s_default_prevented":false,"ctrl_s_text_changed":false,"ctrl_s_requests":0,"hover_text_changed":false,"count_title":null,"more_menu":["撤销\n⌘Z","重做\n⇧⌘Z"],"after_reload":{"text":["灯塔下的灰猫在等晚归的船，船一直没有来。"],"saved_word":false},"slow_save_timeline":[{"ms":2,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":54,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":5038,"status":"保存中","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":8477,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":8637,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}],"saved_word_after_slow_save":false,"home_has_time_or_saved":false}
+{
+ "label": "once-2",
+ "tries": [
+  {
+   "kind": "status",
+   "fault_hits": 1,
+   "full_text_on_server_ms_after_the_failure": 652,
+   "statuses_seen": [
+    ""
+   ],
+   "editable": "true",
+   "saves": [
+    503,
+    200,
+    200,
+    200
+   ]
+  },
+  {
+   "kind": "abort",
+   "fault_hits": 1,
+   "full_text_on_server_ms_after_the_failure": 597,
+   "statuses_seen": [
+    ""
+   ],
+   "editable": "true",
+   "saves": [
+    "net::ERR_CONNECTION_FAILED",
+    200,
+    200,
+    200
+   ]
+  },
+  {
+   "kind": "status",
+   "fault_hits": 1,
+   "full_text_on_server_ms_after_the_failure": 515,
+   "statuses_seen": [
+    ""
+   ],
+   "editable": "true",
+   "saves": [
+    503,
+    200,
+    200,
+    200
+   ]
+  },
+  {
+   "kind": "abort",
+   "fault_hits": 1,
+   "full_text_on_server_ms_after_the_failure": 693,
+   "statuses_seen": [
+    ""
+   ],
+   "editable": "true",
+   "saves": [
+    "net::ERR_CONNECTION_FAILED",
+    200,
+    200,
+    200
+   ]
+  }
+ ],
+ "leave": {
+  "dialog_at_leave": false,
+  "typed": [
+   "陈禾把湿透的草帽挂在门后的铁钉上。水声响水声响水声响水声响他走了"
+  ],
+  "new_context_before_the_return": [
+   "陈禾把湿透的草帽挂在门后的铁钉上。水声响水声响水声响水声响"
+  ],
+  "same_browser_after_the_return": [
+   "陈禾把湿透的草帽挂在门后的铁钉上。水声响水声响水声响水声响他走了"
+  ],
+  "new_context_after_the_return": [
+   "陈禾把湿透的草帽挂在门后的铁钉上。水声响水声响水声响水声响他走了"
+  ]
+ }
+}
+{"label":"try-7-ime-same","variant":"ime-same","server_after_A":["雨停在天亮之前。","沈砚把伞靠在门边。","桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"],"sentence_of_A_kept":false,"typed_in_B":"她没有急着去拆那封信。","input_of_B_complete":false,"caret_in_text_after_input":false,"caret_in_text_5s":false,"any_notice":[],"undo_once_brings_A_back":true}
+   B opened | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   A saved its sentence | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B 12 s later, not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus false BODY 
+   B clicked, before input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。 | 本章 28 字  focus true DIV 
+   B right after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。她没 | 本章 30 字  focus false BODY 
+   B 5 s after its input | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。她没 | 本章 30 字  focus false BODY 
+   A not refreshed | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+   B after a reload | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。她没 | 本章 30 字  focus false BODY 
+   B after 更多 -> 撤销 one time | 雨停在天亮之前。⏎沈砚把伞靠在门边。⏎桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。 | 本章 43 字  focus true DIV 
+[{"ms":3,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":106,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":1028,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}]

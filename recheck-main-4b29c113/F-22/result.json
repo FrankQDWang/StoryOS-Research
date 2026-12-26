@@ -1,0 +1,37 @@
+{
+ "id": "F-22",
+ "verdict": "still_present",
+ "tries": "3 of 3 Projects",
+ "what_was_done": "In 3 new Projects: one paragraph of 12 characters, Enter, a second paragraph of 12 characters, Enter for an empty paragraph, then Backspace two times. Read the count at each step. Then selected both paragraphs, opened the paragraph menu, and held the pointer on the count.",
+ "what_was_seen": "本章 N 字 is the number of characters plus the number of paragraphs minus one, in 15 of 15 readings: 12, then 25 for 24 characters, then 26 with an empty paragraph, 26 after the first Backspace, 25 after the second. The selection box showed 25 字 for the same 24 characters. The paragraph menu showed 正文 · 12 字, which has no separator. The page showed no explanation of the count, also not with the pointer on it.",
+ "items": [
+  {
+   "item": "One paragraph of 12 characters",
+   "result": "3 of 3: 本章 12 字"
+  },
+  {
+   "item": "Two paragraphs of 12 characters",
+   "result": "3 of 3: 本章 25 字"
+  },
+  {
+   "item": "One more empty paragraph",
+   "result": "3 of 3: 本章 26 字; it goes back to 25 only at the second Backspace"
+  },
+  {
+   "item": "Count in the selection box for two paragraphs",
+   "result": "1 of 1: 25 字 (it counts the separator)"
+  },
+  {
+   "item": "Count in the paragraph menu",
+   "result": "1 of 1: 正文 · 12 字 (it counts characters only)"
+  }
+ ],
+ "code_changes": "none. chapter-character-count.ts, manuscript-statistics.tsx and statistics_profile.rs have no change.",
+ "evidence_files": [
+  "results/F-22/count.mjs",
+  "results/F-22/count.jsonl",
+  "results/F-22/1-two-paragraphs-of-12-show-25.png",
+  "results/F-22/2-selection-float.png",
+  "results/F-22/3-paragraph-menu.png"
+ ]
+}

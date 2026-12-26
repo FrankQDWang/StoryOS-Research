@@ -1,0 +1,199 @@
+{
+ "label": "try-1-letter",
+ "variant": "letter",
+ "steps": [
+  {
+   "name": "B opened",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。"
+   ],
+   "count": "本章 28 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": false,
+   "active": "BODY"
+  },
+  {
+   "name": "A saved its sentence",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"
+   ],
+   "count": "本章 43 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": true,
+   "active": "DIV"
+  },
+  {
+   "name": "B 12 s later, not refreshed",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。"
+   ],
+   "count": "本章 28 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": false,
+   "active": "BODY"
+  },
+  {
+   "name": "B clicked, before input",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。"
+   ],
+   "count": "本章 28 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": true,
+   "active": "DIV"
+  },
+  {
+   "name": "B right after its input",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。a"
+   ],
+   "count": "本章 29 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": true,
+   "active": "DIV"
+  },
+  {
+   "name": "B 5 s after its input",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。a"
+   ],
+   "count": "本章 29 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": false,
+   "active": "BODY"
+  },
+  {
+   "name": "A not refreshed",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"
+   ],
+   "count": "本章 43 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": true,
+   "active": "DIV"
+  },
+  {
+   "name": "B after a reload",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。a"
+   ],
+   "count": "本章 29 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": false,
+   "active": "BODY"
+  },
+  {
+   "name": "B after 更多 -> 撤销 one time",
+   "paras": [
+    "雨停在天亮之前。",
+    "沈砚把伞靠在门边。",
+    "桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"
+   ],
+   "count": "本章 43 字",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "recovery": false,
+   "focus_in_editor": true,
+   "active": "DIV"
+  }
+ ],
+ "server_after_A": [
+  "雨停在天亮之前。",
+  "沈砚把伞靠在门边。",
+  "桌上的信还没有拆。信封右下角有一枚淡蓝色的指印。"
+ ],
+ "timeline_B": [
+  {
+   "ms": 2,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 104,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 715,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  }
+ ],
+ "sentence_of_A_kept": false,
+ "typed_in_B": "A",
+ "input_of_B_complete": true,
+ "caret_in_text_after_input": true,
+ "caret_in_text_5s": false,
+ "any_notice": [],
+ "undo_once_brings_A_back": true,
+ "requests_B": {
+  "POST anti-forgery-challenges 200": 4,
+  "POST manuscript/author-edits 200": 2,
+  "GET /api/v1/projects/ID 200": 2,
+  "GET /api/v1/projects 200": 2,
+  "GET chapters/ID 200": 2,
+  "GET editor-sessions/ID 200": 4,
+  "POST editor-sessions 200": 1,
+  "GET chapters/ID/open-proposals 200": 4,
+  "GET manuscript/tree 200": 2,
+  "GET activity 200": 4,
+  "GET manuscript/statistics 200": 2,
+  "GET /api/v1/protocol 200": 1,
+  "GET assistance 200": 1,
+  "GET skills 200": 1,
+  "POST author-actions/undo 200": 1
+ }
+}

@@ -1,0 +1,16 @@
+import { session, sleep } from './lib.mjs';
+const [name] = process.argv.slice(2); const s = session(name, `/tmp/claude-0/s/251886641984/scratchpad/out/${name}.jsonl`);
+await s.cmd('type', { value: '第二章', delay: 120 }); await s.cmd('press', { key: 'Enter' }); await sleep(1800);
+await s.cmd('click', { role: 'button', name: '第一章', exact: true }); await sleep(2000);
+s.log('back in chapter 1', { heading: await s.ev(`document.querySelector('.editor-panel h2')?.textContent`), count: (await s.state()).count, shot: await s.shot('f12-chapter-1-top') });
+await s.record();
+await s.cmd('click', { role: 'textbox', name: '给写作助手的消息' });
+await s.cmd('type', { value: '把第一章从“阿沅在仓库门口拦住了老秦。”到“转身走了。”这一场六段，在正文里换成更克制的写法，已经够克制的句子保留原句，别的段落不要动。', delay: 30 });
+const t0 = Date.now(); await s.cmd('click', { role: 'button', name: '发送', exact: true }); s.log('scene: sent', { t0 });
+await sleep(3000); await s.cmd('click', { role: 'button', name: '第二章', exact: true }); await sleep(1500); s.log('chapter 2 in the wait', { heading: await s.ev(`document.querySelector('.editor-panel h2')?.textContent`) });
+const w = await s.wait('scene', t0, { timeout: 150000 });
+const x = await s.state(); s.log('answer', { conversation: x.panel.conversation, buttons: x.panel.buttons, heading: await s.ev(`document.querySelector('.editor-panel h2')?.textContent`), shot: await s.shot('f12-answer-in-chapter-2') });
+await s.cmd('click', { role: 'button', name: '回到原来的章节' }); await sleep(3000);
+const rects = `(() => { const g = [...document.querySelectorAll('[role="group"]')].filter((e) => (e.getAttribute('aria-label') || '').includes('候选')); return { heading: document.querySelector('.editor-panel h2')?.textContent, view: innerHeight, candidates: g.map((e) => { const r = e.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom), before: (e.closest('[data-manuscript-editor] > *') || e).previousElementSibling?.innerText || null, text: e.innerText.replace(/\\n+/g, ' | ') }; }) }; })()`;
+s.log('3 s after 回到原来的章节', { ...(await s.ev(rects)), shot: await s.shot('f12-after-return') });
+s.log('paragraphs', { paras: (await s.state()).paras.slice(22) });

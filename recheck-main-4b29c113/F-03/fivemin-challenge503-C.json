@@ -1,0 +1,373 @@
+{
+ "label": "challenge503-C",
+ "mode": "challenge503",
+ "fault_seconds": 345,
+ "reload": true,
+ "steps": [
+  {
+   "s": 8.5,
+   "name": "sentence 1 saved",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。",
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 17 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "0",
+   "server": [
+    "陈禾把湿透的草帽挂在门后的铁钉上。"
+   ]
+  },
+  {
+   "s": 9.9,
+   "name": "typed 5 characters, 8 s later",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 22 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "3"
+  },
+  {
+   "s": 121.5,
+   "name": "typed more at 2 min",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 26 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "6"
+  },
+  {
+   "s": 290.1,
+   "name": "4 min 50 s",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 26 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "6"
+  },
+  {
+   "s": 312.1,
+   "name": "5 min 12 s",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 26 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "6"
+  },
+  {
+   "s": 320.2,
+   "name": "typed 6 more after 5 min",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 32 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "10"
+  },
+  {
+   "s": 323.5,
+   "name": "after a reload, fault still on",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。",
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 32 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "10"
+  },
+  {
+   "s": 327.4,
+   "name": "typed 4 after the reload",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。蓝布响。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 36 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "14"
+  },
+  {
+   "s": 351.3,
+   "name": "after the fault ended",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。蓝布响。",
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 36 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "0",
+   "server": [
+    "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。蓝布响。"
+   ]
+  },
+  {
+   "s": 355.2,
+   "name": "typed 4 at the end",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。蓝布响。又一句。",
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 40 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "0",
+   "server": [
+    "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。蓝布响。又一句。"
+   ]
+  }
+ ],
+ "new_context_during_wait": [
+  "陈禾把湿透的草帽挂在门后的铁钉上。"
+ ],
+ "fault_hits": 77,
+ "fault_hit_times_s": [
+  0.4,
+  0.7,
+  1.2,
+  2.2,
+  4.2,
+  8.3,
+  13.3,
+  18.3,
+  23.3,
+  28.3,
+  33.4,
+  38.4,
+  43.4,
+  48.4,
+  53.4,
+  58.4,
+  63.4,
+  68.5,
+  73.5,
+  78.5,
+  83.5,
+  88.5,
+  93.5,
+  98.5,
+  103.5,
+  108.5,
+  113.6,
+  118.6,
+  123.6,
+  128.6,
+  133.6,
+  138.7,
+  143.7,
+  148.7,
+  153.7,
+  158.7,
+  163.7,
+  168.7,
+  173.7,
+  178.7,
+  183.8,
+  188.8,
+  193.8,
+  198.8,
+  203.8,
+  208.8,
+  213.8,
+  218.8,
+  223.8,
+  228.8,
+  233.9,
+  238.9,
+  243.9,
+  248.9,
+  253.9,
+  258.9,
+  263.9,
+  268.9,
+  273.9,
+  279,
+  284,
+  289,
+  294,
+  299,
+  304,
+  309,
+  314,
+  319,
+  320.7,
+  320.9,
+  321.4,
+  322.4,
+  324.5,
+  328.5,
+  333.5,
+  338.5,
+  343.5
+ ],
+ "full_text_on_server_ms_after_fault_end": 3991,
+ "new_context_at_end": [
+  "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。蓝布响。又一句。"
+ ],
+ "equal_at_end": true,
+ "timeline": [
+  {
+   "ms": 4,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 505,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 5037,
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 320400,
+   "status": null,
+   "save_state": null,
+   "editable": null,
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 320905,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 325431,
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 349058,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 349565,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 351572,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 353080,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  }
+ ],
+ "requests": {
+  "POST anti-forgery-challenges 503": 77,
+  "GET /api/v1/protocol 200": 1,
+  "GET /api/v1/projects/ID 200": 1,
+  "GET /api/v1/projects 200": 1,
+  "GET manuscript/statistics 200": 5,
+  "GET manuscript/tree 200": 1,
+  "GET skills 200": 1,
+  "GET chapters/ID 200": 1,
+  "GET assistance 200": 1,
+  "GET editor-sessions/ID 200": 1,
+  "GET chapters/ID/open-proposals 200": 7,
+  "GET activity 200": 7,
+  "POST anti-forgery-challenges 200": 6,
+  "POST manuscript/author-edits 200": 6
+ }
+}

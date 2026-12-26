@@ -1,0 +1,77 @@
+{
+ "id": "F-23",
+ "verdict": "partly_present",
+ "tries": "11 of 12 items show the behavior of the record; the triple click item did not occur (0 of 12 clicks)",
+ "what_was_done": "One or more short sessions for each item, with new Projects. The keyboard paths used 4 live model requests in 2 Projects. The state 需要处理 came one time from a real 503 of the Server on an Acceptance during load, and one time from one 503 that the script injected on an Acceptance.",
+ "what_was_seen": "See the items. The first Backspace, Ctrl+ArrowUp, the 更多 menu, the scroll position, the keyboard paths, the state 需要处理 with no action, the selection box, and the extra request after a delete are as in the record. The triple click was correct each time, so the recheck gives no support for that item.",
+ "items": [
+  {
+   "item": "1. Backspace at the start of an indented paragraph",
+   "result": "2 of 2 present: the first press only removes the indent (33 px to 0) and is saved, with no message; the second joins. One Ctrl+Z after the first press gives the indent back (1 of 1)"
+  },
+  {
+   "item": "2. Backspace in an empty paragraph",
+   "result": "4 of 4 present: two presses are necessary (3 at the end of the text, 1 in the middle)"
+  },
+  {
+   "item": "3. Ctrl+ArrowUp moves the paragraph",
+   "result": "2 of 2 present: the paragraph moves up at once, it is saved, and the page shows no message. Ctrl+Z (1 of 1) or Ctrl+ArrowDown (1 of 1) moves it back"
+  },
+  {
+   "item": "4. Triple click selects a wrong range",
+   "result": "not present: 10 of 10 triple clicks selected the whole paragraph and Backspace deleted its text; 2 of 2 were correct directly after a jump from the search. The 3 other sessions on the machine gave some load, but I did not measure the load of the study"
+  },
+  {
+   "item": "5. Click in an empty paragraph between two paragraphs, then one Backspace",
+   "result": "1 of 1: the caret was in the empty paragraph; the first press removed the indent and was saved, the second deleted the paragraph. This is item 2, and not a click that missed"
+  },
+  {
+   "item": "6. 更多 menu shows Mac keys on Linux",
+   "result": "1 of 1 present: 撤销 ⌘Z and 重做 ⇧⌘Z; the browser reports Linux. Ctrl+Z and Ctrl+Shift+Z do the work"
+  },
+  {
+   "item": "7. Another Chapter opens at the scroll position of the earlier Chapter",
+   "result": "5 of 5 switches from a scrolled Chapter present: 700 to 700, 1586 to 1586 (3 times), 400 to 400, with the Chapter title out of the view. From the top, the new Chapter shows its top (2 of 2)"
+  },
+  {
+   "item": "8. Keyboard path from the message field back to 接受 and 拒绝",
+   "result": "present: 9, 14 and 19 presses of Shift+Tab to 拒绝 after 1, 2 and 3 rounds (1 more for 接受); 9 in a second Project after 1 round. From the manuscript to 新建: 8 presses (2 of 2)"
+  },
+  {
+   "item": "9. Focus after 接受 with Enter, and after Enter on a Chapter row",
+   "result": "present: after 接受 no element had the focus (2 of 2 applied Acceptances), and the next Tab went to the manuscript. After Enter on a Chapter row the focus stayed on the row, letters were lost, and 7 presses of Tab were necessary to the manuscript (1 of 1). One more observation: after a retried Acceptance, a new Chapter did not get the focus (1 of 1), and in a Project with no Acceptance it did (2 of 2); the cause is not known"
+  },
+  {
+   "item": "10. 需要处理 has no action",
+   "result": "1 of 1 present: the pointer and a click on it changed nothing. What to do is in a different line above it (接受结果暂不可确认。请刷新检查，或重试同一操作。 with 重试接受). Fast input (360 characters at 8 ms for each) no longer gave this state in 2 of 2 tries, one with saves slowed by 4 s; the study had it one time, so this does not prove a repair"
+  },
+  {
+   "item": "11. Selection box covers text below the selection",
+   "result": "1 of 1 present: it opens at each selection and covered a part of the 5 paragraphs below"
+  },
+  {
+   "item": "12. Delete of the Chapter that is open asks for the deleted Chapter",
+   "result": "1 of 1 present: GET of the deleted Chapter gives 404 and one console error; the page shows nothing wrong"
+  }
+ ],
+ "code_changes": "Only item 10 has related changes: PR 2616 (ADR 0158), PR 2618 (ADR 0159) and PR 2626 give fewer cases of 需要处理, and the stop after too much input now ends by itself, with a new sentence that starts with 等待保存时输入过多，编辑器暂停输入 (read in the code; I did not see this stop in the app). save-state-line.tsx, manuscript-more.tsx and manuscript-tiptap-adapter.ts have no change.",
+ "evidence_files": [
+  "results/F-23/items.mjs",
+  "results/F-23/items-keys.jsonl",
+  "results/F-23/items-more.jsonl",
+  "results/F-23/items-mouse.jsonl",
+  "results/F-23/extra.mjs",
+  "results/F-23/extra.jsonl",
+  "results/F-23/keyboard.mjs",
+  "results/F-23/keyboard-run1.jsonl",
+  "results/F-23/keyboard-run2.jsonl",
+  "results/F-23/input-bound.mjs",
+  "results/F-23/input-bound.jsonl",
+  "results/F-22/count.jsonl",
+  "results/F-23/1-first-backspace-only-removes-indent.png",
+  "results/F-23/2-ctrl-up-moved-the-paragraph.png",
+  "results/F-23/3-more-menu-shows-command-key.png",
+  "results/F-23/4b-selection-float-over-text.png",
+  "results/F-23/8-needs-attention-after-click.png"
+ ]
+}

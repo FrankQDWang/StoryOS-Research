@@ -1,0 +1,42 @@
+{
+ "id": "F-11",
+ "verdict": "still_present",
+ "tries": "2 of 2 Projects, for each of the four parts",
+ "what_was_done": "In 2 new Projects with real candidates: 拒绝, then Control+Z at once; Control+Y; 拒绝 again. Then with a rejected and a new candidate: 接受, Control+Z (about 1.5 s later), Control+Y, Control+Shift+Z, the ⋯ menu, Control+Z again. Then: 接受, one sentence typed by hand in that paragraph (180 ms for each character), Control+Z two times with a look at the menu after each, Control+Y, 接受 again, Control+Y. A recorder kept each text of a status, an alert, and a live region.",
+ "what_was_seen": "Control+Z after 接受 gave the original sentence back and showed the candidate again; both redo keys changed nothing and 重做 was disabled. The next Control+Z did not change the text and also opened the candidate that the author rejected before, so two candidates waited. Control+Z after 拒绝 opened the candidate again and changed no text. No text on the page told what the key took back (0 of 6 undo presses on a decision with the recorder in the first two parts). After 接受 the page did show 已接受，正文已更新。",
+ "items": [
+  {
+   "item": "Undo of 接受, then redo",
+   "result": "Not possible, 2 of 2: Control+Y and Control+Shift+Z do nothing, 重做 disabled. A new click on 接受 works, 2 of 2."
+  },
+  {
+   "item": "Second Control+Z opens the earlier rejected candidate",
+   "result": "2 of 2. The text of the manuscript does not change. In both tries the menu was opened and closed between the two presses, so the focus was on the ⋯ button."
+  },
+  {
+   "item": "Control+Z at once after 拒绝",
+   "result": "The candidate comes back, 2 of 2. 重做 disabled, 2 of 2."
+  },
+  {
+   "item": "A sentence that tells what the key took back",
+   "result": "None, 2 of 2 Projects."
+  },
+  {
+   "item": "Sentence typed by hand after 接受 (the study had 1 weak try)",
+   "result": "2 of 2: after the first Control+Z the sentence goes and 重做 is enabled. After the second Control+Z (undo of 接受) 重做 is disabled and Control+Y does nothing, so the sentence cannot come back. After 接受 again it is still not possible. This is now clear evidence that the undo of 接受 ends the redo of the typed sentence."
+  }
+ ],
+ "code_changes": "None touches this finding. The changes in the decision code (pull request 2626) concern input that is not saved at the time of a decision. The rules for undo and redo in the UI standards and ADR 0151, 0153, 0157 are the same.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-11/try-1.jsonl",
+  "/home/user/storyos-recheck/results/F-11/try-2.jsonl",
+  "/home/user/storyos-recheck/results/F-11/after-undo-of-accept.png",
+  "/home/user/storyos-recheck/results/F-11/menu-redo-disabled.png",
+  "/home/user/storyos-recheck/results/F-11/second-undo-two-candidates.png",
+  "/home/user/storyos-recheck/results/F-11/scripts/lib.mjs",
+  "/home/user/storyos-recheck/results/F-11/scripts/f11lib.mjs",
+  "/home/user/storyos-recheck/results/F-11/scripts/f11a.mjs",
+  "/home/user/storyos-recheck/results/F-11/scripts/f11b.mjs",
+  "/home/user/storyos-recheck/results/F-11/scripts/f11c.mjs"
+ ]
+}

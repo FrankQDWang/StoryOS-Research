@@ -1,0 +1,33 @@
+{
+ "id": "F-16",
+ "verdict": "not_tested",
+ "tries": "0, not run (source comparison only)",
+ "what_was_done": "Not tested in the app, by instruction: it is about what the model writes or remembers and needs many runs. Compared the two source trees b0cbd8b7 and 4b29c113 with git diff.",
+ "what_was_seen": "No changed file changes what the model gets or how a memory comes to be. Zero changed files in: skill-packages, storyos-application, storyos-worker, storyos-worker-bin, storyos-server, storyos-adapter-volcengine-responses, storyos-contracts, storyos-settings, the migrations, and generated. In storyos-core only one test file changed (manuscript_payload_tests.rs). So the instructions for the model, the context assembly, the memory capture, the consolidation, the write of a memory, and the skill packages are the same. The files for the memory index, the read of a memory entry, and the candidate did not change (memory_index.rs, read_memory_entry.rs, agent_run_propose_edit.rs).",
+ "items": [
+  {
+   "item": "Memory capture",
+   "result": "No change in the capture itself. Only the code that writes the due time of a chapter capture moved; the rule for the time is the same."
+  },
+  {
+   "item": "Memory consolidation",
+   "result": "No changed file."
+  },
+  {
+   "item": "Instructions for the model",
+   "result": "No changed file."
+  },
+  {
+   "item": "Skill packages",
+   "result": "No changed file."
+  },
+  {
+   "item": "Context of a request",
+   "result": "No changed file in the assembly. The query for the paragraphs of a chapter moved to its own function and is the same."
+  }
+ ],
+ "code_changes": "None that takes part in this finding. Changed files near this area, with no change of the rule: chapter_capture_schedule.rs in storyos-adapter-postgres (the due time of a chapter capture is now read and written in two functions, from the new revision_write.rs; the rule of Core for the time is the same); manuscript_block.rs (the read of the paragraphs of a chapter, which the context uses, is split in two functions with the same query); snapshot.rs (three statements go together); on the page memory-entries.ts (list read after a save), project-instruction-section.tsx (the saved sentence goes at the next input), skill-picker.tsx (keeps the chosen Skills at a change of the view). Pull request 2625 does not touch it.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-16/source-diff.txt"
+ ]
+}

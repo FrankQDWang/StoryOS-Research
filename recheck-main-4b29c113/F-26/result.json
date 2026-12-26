@@ -1,0 +1,59 @@
+{
+  "id": "F-26",
+  "verdict": "still_present",
+  "tries": "all 10 items present; 3 or 4 of 3 or 4 for each item",
+  "what_was_done": "User 25, 5 new Projects, a headed Chromium in a virtual display (so that a browser hint and a download are real), real key events and a simulated composition. Tries 1 to 4 did items 1 to 4, 7, 8 and 10; tries 3 to 5 did items 5 and 9; tries 1, 3, 4 and 5 did item 6.",
+  "what_was_seen": "All ten small points are the same as in the record. Four open questions of the record now have an answer: the field for a new chapter has no 'required' mark, so a real browser shows no hint; the reopen in the SAME browser also goes to the start of the chapter; a mouse drag moves nothing; there is no sentence in the 10 s after an export.",
+  "items": [
+    {
+      "item": "1. rename does not select the old title",
+      "result": "still present, 4 of 4: the field has 第二章 with the caret at its end; the keys a, b and a composition gave 第二章ab新名, and Enter saved it. Ctrl+A first gives the correct title (4 of 4)."
+    },
+    {
+      "item": "2. Enter with an empty chapter title",
+      "result": "still present, 4 of 4: nothing changes on the page and there is no sentence; the field is not 'required', so the browser shows no hint"
+    },
+    {
+      "item": "3. a click on the title above the text",
+      "result": "still present, 4 of 4: nothing opens; a double click also does nothing (new)"
+    },
+    {
+      "item": "4. moves in a volume go one place at a time",
+      "result": "still present, 4 of 4: 2 places = 4 clicks, the menu closes after each move; a real mouse drag changes nothing (new, 4 of 4)"
+    },
+    {
+      "item": "5. a reopen shows the start of the last chapter",
+      "result": "still present, 3 of 3 for each way: page reload, home page and back, closed tab in the same browser, new browser context. A chapter of 28 paragraphs with the caret in paragraph 28 came back with paragraphs 1 to 8 in view, no caret in the text, and no mark of the last place. A switch to another chapter and back does the same."
+    },
+    {
+      "item": "6. typed full-width spaces add to the first-line indent",
+      "result": "still present, 4 of 4: first letter at 4.00 letter widths, and at 2.00 in the paragraph with no typed spaces"
+    },
+    {
+      "item": "7. no sentence after an export",
+      "result": "still present, 4 of 4: the button shows 正在导出… for a moment, the card closes, a text file with the Project title downloads, and no new words come in 10 s"
+    },
+    {
+      "item": "8. an empty new chapter has no hint",
+      "result": "still present, 4 of 4: only the title and 本章 0 字; the caret is in the text and letters go in"
+    },
+    {
+      "item": "9. a change of the book takes two clicks",
+      "result": "still present, 3 of 3"
+    },
+    {
+      "item": "10. no notice of the undo after a chapter delete",
+      "result": "still present, 4 of 4: no new words in 7 s; one Ctrl+Z brings the chapter and its text back (4 of 4)"
+    }
+  ],
+  "code_changes": "None for the behaviour. The files of the directory and the menus are equal in the two commits. manuscript-readable-export.tsx changed (#2625) in how it keeps its state, with no new sentence.",
+  "evidence_files": [
+    "/home/user/storyos-recheck/results/F-26/f26.mjs",
+    "/home/user/storyos-recheck/results/F-26/tries.jsonl",
+    "/home/user/storyos-recheck/results/F-26/f26.log",
+    "/home/user/storyos-recheck/results/F-26/shots/3-empty-title.png",
+    "/home/user/storyos-recheck/results/F-26/shots/3-rename-done.png",
+    "/home/user/storyos-recheck/results/F-26/shots/3-indent.png",
+    "/home/user/storyos-recheck/results/F-26/shots/3-reopen-same-browser.png"
+  ]
+}

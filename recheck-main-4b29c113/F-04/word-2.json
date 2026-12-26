@@ -1,0 +1,113 @@
+{
+ "label": "word-2",
+ "chunk": 2,
+ "gap": 215,
+ "letter": 45,
+ "leave_after_ms": 2000,
+ "commits": 297,
+ "seconds": 109.163,
+ "commits_per_minute": 163,
+ "before_leave": {
+  "chars": 516,
+  "count": "本章 516 字",
+  "status": "保存中",
+  "save_state": "saving",
+  "unsettled": "21",
+  "notices": [],
+  "editable": "true",
+  "server_chars": 481,
+  "second_of_minute": 54
+ },
+ "status_changes": [
+  [
+   67674,
+   "",
+   "true"
+  ],
+  [
+   71312,
+   "",
+   "true"
+  ],
+  [
+   76151,
+   "",
+   "true"
+  ],
+  [
+   78978,
+   "",
+   "true"
+  ],
+  [
+   80200,
+   "",
+   "true"
+  ],
+  [
+   84641,
+   "",
+   "true"
+  ],
+  [
+   85044,
+   "",
+   "true"
+  ],
+  [
+   85446,
+   "",
+   "true"
+  ],
+  [
+   86653,
+   "",
+   "true"
+  ],
+  [
+   88666,
+   "",
+   "true"
+  ],
+  [
+   90307,
+   "",
+   "true"
+  ],
+  [
+   91119,
+   "",
+   "true"
+  ],
+  [
+   91523,
+   "",
+   "true"
+  ],
+  [
+   106474,
+   "保存中",
+   "true"
+  ]
+ ],
+ "http_429": [
+  "47.4",
+  "44.7"
+ ],
+ "http_503": 2,
+ "saves_per_clock_minute": [
+  120,
+  118
+ ],
+ "leave_dialog": false,
+ "after": {
+  "chars": 481,
+  "count": "本章 481 字",
+  "status": "",
+  "notices": [],
+  "recovery": false
+ },
+ "missing_chars": 35,
+ "is_prefix": true,
+ "missing_text": "以后才响的，响得很慢，像有人一边数一边忘。\n祁望舒把船缆在桩上绕了三圈"
+}

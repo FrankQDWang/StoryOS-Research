@@ -1,0 +1,26 @@
+{"t":10327,"name":"body-to-new-button","presses":8,"path":["更多","导出稿件","项目设置","章菜单","第一章","卷菜单","折叠卷","新建"]}
+{"t":10792,"name":"body-to-composer","presses":2,"path":["历史对话","给写作助手的消息"]}
+{"t":31803,"name":"round-1-done","waited_ms":19127,"active":"TEXTAREA[给写作助手的消息]","cards":["接受","拒绝"],"reply":"写作助手\n\n请把第二段改写得更短一点，直接给出修改建议。\n\n用时 16 秒 · 做了 1 步\n\n这次修改涉及 1 个章节、1 处文字，具体建议在下方。\n\n第一章 · 第1处修改\n删去“不多不少正好”这层重复强调，句子更短，七圈的精确感仍在。\n\n回到原来的章节\n\n已建议把第二段缩短为：“摆渡人数了数缆绳，七圈，把绳头压在石头底下。”删去“不多不少正好”这层重复强调，七圈的精确感仍保留。\n\n刚刚\n豆包 Seed 2.1 Pro 中"}
+{"t":33844,"name":"F-09-click-answer-then-type-1","clicked":"已建议把第二段缩短为：“摆渡人数了数缆绳，七圈，把绳头压在石","active_before":"BODY","changed":false,"composer":"","message":[]}
+{"t":35878,"name":"F-09-click-answer-then-type-2","clicked":"已建议把第二段缩短为：“摆渡人数了数缆绳，七圈，把绳头压在石","active_before":"BODY","changed":false,"composer":"","message":[]}
+{"t":37120,"name":"round-1-composer-to-accept","presses":9,"path":["从这里分出新对话","重新生成","复制","回到原来的章节","第一章 · 第1处修改删去“不多不少正好”这层重","用时 16 秒 · 做了 1 步","历史对话","新对话","拒绝"]}
+{"t":37278,"name":"接受","tag":"BUTTON","editor":false,"in_view":true}
+{"t":39953,"name":"round-1-focus-after-accept","focus":{"tag":"BODY","name":null,"editor":false,"in_view":true},"paras":["渡口的木牌刷了新漆，上面的字还是旧的，谁也没有去改它。","摆渡人数了数缆绳，七圈，把绳头压在石头底下。","对岸的炊烟比昨天晚了一刻钟才升起来。"],"failed":[]}
+{"t":40110,"name":"round-1-next-tab","focus":{"tag":"DIV","name":null,"editor":true,"in_view":true}}
+{"t":59837,"name":"round-2-done","waited_ms":17087,"active":"TEXTAREA[给写作助手的消息]","cards":["接受","拒绝"],"reply":"写作助手\n\n请把第二段改写得更短一点，直接给出修改建议。\n\n请把第二段改写得更短一点，直接给出修改建议。\n\n用时 16 秒 · 做了 1 步\n\n这次修改涉及 1 个章节、1 处文字，具体建议在下方。\n\n第一章 · 第1处修改\n删去“不多不少正好”这层重复强调，句子更短，七圈的精确感仍在。\n\n回到原来的章节\n\n已建议把第二段缩短为：“摆渡人数了数缆绳，七圈，把绳头压在石头底下。”删去“不多不少正好”这层重复强调，七圈的精确感仍保留。\n\n刚刚\n\n请把第三段改写得更有画面感，直接给出修改建议。\n\n用时 14 秒 · 做了 1 步\n\n这次修改涉及 1 个章节、1 处文字，具体建议在下方。\n\n第一章 · 第1处修改\n加入烟的颜色、形态和在水面上散开的动态，画面更具体，时间延迟的信息仍保留。\n\n回到原来的章节\n\n已建议把第三段改为：“对岸的炊烟迟了一刻钟才升起来，灰白的一缕，贴着水面慢慢散开。”补上了烟的颜色、形态和在水面上散开的动态，画面更具体，时间延迟的信息仍保留。\n\n刚刚\n豆包 Seed 2.1 Pro 中"}
+{"t":61745,"name":"round-2-composer-to-accept","presses":14,"path":["从这里分出新对话","重新生成","复制","回到原来的章节","第一章 · 第1处修改加入烟的颜色、形态和在水面","用时 14 秒 · 做了 1 步","从这里分出新对话","复制","回到原来的章节","第一章 · 第1处修改删去“不多不少正好”这层重","用时 16 秒 · 做了 1 步","历史对话","新对话","拒绝"]}
+{"t":61901,"name":"接受","tag":"BUTTON","editor":false,"in_view":true}
+{"t":64561,"name":"round-2-focus-after-accept","focus":{"tag":"BODY","name":null,"editor":false,"in_view":true},"paras":["渡口的木牌刷了新漆，上面的字还是旧的，谁也没有去改它。","摆渡人数了数缆绳，七圈，把绳头压在石头底下。","对岸的炊烟迟了一刻钟才升起来，灰白的一缕，贴着水面慢慢散开。"],"failed":[]}
+{"t":64716,"name":"round-2-next-tab","focus":{"tag":"DIV","name":null,"editor":true,"in_view":true}}
+{"t":78610,"name":"round-3-done","waited_ms":11567,"active":"TEXTAREA[给写作助手的消息]","cards":["接受","拒绝"],"reply":"原来的章节\n\n已建议把第二段缩短为：“摆渡人数了数缆绳，七圈，把绳头压在石头底下。”删去“不多不少正好”这层重复强调，七圈的精确感仍保留。\n\n刚刚\n\n请把第三段改写得更有画面感，直接给出修改建议。\n\n用时 14 秒 · 做了 1 步\n\n这次修改涉及 1 个章节、1 处文字，具体建议在下方。\n\n第一章 · 第1处修改\n加入烟的颜色、形态和在水面上散开的动态，画面更具体，时间延迟的信息仍保留。\n\n回到原来的章节\n\n已建议把第三段改为：“对岸的炊烟迟了一刻钟才升起来，灰白的一缕，贴着水面慢慢散开。”补上了烟的颜色、形态和在水面上散开的动态，画面更具体，时间延迟的信息仍保留。\n\n刚刚\n\n请把第一段改写得更短一点，直接给出修改建议。\n\n用时 8 秒 · 做了 1 步\n\n这次修改涉及 1 个章节、1 处文字，具体建议在下方。\n\n第一章 · 第1处修改\n保留“新漆”与“旧字”的核心对照，删去可由对照本身推出的说明性尾句。\n\n回到原来的章节\n\n已建议把第一段缩短为：“渡口的木牌刷了新漆，字还是旧的。”保留“新漆”与“旧字”的对照，删去可由对照本身推出的尾句。\n\n刚刚\n豆包 Seed 2.1 Pro 中"}
+{"t":81186,"name":"round-3-composer-to-accept","presses":19,"path":["从这里分出新对话","重新生成","复制","回到原来的章节","第一章 · 第1处修改保留“新漆”与“旧字”的核","用时 8 秒 · 做了 1 步","从这里分出新对话","复制","回到原来的章节","第一章 · 第1处修改加入烟的颜色、形态和在水面","用时 14 秒 · 做了 1 步","从这里分出新对话","复制","回到原来的章节","第一章 · 第1处修改删去“不多不少正好”这层重","用时 16 秒 · 做了 1 步","历史对话","新对话","拒绝"]}
+{"t":81342,"name":"接受","tag":"BUTTON","editor":false,"in_view":true}
+{"t":84012,"name":"round-3-focus-after-accept","focus":{"tag":"BODY","name":null,"editor":false,"in_view":true},"paras":["渡口的木牌刷了新漆，上面的字还是旧的，谁也没有去改它。","渡口的木牌刷了新漆，字还是旧的。重试接受","摆渡人数了数缆绳，七圈，把绳头压在石头底下。","对岸的炊烟迟了一刻钟才升起来，灰白的一缕，贴着水面慢慢散开。"],"failed":[503]}
+{"t":84168,"name":"round-3-next-tab","focus":{"tag":"BUTTON","name":"重试接受","editor":false,"in_view":true}}
+{"t":86043,"name":"needs-attention-hover-click","hover_changed":false,"click_changed":false,"element":{"html":"<small data-save-state=\"needs_attention\" data-editor-failure=\"\" data-unsettled-intent-count=\"1\" data-authoritative-revision-id=\"01a2b080-e011-71f3-a2a5-5a14249659c7\" data-author-undo-frontier=\"41\" dat","cursor":"auto","title":null},"text_near":["摆渡人数了数缆绳，七圈，把绳头压在石头底下。","对岸的炊烟迟了一刻钟才升起来，灰白的一缕，贴着水面慢慢散开。","接受结果暂不可确认。请刷新检查，或重试同一操作。重试接受","本章 81 字","需要处理"]}
+{"t":88628,"name":"round-3-after-retry","paras":["渡口的木牌刷了新漆，字还是旧的。","摆渡人数了数缆绳，七圈，把绳头压在石头底下。","对岸的炊烟迟了一刻钟才升起来，灰白的一缕，贴着水面慢慢散开。"],"focus":{"tag":"BODY","name":null,"editor":false,"in_view":true}}
+{"t":89957,"name":null,"tag":"BODY","editor":false,"in_view":true}
+{"t":90226,"name":"body-to-chapter-1","presses":2,"path":["章菜单","第一章"]}
+{"t":91194,"name":"第一章","tag":"BUTTON","editor":false,"in_view":true}
+{"t":91658,"name":"type-after-enter-on-chapter","changed":false}
+{"t":92604,"name":"contents-to-body","presses":7,"path":["章菜单","第二章","章菜单","项目设置","导出稿件","更多","正文"]}

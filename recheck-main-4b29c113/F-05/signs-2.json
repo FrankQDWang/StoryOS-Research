@@ -1,0 +1,247 @@
+{
+ "label": "signs-2",
+ "stop_typing_ms": 5884,
+ "timeline": [
+  {
+   "ms": 3,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 57,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 534,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 644,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 1187,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 1293,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 1817,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 1922,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 2465,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 2569,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 3106,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 3157,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 3746,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 3798,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 5078,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 5133,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 5660,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 5765,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 6156,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  }
+ ],
+ "saved_word_on_page": false,
+ "status_row": "",
+ "count": "本章 20 字",
+ "on_server": [
+  "灯塔下的灰猫在等晚归的船，船一直没有来。"
+ ],
+ "ctrl_s_default_prevented": false,
+ "ctrl_s_text_changed": false,
+ "ctrl_s_requests": 0,
+ "hover_text_changed": false,
+ "count_title": null,
+ "more_menu": [
+  "撤销\n⌘Z",
+  "重做\n⇧⌘Z"
+ ],
+ "after_reload": {
+  "text": [
+   "灯塔下的灰猫在等晚归的船，船一直没有来。"
+  ],
+  "saved_word": false
+ },
+ "slow_save_timeline": [
+  {
+   "ms": 2,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 54,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 5038,
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 8477,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 8637,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  }
+ ],
+ "saved_word_after_slow_save": false,
+ "home_has_time_or_saved": false
+}

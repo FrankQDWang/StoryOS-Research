@@ -1,0 +1,6 @@
+{"t":8486,"name":"more-menu","menu":["撤销\n⌘Z\n重做\n⇧⌘Z"],"platform":["Linux x86_64","Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.112 Safari/537.36","Linux"]}
+{"t":9545,"name":"ctrl-z-undoes","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。"],"indents":["33px","33px","33px"],"count":"本章 43 字","message":[]}
+{"t":10229,"name":"ctrl-shift-z-redoes","paras":["第一段：渡口的木牌刷了新漆。","第二段：摆渡人数了数缆绳。","第三段：对岸的炊烟晚了一刻。xyz"],"indents":["33px","33px","33px"],"count":"本章 46 字","message":[]}
+{"t":14232,"name":"empty-middle-start","paras":["第一段在这里。","","第二段在这里。"],"indents":["33px","33px","33px"],"count":"本章 16 字","message":[]}
+{"t":15427,"name":"empty-middle-click-backspace-1","caret_at":[1,0],"paras":["第一段在这里。","","第二段在这里。"],"indents":["33px","0px","33px"],"count":"本章 16 字","message":[],"saves":1}
+{"t":16109,"name":"empty-middle-backspace-2","paras":["第一段在这里。","第二段在这里。"],"indents":["33px","33px"],"count":"本章 15 字","message":[]}

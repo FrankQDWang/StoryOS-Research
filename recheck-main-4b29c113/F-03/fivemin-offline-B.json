@@ -1,0 +1,226 @@
+{
+ "label": "offline-B",
+ "mode": "offline",
+ "fault_seconds": 345,
+ "reload": false,
+ "steps": [
+  {
+   "s": 8.5,
+   "name": "sentence 1 saved",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。",
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 17 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "0",
+   "server": [
+    "陈禾把湿透的草帽挂在门后的铁钉上。"
+   ]
+  },
+  {
+   "s": 9.9,
+   "name": "typed 5 characters, 8 s later",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 22 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "3"
+  },
+  {
+   "s": 121.4,
+   "name": "typed more at 2 min",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 26 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "6"
+  },
+  {
+   "s": 290.1,
+   "name": "4 min 50 s",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 26 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "6"
+  },
+  {
+   "s": 312.1,
+   "name": "5 min 12 s",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 26 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "6"
+  },
+  {
+   "s": 320.2,
+   "name": "typed 6 more after 5 min",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。",
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 32 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "10"
+  },
+  {
+   "s": 347.9,
+   "name": "after the fault ended",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。",
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 32 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "0",
+   "server": [
+    "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。"
+   ]
+  },
+  {
+   "s": 351.8,
+   "name": "typed 4 at the end",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。又一句。",
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "count": "本章 36 字",
+   "notices": [],
+   "recovery": false,
+   "unsettled": "0",
+   "server": [
+    "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。又一句。"
+   ]
+  }
+ ],
+ "new_context_during_wait": [
+  "陈禾把湿透的草帽挂在门后的铁钉上。"
+ ],
+ "full_text_on_server_ms_after_fault_end": 628,
+ "new_context_at_end": [
+  "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人来打水。傍晚起了风。又一句。"
+ ],
+ "equal_at_end": true,
+ "timeline": [
+  {
+   "ms": 2,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 507,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 5041,
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 345538,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 346040,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 348052,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 348556,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  }
+ ],
+ "requests": {
+  "POST anti-forgery-challenges net::ERR_INTERNET_DISCONNECTED": 75,
+  "POST anti-forgery-challenges 200": 5,
+  "POST manuscript/author-edits 200": 5,
+  "GET chapters/ID/open-proposals 200": 5,
+  "GET activity 200": 5,
+  "GET manuscript/statistics 200": 4
+ }
+}

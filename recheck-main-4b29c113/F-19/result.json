@@ -1,0 +1,51 @@
+{
+  "id": "F-19",
+  "verdict": "still_present",
+  "tries": "3 of 3",
+  "what_was_done": "User 26, 3 new Projects with the two chapters of the record (new sentences with the same numbers). Two changes of 十五天 to 三十天 in chapter 1 with a mouse selection and a composition; then the search 十五天; then a click on the first match and new text in the three paragraphs of chapter 2. For step 6 (ask the assistant): 2 tries with user 28, one model request each.",
+  "what_was_seen": "After the change of chapter 1 no new words came on the page (watched 45, 20 and 20 s). The search showed 1 章，3 处 and its bar has only the field and 关闭搜索. After the three paragraphs were changed and saved, the list still showed 1 章，3 处 with the three old sentences, with no new search request and no mark, for 62, 17 and 17 s. The text then had one real match. The two ways that the study only read in the code are now tested, see the items.",
+  "items": [
+    {
+      "item": "no hint about later chapters after a change of an earlier fact",
+      "result": "still present, 3 of 3"
+    },
+    {
+      "item": "the search has no replace",
+      "result": "still present, 3 of 3: the word 替换 is not on the page"
+    },
+    {
+      "item": "the list of matches does not follow a change of the text",
+      "result": "still present, 3 of 3"
+    },
+    {
+      "item": "a click on an old match",
+      "result": "3 of 3: it selects nothing and puts the caret at the start of the paragraph"
+    },
+    {
+      "item": "Enter with the same word in the search field",
+      "result": "3 of 3: no new search, the old list stays"
+    },
+    {
+      "item": "the last letter typed again in the search field",
+      "result": "3 of 3: a new search, and the list becomes 1 章，1 处 (this way around works)"
+    },
+    {
+      "item": "only the same letters match",
+      "result": "same as recorded, 3 of 3: 半个月 gives 没有找到“半个月”"
+    },
+    {
+      "item": "a question to the assistant finds the later places",
+      "result": "works, 2 of 2: after about 30 s it listed all three paragraphs and the numbers that come from the old limit, and it changed no text"
+    }
+  ],
+  "code_changes": "None. manuscript-search.tsx is equal in the two commits, and no merged change adds a hint or a check of later chapters.",
+  "evidence_files": [
+    "/home/user/storyos-recheck/results/F-19/f19.mjs",
+    "/home/user/storyos-recheck/results/F-19/tries.jsonl",
+    "/home/user/storyos-recheck/results/F-19/f19.log",
+    "/home/user/storyos-recheck/results/F-19/shots/1-after-change.png",
+    "/home/user/storyos-recheck/results/F-19/shots/1-stale-list.png",
+    "/home/user/storyos-recheck/results/F-19/shots/1-after-retype.png",
+    "/home/user/storyos-recheck/results/F-20/tries-reply.jsonl"
+  ]
+}

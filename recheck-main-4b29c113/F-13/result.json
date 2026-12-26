@@ -1,0 +1,44 @@
+{
+ "id": "F-13",
+ "verdict": "still_present",
+ "tries": "2 of 2 requests for a new version of a paragraph with an open candidate failed (1 in the same conversation, 1 in a new conversation)",
+ "what_was_done": "In 2 Projects with an open candidate at paragraph 3 (the author had typed 3 characters in the candidate before), the author asked for a new version of paragraph 3. In try 2 the request went in a new conversation. In try 1 the steps of the answer were opened. Then in try 2 the author clicked 拒绝 and asked again.",
+ "what_was_seen": "After 37 s and 56 s the manuscript had only the old candidate. The new version was only in the text of the answer. The page itself showed no sentence, no banner, and no row about the refusal; the card had only 接受 and 拒绝. The reason came only from the words of the assistant (先拒绝或撤销上一条建议; 把那条建议拒绝（或先处理掉）). The open steps showed 读了「第一章」 and the plan of the assistant, and no line said that the change did not go in.",
+ "items": [
+  {
+   "item": "Same conversation",
+   "result": "Failed, 1 of 1, 37 s."
+  },
+  {
+   "item": "New conversation",
+   "result": "Failed, 1 of 1, 56 s."
+  },
+  {
+   "item": "Sentence of the product",
+   "result": "None, 2 of 2. The UI standards have the row 没有改的一处 with 这段有待处理的建议，这次没有改。 for a refused location, and the client has the code for it in both versions. This row did not show in the 2 tries, where the only location was refused."
+  },
+  {
+   "item": "拒绝 and then the same request",
+   "result": "The new version came as a candidate, 1 of 1, 15 s."
+  },
+  {
+   "item": "Request for a paragraph with no open candidate (the unexplained case of session D01)",
+   "result": "No failure in 6 of 6 requests. D01 was not reproduced."
+  },
+  {
+   "item": "Typing in the same paragraph while the assistant works",
+   "result": "Not tested."
+  }
+ ],
+ "code_changes": "None touches this finding. No file of the edit proposal of the assistant (propose_edit, its refusal, the limit of three) changed.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-13/try-1-same-conversation.jsonl",
+  "/home/user/storyos-recheck/results/F-13/try-2-new-conversation.jsonl",
+  "/home/user/storyos-recheck/results/F-13/try-1-after-the-request.png",
+  "/home/user/storyos-recheck/results/F-13/try-1-steps-open.png",
+  "/home/user/storyos-recheck/results/F-13/try-2-after-the-request.png",
+  "/home/user/storyos-recheck/results/F-13/scripts/lib.mjs",
+  "/home/user/storyos-recheck/results/F-13/scripts/ask.mjs",
+  "/home/user/storyos-recheck/results/F-13/scripts/wait.mjs"
+ ]
+}

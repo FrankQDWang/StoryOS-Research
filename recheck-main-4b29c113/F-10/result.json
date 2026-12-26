@@ -1,0 +1,51 @@
+{
+ "id": "F-10",
+ "verdict": "still_present",
+ "tries": "6 of 6 returns gave an empty panel, in 2 of 2 new Projects (new tab with the old tab open 2 of 2, old tab really closed 2 of 2, new browser context 2 of 2)",
+ "what_was_done": "In 2 new Projects (users 31 and 32), the author sent one request and got an answer with a candidate. Then: a reload in the same tab (control); a new tab of the same browser (Project address in one try, front page and then the Project in the other); a hover on the clock; 历史对话 and a click on the row; a new browser context. A second script opened the conversation in a tab, closed that tab, and opened the Project in a new tab of the same browser context.",
+ "what_was_seen": "After each return the panel showed only 写作助手, the symbols, and the empty message field. No sentence told where the conversation is. In 12 s the page sent no request that reads a conversation (4 of 4 measured returns). The name 历史对话 shows only at a hover. Two clicks (the clock, then the row) gave the complete conversation back, 2 of 2. After a reload in the same tab the conversation stayed, 2 of 2.",
+ "items": [
+  {
+   "item": "New tab, old tab open",
+   "result": "Empty panel, 2 of 2."
+  },
+  {
+   "item": "Old tab closed, then a new tab (the study could not test this)",
+   "result": "Empty panel, 2 of 2."
+  },
+  {
+   "item": "New browser context (as a new device)",
+   "result": "Empty panel, 2 of 2."
+  },
+  {
+   "item": "Control: reload in the same tab",
+   "result": "The conversation stays, 2 of 2."
+  },
+  {
+   "item": "A visible sentence or a control with text that leads to the conversation",
+   "result": "None. The clock has its name only at a hover (screenshot 1 of 1)."
+  },
+  {
+   "item": "Find the conversation again",
+   "result": "Two clicks, complete, 2 of 2."
+  },
+  {
+   "item": "Restore of tabs by a real browser at its start; hours or a day between",
+   "result": "Not tested."
+  }
+ ],
+ "code_changes": "None touches this finding. Pull request 2625 and its commits changed the assistant panel and the request record (first assistance read tries three times, text at a change of the view), but the rule which conversation the panel shows is the same: it stays in the storage of the tab. No sentence for the empty panel came.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-10/try-1.jsonl",
+  "/home/user/storyos-recheck/results/F-10/try-2.jsonl",
+  "/home/user/storyos-recheck/results/F-10/closed-tab.jsonl",
+  "/home/user/storyos-recheck/results/F-10/reload-same-tab.png",
+  "/home/user/storyos-recheck/results/F-10/new-tab-empty-panel.png",
+  "/home/user/storyos-recheck/results/F-10/name-only-at-hover.png",
+  "/home/user/storyos-recheck/results/F-10/closed-tab-empty-panel.png",
+  "/home/user/storyos-recheck/results/F-10/scripts/lib.mjs",
+  "/home/user/storyos-recheck/results/F-10/scripts/a1.mjs",
+  "/home/user/storyos-recheck/results/F-10/scripts/f10.mjs",
+  "/home/user/storyos-recheck/results/F-10/scripts/closed-tab.mjs"
+ ]
+}

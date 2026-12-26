@@ -1,0 +1,47 @@
+{
+ "id": "F-18",
+ "verdict": "still_present",
+ "tries": "Wait with no failure: 8 of 8 completed requests showed only 正在处理… at the start; heavy request 1 of 1 with 104 s of only this line. Injected network failure: 1 of 1. The \"no result after 8 minutes\" sentence: 0 of 11 requests that ran.",
+ "what_was_done": "A recorder in the page kept each visible change of the panel for all requests of this group. The heavy request of the study (rewrite and expand chapter 1 to about 2,000 characters) was measured from 重新生成 to its end with no action of the author. In one more Project each GET of the request result failed from before the send for 240 s (injected), then the failure ended.",
+ "what_was_seen": "Heavy request: from 0.1 s to 103.7 s the panel showed only 正在处理… (the only other change was the time label from 刚刚 to 1 分钟前 at 82.7 s). Then text, and the end at 135.3 s with 5 candidates. No elapsed time and no phase showed in the wait; 用时 2 分 15 秒 came only at the end. Seven light requests: first other text after 4.9 s to 28.8 s, end after 11.0 s to 56.6 s. Injected failure: at the first look (2 s) the panel had 正在处理… and 无法确认请求结果，请稍后检查。, and it did not change for 240 s. 新对话 and 历史对话 were disabled, and there was no 停止 and no 重新生成. The page tried again about each 8 s, and 7 s after the end of the failure the complete answer showed.",
+ "items": [
+  {
+   "item": "Only 正在处理… at the start, with no time and no phase",
+   "result": "8 of 8 completed requests with no failure, and the 2 requests that were stopped."
+  },
+  {
+   "item": "One to two minutes with no change in a heavy request",
+   "result": "1 of 1: 104 s. A second heavy request showed text and 搜索了 1 次 after 11.9 s; it was stopped at 26 s."
+  },
+  {
+   "item": "停止 in the wait",
+   "result": "Present in the normal wait. 新对话 and 历史对话 are disabled."
+  },
+  {
+   "item": "Injected: all reads of the result fail",
+   "result": "1 of 1: the same two lines for 240 s with no usable control for the request, then recovery with no page load. The study saw 660 s."
+  },
+  {
+   "item": "没有收到这次的结果 after about 8 minutes",
+   "result": "Not seen, 0 of 11. Its condition is not known."
+  },
+  {
+   "item": "Lost send receipt, 404, 503 on the send",
+   "result": "Not tested (only one injected failure was permitted)."
+  }
+ ],
+ "code_changes": "None touches the wait display. Pull request 2625 makes the first assistance read of the panel try three times in about 1.5 s; this is the availability read at the open of a Project, not the read of a request result. No sentence of the wait changed.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-18/heavy-request.jsonl",
+  "/home/user/storyos-recheck/results/F-18/injected-failure.jsonl",
+  "/home/user/storyos-recheck/results/F-18/injected-failure-network.jsonl",
+  "/home/user/storyos-recheck/results/F-18/light-requests-1.jsonl",
+  "/home/user/storyos-recheck/results/F-18/light-requests-2.jsonl",
+  "/home/user/storyos-recheck/results/F-18/heavy-request-at-90-s.png",
+  "/home/user/storyos-recheck/results/F-18/injected-failure-at-236-s.png",
+  "/home/user/storyos-recheck/results/F-18/after-the-failure.png",
+  "/home/user/storyos-recheck/results/F-18/scripts/lib.mjs",
+  "/home/user/storyos-recheck/results/F-18/scripts/heavy.mjs",
+  "/home/user/storyos-recheck/results/F-18/scripts/f18inj.mjs"
+ ]
+}

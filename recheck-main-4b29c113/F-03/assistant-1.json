@@ -1,0 +1,102 @@
+{
+ "label": "assistant-1",
+ "steps": [
+  {
+   "s": 8.061,
+   "name": "wait",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。",
+   "status": "保存中",
+   "editable": "true",
+   "notices": [],
+   "panel": "\n豆包 Seed 2.1 Pro 中",
+   "field": ""
+  },
+  {
+   "s": 10.157,
+   "name": "message sent during the wait",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。",
+   "status": "保存中",
+   "editable": "true",
+   "notices": [],
+   "panel": "\n\n请只回答一个字：好\n\n正在处理…\n\n豆包 Seed 2.1 Pro 中",
+   "field": ""
+  },
+  {
+   "s": 20.166,
+   "name": "12 s later",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。",
+   "status": "保存中",
+   "editable": "true",
+   "notices": [],
+   "panel": "\n\n请只回答一个字：好\n\n正在处理…\n\n豆包 Seed 2.1 Pro 中",
+   "field": ""
+  },
+  {
+   "s": 39.249,
+   "name": "15 s after the fault end",
+   "title": "第一章",
+   "chapters": [
+    "第一章"
+   ],
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。",
+   "status": "",
+   "editable": "true",
+   "notices": [],
+   "panel": "\n\n请只回答一个字：好\n\n好\n\n刚刚\n豆包 Seed 2.1 Pro 中",
+   "field": ""
+  },
+  {
+   "s": 48.097,
+   "name": "创建章 during a wait",
+   "title": "第一章",
+   "chapters": [
+    "第一章",
+    "第二章"
+   ],
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。风停了。",
+   "status": "保存中",
+   "editable": "true",
+   "notices": [
+    "无法切换章节：请先完成当前输入。"
+   ],
+   "panel": "\n\n请只回答一个字：好\n\n好\n\n刚刚\n豆包 Seed 2.1 Pro 中",
+   "field": ""
+  },
+  {
+   "s": 55.133,
+   "name": "7 s after the second fault end",
+   "title": "第一章",
+   "chapters": [
+    "第一章",
+    "第二章"
+   ],
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。风停了。",
+   "status": "",
+   "editable": "true",
+   "notices": [
+    "无法切换章节：请先完成当前输入。"
+   ],
+   "panel": "\n\n请只回答一个字：好\n\n好\n\n刚刚\n豆包 Seed 2.1 Pro 中",
+   "field": ""
+  }
+ ],
+ "runs_during_wait": 0,
+ "runs_before_fault_end": 0,
+ "message_went_ms_after_fault_end": 3782,
+ "message_status": 202,
+ "new_context_chapter_1": [
+  "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。风停了。"
+ ]
+}

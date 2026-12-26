@@ -1,0 +1,19 @@
+{"t":3444,"name":"try1-one-paragraph","paragraphs":1,"characters":12,"shown":"本章 12 字","difference":0,"equals_characters_plus_separators":true}
+{"t":6455,"name":"try1-two-paragraphs-of-12","paragraphs":2,"characters":24,"shown":"本章 25 字","difference":1,"equals_characters_plus_separators":true}
+{"t":7134,"name":"try1-plus-empty-paragraph","paragraphs":3,"characters":24,"shown":"本章 26 字","difference":2,"equals_characters_plus_separators":true}
+{"t":7792,"name":"try1-backspace-1","paragraphs":3,"characters":24,"shown":"本章 26 字","difference":2,"equals_characters_plus_separators":true}
+{"t":8451,"name":"try1-backspace-2","paragraphs":2,"characters":24,"shown":"本章 25 字","difference":1,"equals_characters_plus_separators":true}
+{"t":11660,"name":"try2-one-paragraph","paragraphs":1,"characters":12,"shown":"本章 12 字","difference":0,"equals_characters_plus_separators":true}
+{"t":14673,"name":"try2-two-paragraphs-of-12","paragraphs":2,"characters":24,"shown":"本章 25 字","difference":1,"equals_characters_plus_separators":true}
+{"t":15334,"name":"try2-plus-empty-paragraph","paragraphs":3,"characters":24,"shown":"本章 26 字","difference":2,"equals_characters_plus_separators":true}
+{"t":15992,"name":"try2-backspace-1","paragraphs":3,"characters":24,"shown":"本章 26 字","difference":2,"equals_characters_plus_separators":true}
+{"t":16650,"name":"try2-backspace-2","paragraphs":2,"characters":24,"shown":"本章 25 字","difference":1,"equals_characters_plus_separators":true}
+{"t":19877,"name":"try3-one-paragraph","paragraphs":1,"characters":12,"shown":"本章 12 字","difference":0,"equals_characters_plus_separators":true}
+{"t":22941,"name":"try3-two-paragraphs-of-12","paragraphs":2,"characters":24,"shown":"本章 25 字","difference":1,"equals_characters_plus_separators":true}
+{"t":23605,"name":"try3-plus-empty-paragraph","paragraphs":3,"characters":24,"shown":"本章 26 字","difference":2,"equals_characters_plus_separators":true}
+{"t":24273,"name":"try3-backspace-1","paragraphs":3,"characters":24,"shown":"本章 26 字","difference":2,"equals_characters_plus_separators":true}
+{"t":24936,"name":"try3-backspace-2","paragraphs":2,"characters":24,"shown":"本章 25 字","difference":1,"equals_characters_plus_separators":true}
+{"t":25749,"name":"selection-float-two-paragraphs","selected":"今天下雪了，渡口很安静。\n\n第二段开始，她没有回头。","numbers":["25 字"]}
+{"t":26366,"name":"visible-buttons-at-paragraph","buttons":["更多"]}
+{"t":26812,"name":"paragraph-menu","text":["正文 · 12 字\n改成小标题\nCtrl+Alt+1\n首行空两格\n上移\nCtrl+↑\n下移\nCtrl+↓\n添加到对话\n删除段落"]}
+{"t":27838,"name":"count-hover","html":"<section data-manuscript-statistics=\"\" data-statistics-outcome=\"ready\" data-statistics-watermark=\"17\" data-statistics-lag=\"0\" data-statistics-snapshot-id=\"01a2b07b-f987-72e0-915b-d29eb7010e41\" data-statistics-counting-profile=\"storyos.statistics.unicode-16.0.0.v1\" data-statistics-chapter-count=\"1\" data-statistics-chapter-words=\"2\" data-statistics-chapter-characters=\"25\" data-statistics-manuscript-words=\"2\" data-statistics-manuscript-characters=\"25\"><span>本章 25 字</span></section>","tooltips":[]}

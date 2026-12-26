@@ -1,0 +1,60 @@
+{
+ "id": "F-25",
+ "verdict": "still_present",
+ "tries": "7 of 10 items seen again; 2 not seen because no answer used a skill; 1 not tested",
+ "what_was_done": "Looked at the items during the requests of the other findings: 6 Projects, 9 completed answers. The question about the move of a chapter to another volume was asked one time, in the Project with the injected network failure; the answer was read after the failure ended. No request was sent only for this finding.",
+ "what_was_seen": "See the items.",
+ "items": [
+  {
+   "item": "Empty message field has no 发送",
+   "result": "Present, 2 of 2 looked at: only 豆包 Seed 2.1 Pro 中. 发送 comes with the first character."
+  },
+  {
+   "item": "做了 1 步 with no explanation",
+   "result": "Present: the answers with candidates show 用时 … · 做了 1 步. The meaning was not looked up in the interface."
+  },
+  {
+   "item": "用了技能 with no explanation",
+   "result": "Not seen: 0 of 9 answers used a skill."
+  },
+  {
+   "item": "A skill used that the author did not choose",
+   "result": "Not seen: 0 of 9 answers."
+  },
+  {
+   "item": "Fixed question at the top covers a line of the answer",
+   "result": "Present in 1 of 4 screenshots of long conversations (3 conversations): below the fixed question only the tops of one faint line of the earlier answer show, and then the next question comes. The page text has the fixed question two times in 3 conversations."
+  },
+  {
+   "item": "A long answer stops at its end",
+   "result": "Present, 1 of 1: after the answer with 5 candidates, change 1 and the first line are above the view."
+  },
+  {
+   "item": "N 分钟前 counts from the send",
+   "result": "Present, and now clear: the time value of the label is the moment of the send, 5 of 5 labels. An answer that had just come after 135 s showed 1 分钟前."
+  },
+  {
+   "item": "Card in the conversation after 拒绝",
+   "result": "Present, 2 of 2 Projects: the row 第一章 · 第1处修改 has no sign of the decision, also after a reload (1 of 1). It still has its arrow; a click on it shows 候选位置已变化，请检查本次结果。 above the chapter title (1 of 1). An accepted change has the same row."
+  },
+  {
+   "item": "Question how to use the site",
+   "result": "Present, 1 of 1: the assistant said that it cannot do it and then guessed the interface (通常是…拖拽…移动到卷 / 更改所属卷 之类)."
+  },
+  {
+   "item": "Which chapters an answer used",
+   "result": "Not tested."
+  }
+ ],
+ "code_changes": "None touches these items. Pull request 2625 changes other small places of the panel (the kept text at a change of the view, the sentence of 项目指令 after a save, the memory list after a save).",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-25/cards-1.jsonl",
+  "/home/user/storyos-recheck/results/F-25/cards-2.jsonl",
+  "/home/user/storyos-recheck/results/F-25/time-labels.json",
+  "/home/user/storyos-recheck/results/F-25/empty-message-field.png",
+  "/home/user/storyos-recheck/results/F-25/rejected-card-with-arrow.png",
+  "/home/user/storyos-recheck/results/F-25/long-answer-at-its-end.png",
+  "/home/user/storyos-recheck/results/F-25/scripts/lib.mjs",
+  "/home/user/storyos-recheck/results/F-25/scripts/card.mjs"
+ ]
+}

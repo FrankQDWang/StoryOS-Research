@@ -1,0 +1,112 @@
+{
+ "label": "none-600-8ms-3",
+ "chars": 600,
+ "delay_ms": 8,
+ "fault": "none",
+ "hold_seconds": 0,
+ "typing_seconds": 6.492,
+ "at_end_of_input": {
+  "equal_to_typed": false,
+  "shown_chars": 436,
+  "typed_chars": 617,
+  "editable": "false",
+  "status": "需要处理",
+  "stop_sentence": true,
+  "notices": [
+   "等待保存时输入过多，编辑器暂停输入。保存恢复后会自动继续，请不要刷新页面。"
+  ],
+  "unsettled": "188"
+ },
+ "server_chars_at_end_of_input": 116,
+ "shown_text_on_server_ms": 15268,
+ "at_end": {
+  "editable": "true",
+  "status": "",
+  "stop": false,
+  "recovery": false,
+  "chars": 436
+ },
+ "new_context_equal_to_page": true,
+ "new_context_equal_to_typed": false,
+ "reload_equal_to_typed": false,
+ "timeline": [
+  {
+   "ms": 2,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 204,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 4880,
+   "status": "需要处理",
+   "save_state": "needs_attention",
+   "editable": "false",
+   "stop": true,
+   "recovery": false,
+   "notices": "等待保存时输入过多，编辑器暂停输入。保存恢复后会自动继续，请不要刷新页面。"
+  },
+  {
+   "ms": 21486,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 22295,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 23912,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 24721,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  }
+ ],
+ "requests": {
+  "POST anti-forgery-challenges 200": 6,
+  "POST manuscript/author-edits 200": 6,
+  "GET chapters/ID/open-proposals 200": 7,
+  "GET activity 200": 7,
+  "GET manuscript/statistics 200": 4,
+  "GET /api/v1/protocol 200": 1,
+  "GET /api/v1/projects/ID 200": 1,
+  "GET /api/v1/projects 200": 1,
+  "GET skills 200": 1,
+  "GET chapters/ID 200": 1,
+  "GET assistance 200": 1,
+  "GET manuscript/tree 200": 1,
+  "GET editor-sessions/ID 200": 1
+ }
+}

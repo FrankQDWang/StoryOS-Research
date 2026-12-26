@@ -1,0 +1,226 @@
+git diff --name-only b0cbd8b7..origin/main (origin/main = 4b29c113607e293be785ad0678baa39e5d9c24d0)
+
+Number of changed files for each part:
+skill-packages: 0
+crates/storyos-application: 0
+crates/storyos-worker: 0
+crates/storyos-worker-bin: 0
+crates/storyos-server: 0
+crates/storyos-adapter-volcengine-responses: 0
+crates/storyos-contracts: 0
+crates/storyos-settings: 0
+crates/storyos-adapter-postgres/migrations: 0
+generated: 0
+crates/storyos-core: 1
+
+The one changed file of storyos-core: crates/storyos-core/src/manuscript_payload_tests.rs
+
+Changed files that are no test:
+apps/web/src/acceptance-transport.ts
+apps/web/src/assistant-composer.tsx
+apps/web/src/assistant-request-record.ts
+apps/web/src/author-edit-outcome-reconciliation.ts
+apps/web/src/author-edit-submission.ts
+apps/web/src/block-proposal-display.tsx
+apps/web/src/boot.ts
+apps/web/src/closed-tab-work.ts
+apps/web/src/composer-choice.tsx
+apps/web/src/composer-port.ts
+apps/web/src/earlier-base-catch-up.ts
+apps/web/src/editor-session-writing.ts
+apps/web/src/editor-session.ts
+apps/web/src/editor-types.ts
+apps/web/src/indexed-db-request.ts
+apps/web/src/journal-version-5-upgrade.ts
+apps/web/src/local-edit-journal.ts
+apps/web/src/local-edit-recovery.ts
+apps/web/src/local-recovery-panel.tsx
+apps/web/src/local-recovery-record.ts
+apps/web/src/manuscript-editor.tsx
+apps/web/src/manuscript-readable-export.tsx
+apps/web/src/manuscript-tree-read.ts
+apps/web/src/memory-entries.ts
+apps/web/src/newest-state.ts
+apps/web/src/no-answer.ts
+apps/web/src/page-turn.ts
+apps/web/src/project-activity-status.tsx
+apps/web/src/project-activity-sync.ts
+apps/web/src/project-instruction-section.tsx
+apps/web/src/project-reads.ts
+apps/web/src/proposal-decision-flow.ts
+apps/web/src/protected-transport-capsule.ts
+apps/web/src/read-again.ts
+apps/web/src/removed-chapter-work.ts
+apps/web/src/run-work-list.tsx
+apps/web/src/skill-picker.tsx
+apps/web/src/stage1-view.tsx
+apps/web/src/unwritten-input-rows.ts
+apps/web/src/writing-assistant-panel.tsx
+crates/storyos-adapter-postgres/src/author_edit.rs
+crates/storyos-adapter-postgres/src/author_edit/sequence.rs
+crates/storyos-adapter-postgres/src/author_edit_proposal.rs
+crates/storyos-adapter-postgres/src/chapter_capture_schedule.rs
+crates/storyos-adapter-postgres/src/command_sequence.rs
+crates/storyos-adapter-postgres/src/command_sequence/authoritative_revision.rs
+crates/storyos-adapter-postgres/src/command_sequence/revision_write.rs
+crates/storyos-adapter-postgres/src/command_sequence/settle.rs
+crates/storyos-adapter-postgres/src/editor_session.rs
+crates/storyos-adapter-postgres/src/manuscript_block.rs
+crates/storyos-adapter-postgres/src/snapshot.rs
+docs/adr/0046-give-the-pending-edit-projection-one-owner-in-the-editor-session-writing-controller.md
+docs/adr/0065-keep-challenge-wait-input-in-the-local-edit-journal-as-records-that-follow-an-unsettled-group.md
+docs/adr/0135-catch-up-when-an-open-candidate-stops-a-chapter-edit.md
+docs/adr/0136-let-one-author-edit-have-2000-primitives-and-refuse-a-larger-edit-in-the-editor.md
+docs/adr/0158-put-text-that-a-tab-cannot-save-into-the-recovery-list-and-go-on.md
+docs/adr/0159-let-a-save-with-no-answer-wait-while-the-author-types-on.md
+docs/design/ui-standards.md
+docs/foundation/manuscript-revision-proposal-state-machine.md
+docs/foundation/web-editor-session-synchronization-and-recovery-semantics.md
+
+Diff of the files with memory, instruction, skill, or capture in the name (no tests):
+diff --git a/apps/web/src/memory-entries.ts b/apps/web/src/memory-entries.ts
+index 7343844..da97f8b 100644
+--- a/apps/web/src/memory-entries.ts
++++ b/apps/web/src/memory-entries.ts
+@@ -105,6 +105,8 @@ export function useMemoryEntries({ scope, baseUrl, fetchImpl, cryptoImpl }: {
+   const removed = useRef(new Set<string>());
+   // The number of the newest read. Only that read can show its entries.
+   const reading = useRef(0);
++  // The number of the last read that ended. The newest read is open while the two numbers are different.
++  const ended = useRef(0);
+   const [shownRead, setShownRead] = useState(0);
+   const { owner_user_id: ownerUserId, project_id: projectId } = scope;
+   // One read of the list. Only the newest read shows its entries.
+@@ -114,6 +116,7 @@ export function useMemoryEntries({ scope, baseUrl, fetchImpl, cryptoImpl }: {
+       .then((response) => sameScope(response.project_scope, { owner_user_id: ownerUserId, project_id: projectId })
+         ? response.entries : "failed" as const, () => "failed" as const);
+     if (reading.current !== mine) return;
++    ended.current = mine;
+     setEntries(answer === "failed" ? answer : answer.filter((item) => !removed.current.has(item.memory_entry_id)));
+     if (answer === "failed") return;
+     setShownRead(mine);
+@@ -214,8 +217,11 @@ export function useMemoryEntries({ scope, baseUrl, fetchImpl, cryptoImpl }: {
+     else saveFlights.current.set(memoryEntryId, result.flight);
+     const { outcome } = result;
+     if (outcome.kind === "applied") {
+-      // A read that started before the change must not show the version before it.
+-      reading.current += 1;
++      // An open read can have the version before the change, so a new read takes its place.
++      if (ended.current !== reading.current) {
++        reading.current += 1;
++        setReads((count) => count + 1);
++      }
+       setEntries((shown) => typeof shown !== "object" ? shown : shown.map((item) => {
+         if (item.memory_entry_id !== memoryEntryId) return item;
+         const next: MemoryEntryInspect = { ...item, title: change.title, text: change.text, version: outcome.version,
+diff --git a/apps/web/src/project-instruction-section.tsx b/apps/web/src/project-instruction-section.tsx
+index 2f98e36..15cea4a 100644
+--- a/apps/web/src/project-instruction-section.tsx
++++ b/apps/web/src/project-instruction-section.tsx
+@@ -72,7 +72,10 @@ export function ProjectInstructionSection({
+           if (!saving) void save(saved);
+         }}>
+           <textarea aria-labelledby="project-instruction-heading" value={text} readOnly={saving}
+-            data-project-instruction="" onChange={(event) => setText(event.currentTarget.value)} />
++            data-project-instruction="" onChange={(event) => {
++              setText(event.currentTarget.value);
++              if (outcome === "applied") setOutcome(undefined);
++            }} />
+           <div className="instruction-actions">
+             {outcome === undefined ? null : (
+               <p role="status" data-project-instruction-outcome={outcome}>{OUTCOME_SENTENCES[outcome]}</p>
+diff --git a/apps/web/src/skill-picker.tsx b/apps/web/src/skill-picker.tsx
+index d75b348..21f35ad 100644
+--- a/apps/web/src/skill-picker.tsx
++++ b/apps/web/src/skill-picker.tsx
+@@ -3,6 +3,7 @@ import type { SkillCatalogEntry, SkillPackageReference }
+   from "../../../generated/typescript/storyos-public-release-1/client.mjs";
+ import { composing } from "./composing.ts";
+ import { Menu, menuRowId } from "./menu.tsx";
++import { useNewestState } from "./newest-state.ts";
+ import { filterSkills, SKILL_SELECTION_LIMIT, skillTitle, skillTrigger } from "./skill-selection.ts";
+ import { SkillSymbol } from "./ui-symbols.tsx";
+ 
+@@ -22,7 +23,7 @@ export function useSkillPicker({ skills, message, allowed, onMessage, composer }
+   onMessage: (message: string) => void;
+   composer: RefObject<HTMLElement | null>;
+ }) {
+-  const [selected, setSelected] = useState<SkillPackageReference[]>([]);
++  const [selected, newest, setSelected] = useNewestState<readonly SkillPackageReference[]>([]);
+   const [caret, setCaret] = useState<number>();
+   // The trigger whose list the author closed with Escape or with a press or a focus beside the list.
+   const [dismissed, setDismissed] = useState<number>();
+@@ -44,19 +45,21 @@ export function useSkillPicker({ skills, message, allowed, onMessage, composer }
+   const choose = (entry: SkillCatalogEntry) => {
+     if (trigger === undefined || caret === undefined) return;
+     onMessage(message.slice(0, trigger.start) + message.slice(caret));
+-    setSelected([...selected, entry.reference]);
++    setSelected((now) => [...now, entry.reference]);
+     setCaret(trigger.start);
+     placedCaret.current = trigger.start;
+   };
+ 
+   return {
+     selected,
++    /** The Skills of now, also before React commits them. */
++    newest: () => newest.current,
+     /** Removes the Skills that a send takes. */
+     take: (skills: readonly SkillPackageReference[]) =>
+       setSelected((now) => now.filter((skill) => !skills.some((sent) => sent.name === skill.name))),
+     /** Puts back the Skills of a message that the Server did not admit (ADR 0123). */
+-    restore: (skills: readonly SkillPackageReference[]) => setSelected([...skills]),
+-    remove: (name: string) => setSelected(selected.filter((skill) => skill.name !== name)),
++    restore: (skills: readonly SkillPackageReference[]) => setSelected(() => [...skills]),
++    remove: (name: string) => setSelected((now) => now.filter((skill) => skill.name !== name)),
+     /** Adds a Skill that the card of selected text chose, when the message does not select it and has room. */
+     add: (skill: SkillPackageReference) => setSelected((now) => now.length >= SKILL_SELECTION_LIMIT
+       || now.some((item) => item.name === skill.name) ? now : [...now, skill]),
+diff --git a/crates/storyos-adapter-postgres/src/chapter_capture_schedule.rs b/crates/storyos-adapter-postgres/src/chapter_capture_schedule.rs
+index e21d210..2bc7c97 100644
+--- a/crates/storyos-adapter-postgres/src/chapter_capture_schedule.rs
++++ b/crates/storyos-adapter-postgres/src/chapter_capture_schedule.rs
+@@ -20,14 +20,13 @@ use crate::read_error;
+ /// The kind of the schedule row of a Chapter.
+ const CHAPTER_CAPTURE: &str = "chapter_capture";
+ 
+-/// Sets the due time of the row of the Chapter `chapter_id` by the rule of Core, in the
+-/// transaction of the Authoritative Commit that changes its text. A later commit moves the due
+-/// time. A `held` row stays `held`.
+-pub(crate) async fn mark_chapter_due(
++/// The due time of the row of the Chapter `chapter_id` by the rule of Core, for an Authoritative
++/// Commit that changes its text now.
++pub(crate) async fn chapter_due_at(
+     client: &Client,
+     scope: &ProjectScope,
+     chapter_id: &str,
+-) -> Result<(), tokio_postgres::Error> {
++) -> Result<SystemTime, tokio_postgres::Error> {
+     let keys = [scope.owner_user_id.as_ref(), scope.project_id.as_ref()];
+     let row = client
+         .query_one(
+@@ -38,8 +37,10 @@ pub(crate) async fn mark_chapter_due(
+             &[&keys[0], &keys[1], &chapter_id],
+         )
+         .await?;
+-    let due_at = storyos_core::chapter_capture_due(row.get(/*idx*/ 0), row.get(/*idx*/ 1));
+-    write_due(client, scope, chapter_id, due_at).await
++    Ok(storyos_core::chapter_capture_due(
++        row.get(/*idx*/ 0),
++        row.get(/*idx*/ 1),
++    ))
+ }
+ 
+ /// Sets the due time of the row of the Chapter of the capture `capture_id`, in the transaction of
+@@ -162,9 +163,9 @@ pub(crate) async fn release_held_rows(
+     Ok(())
+ }
+ 
+-/// Inserts the row of the Chapter with `due_at`, or moves the due time of a row that is not
+-/// `held`.
+-async fn write_due(
++/// Inserts the row of the Chapter `chapter_id` with `due_at`, or moves the due time of a row that
++/// is not `held`, in the transaction of the Authoritative Commit or of the settlement of a capture.
++pub(crate) async fn write_due(
+     client: &Client,
+     scope: &ProjectScope,
+     chapter_id: &str,

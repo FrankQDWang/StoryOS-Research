@@ -1,0 +1,46 @@
+{
+ "id": "F-05",
+ "verdict": "still_present",
+ "tries": "2 of 2",
+ "what_was_done": "saved-sign.mjs 2 times: one sentence with the simulated IME, a wait of 6 s, the full page text, Control+S, the pointer on 本章 N 字, the 更多 menu, a load of the page, one save that was held for 8 s, and the home page. The status line was read each 50 ms. queue-sign.mjs 1 time: more than 120 commits in a clock minute, and a comparison of the page, the Server, and the status line each 300 ms.",
+ "what_was_seen": "After the save the page showed only 本章 20 字. No 已保存, no time, and no icon was on the page, also after a load, after a slow save, and on the home page. Control+S sent no request, changed no text, and was not taken by the page, so a browser can show its own save dialog. The pointer on 本章 20 字 showed nothing. 更多 had only 撤销 and 重做. During the slow save 保存中 showed from 5.0 s to the end of the save, and then the line was empty. In the run with many waiting inputs, 保存中 came about 5 s after the wait started and stayed until all text was on the Server (6.1 s after the last input). In the first 5 s of the wait up to 20 to 29 characters were not saved and the line was empty.",
+ "items": [
+  {
+   "item": "A sign that the text is saved",
+   "result": "None, 2 of 2"
+  },
+  {
+   "item": "Control+S gives an answer",
+   "result": "No answer and no request, 2 of 2. The page does not take the key"
+  },
+  {
+   "item": "更多, and the pointer on 本章 N 字",
+   "result": "Only 撤销 and 重做; no hint, 2 of 2"
+  },
+  {
+   "item": "A sign after a load, and on the home page",
+   "result": "None, 2 of 2"
+  },
+  {
+   "item": "After a slow save (8 s) something stays that shows the save",
+   "result": "No. 保存中 goes away and the line is empty, 2 of 2"
+  },
+  {
+   "item": "保存中 goes away while input still waits",
+   "result": "Not seen in 1 try. The waiting input now goes in one save"
+  },
+  {
+   "item": "The first 5 s of a wait show no sign",
+   "result": "Still so (1 of 1 in the fast run, 2 of 2 in the slow save)"
+  }
+ ],
+ "code_changes": "None for the sign. save-state-line.tsx did not change, and docs/design/ui-standards.md still says that the saved state shows no text. #2618 makes the queue of waiting saves shorter.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-05/signs-1.json",
+  "/home/user/storyos-recheck/results/F-05/signs-2.json",
+  "/home/user/storyos-recheck/results/F-05/queue-1.json",
+  "/home/user/storyos-recheck/results/F-05/signs-1-1-idle.png",
+  "/home/user/storyos-recheck/results/F-05/signs-1-2-more-menu.png",
+  "/home/user/storyos-recheck/results/F-05/scripts/"
+ ]
+}

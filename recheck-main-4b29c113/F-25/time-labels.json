@@ -1,0 +1,27 @@
+{
+ "note": "dateTime of the time element of each answer, against the time of the accepted POST of agent-runs (network log). The answer of the first row ended 19.2 s after the send, the second 37.7 s, the third 11.0 s; in Project 2: 56.6 s and 15.3 s.",
+ "project_1": [
+  {
+   "label_dateTime": "2026-12-26T03:51:47.685Z",
+   "send_202": "2026-12-26T03:51:47.716Z"
+  },
+  {
+   "label_dateTime": "2026-12-26T03:53:54.408Z",
+   "send_202": "2026-12-26T03:53:54.452Z"
+  },
+  {
+   "label_dateTime": "2026-12-26T03:55:35.039Z",
+   "send_202": "2026-12-26T03:55:35.093Z"
+  }
+ ],
+ "project_2": [
+  {
+   "label_dateTime": "2026-12-26T03:53:54.492Z",
+   "send_202": "2026-12-26T03:53:54.543Z"
+  },
+  {
+   "label_dateTime": "2026-12-26T03:55:35.287Z",
+   "send_202": "2026-12-26T03:55:35.322Z"
+  }
+ ]
+}

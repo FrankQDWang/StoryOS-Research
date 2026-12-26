@@ -1,0 +1,17 @@
+// F-10: the author opens the earlier conversation, closes the tab, and opens the Project in a new tab of the same browser.
+// F-24: the stopped request, opened from 历史对话 in a new browser context. No assistant request.
+import { createRequire } from 'node:module'; import fs from 'node:fs';
+const { chromium } = createRequire('/home/user/storyos-recheck/harness/a.mjs')('playwright');
+const ROOT = '/home/user/storyos-recheck', origin = 'http://127.0.0.1:38100'; const handles = Object.keys(JSON.parse(fs.readFileSync(`${ROOT}/run/sessions.json`, 'utf8')));
+const out = (x) => { console.log(JSON.stringify(x)); fs.appendFileSync('/tmp/claude-0/s/251886641984/scratchpad/out/closed-tab.jsonl', JSON.stringify(x) + '\n'); };
+const browser = await chromium.launch();
+const look = (p) => p.evaluate(() => { const c = document.querySelector('#writing-assistant-panel'); return { conversation: c.querySelector('.assistant-conversation')?.innerText.slice(0, 200) ?? null, buttons: [...c.querySelectorAll('button')].map((b) => (b.getAttribute('aria-label') || b.innerText).trim().slice(0, 30)).slice(0, 8) }; });
+const enter = async (p, title) => { await p.goto(origin + '/'); await p.getByRole('button', { name: title }).first().click(); await p.waitForSelector('#writing-assistant-panel'); await p.waitForTimeout(5000); };
+const history = async (p, row) => { await p.getByRole('button', { name: '历史对话' }).click(); await p.waitForTimeout(800); await p.getByRole('menuitemradio', { name: row }).first().click(); await p.waitForTimeout(2500); };
+const ctx = async (user) => { const c = await browser.newContext({ viewport: { width: 1440, height: 900 }, locale: 'zh-CN', timezoneId: 'Asia/Shanghai' }); await c.addCookies([{ name: 'storyos_session', value: handles[user - 1], url: origin }]); return c; };
+for (const [user, title] of [[31, '复查助手-甲'], [32, '复查助手-乙']]) { const c = await ctx(user); const first = await c.newPage(); await enter(first, title); await history(first, /请直接在正文里改第三段|第三段的那处修改/); out({ title, step: 'conversation open in tab 1', ...(await look(first)) });
+  const keep = await c.newPage(); await first.close(); const next = await c.newPage(); await keep.close(); await enter(next, title); out({ title, step: 'tab 1 closed, a new tab of the same browser, 5 s later', open_tabs: c.pages().length, ...(await look(next)) }); await next.screenshot({ path: `${process.argv[2]}/closed-tab-${user}.png` }); await c.close(); }
+for (const [user, title] of [[34, '复查停止-甲'], [35, '复查停止-乙']]) { const c = await ctx(user); const p = await c.newPage(); await enter(p, title); await history(p, /把第一章整章重写/); out({ title, step: 'the stopped conversation from 历史对话 in a new browser context', ...(await look(p)), cancelled_sentence: await p.evaluate(() => document.querySelector('#writing-assistant-panel').innerText.includes('任务已取消')) });
+  if (user === 35) { const prev = p.getByRole('button', { name: /上一/ }); out({ step: 'version buttons', names: await p.evaluate(() => [...document.querySelectorAll('#writing-assistant-panel button')].map((b) => b.getAttribute('aria-label')).filter(Boolean)) }); if (await prev.count()) { await prev.first().click(); await p.waitForTimeout(1500); out({ title, step: 'version 1 of 2, the stopped one', ...(await look(p)), cancelled_sentence: await p.evaluate(() => document.querySelector('#writing-assistant-panel').innerText.includes('任务已取消')) }); } }
+  await p.screenshot({ path: `${process.argv[2]}/stopped-from-history-${user}.png` }); await c.close(); }
+await browser.close();

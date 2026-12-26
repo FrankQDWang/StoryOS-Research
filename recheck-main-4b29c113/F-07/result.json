@@ -1,0 +1,35 @@
+{
+ "id": "F-07",
+ "verdict": "not_tested",
+ "tries": "0 (the case needs many authors at the same time). Source read, and the log of the shared test server counted.",
+ "what_was_done": "The case was not repeated. The source difference b0cbd8b7 to 4b29c113 was read for the save, the send of a message, the rejection, and the shared command code. The log of the test server that 4 recheckers used at the same time was counted (read only, 03:47 to 04:14 UTC).",
+ "what_was_seen": "Source: a conflict of two transactions (SQL state 40001) still gives 503. The save has no retry on the Server (contention_refusal is None in author_edit/sequence.rs), and the code for contention, for the send of a message, and for the rejection did not change. The save now waits 13 times for the database and not 34 times (from the text of #2617), so the time in which two saves can conflict is shorter. The page now sends a save again when the Server did not take it, so a 503 of the first step no longer stops the saves; that stop was F-03. For 拒绝 and for the send of a message the page has no new retry. Log: 503 answers still come when authors work at the same time: 177 of 6,367 saves, 23 of 226 new Chapters, 14 of 184 new Projects, 1 of 11 acceptances, 1 of 8 rejections. 201 of 972 commands that overlapped with a different command got 503, and 16 of 6,184 commands with no overlap. In the runs of this recheck that waited for the end, all text was saved with no action, also with such 503 answers (for example 8 in once-260-250ms and 7 in the IME try of F-06). One new observation, 1 time by chance: some Projects were made in the same moment (5 requests in the log, 3 of them with 503), and the page of one author showed StoryOS 无法打开项目, 无法读取这个受控项目或其当前章节。, and {\"code\": \"project_unavailable\"} with no button.",
+ "items": [
+  {
+   "item": "Saves get 503 when authors work at the same time",
+   "result": "Still in the server log: 177 of 6,367 (2.8 percent) with 4 recheckers. Not a repeat of the study"
+  },
+  {
+   "item": "The page recovers a save that got 503",
+   "result": "By source and by all runs of this recheck: yes, also when the first step of the save failed"
+  },
+  {
+   "item": "拒绝 gets 503 and needs 重试拒绝",
+   "result": "Not tested. The source of this path did not change; 1 such 503 is in the log"
+  },
+  {
+   "item": "A message to 写作助手 is refused with a general sentence",
+   "result": "Not tested. The sentence and the refusal did not change in the source; 1 answer 422 is in the log"
+  },
+  {
+   "item": "A new Project gets 503",
+   "result": "Seen 1 time by chance: an error page with raw JSON and no button. The log suggests that the retry also got 503. It is not known if b0cbd8b7 did the same"
+  }
+ ],
+ "code_changes": "#2617 (cca0635): fewer waits for the database in one save, so conflicts are less probable. #2618 (f8e7504): the page sends a save with no result again. No change gives the Server a retry for a save, a message, or a rejection.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-07/server-log-counts.txt",
+  "/home/user/storyos-recheck/results/F-07/server-log-counts.py",
+  "/home/user/storyos-recheck/results/F-07/new-project-503-page.png"
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "label": "hold-250-inputs-2",
+ "chars": 260,
+ "delay_ms": 45,
+ "fault": "hold",
+ "hold_seconds": 40,
+ "typing_seconds": 13.439,
+ "at_end_of_input": {
+  "equal_to_typed": true,
+  "shown_chars": 277,
+  "typed_chars": 277,
+  "editable": "true",
+  "status": "保存中",
+  "stop_sentence": false,
+  "notices": [],
+  "unsettled": "227"
+ },
+ "server_chars_at_end_of_input": 17,
+ "before_fault_end": {
+  "editable": "true",
+  "status": "保存中",
+  "stop": false,
+  "notices": [],
+  "chars": 277
+ },
+ "fault_hits": 11,
+ "shown_text_on_server_ms": 2820,
+ "at_end": {
+  "editable": "true",
+  "status": "",
+  "stop": false,
+  "recovery": false,
+  "chars": 277
+ },
+ "new_context_equal_to_page": true,
+ "new_context_equal_to_typed": true,
+ "reload_equal_to_typed": true,
+ "timeline": [
+  {
+   "ms": 5,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 208,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 5146,
+   "status": "保存中",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 42860,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 43276,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 44697,
+   "status": "",
+   "save_state": "saving",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 45509,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 48356,
+   "status": null,
+   "save_state": null,
+   "editable": null,
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  },
+  {
+   "ms": 48560,
+   "status": "",
+   "save_state": "saved",
+   "editable": "true",
+   "stop": false,
+   "recovery": false,
+   "notices": ""
+  }
+ ],
+ "requests": {
+  "POST anti-forgery-challenges 200": 3,
+  "POST manuscript/author-edits 503": 11,
+  "GET manuscript/author-edit-outcomes/ID 200": 11,
+  "POST manuscript/author-edits 200": 3,
+  "GET activity 200": 4,
+  "GET chapters/ID/open-proposals 200": 4,
+  "GET manuscript/statistics 200": 3,
+  "GET /api/v1/protocol 200": 1,
+  "GET /api/v1/projects/ID 200": 1,
+  "GET /api/v1/projects 200": 1,
+  "GET manuscript/tree 200": 1,
+  "GET skills 200": 1,
+  "GET chapters/ID 200": 1,
+  "GET editor-sessions/ID 200": 1,
+  "GET assistance 200": 1
+ }
+}

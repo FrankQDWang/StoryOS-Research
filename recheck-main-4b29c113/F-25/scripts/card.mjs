@@ -1,0 +1,4 @@
+// F-25: the card of a rejected candidate in the conversation, after the decision and after a reload.
+import { session } from './lib.mjs'; const [name, label] = process.argv.slice(2);
+const s = session(name, `/tmp/claude-0/s/251886641984/scratchpad/out/${name}-f25.jsonl`);
+s.log(label, await s.ev(`(() => { const c = document.querySelector('#writing-assistant-panel .assistant-conversation'); return { rows: [...c.querySelectorAll('button, li, p, div')].filter((e) => /^第.章 · 第\\d+处修改/.test(e.innerText) && !e.querySelector('button')).slice(0, 4).map((e) => ({ tag: e.tagName, disabled: e.disabled, svg: e.querySelectorAll('svg').length, text: e.innerText.slice(0, 80), aria: e.getAttribute('aria-label') })), says: c.innerText.match(/[^。\\n]*(决定是否接受|确认是否接受|待你确认|待确认)[^。\\n]*/g), rejected: /已拒绝|拒绝了/.test(c.innerText) }; })()`));

@@ -1,0 +1,69 @@
+{
+  "id": "F-21",
+  "verdict": "still_present",
+  "tries": "3 of 3 for the limit at a human speed. Letters in the wait: lost in 3 of 3 (new chapter not open, no click), 2 of 2 (refused switch) and 14 of 14 (delayed delete); 0 of 5 lost, but 2 of 5 split between two chapters, after a click in the earlier chapter",
+  "what_was_done": "Playwright, headless Chromium, users 21 to 24, a new Project for each try. The start was one second after a full clock minute. A: new chapters, one each 5 s, titles by a simulated composition at a human speed (3 Projects). B: ten chapter switches in about 9 s, then a rename, a move, a switch and (in the next minute) a delete (3 Projects). C1: one rename and five new chapters, then letters with no click (3 Projects). C3: the same, with a click in the text first (5 Projects). D: five new chapters, the delete of a different chapter, then letters in the open chapter over the full minute (14 valid tries: 1 with the direct letters of the study, 13 with a composition of about 2.7 letters a second). All sentences and all write requests are in the record files.",
+  "what_was_seen": "The limit is the same: 10 commands for each Project in one clock minute, and a new chapter takes 2. At a human speed the sixth new chapter in the minute was refused at second 29 (3 of 3). The refused request had HTTP 429 with Retry-After (for example 31, 28 and 19 s), but no sentence of the page gives a time. EXACT SENTENCES. Switch, and a new chapter that is made but not open: '操作有些频繁，稍等片刻会自动打开这一章。' (small grey line above the title); a switch also has '正在打开本章…' at the bottom left. New chapter: '创建未确认，标题已保留。请按 Enter 重试。'. Rename: '重命名未确认，标题已保留。请按 Enter 重试。'. Move: '移动未确认。请重试。'. Delete: no sentence; the row goes away at the click. LETTERS IN THE WAIT. (1) New chapter made but not open, no click: the focus is on nothing, and the letters go nowhere: 105 of 139 letters lost in each of 3 tries, in a wait of 39 s; the chapter then opened and the text starts in the middle of a paragraph. (2) Switch, then a click in the text: the editor takes no input; 113 of 129 and 110 of 126 letters lost (2 of 2). (3) New chapter made but not open, a click in the text first: no letter was lost. The letters went into the earlier chapter. In 2 of 5 tries the paragraph was split between two chapters (98 + 31 and 95 + 34). In 3 of 5 tries a composition was open at the full minute: the new chapter did not open, the sentence was '无法切换章节：请先完成当前输入。', and all letters stayed in the earlier chapter. (4) Delayed delete: it ran 1 to 2 s after the full minute, and the editor lost the focus at that moment; all later letters were lost (14 of 14 tries; 21 to 31 letters in about 10 s at a human speed, 73 at the speed of the study) with no sentence. In 3 of the 13 tries with a composition the page then showed '需要处理' with an editor that takes no input, and no reason; a reload made it normal, and no saved letter was lost. No sentence tells the author that letters are not taken.",
+  "items": [
+    {
+      "item": "new chapter refused (create)",
+      "result": "still present, 3 of 3: '创建未确认，标题已保留。请按 Enter 重试。'. Enter in the same minute gave the same sentence each time (6 of 6). It does not go again by itself: 6 s after the new minute it still showed (3 of 3). Enter then worked (3 of 3)."
+    },
+    {
+      "item": "new chapter made, open refused",
+      "result": "still present, 8 of 8: '操作有些频繁，稍等片刻会自动打开这一章。', the earlier chapter stays in view. It opened by itself less than 1 s after the full minute in 5 of 8; in the other 3 a composition was open at that moment and it did not open"
+    },
+    {
+      "item": "switch refused",
+      "result": "still present, 2 of 2: '操作有些频繁，稍等片刻会自动打开这一章。' and '正在打开本章…'; it opens by itself after the full minute"
+    },
+    {
+      "item": "rename refused",
+      "result": "still present, 3 of 3: '重命名未确认，标题已保留。请按 Enter 重试。'; Enter in the same minute gave the same sentence (3 of 3). New fact: it does not go again by itself (1 of 1, 8 s after the new minute); Enter then worked."
+    },
+    {
+      "item": "move refused",
+      "result": "still present, 2 of 2: '移动未确认。请重试。'; a second try in the same minute gave the same sentence. The sentence was still in the directory about 3 minutes later (2 of 2)."
+    },
+    {
+      "item": "delete in the limit",
+      "result": "still present: no sentence, the row goes away at once, the request goes 1 to 2 s after the full minute (14 of 14). In 2 more tries the delayed request got HTTP 503: the chapter came back and '无法删除章节。' showed; then no letter was lost."
+    },
+    {
+      "item": "no sentence gives the time to wait",
+      "result": "still present in all tries; the Server gives the seconds in Retry-After"
+    },
+    {
+      "item": "letters while the new chapter is not open, no click",
+      "result": "still present, 3 of 3, now also with a composition at a human speed: 105 of 139 letters lost"
+    },
+    {
+      "item": "letters while a switch waits",
+      "result": "2 of 2: about 110 letters lost, also after a click in the text; the study did not measure this"
+    },
+    {
+      "item": "letters after a click in the earlier chapter",
+      "result": "2 of 5 split between two chapters, 3 of 5 all in the earlier chapter and the new chapter does not open; 0 of 5 lost letters"
+    },
+    {
+      "item": "letters when the delayed delete runs",
+      "result": "still present, 14 of 14: focus lost, all later letters lost, no sentence; 3 of 13 also '需要处理' with a blocked editor"
+    }
+  ],
+  "code_changes": "None of the merged changes (#2616, #2617, #2618, #2625, #2626, #2627) touches the limit, the wait, the directory, or the delete path: chapter-navigation.ts, inline-create-chapter.tsx, tree-item-actions.tsx, owned-command.ts and the function removeFromTree in stage1-view.tsx are equal in the two commits. By reading only: after an applied delete the page opens the Project again and puts in a new editor, which has no focus.",
+  "evidence_files": [
+    "/home/user/storyos-recheck/results/F-21/f21.mjs",
+    "/home/user/storyos-recheck/results/F-21/f21-delete.mjs",
+    "/home/user/storyos-recheck/results/F-21/lib.mjs",
+    "/home/user/storyos-recheck/results/F-21/tries.jsonl",
+    "/home/user/storyos-recheck/results/F-21/tries-delete.jsonl",
+    "/home/user/storyos-recheck/results/F-21/f21.log",
+    "/home/user/storyos-recheck/results/F-21/f21-delete.log",
+    "/home/user/storyos-recheck/results/F-21/shots/A1-refused.png",
+    "/home/user/storyos-recheck/results/F-21/shots/B1-rename.png",
+    "/home/user/storyos-recheck/results/F-21/shots/B1-switch.png",
+    "/home/user/storyos-recheck/results/F-21/shots/C1-2-wait.png",
+    "/home/user/storyos-recheck/results/F-21/shots/C3-3-end.png",
+    "/home/user/storyos-recheck/results/F-21/shots/D3-5-after-typing.png"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "F-28",
+ "verdict": "still_present",
+ "tries": "9 of 9 formatted pastes of two or more paragraphs changed nothing (3 in the ready script, 6 own)",
+ "what_was_done": "(1) Ran the ready script f28-formatted-paste.mjs one more time with user 11. (2) In 2 new Projects: typed three short paragraphs with the simulated input method, selected the first two with Ctrl+Home, Shift+ArrowDown, Shift+End, pressed Ctrl+C, then Ctrl+V at the end of paragraph 2 of the same Chapter and in the empty body of a new Chapter. (3) In a third Project: Ctrl+A and Ctrl+C on a plain page in a second browser tab (a small heading and three paragraphs that the script made), then Ctrl+V in the empty Chapter 1. (4) Formatted three paragraphs on a selected paragraph. Controls in the same place: Ctrl+Shift+V, one formatted paragraph, and cut then paste.",
+ "what_was_seen": "Ready script: problem_present, exit 1, its cases A, B and C all failed (3 of 3). Own tries: copy in the product and Ctrl+V changed nothing in 4 of 4 pastes (2 in the same Chapter, 2 in a new Chapter); the copy from the other tab 1 of 1; three formatted paragraphs on a selection 1 of 1, and the selected text stayed. The total is 9 of 9 pastes. The text, the count (for example 本章 0 字) and the Server text did not change, and the page showed no message. Each recorded paste gave the page error: Failed to execute createPolicy on TrustedTypePolicyFactory: Policy \"ProseMirrorClipboard\" disallowed. Controls: Ctrl+Shift+V in the same place put the text in (3 of 3 own, 3 of 3 in the script), with an empty paragraph between the paragraphs. One formatted paragraph went in (1 of 1). Ctrl+X of two paragraphs then Ctrl+V went in (1 of 1).",
+ "items": [
+  {
+   "item": "Copy two paragraphs in the product, Ctrl+V in the same Chapter at the end of paragraph 2",
+   "result": "2 of 2: no change, no message"
+  },
+  {
+   "item": "Copy two paragraphs in the product, Ctrl+V in a new empty Chapter",
+   "result": "2 of 2: no change, no message (and case A of the ready script)"
+  },
+  {
+   "item": "Copy a heading and three paragraphs in another browser tab, Ctrl+V in an empty Chapter",
+   "result": "1 of 1: no change, no message"
+  },
+  {
+   "item": "Three formatted paragraphs from a page script (empty Chapter, and end of paragraph 2)",
+   "result": "2 of 2 in the ready script (cases B and C): no change"
+  },
+  {
+   "item": "Three formatted paragraphs on a selected paragraph",
+   "result": "1 of 1: no change, the selected text stayed"
+  },
+  {
+   "item": "Control: Ctrl+Shift+V in the same place",
+   "result": "6 of 6: the text goes in"
+  },
+  {
+   "item": "Control: one formatted paragraph at the end",
+   "result": "1 of 1: the text goes in"
+  },
+  {
+   "item": "Control: Ctrl+X of two paragraphs, then Ctrl+V",
+   "result": "1 of 1: the text goes in"
+  }
+ ],
+ "code_changes": "none. Between b0cbd8b7 and 4b29c113 the editor adapter and the page security policy (web_host.rs) have no change. The running Server still sends trusted-types 'none'.",
+ "evidence_files": [
+  "results/F-28/f28-ready-script-run1.out",
+  "results/F-28/product-copy.mjs",
+  "results/F-28/product-copy.jsonl",
+  "results/F-28/selection-and-single.jsonl",
+  "results/F-27/more.mjs",
+  "results/F-28/1-same-chapter-after-ctrl-v.png",
+  "results/F-28/2-empty-chapter-after-ctrl-v.png",
+  "results/F-28/3-empty-chapter-after-ctrl-shift-v.png"
+ ]
+}

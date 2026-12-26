@@ -1,0 +1,5 @@
+after create {"heading":"第一章","paras":[""],"ids":[""],"indents":["33px"],"count":"本章 0 字","save":{"state":"saved","unsettled":"0","text":""},"active":"DIV","focus":true,"caret_in_body":true,"anchor":[0,0],"head":[0,0],"selection":"","notice":"","announcement":"","alerts":[],"chapter_id":"01a2b082-b050-7bf0-8b35-e5e9e269c6ff"}
+typed after create [ 'abc' ]
+<button type="button" data-project-id="01a2b082-b041-72a1-b2c7-23ab576e9224" data-open="current_chapter" data-revision="1">复查F09-首页二-84382</button>
+after open BODY [ null, 0 ] false
+[ 'abc' ]

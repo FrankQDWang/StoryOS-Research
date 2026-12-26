@@ -1,0 +1,8 @@
+{"t":"2026-12-26T04:01:38.410Z","session":"M-F18-1","label":"sent with the failure on","t0":1798257698344}
+{"t":"2026-12-26T04:01:40.414Z","session":"M-F18-1","label":"panel","s":2.07,"dispatch":"idle","conversation":"在这个网站里要怎么把一章移到另一卷？\n\n正在处理…\n\n无法确认请求结果，请稍后检查。","buttons":["新对话(disabled)","历史对话(disabled)","豆包 Seed 2.1 Pro 中"]}
+{"t":"2026-12-26T04:01:44.458Z","session":"M-F18-1","label":"shot","s":6.079,"file":"/home/user/storyos-recheck/sessions/M-F18-1/shots/0021-f18-failure.png"}
+{"t":"2026-12-26T04:02:38.617Z","session":"M-F18-1","label":"shot","s":60.24,"file":"/home/user/storyos-recheck/sessions/M-F18-1/shots/0049-f18-failure.png"}
+{"t":"2026-12-26T04:05:35.099Z","session":"M-F18-1","label":"shot","s":236.718,"file":"/home/user/storyos-recheck/sessions/M-F18-1/shots/0138-f18-failure.png"}
+{"t":"2026-12-26T04:05:39.107Z","session":"M-F18-1","label":"last look with the failure on","s":240.763,"changed_since":"see the last panel line"}
+{"t":"2026-12-26T04:05:39.112Z","session":"M-F18-1","label":"failure off","s":240.768}
+{"t":"2026-12-26T04:05:46.177Z","session":"M-F18-1","label":"answer after the failure","s_after_end":7.033,"conversation":"在这个网站里要怎么把一章移到另一卷？\n\n这个操作我在写作助手这边帮不上忙：我能做的只有修改章节正文，没有调整“卷—章”结构的权限，所以没法替你把一章挪到另一卷。\n\n你需要在网站的章节管理（目录/大纲）界面里操作，一般是这两种方式之一：\n\n找到章节目录，直接用鼠标拖拽那一章，拖到目标卷的标题下面再松手；\n或者在该章标题旁边的菜单（通常是“⋯”或右键）里找“移动到卷 / 更改所属卷”之类的选项，选择目标卷。\n\n另外提醒一点：你目前的书稿里只有“第一卷”，没有第二卷。所以要先在卷标题附近用“新建卷 / 添加卷”之类的按钮建好目标卷，章节才有地方可移。\n\n如果界面上找不到这些入口，把你看到的章节目录截图或按钮名称发给我，我帮你判断该点哪里。\n\n3 分钟前","buttons":["新对话","历史对话","复制","重新生成","从这里分出新对话","豆包 Seed 2.1 Pro 中"],"shot":"/home/user/storyos-recheck/sessions/M-F18-1/shots/0149-f18-after-failure.png"}

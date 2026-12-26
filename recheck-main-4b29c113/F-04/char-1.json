@@ -1,0 +1,113 @@
+{
+ "label": "char-1",
+ "chunk": 1,
+ "gap": 250,
+ "letter": 60,
+ "leave_after_ms": 0,
+ "commits": 297,
+ "seconds": 109.362,
+ "commits_per_minute": 163,
+ "before_leave": {
+  "chars": 297,
+  "count": "本章 297 字",
+  "status": "保存中",
+  "save_state": "saving",
+  "unsettled": "23",
+  "notices": [],
+  "editable": "true",
+  "server_chars": 274,
+  "second_of_minute": 52
+ },
+ "status_changes": [
+  [
+   69736,
+   "",
+   "true"
+  ],
+  [
+   74160,
+   "",
+   "true"
+  ],
+  [
+   75774,
+   "",
+   "true"
+  ],
+  [
+   84644,
+   "",
+   "true"
+  ],
+  [
+   86255,
+   "",
+   "true"
+  ],
+  [
+   86658,
+   "",
+   "true"
+  ],
+  [
+   87465,
+   "",
+   "true"
+  ],
+  [
+   87867,
+   "",
+   "true"
+  ],
+  [
+   89481,
+   "",
+   "true"
+  ],
+  [
+   89883,
+   "",
+   "true"
+  ],
+  [
+   92708,
+   "",
+   "true"
+  ],
+  [
+   94729,
+   "",
+   "true"
+  ],
+  [
+   97554,
+   "",
+   "true"
+  ],
+  [
+   106012,
+   "保存中",
+   "true"
+  ]
+ ],
+ "http_429": [
+  "47.5",
+  "44.1"
+ ],
+ "http_503": 3,
+ "saves_per_clock_minute": [
+  120,
+  117
+ ],
+ "leave_dialog": false,
+ "after": {
+  "chars": 274,
+  "count": "本章 274 字",
+  "status": "",
+  "notices": [],
+  "recovery": false
+ },
+ "missing_chars": 23,
+ "is_prefix": true,
+ "missing_text": "归谁敲。\n栈房后面有一条只容一人的夹道，尽头是"
+}

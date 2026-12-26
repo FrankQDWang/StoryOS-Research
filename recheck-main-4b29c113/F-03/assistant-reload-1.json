@@ -1,0 +1,33 @@
+{
+ "label": "assistant-reload-1",
+ "steps": [
+  {
+   "s": 8.05,
+   "name": "message sent during the wait",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。",
+   "status": "保存中",
+   "message_on_page": true,
+   "field": "",
+   "runs": 0
+  },
+  {
+   "s": 11.199,
+   "name": "after a reload, fault still on",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。",
+   "status": "",
+   "message_on_page": false,
+   "field": "",
+   "runs": 0
+  },
+  {
+   "s": 20.295,
+   "name": "9 s after the fault end",
+   "text": "陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。",
+   "status": "",
+   "message_on_page": false,
+   "field": "",
+   "runs": 0
+  }
+ ],
+ "dialog_at_reload": false
+}

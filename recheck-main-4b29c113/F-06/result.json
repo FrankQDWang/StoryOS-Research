@@ -1,0 +1,72 @@
+{
+ "id": "F-06",
+ "verdict": "changed",
+ "tries": "After a failed save, about 260 inputs: the editor stopped in 0 of 4. IME at 274 commits a minute for 171 s: 0 of 1. 45 ms for each character, 600 characters: 0 of 1. 8 ms for each character: 3 of 3 stopped, and the editor went on by itself in 3 of 3.",
+ "what_was_done": "wait-fast.mjs: one failed save, then 260 inputs at 250 ms (1 time); all saves fail in the browser while 260 inputs come at 45 ms (2 times) or 250 ms (1 time), then the fault ends; no fault with 600 characters at 8 ms (3 times) and at 45 ms (1 time); all saves fail for 90 s with 2,900 characters at 8 ms, and for 175 s with 2,800 characters at 45 ms (1 time each). fast-ime.mjs: the simulated IME with no fault, 780 commits in 171 s. After each run the page was compared with a new browser context, and it was loaded again.",
+ "what_was_seen": "At the speed of a person after one failed save, the editor did not stop, and all 277 characters were saved. While all saves failed, 260 inputs waited with only 保存中 on the screen; the editor took all input and saved all text 2.8 to 5.5 s after the fault ended (3 of 3). The simulated IME at 274 commits a minute did not stop the editor (the study saw a stop in 4 of 5 such tries). A stop still comes at the speed of a tool: at 8 ms for each character after 4.7 to 4.9 s, and with no working save also at 45 ms for each character after 38 s (about 800 waiting inputs by the typing speed). The stop shows 需要处理 and the new sentence 等待保存时输入过多，编辑器暂停输入。保存恢复后会自动继续，请不要刷新页面。 The editor took input again by itself after 16 s (8 ms) or 28 to 49 s (long tries), also while the saves still failed, and no load was necessary. All text that was on the screen at the stop was saved: the page and a new context were equal in 10 of 10 tries of wait-fast.mjs. The letters that came during the stop did not go into the text. The sentence is still at the top of the text and scrolls with it: with a long Chapter only 需要处理 was in view (2 of 2 long tries).",
+ "items": [
+  {
+   "item": "After one failed save, input at 250 ms for each character stops the editor in about 1 minute",
+   "result": "Gone, 0 of 1. All text saved"
+  },
+  {
+   "item": "About 250 fast inputs while a save waits stop the editor",
+   "result": "Gone, 0 of 3"
+  },
+  {
+   "item": "The simulated IME at 240 to 270 commits a minute stops the editor after about 110 s",
+   "result": "Not seen, 0 of 1 (274 commits a minute, 171 s, at most 164 waiting inputs)"
+  },
+  {
+   "item": "300 or more characters at 8 ms stop the editor",
+   "result": "Still so, 3 of 3. Only a tool types at this speed"
+  },
+  {
+   "item": "The sentence tells the author to copy the text and to load the page",
+   "result": "Changed. It now says that the editor goes on by itself and not to load the page"
+  },
+  {
+   "item": "After a load, the last characters on the screen are missing",
+   "result": "Gone. All shown text was saved, 10 of 10, and also in the IME try"
+  },
+  {
+   "item": "The editor stays stopped until a load",
+   "result": "Gone. It went on by itself, 5 of 5 tries with a stop"
+  },
+  {
+   "item": "需要处理 shows at the stop",
+   "result": "Still so, 5 of 5, also when the author has nothing to do. Its click was not tested again"
+  },
+  {
+   "item": "The sentence is out of view in a long Chapter",
+   "result": "Still present, 2 of 2 long tries"
+  },
+  {
+   "item": "Input during the stop",
+   "result": "It does not go into the text, so the text can have a hole in the middle when the author types on over the end of a stop (2 of 2 long tries, tool input)"
+  },
+  {
+   "item": "Writing for 10 minutes or more",
+   "result": "Not tested"
+  }
+ ],
+ "code_changes": "#2618 (f8e7504, ADR 0159): input in the Local Edit Journal does not count toward the bound of 240, input behind a save goes on as one run, and a failed save goes again. #2626 (4b29c11): the stop ends by itself, the sentence is new, and input that is only in memory is kept. #2617 (cca0635): one save waits less for the database.",
+ "evidence_files": [
+  "/home/user/storyos-recheck/results/F-06/run.log",
+  "/home/user/storyos-recheck/results/F-06/once-260-250ms.json",
+  "/home/user/storyos-recheck/results/F-06/hold-250-inputs-1.json",
+  "/home/user/storyos-recheck/results/F-06/hold-250-inputs-2.json",
+  "/home/user/storyos-recheck/results/F-06/hold-260-250ms.json",
+  "/home/user/storyos-recheck/results/F-06/none-600-8ms-1.json",
+  "/home/user/storyos-recheck/results/F-06/none-600-8ms-2.json",
+  "/home/user/storyos-recheck/results/F-06/none-600-8ms-3.json",
+  "/home/user/storyos-recheck/results/F-06/none-600-45ms-1.json",
+  "/home/user/storyos-recheck/results/F-06/ime-250-commits-a-minute.json",
+  "/home/user/storyos-recheck/results/F-06/hold-2900-8ms-journal-limit.json",
+  "/home/user/storyos-recheck/results/F-06/hold-2800-45ms-journal-full.json",
+  "/home/user/storyos-recheck/results/F-06/none-600-8ms-1-1-end-of-input.png",
+  "/home/user/storyos-recheck/results/F-06/hold-2900-8ms-journal-limit-1-end-of-input.png",
+  "/home/user/storyos-recheck/results/F-06/hold-250-inputs-1-1-end-of-input.png",
+  "/home/user/storyos-recheck/results/F-06/scripts/"
+ ]
+}

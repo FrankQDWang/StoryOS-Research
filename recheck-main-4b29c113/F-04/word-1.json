@@ -1,0 +1,113 @@
+{
+ "label": "word-1",
+ "chunk": 2,
+ "gap": 215,
+ "letter": 45,
+ "leave_after_ms": 2000,
+ "commits": 281,
+ "seconds": 109.235,
+ "commits_per_minute": 154,
+ "before_leave": {
+  "chars": 489,
+  "count": "本章 489 字",
+  "status": "保存中",
+  "save_state": "saving",
+  "unsettled": "19",
+  "notices": [],
+  "editable": "true",
+  "server_chars": 458,
+  "second_of_minute": 54
+ },
+ "status_changes": [
+  [
+   83605,
+   "",
+   "true"
+  ],
+  [
+   84413,
+   "",
+   "true"
+  ],
+  [
+   84818,
+   "",
+   "true"
+  ],
+  [
+   87236,
+   "",
+   "true"
+  ],
+  [
+   88042,
+   "",
+   "true"
+  ],
+  [
+   88446,
+   "",
+   "true"
+  ],
+  [
+   90457,
+   "",
+   "true"
+  ],
+  [
+   91259,
+   "",
+   "true"
+  ],
+  [
+   91662,
+   "",
+   "true"
+  ],
+  [
+   93674,
+   "",
+   "true"
+  ],
+  [
+   94486,
+   "",
+   "true"
+  ],
+  [
+   98926,
+   "",
+   "true"
+  ],
+  [
+   100143,
+   "",
+   "true"
+  ],
+  [
+   107796,
+   "保存中",
+   "true"
+  ]
+ ],
+ "http_429": [
+  "52.2",
+  "45.6"
+ ],
+ "http_503": 4,
+ "saves_per_clock_minute": [
+  117,
+  119
+ ],
+ "leave_dialog": false,
+ "after": {
+  "chars": 458,
+  "count": "本章 458 字",
+  "status": "",
+  "notices": [],
+  "recovery": false
+ },
+ "missing_chars": 31,
+ "is_prefix": true,
+ "missing_text": "叶，这才去解那最后两圈缆绳。\n渡口的钟是在退潮以后才响的，响得"
+}

@@ -1,0 +1,35 @@
+{"label":"paste-reopen-1","mode":"paste-reopen","chapter_gone_at_press":2,"menu_after_gone":[["撤销⌘Z",false],["重做⇧⌘Z",true]],"chapter_back_after_redo":false,"menu_at_end":[["撤销⌘Z",true],["重做⇧⌘Z",true]],"words_of_a_way_back":[]}
+   chapter 1 written | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   chapter 2 written | 第二章 第一章,第二章 | 第二天集市很早就散了。⏎卖盐的人留下一只空筐。⏎筐底写着一个地名。 | 本章 33 字    
+   before the first undo | 第二章 第一章,第二章 | 第二天集市很早就散了。⏎卖盐的人留下一只空筐。⏎筐底写着一个地名。 | 本章 33 字    
+   Ctrl+Z 1 | 第二章 第一章,第二章 |  | 本章 0 字   正在撤销… 53
+   Ctrl+Z 2 | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字   正在撤销… 21
+   Ctrl+Shift+Z | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   Ctrl+Y | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   Ctrl+Z 3 | 第一章 第一章 |  | 本章 0 字   正在撤销… 47
+   one more undo, then Ctrl+Shift+Z | 第一章 第一章 |  | 本章 0 字    
+   after a reload | 第一章 第一章 |  | 本章 0 字    
+{"label":"no-reopen-1","mode":"no-reopen","chapter_gone_at_press":2,"menu_after_gone":[["撤销⌘Z",false],["重做⇧⌘Z",true]],"chapter_back_after_redo":false,"menu_at_end":[["撤销⌘Z",false],["重做⇧⌘Z",true]],"words_of_a_way_back":[]}
+   chapter 1 written | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   chapter 2 written | 第二章 第一章,第二章 | 第二天集市很早就散了。⏎卖盐的人留下一只空筐。⏎筐底写着一个地名。 | 本章 33 字    
+   before the first undo | 第二章 第一章,第二章 | 第二天集市很早就散了。⏎卖盐的人留下一只空筐。⏎筐底写着一个地名。 | 本章 33 字    
+   Ctrl+Z 1 | 第二章 第一章,第二章 |  | 本章 0 字    0
+   Ctrl+Z 2 | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字   正在撤销… 24
+   Ctrl+Shift+Z | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   Ctrl+Y | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   Ctrl+Z 3 | 第一章 第一章 |  | 本章 0 字    0
+   one more undo, then Ctrl+Shift+Z | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   after a reload | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+{"label":"paste-reopen-2","mode":"paste-reopen","chapter_gone_at_press":2,"menu_after_gone":[["撤销⌘Z",false],["重做⇧⌘Z",true]],"chapter_back_after_redo":false,"menu_at_end":[["撤销⌘Z",true],["重做⇧⌘Z",true]],"words_of_a_way_back":[]}
+   chapter 1 written | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   chapter 2 written | 第二章 第一章,第二章 | 第二天集市很早就散了。⏎卖盐的人留下一只空筐。⏎筐底写着一个地名。 | 本章 33 字    
+   before the first undo | 第二章 第一章,第二章 | 第二天集市很早就散了。⏎卖盐的人留下一只空筐。⏎筐底写着一个地名。 | 本章 33 字    
+   Ctrl+Z 1 | 第二章 第一章,第二章 |  | 本章 0 字   正在撤销… 91
+   Ctrl+Z 2 | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字   正在撤销… 61
+   Ctrl+Shift+Z | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   Ctrl+Y | 第一章 第一章 | 雾从河面上来。⏎摆渡的人没有点灯。⏎她在岸边等了一刻钟。 | 本章 28 字    
+   Ctrl+Z 3 | 第一章 第一章 |  | 本章 0 字   正在撤销… 135
+   one more undo, then Ctrl+Shift+Z | 第一章 第一章 |  | 本章 0 字    
+   after a reload | 第一章 第一章 |  | 本章 0 字    
+{"label":"signs-1","stop_typing_ms":6494,"timeline":[{"ms":13,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":72,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":857,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":912,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":1470,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":1525,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":2218,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":2273,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":2744,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":2854,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":3573,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":3626,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":5138,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":5199,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":6895,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}],"saved_word_on_page":false,"status_row":"","count":"本章 20 字","on_server":["灯塔下的灰猫在等晚归的船，船一直没有来。"],"ctrl_s_default_prevented":false,"ctrl_s_text_changed":false,"ctrl_s_requests":0,"hover_text_changed":false,"count_title":null,"more_menu":["撤销\n⌘Z","重做\n⇧⌘Z"],"after_reload":{"text":["灯塔下的灰猫在等晚归的船，船一直没有来。"],"saved_word":false},"slow_save_timeline":[{"ms":2,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":56,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":5069,"status":"保存中","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":8631,"status":"","save_state":"saving","editable":"true","stop":false,"recovery":false,"notices":""},{"ms":8741,"status":"","save_state":"saved","editable":"true","stop":false,"recovery":false,"notices":""}],"saved_word_after_slow_save":false,"home_has_time_or_saved":false}
+{"label":"assistant-1","steps":[{"s":8.061,"name":"wait","title":"第一章","chapters":["第一章"],"text":"陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。","status":"保存中","editable":"true","notices":[],"panel":"\n豆包 Seed 2.1 Pro 中","field":""},{"s":10.157,"name":"message sent during the wait","title":"第一章","chapters":["第一章"],"text":"陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。","status":"保存中","editable":"true","notices":[],"panel":"\n\n请只回答一个字：好\n\n正在处理…\n\n豆包 Seed 2.1 Pro 中","field":""},{"s":20.166,"name":"12 s later","title":"第一章","chapters":["第一章"],"text":"陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。","status":"保存中","editable":"true","notices":[],"panel":"\n\n请只回答一个字：好\n\n正在处理…\n\n豆包 Seed 2.1 Pro 中","field":""},{"s":39.249,"name":"15 s after the fault end","title":"第一章","chapters":["第一章"],"text":"陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。","status":"","editable":"true","notices":[],"panel":"\n\n请只回答一个字：好\n\n好\n\n刚刚\n豆包 Seed 2.1 Pro 中","field":""},{"s":48.097,"name":"创建章 during a wait","title":"第一章","chapters":["第一章","第二章"],"text":"陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。风停了。","status":"保存中","editable":"true","notices":["无法切换章节：请先完成当前输入。"],"panel":"\n\n请只回答一个字：好\n\n好\n\n刚刚\n豆包 Seed 2.1 Pro 中","field":""},{"s":55.133,"name":"7 s after the second fault end","title":"第一章","chapters":["第一章","第二章"],"text":"陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。风停了。","status":"","editable":"true","notices":["无法切换章节：请先完成当前输入。"],"panel":"\n\n请只回答一个字：好\n\n好\n\n刚刚\n豆包 Seed 2.1 Pro 中","field":""}],"runs_during_wait":0,"runs_before_fault_end":0,"message_went_ms_after_fault_end":3782,"message_status":202,"new_context_chapter_1":["陈禾把湿透的草帽挂在门后的铁钉上。井边没有人。风停了。"]}

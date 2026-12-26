@@ -1,0 +1,16 @@
+03:59:14.328 D1 1 typed 385 kept 385 end focus editor ["03:58:10.492 POST :id/anti-forgery-challenges 429 retry-after=50","03:59:01.635 DELETE chapters/:id 503"] [["03:58:11.266",6,"editor",5],["03:59:01.819",326,"editor",6]]
+03:59:15.021 D2 1 typed 160 kept 160 end focus editor ["03:58:10.354 POST :id/anti-forgery-challenges 429 retry-after=50","03:59:01.412 DELETE chapters/:id 503"] [["03:58:11.116",5,"editor",5],["03:59:01.580",136,"editor",6]]
+03:59:29.446 D3 1 typed 145 kept 114 end focus BODY ["03:58:16.256 POST :id/anti-forgery-challenges 429 retry-after=44","03:59:01.349 DELETE chapters/:id 200"] [["03:58:17.009",5,"editor",5],["03:59:01.577",119,"BODY",5],["03:59:01.785",119,"BODY",5],["03:59:01.990",119,"BODY",5]]
+04:01:14.994 D1 2 typed 380 kept 307 end focus BODY ["04:00:10.789 POST :id/anti-forgery-challenges 429 retry-after=50","04:01:01.839 DELETE chapters/:id 200"] [["04:00:11.552",5,"editor",5],["04:01:02.850",311,"BODY",5]]
+04:01:15.123 D3 2 typed 139 kept 110 end focus BODY ["04:00:16.695 POST :id/anti-forgery-challenges 429 retry-after=44","04:01:01.733 DELETE chapters/:id 200"] [["04:00:17.460",5,"editor",5],["04:01:02.425",115,"BODY",5],["04:01:02.631",115,"BODY",5]]
+04:01:29.566 D2 2 typed 155 kept 126 end focus BODY ["04:00:10.604 POST :id/anti-forgery-challenges 429 retry-after=50","04:01:01.644 DELETE chapters/:id 200"] [["04:00:11.387",5,"editor",5],["04:01:02.384",131,"BODY",5],["04:01:02.600",131,"BODY",5],["04:01:03.016",131,"BODY",5]]
+all done
+04:04:14.358 D3 3 typed 163 kept 133 end focus BODY ["04:03:10.179 POST :id/anti-forgery-challenges 429 retry-after=50","04:04:01.208 DELETE chapters/:id 200"] [["04:03:10.927",5,"editor",5],["04:04:01.438",138,"BODY",5]]
+04:04:14.792 D2 3 typed 165 kept 134 end focus BODY ["04:03:09.928 POST :id/anti-forgery-challenges 429 retry-after=51","04:04:01.956 DELETE chapters/:id 200"] [["04:03:10.678",5,"editor",5],["04:04:02.052",139,"BODY",5]]
+04:06:14.558 D2 4 typed 165 kept 134 end focus BODY ["04:05:10.123 POST :id/anti-forgery-challenges 429 retry-after=50","04:06:01.147 DELETE chapters/:id 200"] [["04:05:10.904",5,"editor",5],["04:06:01.237",139,"BODY",5]]
+04:06:14.699 D3 4 typed 165 kept 134 end focus BODY ["04:05:10.225 POST :id/anti-forgery-challenges 429 retry-after=50","04:06:01.251 DELETE chapters/:id 200"] [["04:05:10.972",5,"editor",5],["04:06:01.325",139,"BODY",5]]
+all done
+04:07:14.799 D2 5 typed 166 kept 136 end focus BODY ["04:06:09.766 POST :id/anti-forgery-challenges 429 retry-after=51","04:07:01.794 DELETE chapters/:id 200"] [["04:06:10.538",5,"editor",5],["04:07:01.899",141,"BODY",5]]
+04:08:29.309 D3 5 typed 165 kept 136 end focus BODY ["04:07:09.883 POST :id/anti-forgery-challenges 429 retry-after=51","04:08:01.914 DELETE chapters/:id 200"] [["04:07:10.653",5,"editor",5],["04:08:02.108",141,"BODY",5],["04:08:02.310",141,"BODY",5]]
+04:09:14.574 D2 6 typed 166 kept 136 end focus BODY ["04:08:09.898 POST :id/anti-forgery-challenges 429 retry-after=51","04:09:01.919 DELETE chapters/:id 200"] [["04:08:10.649",5,"editor",5],["04:09:01.982",141,"BODY",5]]
+04:10:14.459 D3 6 typed 166 kept 136 end focus BODY ["04:09:09.729 POST :id/anti-forgery-challenges 429 retry-after=51","04:09:25.429 POST :id/anti-forgery-challenges 200","04:10:01.756 DELETE chapters/:id 200"] [["04:09:10.480",5,"editor",5],["04:10:01.968",141,"BODY",5]]
